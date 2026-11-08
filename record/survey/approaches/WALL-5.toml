@@ -1,0 +1,74 @@
+id = "WALL-5"
+title = """Integer multiplicities and the Γ-factor"""
+family = "wall"
+question = """Where does the wall sit once Beurling systems are allowed: what do integer multiplicities and the Γ-factor each contribute?"""
+status = "CLOSED-NO"
+kt = ["KT30", "KT31", "KT32", "KT33", "KT34", "KT35", "KT36", "KT37", "KT58"]
+obstructions = ["theorem-A"]
+lean = []
+reviews = []
+related = ["WALL-3"]
+dates = { opened = 2026-10-14, closed = 2026-10-15 }
+verdict = { text = """The wall HOLDS. Its location is now 'integer multiplicities', and the Γ-factor's role is pinned down.""", source = "wall5/gates/gate0.md Verdict" }
+
+[[established]]
+text = """The measure version of Beurling-RH(θ) is FALSE, unconditionally and constructively: an explicit continuous system has its only pole at s = 1 and its only zeros at a prescribed off-line pair."""
+label = "CERTIFIED"
+scope = """N8: closed form plus an ARB-certified zero box and count; novelty not claimed"""
+source = "wall5/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """The atomic version is also false: a locally finite atomic system with positive real weights gives θ = 0 as an infimum, pointwise, with a zero at any β0 < 1."""
+label = "NOT-A-PROOF"
+scope = """D1 B.3: PROVED (sketch); bb: SOUND"""
+source = "wall5/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """Theorem A: a Γ-FE of positive degree is impossible for any t-periodic meromorphic object (lattice frequencies)."""
+label = "PROVED"
+scope = """elementary"""
+source = "wall5/gates/gate0.md Verdict item 5"
+
+[[open_items]]
+text = """The surviving discrete (integer-multiplicity) version of Beurling-RH(θ) is OPEN relative to the literature check."""
+source = "wall5/gates/gate0.md Verdict item 2"
+
+[[evidence]]
+path = "wall5/D1/T_REQUEST.md"
+md5_published = "9f2b137619e96d48eef9272b9f219b7d"
+md5_original = "9f2b137619e96d48eef9272b9f219b7d"
+
+[[evidence]]
+path = "wall5/D1/frontier.md"
+md5_published = "4a6182611891020b07c9d9bb43ef41f3"
+md5_original = "81e8787cf7638974c3d8e6810fd7d0e2"
+
+[[evidence]]
+path = "wall5/D1/position_twist.md"
+md5_published = "f015673cae64a507469b5a2ddaa00f88"
+md5_original = "2a3fcd69e61087620494b92f9a874e0a"
+
+[[evidence]]
+path = "wall5/D2/archimedean.md"
+md5_published = "f6fbb904d5e61f144411199a6eecbb1f"
+md5_original = "303730db741e5956b71b5153d3b1dd46"
+
+[[evidence]]
+path = "wall5/LEAD_NOTES.md"
+md5_published = "4107dca63b35a75323d995f1c6ab0210"
+md5_original = "ddfc1b3d8d7eb381e3b8d8a9b89f16b9"
+
+[[evidence]]
+path = "wall5/PLAN.md"
+md5_published = "450f65bcf79a7d0b3eac19ddbc174bf5"
+md5_original = "3cff74d857be6e248ec11c0bf1edac4f"
+
+[[evidence]]
+path = "wall5/T/N9_KERNEL.md"
+md5_published = "cf9c0770c6f4163b25301d74c217c616"
+md5_original = "e93582e408f4dc6c305724f8de71973e"
+
+[[evidence]]
+path = "wall5/gates/gate0.md"
+md5_published = "c3593ba81f56755dd8f0a8b3f15d2e1c"
+md5_original = "150306e4c5e1ddd8fa42be7b77b672de"

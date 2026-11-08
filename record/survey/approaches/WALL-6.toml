@@ -1,0 +1,69 @@
+id = "WALL-6"
+title = """The quasicrystal and moiré lens"""
+family = "wall"
+question = """Is there a quasicrystal or moiré property that ζ has (under RH) and every calibration fake lacks, and that is not RH restated?"""
+status = "CLOSED-NO"
+kt = ["KT38", "KT39", "KT40", "KT41", "KT42", "KT43", "KT44", "KT45", "KT46", "KT47", "KT48", "KT49", "KT50", "KT51", "KT52"]
+obstructions = []
+lean = []
+reviews = []
+related = ["WALL-5"]
+dates = { opened = 2026-10-15, closed = 2026-10-15 }
+verdict = { text = """The quasicrystal lens is faithful but gives no leverage. NO on all four tracks.""", source = "wall6/gates/gate0.md Verdict" }
+
+[[established]]
+text = """ζ is not a quasicrystal in any strict sense, even under RH: the prime-side measure has mass ≍ 4e^{R/2} on [−R, R] and the zero density grows like log T, which Olevskii–Ulanovskii Prop. 1 forbids for a Fourier quasicrystal."""
+label = "PROVED"
+scope = """known (Arias de Reyna; Kurasov–Sarnak), CITED-READ"""
+source = "wall6/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """Every applicable framework is either a restatement of RH or blind to the fakes."""
+label = "NOT-A-PROOF"
+scope = """a literature reading (Q2)"""
+source = "wall6/gates/gate0.md Verdict item 2"
+
+[[established]]
+text = """New calibrator G = ζ·Z_fake(3^{−s}): positive integer Bragg atoms plus a Γ-FE do not force RH; Lemma G1: any single-prime graft with non-negative weights and an off-line zero forces an infinite pole row."""
+label = "PROVED"
+scope = """G is ARB-certified; Lemmas G0 and G1 PROVED, G1 bb-checked"""
+source = "wall6/gates/gate0.md Verdict item 3"
+
+[[open_items]]
+text = """The only formal survivor of the dictionary is P*: a positive-integer comb on {k log p}, a Γ-FE, a simple pole at 1 and Ramanujan, the known uncalibrated core, which every ζ_K satisfies."""
+source = "wall6/gates/gate0.md Verdict item 3"
+
+[[evidence]]
+path = "wall6/PLAN.md"
+md5_published = "ebce8c45da3cd53188085aa9dce63d12"
+md5_original = "ae36c857a386d1356bf19f62b654501a"
+
+[[evidence]]
+path = "wall6/Q1/T_REQUEST.md"
+md5_published = "08acad59dd23be6790ad8f24ef97bcd8"
+md5_original = "1b884209ae7099f3696da2a341fca9cc"
+
+[[evidence]]
+path = "wall6/Q1/dictionary.md"
+md5_published = "8de5ef99c01c45521bb8408ecf6bd69b"
+md5_original = "0c588e328db72b76a1966184e4193f21"
+
+[[evidence]]
+path = "wall6/Q2/literature.md"
+md5_published = "84e5a2ef0460ae43f1bb5dbe5ec6bcff"
+md5_original = "ae04f45dc0d84f54d53012daa824c7db"
+
+[[evidence]]
+path = "wall6/Q3/moire.md"
+md5_published = "9ae958f5a3cde3d32878b600600f96b5"
+md5_original = "964c98dbb12a01d35cf47893d4b3271a"
+
+[[evidence]]
+path = "wall6/Q4/turing_moire.md"
+md5_published = "c0e216317430c2367459bdcc8dfdea88"
+md5_original = "60e281d0a54872fc8226d823b45e087b"
+
+[[evidence]]
+path = "wall6/gates/gate0.md"
+md5_published = "a69d939a83d4bcae61fd56be3b0c8758"
+md5_original = "ba4dd3b1f36fcb207b76c29cf06ba5c7"

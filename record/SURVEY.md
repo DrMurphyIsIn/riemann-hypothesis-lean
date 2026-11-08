@@ -43,6 +43,280 @@ Origin: the Sept-16 roadmap, section 5.
 
 No approach recorded yet.
 
+## The one-clause wall (WALL-1 to WALL-9)
+
+Locating and mapping the single step that RH needs and no tool supplies: given density, the passage from density zero to empty, a lower bound on near-coincidences, tested against the Selberg axioms, Beurling systems, quasicrystals, integrality, Siegel zeros and finite-exception RH.
+
+Origin: Routes A and B: the Sept-16 roadmap's one-clause wall (§1), made operational from 2026-10-14.
+
+### WALL-1: Locating the wall: density versus amplification
+
+Status **CLOSED-NO**; 2026-10-14 to 2026-10-14; kill tests none; obstructions none.
+
+Where exactly does RH resist: does it split into a provable part and a single hard step, and what ingredient separates ζ from the calibration fakes?
+
+*Verdict:* WALL LOCATED (the hypothesis is PARTIAL-CONFIRMED). Not a GO towards RH. RH splits as [density] + [amplification], and the wall is the second half: the step from density zero to empty. (wall1/gates/gate0.md Verdict)
+
+*Established:*
+
+- [PROVED] Density: N(σ, T) = o(T) for every σ > 1/2 (Carlson; Selberg's N ≪ T^{1−(σ−1/2)/4} log T); it separates ζ from EP5, EPQ2 and DH. Scope: classical theorems, cited; the DH separation is CITED-ABS, second-hand. (wall1/gates/gate0.md Verdict)
+- [EQUIVALENCE] Amplification ≡ RH, given density (Bagchi's proof structure); amplification also holds for the fakes, so it is the part that cannot tell ζ from the fakes. Scope: given density. (wall1/gates/gate0.md Verdict)
+- [NOT-A-PROOF] A SUFFICIENT ingredient set is (R), coefficients of 1/F ≪ n^ε, together with (F), separated frequencies (Broucke 2024 Thm 1.3); an Euler product is sufficient for (R) but not necessary. Scope: a literature reading; necessity is not shown. (wall1/gates/gate0.md Verdict)
+
+*Open:*
+
+- Necessity of (R) + (F) is not shown; uniform self-approximation as d → 0 would imply strong recurrence, and the converse is unproved (a GAP). (wall1/gates/gate0.md Verdict)
+
+*Documents:*
+
+- [`wall1/A/density.md`](docs/wall1/A/density.md) md5 50e00b9ab03289a9023166e98389c5fb (original 8d59375bd6bf9618be1c4de5a6fd98c3)
+- [`wall1/B/amplification.md`](docs/wall1/B/amplification.md) md5 90346764e630aac3f7fd057f64998311 (original 0ebbfb774354b055edffb461f692802e)
+- [`wall1/C/counts.md`](docs/wall1/C/counts.md) md5 19c87d6a869d6b879f491e175a694097 (original 5de7ffc3a93bfa3d00591dac805f068d)
+- [`wall1/PLAN.md`](docs/wall1/PLAN.md) md5 11e5f21332002ace9f9a8b9474004769 (original b4fa02626ec0571454fce1cf4f4d4565)
+- [`wall1/gates/gate0.md`](docs/wall1/gates/gate0.md) md5 d43221cd5ffbec689d98161064fa2b14 (original 61fbbf3883e4e9a7b9b44af59d91eab0)
+
+### WALL-2: The wall mapped: the missing lower bound
+
+Status **CLOSED-NO**; 2026-10-14 to 2026-10-14; kill tests KT14, KT15, KT16, KT17, KT18, KT19; obstructions W.
+
+Attack the located wall frontally and from the flanks: does any mechanism supply the step from density zero to empty?
+
+*Verdict:* The wall HOLDS, and is now mapped precisely. No mechanism survived. Not progress on RH. (wall2/gates/gate0.md Verdict)
+
+*Established:*
+
+- [EQUIVALENCE] On the frontal side the empty step is a LOWER bound: a hypothetical off-line zero forces its own recurrence set to have measure at most ≈ T^{θ*(β0−r)}, and ruling it out would need ≥ T^{θ*+δ}, which for every disc is ⇔ strong recurrence ⇔ RH; every tool examined gives only upper bounds. Scope: per disc it is a conditional lower bound (KT19). (wall2/gates/gate0.md Verdict)
+- [PROVED] The random-model probability of the target is exactly 0 (Prop A), so all of the recurrence is finite-T error of Bagchi's limit theorem at a null ball. Scope: trivial given density. (wall2/gates/gate0.md Verdict)
+
+*Open:*
+
+- A lower bound on large values of the non-Euler remainder at probability ~T^{−c}; the large-values conjecture gives only a density-hypothesis-level cap. (wall2/gates/gate0.md Verdict)
+
+*Documents:*
+
+- [`wall2/F1/effective.md`](docs/wall2/F1/effective.md) md5 499a321e7066789c3bae022fa28773d1 (original 91473d24b10ac3d6e195e716e4d14931)
+- [`wall2/F2/ladder.md`](docs/wall2/F2/ladder.md) md5 0e28cb9bd2863802492eeb65616daaed (original 70eb9be15ee46f217ee2bb367f2acb07)
+- [`wall2/PLAN.md`](docs/wall2/PLAN.md) md5 cdfd1c59afff291d76138540735d8c2a (original 9bb02e0931dbbe908ea871fd19c0676b)
+- [`wall2/T/report.md`](docs/wall2/T/report.md) md5 a35b6a42166acd003d9a929997b37092 (original f1d905e11a384aed53771929b454e9e7)
+- [`wall2/X1/homogeneous.md`](docs/wall2/X1/homogeneous.md) md5 b32301832e2e3683c7961479e4bc2962 (original 292c46f92fe643f2e7cafd2bbc172380)
+- [`wall2/X2/polydisc.md`](docs/wall2/X2/polydisc.md) md5 662aeb413ae2a6790c5061d3f47dc798 (original c4b9b67f25c0526b32bf533119d44257)
+- [`wall2/X3/ominimal.md`](docs/wall2/X3/ominimal.md) md5 72d9bf0decaa3573d64b5e28f16d752b (original e67938f0e1ed7bd83f3e20d040559239)
+- [`wall2/gates/gate0.md`](docs/wall2/gates/gate0.md) md5 d1fd7939bc873c3e724c7879d740b73f (original 7d931427727dccd426a3c09f0a7eca82)
+
+### WALL-3: Three frontal attacks on the lower bound
+
+Status **CLOSED-NO**; 2026-10-14 to 2026-10-15; kill tests KT20, KT21, KT22, KT23, KT24, KT25; obstructions W.
+
+Do the three classical sources of lower bounds (Turán power sums with integrality, the functional equation, the resonance method) supply the lower bound on near-coincidences that the wall needs?
+
+*Verdict:* The wall HOLDS. Three frontal attacks failed for named reasons; the calibration slot is filled conditionally. (wall3/gates/gate0.md Verdict)
+
+*Established:*
+
+- [NOT-A-PROOF] Each of the three classical sources of lower bounds fails for a reason that can be stated as a kill test (KT20–KT25). Scope: the three attacks as run; negative results. (wall3/gates/gate0.md Verdict)
+- [CONDITIONAL] Track B fills the 'missing calibration object' slot of KT14: a θ < 1/2 Beurling system with an Euler product, (R), positive weights and an exact zero beyond its natural line (1+θ)/2. Scope: conditional on RH; the slot was mis-specified, since (1+θ)/2 is where density theorems stop, not where zeros stop. (wall3/gates/gate0.md Verdict)
+
+*Open:*
+
+- The sharper target, conditional on the discrete Beurling-RH(θ) conjecture, is the line θ + 1/2, which at θ = 0 is RH. (wall3/gates/gate0.md Verdict)
+
+*Documents:*
+
+- [`wall3/B/beurling3.md`](docs/wall3/B/beurling3.md) md5 da92a83a8f234f5975d73859e3ff1317 (original c64b2a20d2a1a294dad901d682dabef1)
+- [`wall3/E/fe.md`](docs/wall3/E/fe.md) md5 8d9bb6c3bd9dd2909f7d3db5af60333f (original d41fa2040076f71d2933b668ef33175a)
+- [`wall3/P/T_REQUEST.md`](docs/wall3/P/T_REQUEST.md) md5 e9f997a9adcfc609ac67ed4136db9ca7 (original bb0dab9fabdf1246b38d381d6ba8e799)
+- [`wall3/P/turan.md`](docs/wall3/P/turan.md) md5 85a35f50a714261e3a046fd31e6b3cf6 (original 8f1aa8d075783ab09e31dd4597547279)
+- [`wall3/PLAN.md`](docs/wall3/PLAN.md) md5 0051aa00ee9d83c25437f46c2abf16a4 (original 6be2db67716d54d19f80342ca620d545)
+- [`wall3/R/resonance.md`](docs/wall3/R/resonance.md) md5 fa43db1805fbedf13ff48fdff285c341 (original e5e4a0720dff9c77023c5467948c1bc9)
+- [`wall3/gates/gate0.md`](docs/wall3/gates/gate0.md) md5 59eb127cfca482b174b49c349b56e1b6 (original 81ca510a201352eb63301495e8b807b3)
+
+### WALL-5: Integer multiplicities and the Γ-factor
+
+Status **CLOSED-NO**; 2026-10-14 to 2026-10-15; kill tests KT30, KT31, KT32, KT33, KT34, KT35, KT36, KT37, KT58; obstructions theorem-A.
+
+Where does the wall sit once Beurling systems are allowed: what do integer multiplicities and the Γ-factor each contribute?
+
+*Verdict:* The wall HOLDS. Its location is now 'integer multiplicities', and the Γ-factor's role is pinned down. (wall5/gates/gate0.md Verdict)
+
+*Established:*
+
+- [CERTIFIED] The measure version of Beurling-RH(θ) is FALSE, unconditionally and constructively: an explicit continuous system has its only pole at s = 1 and its only zeros at a prescribed off-line pair. Scope: N8: closed form plus an ARB-certified zero box and count; novelty not claimed. (wall5/gates/gate0.md Verdict item 1)
+- [NOT-A-PROOF] The atomic version is also false: a locally finite atomic system with positive real weights gives θ = 0 as an infimum, pointwise, with a zero at any β0 < 1. Scope: D1 B.3: PROVED (sketch); bb: SOUND. (wall5/gates/gate0.md Verdict item 1)
+- [PROVED] Theorem A: a Γ-FE of positive degree is impossible for any t-periodic meromorphic object (lattice frequencies). Scope: elementary. (wall5/gates/gate0.md Verdict item 5)
+
+*Open:*
+
+- The surviving discrete (integer-multiplicity) version of Beurling-RH(θ) is OPEN relative to the literature check. (wall5/gates/gate0.md Verdict item 2)
+
+*Documents:*
+
+- [`wall5/D1/T_REQUEST.md`](docs/wall5/D1/T_REQUEST.md) md5 9f2b137619e96d48eef9272b9f219b7d (original 9f2b137619e96d48eef9272b9f219b7d)
+- [`wall5/D1/frontier.md`](docs/wall5/D1/frontier.md) md5 4a6182611891020b07c9d9bb43ef41f3 (original 81e8787cf7638974c3d8e6810fd7d0e2)
+- [`wall5/D1/position_twist.md`](docs/wall5/D1/position_twist.md) md5 f015673cae64a507469b5a2ddaa00f88 (original 2a3fcd69e61087620494b92f9a874e0a)
+- [`wall5/D2/archimedean.md`](docs/wall5/D2/archimedean.md) md5 f6fbb904d5e61f144411199a6eecbb1f (original 303730db741e5956b71b5153d3b1dd46)
+- [`wall5/LEAD_NOTES.md`](docs/wall5/LEAD_NOTES.md) md5 4107dca63b35a75323d995f1c6ab0210 (original ddfc1b3d8d7eb381e3b8d8a9b89f16b9)
+- [`wall5/PLAN.md`](docs/wall5/PLAN.md) md5 450f65bcf79a7d0b3eac19ddbc174bf5 (original 3cff74d857be6e248ec11c0bf1edac4f)
+- [`wall5/T/N9_KERNEL.md`](docs/wall5/T/N9_KERNEL.md) md5 cf9c0770c6f4163b25301d74c217c616 (original e93582e408f4dc6c305724f8de71973e)
+- [`wall5/gates/gate0.md`](docs/wall5/gates/gate0.md) md5 c3593ba81f56755dd8f0a8b3f15d2e1c (original 150306e4c5e1ddd8fa42be7b77b672de)
+
+### TAGTEAM: Tag-team synthesis of WALL-1 to WALL-7
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-15; kill tests none; obstructions AH.
+
+A fourth session reviewed WALL-1 to WALL-7: do the walls share one cause, and what would test it?
+
+*Verdict:* A synthesis, not a gate: it proposed the D-arith instance test (adopted as KT58 at WALL-5 D1 §Q-C) and the Alternative Hypothesis as the unifier of KT19, KT48 and KT56. (tagteam/SYNTHESIS_2026-10-15.md §3.4)
+
+*Established:*
+
+- [PROVED] D-arith(1/3) over support ⊆ ℕ implies quasi-GRH(2/3) for every L(s, χ_D) (the ideal system of ℚ(√D)), so any conjecture about it must pass the Dedekind instance test (KT58). Scope: elementary; bb CONFIRMED with a re-derivation, 2026-10-15; the x^{1/3} ideal-count exponent is standard (attribution from memory); the KT58 adoption is a process fact. (tagteam/SYNTHESIS_2026-10-15.md §3.1)
+
+*Documents:*
+
+- [`tagteam/SYNTHESIS_2026-10-15.md`](docs/tagteam/SYNTHESIS_2026-10-15.md) md5 a2a52c705a1afe04dbe32805de5c314d (original db0fde2245a87e904879fe2f03076eed)
+
+### WALL-4: The Selberg-class axioms and the weak target
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-15; kill tests KT26, KT27, KT28, KT29; obstructions none.
+
+Do the Selberg-class axioms escape the wall, and can the weak target (T^κ for one fixed disc) be calibrated from the 'no' side?
+
+*Verdict:* The wall HOLDS. The Selberg axioms do not escape it, and the weak target is calibrated from the 'no' side. (wall4/gates/gate0.md Verdict)
+
+*Established:*
+
+- [NOT-A-PROOF] Among the fakes examined (DH, EP5, ZP, ZP5, SH, TW, SYM), every one that keeps the standard functional equation fails density, and every one that keeps density breaks the functional equation or axiom (ii). Scope: a survey statement over the named fakes; as a general statement it would be essentially GRH for the Selberg class, and it is NOT claimed. (wall4/gates/gate0.md Verdict item 1)
+- [PROVED] Theorem W1: a sub-polynomial zero count in the strip makes the weak target fail. Proposition W2: the converse is false, so 'weak target ⇒ ≥ T^κ zeros' is necessary, not sufficient. Scope: only meromorphy on the strip is used. (wall4/gates/gate0.md Verdict item 2)
+
+*Open:*
+
+- WALL-5 D1's D-arith conjecture (Q-C): its missing input splits into a Lindelöf-on-average mean value and prime-sum/zero independence, both OPEN. (wall4/gates/gate0.md §Hand-offs)
+
+*Documents:*
+
+- [`wall4/PLAN.md`](docs/wall4/PLAN.md) md5 17a533b591c665b38920eacc5eeb85a7 (original acc6913597720538f5588aeaf6644840)
+- [`wall4/S/T_REQUEST.md`](docs/wall4/S/T_REQUEST.md) md5 4de84bec26ed8f03d851ed0a1d33094d (original 4de84bec26ed8f03d851ed0a1d33094d)
+- [`wall4/S/selberg.md`](docs/wall4/S/selberg.md) md5 8db6ef7b4b2d9634b775a700b5d5d812 (original 536cd7f12277a6be819a32e542cfebcc)
+- [`wall4/W/weak.md`](docs/wall4/W/weak.md) md5 a07266624382f279449c30335f71ee04 (original b61d39ff2ffa5176001917fc19bfb152)
+- [`wall4/gates/gate0.md`](docs/wall4/gates/gate0.md) md5 fd346fc72a98e741da1d101f5d831f98 (original 9153b2ac3db074e17f59ebb6c9041360)
+
+### WALL-6: The quasicrystal and moiré lens
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-15; kill tests KT38, KT39, KT40, KT41, KT42, KT43, KT44, KT45, KT46, KT47, KT48, KT49, KT50, KT51, KT52; obstructions none.
+
+Is there a quasicrystal or moiré property that ζ has (under RH) and every calibration fake lacks, and that is not RH restated?
+
+*Verdict:* The quasicrystal lens is faithful but gives no leverage. NO on all four tracks. (wall6/gates/gate0.md Verdict)
+
+*Established:*
+
+- [PROVED] ζ is not a quasicrystal in any strict sense, even under RH: the prime-side measure has mass ≍ 4e^{R/2} on [−R, R] and the zero density grows like log T, which Olevskii–Ulanovskii Prop. 1 forbids for a Fourier quasicrystal. Scope: known (Arias de Reyna; Kurasov–Sarnak), CITED-READ. (wall6/gates/gate0.md Verdict item 1)
+- [NOT-A-PROOF] Every applicable framework is either a restatement of RH or blind to the fakes. Scope: a literature reading (Q2). (wall6/gates/gate0.md Verdict item 2)
+- [PROVED] New calibrator G = ζ·Z_fake(3^{−s}): positive integer Bragg atoms plus a Γ-FE do not force RH; Lemma G1: any single-prime graft with non-negative weights and an off-line zero forces an infinite pole row. Scope: G is ARB-certified; Lemmas G0 and G1 PROVED, G1 bb-checked. (wall6/gates/gate0.md Verdict item 3)
+
+*Open:*
+
+- The only formal survivor of the dictionary is P*: a positive-integer comb on {k log p}, a Γ-FE, a simple pole at 1 and Ramanujan, the known uncalibrated core, which every ζ_K satisfies. (wall6/gates/gate0.md Verdict item 3)
+
+*Documents:*
+
+- [`wall6/PLAN.md`](docs/wall6/PLAN.md) md5 ebce8c45da3cd53188085aa9dce63d12 (original ae36c857a386d1356bf19f62b654501a)
+- [`wall6/Q1/T_REQUEST.md`](docs/wall6/Q1/T_REQUEST.md) md5 08acad59dd23be6790ad8f24ef97bcd8 (original 1b884209ae7099f3696da2a341fca9cc)
+- [`wall6/Q1/dictionary.md`](docs/wall6/Q1/dictionary.md) md5 8de5ef99c01c45521bb8408ecf6bd69b (original 0c588e328db72b76a1966184e4193f21)
+- [`wall6/Q2/literature.md`](docs/wall6/Q2/literature.md) md5 84e5a2ef0460ae43f1bb5dbe5ec6bcff (original ae04f45dc0d84f54d53012daa824c7db)
+- [`wall6/Q3/moire.md`](docs/wall6/Q3/moire.md) md5 9ae958f5a3cde3d32878b600600f96b5 (original 964c98dbb12a01d35cf47893d4b3271a)
+- [`wall6/Q4/turing_moire.md`](docs/wall6/Q4/turing_moire.md) md5 c0e216317430c2367459bdcc8dfdea88 (original 60e281d0a54872fc8226d823b45e087b)
+- [`wall6/gates/gate0.md`](docs/wall6/gates/gate0.md) md5 a69d939a83d4bcae61fd56be3b0c8758 (original ba4dd3b1f36fcb207b76c29cf06ba5c7)
+
+### WALL-7: What P* is, and what the integers alone can give
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-15; kill tests KT53, KT54, KT55, KT56, KT57; obstructions two-scales.
+
+P* is an Euler product over the actual primes with non-negative integer local data, a Γ-type functional equation, a simple pole at s = 1 and Ramanujan. What is P*, what can its arithmetic clause give by itself, and where does the literature realise the lower bound on near-coincidences that RH needs?
+
+*Verdict:* NO on R, I and W; T is calibration. The wall is theorem-shaped, and the integers alone do not reach it. (wall7/gates/gate0.md Verdict)
+
+*Established:*
+
+- [PROVED] P* is the Selberg class with a pole, and in degree 1 it is {ζ}: the degree-1 calibration set is empty by theorem, not by failure to build a fake. Scope: P* ⊆ S PROVED (bb); the degree-1 classification is Kaczorowski–Perelli, cited. (wall7/gates/gate0.md Verdict item 1)
+- [PROVED] In degree 2 the nameable P* objects are the quadratic ζ_K (Lemma R1). Scope: Lemma R1 PROVED, bb re-derived; S_2 is not classified; P* has no known calibration object in any degree (a record statement, none known). (wall7/gates/gate0.md Verdict item 2)
+- [NOT-A-PROOF] The one realised '(W) ⇒ exclusion' (Conrey–Iwaniec) is cross-object and one-directional; it needs a second conductor, and ζ alone has one scale. Scope: a literature reading, verified against the source. (wall7/gates/gate0.md Verdict item 5)
+
+*Open:*
+
+- A calibration object for P* in any degree; S_2 is not classified. (wall7/gates/gate0.md Verdict item 2)
+
+*Documents:*
+
+- [`wall7/I/SOURCES.md`](docs/wall7/I/SOURCES.md) md5 94fd7e07346dbf589d19ee69a023729b (original de823de7246bd220638c02f230081f65)
+- [`wall7/I/integrality.md`](docs/wall7/I/integrality.md) md5 76c86fc92130c963021a24d6ad9782da (original 76c86fc92130c963021a24d6ad9782da)
+- [`wall7/PLAN.md`](docs/wall7/PLAN.md) md5 d8d06efa2915b034aa08d34e806533a8 (original d0a555580816d7fc3decb98e6de0bf0e)
+- [`wall7/R/SOURCES.md`](docs/wall7/R/SOURCES.md) md5 4c8dee7835c04e27561aa669d1fde8d2 (original 6e1d51668ba66f31ae2adbc119e87ef0)
+- [`wall7/R/rigidity.md`](docs/wall7/R/rigidity.md) md5 e067c960bb70faf834cf4c8f63a13f33 (original 0a9734ecde9ddd823f25c0c8a2c6b780)
+- [`wall7/T/gaps.md`](docs/wall7/T/gaps.md) md5 03ad1c10089256e6fc5c6e3ff5f2a3a0 (original 97d7ed2665b572ad2ea619d2acd5e6a1)
+- [`wall7/W/SOURCES.md`](docs/wall7/W/SOURCES.md) md5 802aa9ed2ce29e2ae976046fc46e4d76 (original 2bb9087f8a96305a765d1beb3b668a5e)
+- [`wall7/W/coincidence.md`](docs/wall7/W/coincidence.md) md5 471f9d106b0b376f65cbba2fef6b7b48 (original 471f9d106b0b376f65cbba2fef6b7b48)
+- [`wall7/gates/gate0.md`](docs/wall7/gates/gate0.md) md5 fd53d9f3e9fba814835c3ecc8c8a23f4 (original 4e33fb9e1b9aaa03b75e8a128b07b5b9)
+
+### WALL-8: Siegel first, finite-rank Theorem A, and the pole budget
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-15; kill tests KT59, KT60, KT61; obstructions pole-budget, theorem-A.
+
+Make 'Siegel first' operational, and settle or state exactly the two theorem-shaped questions WALL-5/7 produced: finite-rank Theorem A, and whether positivity of integer multiplicities can control a relative divisor.
+
+*Verdict:* NO on B, S and A; T is consistency evidence only. The wall holds; its two theorem-shaped questions now have answers: B a theorem-shaped NO; A settled in d = 1 and in d = 2 at q_F ∈ {1, 2, 3, 4}. (wall8/gates/gate0.md Verdict)
+
+*Established:*
+
+- [PROVED] Lemma B1: a strict-ℙ integer system equals a Frobenius-type L(s, r_G) only in the trivial case, so the Heilbronn mechanism cannot be stated in the strict D-arith class. Scope: Lemma B1 PROVED (elementary), bb re-derived. (wall8/gates/gate0.md Verdict item 1)
+- [NOT-A-PROOF] Divisor control from positivity is a transfer, not a source. Scope: a reading of the classical setting; its inputs are partly CITED-SECOND and CITED-ABS. (wall8/gates/gate0.md Verdict item 1)
+- [NOT-A-PROOF] Siegel first: the Conrey–Iwaniec chain dies at the functional equation, and C_θ is free in the Beurling class. Scope: the chain as audited. (wall8/gates/gate0.md Verdict item 2)
+- [PROVED] Finite-rank Theorem A in degree 1. Scope: given Kaczorowski–Perelli VII (CITED-READ). (wall8/gates/gate0.md Verdict item 3)
+- [PROVED] Finite-rank Theorem A in degree 2 at q_F = 1. Scope: given KP 2022 Thm 1.1 (read, unverified) and Hecke theory (abstract-level citation). (wall8/gates/gate0.md Verdict item 3)
+- [CONDITIONAL] Finite-rank Theorem A in degree 2 at q_F ∈ {2, 3, 4} (Γ_C-type, entire or polar with k = 1). Scope: on Hecke's converse theorem as stated in a secondary source, with the covolumes from memory; polar k ≥ 2 is excluded. (wall8/gates/gate0.md Verdict item 3)
+
+*Open:*
+
+- Finite-rank Theorem A beyond the settled cases. (wall8/gates/gate0.md Verdict item 3)
+
+*Documents:*
+
+- [`wall8/A/finite_rank.md`](docs/wall8/A/finite_rank.md) md5 92df9a32aafd8b1d30962d1307819cfb (original f5b9ddab00ed7a07527b8d1ecbe0d351)
+- [`wall8/B/divisor_positivity.md`](docs/wall8/B/divisor_positivity.md) md5 29d69b2d585a9d935f1376a03b8f5638 (original f5b966e55adca450e425804a71fec204)
+- [`wall8/PLAN.md`](docs/wall8/PLAN.md) md5 9f7b0e8f1d4b2661c913e29d2139399f (original c88569423c6bae570cb85cfd388533a8)
+- [`wall8/S/siegel_first.md`](docs/wall8/S/siegel_first.md) md5 7095ef539452c877f97cedb51708ea5e (original 8ad49221315dcf1f9a7bafa51247b740)
+- [`wall8/T/pp_check.md`](docs/wall8/T/pp_check.md) md5 30530fca604fc7f9e03bf803df1bb1cb (original 90fc728b0e991fd3b10b806fb3eab0ef)
+- [`wall8/gates/gate0.md`](docs/wall8/gates/gate0.md) md5 e65e58fda72778639834249311ffe2c7 (original c4d54427a229b343c4e7f3ea82ea1b96)
+
+### WALL-9: Finite-exception RH, and the Landau–Siegel claim
+
+Status **CLOSED-NO**; 2026-10-15 to 2026-10-17; kill tests KT62, KT63, KT64; obstructions none.
+
+Concentrate the wall into the smallest statement that already needs it (finite-exception RH), and test the one serious modern claim on the necessary intermediate target of every P*-route (no Siegel zeros).
+
+*Verdict:* NO on both. Z: gap not located within scope; no refereed acceptance and no published refutation found. F: FE-RH is OPEN. (wall9/gates/gate0.md Verdict)
+
+*Established:*
+
+- [NOT-A-PROOF] Zhang's Landau–Siegel claim: no refereed acceptance and no published refutation found; its Siegel-excluding steps use two scales and the full twist family; a gap was not located within scope. Scope: a static audit within the stated scope; the unverifiable core is named in the gate. (wall9/gates/gate0.md Verdict item 1)
+- [NOT-A-PROOF] Finite-exception RH is OPEN; no source located states it; it is false in the Beurling class at θ = 1/2 + ε (Révész Thm 8) and for every unconditional one-pair object. Scope: a literature search plus the named counterexample classes. (wall9/gates/gate0.md Verdict item 2)
+
+*Open:*
+
+- Whether the unread parts of the Zhang manuscript warrant a second audit pass (the user's word); see the gate's dated addendum. (wall9/gates/gate0.md §Hand-offs)
+
+*Documents:*
+
+- [`wall9/F/SOURCES.md`](docs/wall9/F/SOURCES.md) md5 6154f48c568b3c58a105a2d8463967cc (original 913f04eb2e8ae4e57b3e7cc2b9b8c139)
+- [`wall9/F/finite_exceptions.md`](docs/wall9/F/finite_exceptions.md) md5 28b616c76fb170714e565e6c60a4e761 (original 6c1bb5d4e3c716ca04850ecc27ffb5b5)
+- [`wall9/P/pointwise.md`](docs/wall9/P/pointwise.md) md5 757683cebf3121a951934b2c35f27007 (original 162f68792b873c10f56e791bf110f242)
+- [`wall9/PLAN.md`](docs/wall9/PLAN.md) md5 a50a35ed08a8a0a387bf6d877d5af898 (original 82e6a48884e45473310a0b2ef356f130)
+- [`wall9/Z/SOURCES.md`](docs/wall9/Z/SOURCES.md) md5 82b6a973931c66238d2de5cecf374084 (original c701ce49fcfce902ec6f466550d44cdb)
+- [`wall9/Z/landau_siegel_audit.md`](docs/wall9/Z/landau_siegel_audit.md) md5 cf528cb52e47bd4d626f44cc3ec4eae7 (original ba3aca9d21e9253b1b72c3996cd2f9af)
+- [`wall9/Z/pass2/Z2a.md`](docs/wall9/Z/pass2/Z2a.md) md5 cdb522ea77e2886a25847e857d229ca8 (original 148442f84e97b864770128d2c2c3daca)
+- [`wall9/Z/pass2/Z2b.md`](docs/wall9/Z/pass2/Z2b.md) md5 ec8b53baa66c389d72f0e85c715abbd1 (original eed86a6ed311f3846cc3d16f00359e21)
+- [`wall9/gates/gate0.md`](docs/wall9/gates/gate0.md) md5 f7d815bf838ed4d22f763da29a851046 (original 08ed3b02b2a000661fad5a214a10d832)
+
 ## The window and height-scale rounds (RK-1 to RK-5)
 
 Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see.
@@ -292,14 +566,70 @@ From a blind three-way exchange: is there one companion configuration that no de
 
 ## Obstructions
 
-- **AH: The Alternative Hypothesis.** A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any "statistics ⇒ exclusion" idea must first say what excludes AH. (core/CORE.md Item Alternative Hypothesis (AH)). Closed rounds: none recorded.
+- **AH: The Alternative Hypothesis.** A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any "statistics ⇒ exclusion" idea must first say what excludes AH. (core/CORE.md Item Alternative Hypothesis (AH)). Closed rounds: TAGTEAM.
 - **DH-direction: The Deuring–Heilbronn direction.** An off-line zero REPELS nearby zeros; near-coincidences and off-line zeros push Λ the same way. (core/CORE.md Item Deuring–Heilbronn direction). Closed rounds: none recorded.
-- **W: (W): the missing lower bound.** RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19). (core/CORE.md Item (W)). Closed rounds: none recorded.
+- **W: (W): the missing lower bound.** RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19). (core/CORE.md Item (W)). Closed rounds: WALL-2, WALL-3.
 - **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: none recorded.
 - **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: none recorded.
-- **pole-budget: The pole budget of D-arith gap (a).** The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC). (core/CORE.md Item Pole budget of D-arith gap (a)). Closed rounds: none recorded.
+- **pole-budget: The pole budget of D-arith gap (a).** The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC). (core/CORE.md Item Pole budget of D-arith gap (a)). Closed rounds: WALL-8.
 - **precision: (Precision).** Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69). (core/CORE.md Item (Precision)). Closed rounds: none recorded.
 - **reach: (Reach).** Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72). (core/CORE.md Item (Reach)). Closed rounds: none recorded.
 - **sign-source-Z: (Sign source over Z).** Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82). (core/CORE.md Item (Sign source over Z)). Closed rounds: none recorded.
-- **theorem-A: Theorem A and lattice support.** A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise. (core/CORE.md Item Theorem A / lattice support). Closed rounds: none recorded.
-- **two-scales: Two scales.** Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6)). (core/CORE.md Item Two scales). Closed rounds: RK-2, RK-3.
+- **theorem-A: Theorem A and lattice support.** A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise. (core/CORE.md Item Theorem A / lattice support). Closed rounds: WALL-5, WALL-8.
+- **two-scales: Two scales.** Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6)). (core/CORE.md Item Two scales). Closed rounds: WALL-7, RK-2, RK-3.
+
+## Kill tests
+
+| id | round | summary | source |
+|---|---|---|---|
+| KT14 | WALL-2 | Name ingredients; fail on every fake lacking one; refutes only. | core/KT_INDEX.md KT14 |
+| KT15 | WALL-2 | Definability at unbounded height, or u.a.p. shadow outputs 'finitely many': dead. | core/KT_INDEX.md KT15 |
+| KT16 | WALL-2 | Run as KT14; say where FE or integrality enters approximation. FOLDED: the index records that there is no kill test 16. | core/KT_INDEX.md KT16 |
+| KT17 | WALL-2 | Say what is extracted beyond the tempered spectrum; else collapse. (a)'s calibration is FROM MEMORY; DQ-1 X3's evidence for (c) is folded in, not numbered. | core/KT_INDEX.md KT17 |
+| KT18 | WALL-2 | All ζ-inputs Möbius-, rotation- or Haar-a.e.-invariant: dead. | core/KT_INDEX.md KT18 |
+| KT19 | WALL-2 | Only input at the ball a limit theorem with error terms: dead. Scoped to objects with density o(T); kills no true theorem. | core/KT_INDEX.md KT19 |
+| KT20 | WALL-3 | Upper bound derived from a zero-free region containing ρ₀: dead. | core/KT_INDEX.md KT20 |
+| KT21 | WALL-3 | Positivity plus uniform growth only: reach r*(t) → 0, no exclusion, even under RH-strength uniform growth (PROVED-SKETCH). | core/KT_INDEX.md KT21 |
+| KT22 | WALL-3 | FE enters only via reflection, AFE coincidence or χ: dead. Scoped: the named classical uses (Hardy, Selberg, Levinson, Conrey and others) are carved out. | core/KT_INDEX.md KT22 |
+| KT23 | WALL-3 | Main term a ν_R-expectation at a Haar-null ball: zero, dead. | core/KT_INDEX.md KT23 |
+| KT24 | WALL-3 | Run on TW/TWI; FE, integer coefficients or θ ≤ 0.382 escape. The refutation by TW is conditional on RH, and by TWI on RH plus Lemma L. | core/KT_INDEX.md KT24 |
+| KT25 | WALL-3 | Strict mean-square twist-line claim: refuted by TW (equality case), conditional on RH. | core/KT_INDEX.md KT25 |
+| KT26 | WALL-4 | S-axioms + density only: exhibit the step failing for L(s,Δ). | core/KT_INDEX.md KT26 |
+| KT27 | WALL-4 | All inputs on the TW_fix list: dead; name one TW_fix lacks. PROVED, conditional on RH for TW_fix's growth inputs only. | core/KT_INDEX.md KT27 |
+| KT28 | WALL-4 | All inputs held by Z_Γ, BZ, N8 or ζ_A (unconditional), TW (under RH) or BDR-deletion (under QRH(1 − α/2)): dead. | core/KT_INDEX.md KT28 |
+| KT29 | WALL-4 | Recurrence inferred from a zero count alone: dead (W2). | core/KT_INDEX.md KT29 |
+| KT30 | WALL-5 | 'Γ matters because it excludes FF/periodic' claims: redundant, dead. Re-scoped: the old clause (b) was withdrawn. | core/KT_INDEX.md KT30 |
+| KT31 | WALL-5 | Constructive TW-type object from η ≥ 3/4: wrong. | core/KT_INDEX.md KT31 |
+| KT32 | WALL-5 | TW-feasibility from HT(3/4), or '3/4 = 3/4' as identity: wrong. | core/KT_INDEX.md KT32 |
+| KT33 | WALL-5 | No integer multiplicities or sparsity used: refuted by N8/ζ_A; with support ⊆ ℙ, by BDR-deletion, conditional on QRH(η) with η < 1 − α/2. | core/KT_INDEX.md KT33 |
+| KT34 | WALL-5 | Controlled ratio beating σ+κ/2 or 2σ: error; also check (i),(ii). | core/KT_INDEX.md KT34 |
+| KT35 | WALL-5 | Recover ITW's planted η-pole: k ∈ [0.8,1.2]; controls ≤ 0.15. | core/KT_INDEX.md KT35 |
+| KT36 | WALL-5 | Discrete-conjecture proof must imply β₀ ≥ 1/2 for DZ ch. 17. | core/KT_INDEX.md KT36 |
+| KT37 | WALL-5 | Run on BDR-deletion; M_P slope α ± 0.02; N-detectors must not separate. The refutation is conditional on QRH(1 − α/2). | core/KT_INDEX.md KT37 |
+| KT38 | WALL-6 | Name the FQ hypothesis ζ satisfies; check against F0. Its zero-density clause is under RH (the prime-side mass is unconditional). | core/KT_INDEX.md KT38 |
+| KT39 | WALL-6 | Input defined without RH, and must visibly break on DH. | core/KT_INDEX.md KT39 |
+| KT40 | WALL-6 | Joint twist invariance ⇒ ζ-blind; check the GM ζ₃ zero. | core/KT_INDEX.md KT40 |
+| KT41 | WALL-6 | Temperedness pre-check; run verbatim on DH first, then TW. | core/KT_INDEX.md KT41 |
+| KT42 | WALL-6 | Survive Lee–Yang CUE quasicrystals and DH/EP5 GUE statistics. | core/KT_INDEX.md KT42 |
+| KT43 | WALL-6 | P crystalline, RH-restating, prime-side-stable or single-fake-held: dead. | core/KT_INDEX.md KT43 |
+| KT44 | WALL-6 | Run on ζ's natural holes; ζ flags ≥ fake's flags: fail. | core/KT_INDEX.md KT44 |
+| KT45 | WALL-6 | δ > 0 must survive mesh refinement at Lehmer pairs. | core/KT_INDEX.md KT45 |
+| KT46 | WALL-6 | Name the input separating ζ from DH; 'δ(B) = 0 ∀B' circular. | core/KT_INDEX.md KT46 |
+| KT47 | WALL-6 | Match DH near-line hole data (β − 1/2 = 0.016–0.045). | core/KT_INDEX.md KT47 |
+| KT48 | WALL-6 | Height-only statistics are β-blind; escapes equal RH ∧ simple zeros. | core/KT_INDEX.md KT48 |
+| KT49 | WALL-6 | Fixed-resolution averages miss o(√N) defects: cannot imply RH. Restricted (unfolded units; the √N constant 0.6–0.85 is COMPUTED). | core/KT_INDEX.md KT49 |
+| KT50 | WALL-6 | L²/correlation argument confined to α ≤ 1: killed. Restricted to L² statements; its '⇔ RH' splits into two directions of different status. | core/KT_INDEX.md KT50 |
+| KT51 | WALL-6 | Gap-size detection killed asymptotically; count against N(T) instead. | core/KT_INDEX.md KT51 |
+| KT52 | WALL-6 | Euler product used only against sums: a calibration, not a kill test (G and TW calibrate it). | core/KT_INDEX.md KT52 |
+| KT53 | WALL-7 | Run on ζ_K: name the d = 1 step or the Siegel-excluding step. The run assumes QRH(0.6) for ζ only, never for ζ_K. | core/KT_INDEX.md KT53 |
+| KT54 | WALL-7 | Name the non-S♯ input and its line; run identification on DH. | core/KT_INDEX.md KT54 |
+| KT55 | WALL-7 | Locate integrality and size steps; c ≤ 0.86441; calibrate on G/BDR. Scoped to one variable; several-variable mechanisms are not in scope. | core/KT_INDEX.md KT55 |
+| KT56 | WALL-7 | CI-density small gaps claimed: SUSPECT; 'infinitely often' does not trigger. | core/KT_INDEX.md KT56 |
+| KT57 | WALL-7 | Which bound on Λ; where is the reversal step; none known. Its (W) clause is conditional on a hypothetical off-line zero. | core/KT_INDEX.md KT57 |
+| KT58 | WALL-5 | Run on ℚ(√D)'s ideal system; constraining L(s,χ_D) beyond 2/3 ⇒ KT53(b). | core/KT_INDEX.md KT58 |
+| KT59 | WALL-8 | Six items in writing before the ζ-run; any item fails: no control. | core/KT_INDEX.md KT59 |
+| KT60 | WALL-8 | Declare the Siegel claim first; (α) dead; (β)/(γ)/(δ) list-checked, synthetic-tested. | core/KT_INDEX.md KT60 |
+| KT61 | WALL-8 | Name the support-side input; a mass bound offered as a support bound: FAIL. | core/KT_INDEX.md KT61 |
+| KT62 | WALL-9 | Siegel-excluding steps (not lacunarity) must fail on BZ-real/BDR/INFL. | core/KT_INDEX.md KT62 |
+| KT63 | WALL-9 | Name the failing brick clause on N8, ζ_A, Révész/BZ, Z_Γ. | core/KT_INDEX.md KT63 |
+| KT64 | WALL-9 | Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted. | core/KT_INDEX.md KT64 |

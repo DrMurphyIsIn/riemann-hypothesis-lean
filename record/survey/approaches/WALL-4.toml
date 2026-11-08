@@ -1,0 +1,53 @@
+id = "WALL-4"
+title = """The Selberg-class axioms and the weak target"""
+family = "wall"
+question = """Do the Selberg-class axioms escape the wall, and can the weak target (T^κ for one fixed disc) be calibrated from the 'no' side?"""
+status = "CLOSED-NO"
+kt = ["KT26", "KT27", "KT28", "KT29"]
+obstructions = []
+lean = []
+reviews = []
+related = ["WALL-3"]
+dates = { opened = 2026-10-15, closed = 2026-10-15 }
+verdict = { text = """The wall HOLDS. The Selberg axioms do not escape it, and the weak target is calibrated from the 'no' side.""", source = "wall4/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Among the fakes examined (DH, EP5, ZP, ZP5, SH, TW, SYM), every one that keeps the standard functional equation fails density, and every one that keeps density breaks the functional equation or axiom (ii)."""
+label = "NOT-A-PROOF"
+scope = """a survey statement over the named fakes; as a general statement it would be essentially GRH for the Selberg class, and it is NOT claimed"""
+source = "wall4/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """Theorem W1: a sub-polynomial zero count in the strip makes the weak target fail. Proposition W2: the converse is false, so 'weak target ⇒ ≥ T^κ zeros' is necessary, not sufficient."""
+label = "PROVED"
+scope = """only meromorphy on the strip is used"""
+source = "wall4/gates/gate0.md Verdict item 2"
+
+[[open_items]]
+text = """WALL-5 D1's D-arith conjecture (Q-C): its missing input splits into a Lindelöf-on-average mean value and prime-sum/zero independence, both OPEN."""
+source = "wall4/gates/gate0.md §Hand-offs"
+
+[[evidence]]
+path = "wall4/PLAN.md"
+md5_published = "17a533b591c665b38920eacc5eeb85a7"
+md5_original = "acc6913597720538f5588aeaf6644840"
+
+[[evidence]]
+path = "wall4/S/T_REQUEST.md"
+md5_published = "4de84bec26ed8f03d851ed0a1d33094d"
+md5_original = "4de84bec26ed8f03d851ed0a1d33094d"
+
+[[evidence]]
+path = "wall4/S/selberg.md"
+md5_published = "8db6ef7b4b2d9634b775a700b5d5d812"
+md5_original = "536cd7f12277a6be819a32e542cfebcc"
+
+[[evidence]]
+path = "wall4/W/weak.md"
+md5_published = "a07266624382f279449c30335f71ee04"
+md5_original = "b61d39ff2ffa5176001917fc19bfb152"
+
+[[evidence]]
+path = "wall4/gates/gate0.md"
+md5_published = "fd346fc72a98e741da1d101f5d831f98"
+md5_original = "9153b2ac3db074e17f59ebb6c9041360"

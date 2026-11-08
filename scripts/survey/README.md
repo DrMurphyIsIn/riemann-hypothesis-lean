@@ -68,3 +68,10 @@ Zero-location statements are claims too, unless they carry a finite range ("ever
 
 This is a backstop. `build.py --rh-mentions FILE` lists every sentence that mentions RH, guarded or not, for the
 auditor to read.
+
+## Writing the records
+
+Each record follows the auditor's rules. A label is the weakest link: an entry carries the label of its weakest component, or it
+is split into entries that each carry their own label. A proof given only as a sketch stays NOT-A-PROOF, even when the auditor
+found it sound. A kill test's one-line summary keeps the index row's conditions and status: conditional on RH or QRH, scoped,
+restricted, folded, or "a calibration, not a kill test".

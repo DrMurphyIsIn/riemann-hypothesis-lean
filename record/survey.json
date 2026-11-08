@@ -2,6 +2,879 @@
  "approaches": [
   {
    "dates": {
+    "closed": "2026-10-14",
+    "opened": "2026-10-14"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "classical theorems, cited; the DH separation is CITED-ABS, second-hand",
+     "source": "wall1/gates/gate0.md Verdict",
+     "text": "Density: N(σ, T) = o(T) for every σ > 1/2 (Carlson; Selberg's N ≪ T^{1−(σ−1/2)/4} log T); it separates ζ from EP5, EPQ2 and DH."
+    },
+    {
+     "label": "EQUIVALENCE",
+     "scope": "given density",
+     "source": "wall1/gates/gate0.md Verdict",
+     "text": "Amplification ≡ RH, given density (Bagchi's proof structure); amplification also holds for the fakes, so it is the part that cannot tell ζ from the fakes."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature reading; necessity is not shown",
+     "source": "wall1/gates/gate0.md Verdict",
+     "text": "A SUFFICIENT ingredient set is (R), coefficients of 1/F ≪ n^ε, together with (F), separated frequencies (Broucke 2024 Thm 1.3); an Euler product is sufficient for (R) but not necessary."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "8d59375bd6bf9618be1c4de5a6fd98c3",
+     "md5_published": "50e00b9ab03289a9023166e98389c5fb",
+     "path": "wall1/A/density.md"
+    },
+    {
+     "md5_original": "0ebbfb774354b055edffb461f692802e",
+     "md5_published": "90346764e630aac3f7fd057f64998311",
+     "path": "wall1/B/amplification.md"
+    },
+    {
+     "md5_original": "5de7ffc3a93bfa3d00591dac805f068d",
+     "md5_published": "19c87d6a869d6b879f491e175a694097",
+     "path": "wall1/C/counts.md"
+    },
+    {
+     "md5_original": "b4fa02626ec0571454fce1cf4f4d4565",
+     "md5_published": "11e5f21332002ace9f9a8b9474004769",
+     "path": "wall1/PLAN.md"
+    },
+    {
+     "md5_original": "61fbbf3883e4e9a7b9b44af59d91eab0",
+     "md5_published": "d43221cd5ffbec689d98161064fa2b14",
+     "path": "wall1/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-1",
+   "kt": [],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "wall1/gates/gate0.md Verdict",
+     "text": "Necessity of (R) + (F) is not shown; uniform self-approximation as d → 0 would imply strong recurrence, and the converse is unproved (a GAP)."
+    }
+   ],
+   "question": "Where exactly does RH resist: does it split into a provable part and a single hard step, and what ingredient separates ζ from the calibration fakes?",
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Locating the wall: density versus amplification",
+   "verdict": {
+    "source": "wall1/gates/gate0.md Verdict",
+    "text": "WALL LOCATED (the hypothesis is PARTIAL-CONFIRMED). Not a GO towards RH. RH splits as [density] + [amplification], and the wall is the second half: the step from density zero to empty."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-14",
+    "opened": "2026-10-14"
+   },
+   "established": [
+    {
+     "label": "EQUIVALENCE",
+     "scope": "per disc it is a conditional lower bound (KT19)",
+     "source": "wall2/gates/gate0.md Verdict",
+     "text": "On the frontal side the empty step is a LOWER bound: a hypothetical off-line zero forces its own recurrence set to have measure at most ≈ T^{θ*(β0−r)}, and ruling it out would need ≥ T^{θ*+δ}, which for every disc is ⇔ strong recurrence ⇔ RH; every tool examined gives only upper bounds."
+    },
+    {
+     "label": "PROVED",
+     "scope": "trivial given density",
+     "source": "wall2/gates/gate0.md Verdict",
+     "text": "The random-model probability of the target is exactly 0 (Prop A), so all of the recurrence is finite-T error of Bagchi's limit theorem at a null ball."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "91473d24b10ac3d6e195e716e4d14931",
+     "md5_published": "499a321e7066789c3bae022fa28773d1",
+     "path": "wall2/F1/effective.md"
+    },
+    {
+     "md5_original": "70eb9be15ee46f217ee2bb367f2acb07",
+     "md5_published": "0e28cb9bd2863802492eeb65616daaed",
+     "path": "wall2/F2/ladder.md"
+    },
+    {
+     "md5_original": "9bb02e0931dbbe908ea871fd19c0676b",
+     "md5_published": "cdfd1c59afff291d76138540735d8c2a",
+     "path": "wall2/PLAN.md"
+    },
+    {
+     "md5_original": "f1d905e11a384aed53771929b454e9e7",
+     "md5_published": "a35b6a42166acd003d9a929997b37092",
+     "path": "wall2/T/report.md"
+    },
+    {
+     "md5_original": "292c46f92fe643f2e7cafd2bbc172380",
+     "md5_published": "b32301832e2e3683c7961479e4bc2962",
+     "path": "wall2/X1/homogeneous.md"
+    },
+    {
+     "md5_original": "c4b9b67f25c0526b32bf533119d44257",
+     "md5_published": "662aeb413ae2a6790c5061d3f47dc798",
+     "path": "wall2/X2/polydisc.md"
+    },
+    {
+     "md5_original": "e67938f0e1ed7bd83f3e20d040559239",
+     "md5_published": "72d9bf0decaa3573d64b5e28f16d752b",
+     "path": "wall2/X3/ominimal.md"
+    },
+    {
+     "md5_original": "7d931427727dccd426a3c09f0a7eca82",
+     "md5_published": "d1fd7939bc873c3e724c7879d740b73f",
+     "path": "wall2/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-2",
+   "kt": [
+    "KT14",
+    "KT15",
+    "KT16",
+    "KT17",
+    "KT18",
+    "KT19"
+   ],
+   "lean": [],
+   "obstructions": [
+    "W"
+   ],
+   "open_items": [
+    {
+     "source": "wall2/gates/gate0.md Verdict",
+     "text": "A lower bound on large values of the non-Euler remainder at probability ~T^{−c}; the large-values conjecture gives only a density-hypothesis-level cap."
+    }
+   ],
+   "question": "Attack the located wall frontally and from the flanks: does any mechanism supply the step from density zero to empty?",
+   "related": [
+    "WALL-1"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The wall mapped: the missing lower bound",
+   "verdict": {
+    "source": "wall2/gates/gate0.md Verdict",
+    "text": "The wall HOLDS, and is now mapped precisely. No mechanism survived. Not progress on RH."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-14"
+   },
+   "established": [
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "the three attacks as run; negative results",
+     "source": "wall3/gates/gate0.md Verdict",
+     "text": "Each of the three classical sources of lower bounds fails for a reason that can be stated as a kill test (KT20–KT25)."
+    },
+    {
+     "label": "CONDITIONAL",
+     "scope": "conditional on RH; the slot was mis-specified, since (1+θ)/2 is where density theorems stop, not where zeros stop",
+     "source": "wall3/gates/gate0.md Verdict",
+     "text": "Track B fills the 'missing calibration object' slot of KT14: a θ < 1/2 Beurling system with an Euler product, (R), positive weights and an exact zero beyond its natural line (1+θ)/2."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "c64b2a20d2a1a294dad901d682dabef1",
+     "md5_published": "da92a83a8f234f5975d73859e3ff1317",
+     "path": "wall3/B/beurling3.md"
+    },
+    {
+     "md5_original": "d41fa2040076f71d2933b668ef33175a",
+     "md5_published": "8d9bb6c3bd9dd2909f7d3db5af60333f",
+     "path": "wall3/E/fe.md"
+    },
+    {
+     "md5_original": "bb0dab9fabdf1246b38d381d6ba8e799",
+     "md5_published": "e9f997a9adcfc609ac67ed4136db9ca7",
+     "path": "wall3/P/T_REQUEST.md"
+    },
+    {
+     "md5_original": "8f1aa8d075783ab09e31dd4597547279",
+     "md5_published": "85a35f50a714261e3a046fd31e6b3cf6",
+     "path": "wall3/P/turan.md"
+    },
+    {
+     "md5_original": "6be2db67716d54d19f80342ca620d545",
+     "md5_published": "0051aa00ee9d83c25437f46c2abf16a4",
+     "path": "wall3/PLAN.md"
+    },
+    {
+     "md5_original": "e5e4a0720dff9c77023c5467948c1bc9",
+     "md5_published": "fa43db1805fbedf13ff48fdff285c341",
+     "path": "wall3/R/resonance.md"
+    },
+    {
+     "md5_original": "81ca510a201352eb63301495e8b807b3",
+     "md5_published": "59eb127cfca482b174b49c349b56e1b6",
+     "path": "wall3/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-3",
+   "kt": [
+    "KT20",
+    "KT21",
+    "KT22",
+    "KT23",
+    "KT24",
+    "KT25"
+   ],
+   "lean": [],
+   "obstructions": [
+    "W"
+   ],
+   "open_items": [
+    {
+     "source": "wall3/gates/gate0.md Verdict",
+     "text": "The sharper target, conditional on the discrete Beurling-RH(θ) conjecture, is the line θ + 1/2, which at θ = 0 is RH."
+    }
+   ],
+   "question": "Do the three classical sources of lower bounds (Turán power sums with integrality, the functional equation, the resonance method) supply the lower bound on near-coincidences that the wall needs?",
+   "related": [
+    "WALL-2"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Three frontal attacks on the lower bound",
+   "verdict": {
+    "source": "wall3/gates/gate0.md Verdict",
+    "text": "The wall HOLDS. Three frontal attacks failed for named reasons; the calibration slot is filled conditionally."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-14"
+   },
+   "established": [
+    {
+     "label": "CERTIFIED",
+     "scope": "N8: closed form plus an ARB-certified zero box and count; novelty not claimed",
+     "source": "wall5/gates/gate0.md Verdict item 1",
+     "text": "The measure version of Beurling-RH(θ) is FALSE, unconditionally and constructively: an explicit continuous system has its only pole at s = 1 and its only zeros at a prescribed off-line pair."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "D1 B.3: PROVED (sketch); bb: SOUND",
+     "source": "wall5/gates/gate0.md Verdict item 1",
+     "text": "The atomic version is also false: a locally finite atomic system with positive real weights gives θ = 0 as an infimum, pointwise, with a zero at any β0 < 1."
+    },
+    {
+     "label": "PROVED",
+     "scope": "elementary",
+     "source": "wall5/gates/gate0.md Verdict item 5",
+     "text": "Theorem A: a Γ-FE of positive degree is impossible for any t-periodic meromorphic object (lattice frequencies)."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "9f2b137619e96d48eef9272b9f219b7d",
+     "md5_published": "9f2b137619e96d48eef9272b9f219b7d",
+     "path": "wall5/D1/T_REQUEST.md"
+    },
+    {
+     "md5_original": "81e8787cf7638974c3d8e6810fd7d0e2",
+     "md5_published": "4a6182611891020b07c9d9bb43ef41f3",
+     "path": "wall5/D1/frontier.md"
+    },
+    {
+     "md5_original": "2a3fcd69e61087620494b92f9a874e0a",
+     "md5_published": "f015673cae64a507469b5a2ddaa00f88",
+     "path": "wall5/D1/position_twist.md"
+    },
+    {
+     "md5_original": "303730db741e5956b71b5153d3b1dd46",
+     "md5_published": "f6fbb904d5e61f144411199a6eecbb1f",
+     "path": "wall5/D2/archimedean.md"
+    },
+    {
+     "md5_original": "ddfc1b3d8d7eb381e3b8d8a9b89f16b9",
+     "md5_published": "4107dca63b35a75323d995f1c6ab0210",
+     "path": "wall5/LEAD_NOTES.md"
+    },
+    {
+     "md5_original": "3cff74d857be6e248ec11c0bf1edac4f",
+     "md5_published": "450f65bcf79a7d0b3eac19ddbc174bf5",
+     "path": "wall5/PLAN.md"
+    },
+    {
+     "md5_original": "e93582e408f4dc6c305724f8de71973e",
+     "md5_published": "cf9c0770c6f4163b25301d74c217c616",
+     "path": "wall5/T/N9_KERNEL.md"
+    },
+    {
+     "md5_original": "150306e4c5e1ddd8fa42be7b77b672de",
+     "md5_published": "c3593ba81f56755dd8f0a8b3f15d2e1c",
+     "path": "wall5/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-5",
+   "kt": [
+    "KT30",
+    "KT31",
+    "KT32",
+    "KT33",
+    "KT34",
+    "KT35",
+    "KT36",
+    "KT37",
+    "KT58"
+   ],
+   "lean": [],
+   "obstructions": [
+    "theorem-A"
+   ],
+   "open_items": [
+    {
+     "source": "wall5/gates/gate0.md Verdict item 2",
+     "text": "The surviving discrete (integer-multiplicity) version of Beurling-RH(θ) is OPEN relative to the literature check."
+    }
+   ],
+   "question": "Where does the wall sit once Beurling systems are allowed: what do integer multiplicities and the Γ-factor each contribute?",
+   "related": [
+    "WALL-3"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Integer multiplicities and the Γ-factor",
+   "verdict": {
+    "source": "wall5/gates/gate0.md Verdict",
+    "text": "The wall HOLDS. Its location is now 'integer multiplicities', and the Γ-factor's role is pinned down."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "elementary; bb CONFIRMED with a re-derivation, 2026-10-15; the x^{1/3} ideal-count exponent is standard (attribution from memory); the KT58 adoption is a process fact",
+     "source": "tagteam/SYNTHESIS_2026-10-15.md §3.1",
+     "text": "D-arith(1/3) over support ⊆ ℕ implies quasi-GRH(2/3) for every L(s, χ_D) (the ideal system of ℚ(√D)), so any conjecture about it must pass the Dedekind instance test (KT58)."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "db0fde2245a87e904879fe2f03076eed",
+     "md5_published": "a2a52c705a1afe04dbe32805de5c314d",
+     "path": "tagteam/SYNTHESIS_2026-10-15.md"
+    }
+   ],
+   "family": "wall",
+   "id": "TAGTEAM",
+   "kt": [],
+   "lean": [],
+   "obstructions": [
+    "AH"
+   ],
+   "open_items": [],
+   "question": "A fourth session reviewed WALL-1 to WALL-7: do the walls share one cause, and what would test it?",
+   "related": [
+    "WALL-5",
+    "WALL-7"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Tag-team synthesis of WALL-1 to WALL-7",
+   "verdict": {
+    "source": "tagteam/SYNTHESIS_2026-10-15.md §3.4",
+    "text": "A synthesis, not a gate: it proposed the D-arith instance test (adopted as KT58 at WALL-5 D1 §Q-C) and the Alternative Hypothesis as the unifier of KT19, KT48 and KT56."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a survey statement over the named fakes; as a general statement it would be essentially GRH for the Selberg class, and it is NOT claimed",
+     "source": "wall4/gates/gate0.md Verdict item 1",
+     "text": "Among the fakes examined (DH, EP5, ZP, ZP5, SH, TW, SYM), every one that keeps the standard functional equation fails density, and every one that keeps density breaks the functional equation or axiom (ii)."
+    },
+    {
+     "label": "PROVED",
+     "scope": "only meromorphy on the strip is used",
+     "source": "wall4/gates/gate0.md Verdict item 2",
+     "text": "Theorem W1: a sub-polynomial zero count in the strip makes the weak target fail. Proposition W2: the converse is false, so 'weak target ⇒ ≥ T^κ zeros' is necessary, not sufficient."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "acc6913597720538f5588aeaf6644840",
+     "md5_published": "17a533b591c665b38920eacc5eeb85a7",
+     "path": "wall4/PLAN.md"
+    },
+    {
+     "md5_original": "4de84bec26ed8f03d851ed0a1d33094d",
+     "md5_published": "4de84bec26ed8f03d851ed0a1d33094d",
+     "path": "wall4/S/T_REQUEST.md"
+    },
+    {
+     "md5_original": "536cd7f12277a6be819a32e542cfebcc",
+     "md5_published": "8db6ef7b4b2d9634b775a700b5d5d812",
+     "path": "wall4/S/selberg.md"
+    },
+    {
+     "md5_original": "b61d39ff2ffa5176001917fc19bfb152",
+     "md5_published": "a07266624382f279449c30335f71ee04",
+     "path": "wall4/W/weak.md"
+    },
+    {
+     "md5_original": "9153b2ac3db074e17f59ebb6c9041360",
+     "md5_published": "fd346fc72a98e741da1d101f5d831f98",
+     "path": "wall4/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-4",
+   "kt": [
+    "KT26",
+    "KT27",
+    "KT28",
+    "KT29"
+   ],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "wall4/gates/gate0.md §Hand-offs",
+     "text": "WALL-5 D1's D-arith conjecture (Q-C): its missing input splits into a Lindelöf-on-average mean value and prime-sum/zero independence, both OPEN."
+    }
+   ],
+   "question": "Do the Selberg-class axioms escape the wall, and can the weak target (T^κ for one fixed disc) be calibrated from the 'no' side?",
+   "related": [
+    "WALL-3"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The Selberg-class axioms and the weak target",
+   "verdict": {
+    "source": "wall4/gates/gate0.md Verdict",
+    "text": "The wall HOLDS. The Selberg axioms do not escape it, and the weak target is calibrated from the 'no' side."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "known (Arias de Reyna; Kurasov–Sarnak), CITED-READ",
+     "source": "wall6/gates/gate0.md Verdict item 1",
+     "text": "ζ is not a quasicrystal in any strict sense, even under RH: the prime-side measure has mass ≍ 4e^{R/2} on [−R, R] and the zero density grows like log T, which Olevskii–Ulanovskii Prop. 1 forbids for a Fourier quasicrystal."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature reading (Q2)",
+     "source": "wall6/gates/gate0.md Verdict item 2",
+     "text": "Every applicable framework is either a restatement of RH or blind to the fakes."
+    },
+    {
+     "label": "PROVED",
+     "scope": "G is ARB-certified; Lemmas G0 and G1 PROVED, G1 bb-checked",
+     "source": "wall6/gates/gate0.md Verdict item 3",
+     "text": "New calibrator G = ζ·Z_fake(3^{−s}): positive integer Bragg atoms plus a Γ-FE do not force RH; Lemma G1: any single-prime graft with non-negative weights and an off-line zero forces an infinite pole row."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "ae36c857a386d1356bf19f62b654501a",
+     "md5_published": "ebce8c45da3cd53188085aa9dce63d12",
+     "path": "wall6/PLAN.md"
+    },
+    {
+     "md5_original": "1b884209ae7099f3696da2a341fca9cc",
+     "md5_published": "08acad59dd23be6790ad8f24ef97bcd8",
+     "path": "wall6/Q1/T_REQUEST.md"
+    },
+    {
+     "md5_original": "0c588e328db72b76a1966184e4193f21",
+     "md5_published": "8de5ef99c01c45521bb8408ecf6bd69b",
+     "path": "wall6/Q1/dictionary.md"
+    },
+    {
+     "md5_original": "ae04f45dc0d84f54d53012daa824c7db",
+     "md5_published": "84e5a2ef0460ae43f1bb5dbe5ec6bcff",
+     "path": "wall6/Q2/literature.md"
+    },
+    {
+     "md5_original": "964c98dbb12a01d35cf47893d4b3271a",
+     "md5_published": "9ae958f5a3cde3d32878b600600f96b5",
+     "path": "wall6/Q3/moire.md"
+    },
+    {
+     "md5_original": "60e281d0a54872fc8226d823b45e087b",
+     "md5_published": "c0e216317430c2367459bdcc8dfdea88",
+     "path": "wall6/Q4/turing_moire.md"
+    },
+    {
+     "md5_original": "ba4dd3b1f36fcb207b76c29cf06ba5c7",
+     "md5_published": "a69d939a83d4bcae61fd56be3b0c8758",
+     "path": "wall6/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-6",
+   "kt": [
+    "KT38",
+    "KT39",
+    "KT40",
+    "KT41",
+    "KT42",
+    "KT43",
+    "KT44",
+    "KT45",
+    "KT46",
+    "KT47",
+    "KT48",
+    "KT49",
+    "KT50",
+    "KT51",
+    "KT52"
+   ],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "wall6/gates/gate0.md Verdict item 3",
+     "text": "The only formal survivor of the dictionary is P*: a positive-integer comb on {k log p}, a Γ-FE, a simple pole at 1 and Ramanujan, the known uncalibrated core, which every ζ_K satisfies."
+    }
+   ],
+   "question": "Is there a quasicrystal or moiré property that ζ has (under RH) and every calibration fake lacks, and that is not RH restated?",
+   "related": [
+    "WALL-5"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The quasicrystal and moiré lens",
+   "verdict": {
+    "source": "wall6/gates/gate0.md Verdict",
+    "text": "The quasicrystal lens is faithful but gives no leverage. NO on all four tracks."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "P* ⊆ S PROVED (bb); the degree-1 classification is Kaczorowski–Perelli, cited",
+     "source": "wall7/gates/gate0.md Verdict item 1",
+     "text": "P* is the Selberg class with a pole, and in degree 1 it is {ζ}: the degree-1 calibration set is empty by theorem, not by failure to build a fake."
+    },
+    {
+     "label": "PROVED",
+     "scope": "Lemma R1 PROVED, bb re-derived; S_2 is not classified; P* has no known calibration object in any degree (a record statement, none known)",
+     "source": "wall7/gates/gate0.md Verdict item 2",
+     "text": "In degree 2 the nameable P* objects are the quadratic ζ_K (Lemma R1)."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature reading, verified against the source",
+     "source": "wall7/gates/gate0.md Verdict item 5",
+     "text": "The one realised '(W) ⇒ exclusion' (Conrey–Iwaniec) is cross-object and one-directional; it needs a second conductor, and ζ alone has one scale."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "de823de7246bd220638c02f230081f65",
+     "md5_published": "94fd7e07346dbf589d19ee69a023729b",
+     "path": "wall7/I/SOURCES.md"
+    },
+    {
+     "md5_original": "76c86fc92130c963021a24d6ad9782da",
+     "md5_published": "76c86fc92130c963021a24d6ad9782da",
+     "path": "wall7/I/integrality.md"
+    },
+    {
+     "md5_original": "d0a555580816d7fc3decb98e6de0bf0e",
+     "md5_published": "d8d06efa2915b034aa08d34e806533a8",
+     "path": "wall7/PLAN.md"
+    },
+    {
+     "md5_original": "6e1d51668ba66f31ae2adbc119e87ef0",
+     "md5_published": "4c8dee7835c04e27561aa669d1fde8d2",
+     "path": "wall7/R/SOURCES.md"
+    },
+    {
+     "md5_original": "0a9734ecde9ddd823f25c0c8a2c6b780",
+     "md5_published": "e067c960bb70faf834cf4c8f63a13f33",
+     "path": "wall7/R/rigidity.md"
+    },
+    {
+     "md5_original": "97d7ed2665b572ad2ea619d2acd5e6a1",
+     "md5_published": "03ad1c10089256e6fc5c6e3ff5f2a3a0",
+     "path": "wall7/T/gaps.md"
+    },
+    {
+     "md5_original": "2bb9087f8a96305a765d1beb3b668a5e",
+     "md5_published": "802aa9ed2ce29e2ae976046fc46e4d76",
+     "path": "wall7/W/SOURCES.md"
+    },
+    {
+     "md5_original": "471f9d106b0b376f65cbba2fef6b7b48",
+     "md5_published": "471f9d106b0b376f65cbba2fef6b7b48",
+     "path": "wall7/W/coincidence.md"
+    },
+    {
+     "md5_original": "4e33fb9e1b9aaa03b75e8a128b07b5b9",
+     "md5_published": "fd53d9f3e9fba814835c3ecc8c8a23f4",
+     "path": "wall7/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-7",
+   "kt": [
+    "KT53",
+    "KT54",
+    "KT55",
+    "KT56",
+    "KT57"
+   ],
+   "lean": [],
+   "obstructions": [
+    "two-scales"
+   ],
+   "open_items": [
+    {
+     "source": "wall7/gates/gate0.md Verdict item 2",
+     "text": "A calibration object for P* in any degree; S_2 is not classified."
+    }
+   ],
+   "question": "P* is an Euler product over the actual primes with non-negative integer local data, a Γ-type functional equation, a simple pole at s = 1 and Ramanujan. What is P*, what can its arithmetic clause give by itself, and where does the literature realise the lower bound on near-coincidences that RH needs?",
+   "related": [
+    "WALL-6"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "What P* is, and what the integers alone can give",
+   "verdict": {
+    "source": "wall7/gates/gate0.md Verdict",
+    "text": "NO on R, I and W; T is calibration. The wall is theorem-shaped, and the integers alone do not reach it."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-15",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "Lemma B1 PROVED (elementary), bb re-derived",
+     "source": "wall8/gates/gate0.md Verdict item 1",
+     "text": "Lemma B1: a strict-ℙ integer system equals a Frobenius-type L(s, r_G) only in the trivial case, so the Heilbronn mechanism cannot be stated in the strict D-arith class."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a reading of the classical setting; its inputs are partly CITED-SECOND and CITED-ABS",
+     "source": "wall8/gates/gate0.md Verdict item 1",
+     "text": "Divisor control from positivity is a transfer, not a source."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "the chain as audited",
+     "source": "wall8/gates/gate0.md Verdict item 2",
+     "text": "Siegel first: the Conrey–Iwaniec chain dies at the functional equation, and C_θ is free in the Beurling class."
+    },
+    {
+     "label": "PROVED",
+     "scope": "given Kaczorowski–Perelli VII (CITED-READ)",
+     "source": "wall8/gates/gate0.md Verdict item 3",
+     "text": "Finite-rank Theorem A in degree 1."
+    },
+    {
+     "label": "PROVED",
+     "scope": "given KP 2022 Thm 1.1 (read, unverified) and Hecke theory (abstract-level citation)",
+     "source": "wall8/gates/gate0.md Verdict item 3",
+     "text": "Finite-rank Theorem A in degree 2 at q_F = 1."
+    },
+    {
+     "label": "CONDITIONAL",
+     "scope": "on Hecke's converse theorem as stated in a secondary source, with the covolumes from memory; polar k ≥ 2 is excluded",
+     "source": "wall8/gates/gate0.md Verdict item 3",
+     "text": "Finite-rank Theorem A in degree 2 at q_F ∈ {2, 3, 4} (Γ_C-type, entire or polar with k = 1)."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "f5b9ddab00ed7a07527b8d1ecbe0d351",
+     "md5_published": "92df9a32aafd8b1d30962d1307819cfb",
+     "path": "wall8/A/finite_rank.md"
+    },
+    {
+     "md5_original": "f5b966e55adca450e425804a71fec204",
+     "md5_published": "29d69b2d585a9d935f1376a03b8f5638",
+     "path": "wall8/B/divisor_positivity.md"
+    },
+    {
+     "md5_original": "c88569423c6bae570cb85cfd388533a8",
+     "md5_published": "9f7b0e8f1d4b2661c913e29d2139399f",
+     "path": "wall8/PLAN.md"
+    },
+    {
+     "md5_original": "8ad49221315dcf1f9a7bafa51247b740",
+     "md5_published": "7095ef539452c877f97cedb51708ea5e",
+     "path": "wall8/S/siegel_first.md"
+    },
+    {
+     "md5_original": "90fc728b0e991fd3b10b806fb3eab0ef",
+     "md5_published": "30530fca604fc7f9e03bf803df1bb1cb",
+     "path": "wall8/T/pp_check.md"
+    },
+    {
+     "md5_original": "c4d54427a229b343c4e7f3ea82ea1b96",
+     "md5_published": "e65e58fda72778639834249311ffe2c7",
+     "path": "wall8/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-8",
+   "kt": [
+    "KT59",
+    "KT60",
+    "KT61"
+   ],
+   "lean": [],
+   "obstructions": [
+    "pole-budget",
+    "theorem-A"
+   ],
+   "open_items": [
+    {
+     "source": "wall8/gates/gate0.md Verdict item 3",
+     "text": "Finite-rank Theorem A beyond the settled cases."
+    }
+   ],
+   "question": "Make 'Siegel first' operational, and settle or state exactly the two theorem-shaped questions WALL-5/7 produced: finite-rank Theorem A, and whether positivity of integer multiplicities can control a relative divisor.",
+   "related": [
+    "WALL-5",
+    "WALL-7"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Siegel first, finite-rank Theorem A, and the pole budget",
+   "verdict": {
+    "source": "wall8/gates/gate0.md Verdict",
+    "text": "NO on B, S and A; T is consistency evidence only. The wall holds; its two theorem-shaped questions now have answers: B a theorem-shaped NO; A settled in d = 1 and in d = 2 at q_F ∈ {1, 2, 3, 4}."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-17",
+    "opened": "2026-10-15"
+   },
+   "established": [
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a static audit within the stated scope; the unverifiable core is named in the gate",
+     "source": "wall9/gates/gate0.md Verdict item 1",
+     "text": "Zhang's Landau–Siegel claim: no refereed acceptance and no published refutation found; its Siegel-excluding steps use two scales and the full twist family; a gap was not located within scope."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature search plus the named counterexample classes",
+     "source": "wall9/gates/gate0.md Verdict item 2",
+     "text": "Finite-exception RH is OPEN; no source located states it; it is false in the Beurling class at θ = 1/2 + ε (Révész Thm 8) and for every unconditional one-pair object."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "913f04eb2e8ae4e57b3e7cc2b9b8c139",
+     "md5_published": "6154f48c568b3c58a105a2d8463967cc",
+     "path": "wall9/F/SOURCES.md"
+    },
+    {
+     "md5_original": "6c1bb5d4e3c716ca04850ecc27ffb5b5",
+     "md5_published": "28b616c76fb170714e565e6c60a4e761",
+     "path": "wall9/F/finite_exceptions.md"
+    },
+    {
+     "md5_original": "162f68792b873c10f56e791bf110f242",
+     "md5_published": "757683cebf3121a951934b2c35f27007",
+     "path": "wall9/P/pointwise.md"
+    },
+    {
+     "md5_original": "82e6a48884e45473310a0b2ef356f130",
+     "md5_published": "a50a35ed08a8a0a387bf6d877d5af898",
+     "path": "wall9/PLAN.md"
+    },
+    {
+     "md5_original": "c701ce49fcfce902ec6f466550d44cdb",
+     "md5_published": "82b6a973931c66238d2de5cecf374084",
+     "path": "wall9/Z/SOURCES.md"
+    },
+    {
+     "md5_original": "ba3aca9d21e9253b1b72c3996cd2f9af",
+     "md5_published": "cf528cb52e47bd4d626f44cc3ec4eae7",
+     "path": "wall9/Z/landau_siegel_audit.md"
+    },
+    {
+     "md5_original": "148442f84e97b864770128d2c2c3daca",
+     "md5_published": "cdb522ea77e2886a25847e857d229ca8",
+     "path": "wall9/Z/pass2/Z2a.md"
+    },
+    {
+     "md5_original": "eed86a6ed311f3846cc3d16f00359e21",
+     "md5_published": "ec8b53baa66c389d72f0e85c715abbd1",
+     "path": "wall9/Z/pass2/Z2b.md"
+    },
+    {
+     "md5_original": "08ed3b02b2a000661fad5a214a10d832",
+     "md5_published": "f7d815bf838ed4d22f763da29a851046",
+     "path": "wall9/gates/gate0.md"
+    }
+   ],
+   "family": "wall",
+   "id": "WALL-9",
+   "kt": [
+    "KT62",
+    "KT63",
+    "KT64"
+   ],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "wall9/gates/gate0.md §Hand-offs",
+     "text": "Whether the unread parts of the Zhang manuscript warrant a second audit pass (the user's word); see the gate's dated addendum."
+    }
+   ],
+   "question": "Concentrate the wall into the smallest statement that already needs it (finite-exception RH), and test the one serious modern claim on the necessary intermediate target of every P*-route (no Siegel zeros).",
+   "related": [
+    "WALL-8"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Finite-exception RH, and the Landau–Siegel claim",
+   "verdict": {
+    "source": "wall9/gates/gate0.md Verdict",
+    "text": "NO on both. Z: gap not located within scope; no refereed acceptance and no published refutation found. F: FE-RH is OPEN."
+   }
+  },
+  {
+   "dates": {
     "closed": "2026-11-06",
     "opened": "2026-11-05"
    },
@@ -981,6 +1854,13 @@
    "title": "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
   },
   {
+   "id": "wall",
+   "order": 5,
+   "origin": "Routes A and B: the Sept-16 roadmap's one-clause wall (§1), made operational from 2026-10-14",
+   "summary": "Locating and mapping the single step that RH needs and no tool supplies: given density, the passage from density zero to empty, a lower bound on near-coincidences, tested against the Selberg axioms, Beurling systems, quasicrystals, integrality, Siegel zeros and finite-exception RH.",
+   "title": "The one-clause wall (WALL-1 to WALL-9)"
+  },
+  {
    "id": "rk",
    "order": 12,
    "origin": "Route B (positivity), via the Y1 zero-free ladder and RK-1",
@@ -988,10 +1868,319 @@
    "title": "The window and height-scale rounds (RK-1 to RK-5)"
   }
  ],
- "kts": [],
+ "kts": [
+  {
+   "id": "KT14",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT14",
+   "summary": "Name ingredients; fail on every fake lacking one; refutes only."
+  },
+  {
+   "id": "KT15",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT15",
+   "summary": "Definability at unbounded height, or u.a.p. shadow outputs 'finitely many': dead."
+  },
+  {
+   "id": "KT16",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT16",
+   "summary": "Run as KT14; say where FE or integrality enters approximation. FOLDED: the index records that there is no kill test 16."
+  },
+  {
+   "id": "KT17",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT17",
+   "summary": "Say what is extracted beyond the tempered spectrum; else collapse. (a)'s calibration is FROM MEMORY; DQ-1 X3's evidence for (c) is folded in, not numbered."
+  },
+  {
+   "id": "KT18",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT18",
+   "summary": "All ζ-inputs Möbius-, rotation- or Haar-a.e.-invariant: dead."
+  },
+  {
+   "id": "KT19",
+   "round": "WALL-2",
+   "source": "core/KT_INDEX.md KT19",
+   "summary": "Only input at the ball a limit theorem with error terms: dead. Scoped to objects with density o(T); kills no true theorem."
+  },
+  {
+   "id": "KT20",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT20",
+   "summary": "Upper bound derived from a zero-free region containing ρ₀: dead."
+  },
+  {
+   "id": "KT21",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT21",
+   "summary": "Positivity plus uniform growth only: reach r*(t) → 0, no exclusion, even under RH-strength uniform growth (PROVED-SKETCH)."
+  },
+  {
+   "id": "KT22",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT22",
+   "summary": "FE enters only via reflection, AFE coincidence or χ: dead. Scoped: the named classical uses (Hardy, Selberg, Levinson, Conrey and others) are carved out."
+  },
+  {
+   "id": "KT23",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT23",
+   "summary": "Main term a ν_R-expectation at a Haar-null ball: zero, dead."
+  },
+  {
+   "id": "KT24",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT24",
+   "summary": "Run on TW/TWI; FE, integer coefficients or θ ≤ 0.382 escape. The refutation by TW is conditional on RH, and by TWI on RH plus Lemma L."
+  },
+  {
+   "id": "KT25",
+   "round": "WALL-3",
+   "source": "core/KT_INDEX.md KT25",
+   "summary": "Strict mean-square twist-line claim: refuted by TW (equality case), conditional on RH."
+  },
+  {
+   "id": "KT26",
+   "round": "WALL-4",
+   "source": "core/KT_INDEX.md KT26",
+   "summary": "S-axioms + density only: exhibit the step failing for L(s,Δ)."
+  },
+  {
+   "id": "KT27",
+   "round": "WALL-4",
+   "source": "core/KT_INDEX.md KT27",
+   "summary": "All inputs on the TW_fix list: dead; name one TW_fix lacks. PROVED, conditional on RH for TW_fix's growth inputs only."
+  },
+  {
+   "id": "KT28",
+   "round": "WALL-4",
+   "source": "core/KT_INDEX.md KT28",
+   "summary": "All inputs held by Z_Γ, BZ, N8 or ζ_A (unconditional), TW (under RH) or BDR-deletion (under QRH(1 − α/2)): dead."
+  },
+  {
+   "id": "KT29",
+   "round": "WALL-4",
+   "source": "core/KT_INDEX.md KT29",
+   "summary": "Recurrence inferred from a zero count alone: dead (W2)."
+  },
+  {
+   "id": "KT30",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT30",
+   "summary": "'Γ matters because it excludes FF/periodic' claims: redundant, dead. Re-scoped: the old clause (b) was withdrawn."
+  },
+  {
+   "id": "KT31",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT31",
+   "summary": "Constructive TW-type object from η ≥ 3/4: wrong."
+  },
+  {
+   "id": "KT32",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT32",
+   "summary": "TW-feasibility from HT(3/4), or '3/4 = 3/4' as identity: wrong."
+  },
+  {
+   "id": "KT33",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT33",
+   "summary": "No integer multiplicities or sparsity used: refuted by N8/ζ_A; with support ⊆ ℙ, by BDR-deletion, conditional on QRH(η) with η < 1 − α/2."
+  },
+  {
+   "id": "KT34",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT34",
+   "summary": "Controlled ratio beating σ+κ/2 or 2σ: error; also check (i),(ii)."
+  },
+  {
+   "id": "KT35",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT35",
+   "summary": "Recover ITW's planted η-pole: k ∈ [0.8,1.2]; controls ≤ 0.15."
+  },
+  {
+   "id": "KT36",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT36",
+   "summary": "Discrete-conjecture proof must imply β₀ ≥ 1/2 for DZ ch. 17."
+  },
+  {
+   "id": "KT37",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT37",
+   "summary": "Run on BDR-deletion; M_P slope α ± 0.02; N-detectors must not separate. The refutation is conditional on QRH(1 − α/2)."
+  },
+  {
+   "id": "KT38",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT38",
+   "summary": "Name the FQ hypothesis ζ satisfies; check against F0. Its zero-density clause is under RH (the prime-side mass is unconditional)."
+  },
+  {
+   "id": "KT39",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT39",
+   "summary": "Input defined without RH, and must visibly break on DH."
+  },
+  {
+   "id": "KT40",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT40",
+   "summary": "Joint twist invariance ⇒ ζ-blind; check the GM ζ₃ zero."
+  },
+  {
+   "id": "KT41",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT41",
+   "summary": "Temperedness pre-check; run verbatim on DH first, then TW."
+  },
+  {
+   "id": "KT42",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT42",
+   "summary": "Survive Lee–Yang CUE quasicrystals and DH/EP5 GUE statistics."
+  },
+  {
+   "id": "KT43",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT43",
+   "summary": "P crystalline, RH-restating, prime-side-stable or single-fake-held: dead."
+  },
+  {
+   "id": "KT44",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT44",
+   "summary": "Run on ζ's natural holes; ζ flags ≥ fake's flags: fail."
+  },
+  {
+   "id": "KT45",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT45",
+   "summary": "δ > 0 must survive mesh refinement at Lehmer pairs."
+  },
+  {
+   "id": "KT46",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT46",
+   "summary": "Name the input separating ζ from DH; 'δ(B) = 0 ∀B' circular."
+  },
+  {
+   "id": "KT47",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT47",
+   "summary": "Match DH near-line hole data (β − 1/2 = 0.016–0.045)."
+  },
+  {
+   "id": "KT48",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT48",
+   "summary": "Height-only statistics are β-blind; escapes equal RH ∧ simple zeros."
+  },
+  {
+   "id": "KT49",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT49",
+   "summary": "Fixed-resolution averages miss o(√N) defects: cannot imply RH. Restricted (unfolded units; the √N constant 0.6–0.85 is COMPUTED)."
+  },
+  {
+   "id": "KT50",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT50",
+   "summary": "L²/correlation argument confined to α ≤ 1: killed. Restricted to L² statements; its '⇔ RH' splits into two directions of different status."
+  },
+  {
+   "id": "KT51",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT51",
+   "summary": "Gap-size detection killed asymptotically; count against N(T) instead."
+  },
+  {
+   "id": "KT52",
+   "round": "WALL-6",
+   "source": "core/KT_INDEX.md KT52",
+   "summary": "Euler product used only against sums: a calibration, not a kill test (G and TW calibrate it)."
+  },
+  {
+   "id": "KT53",
+   "round": "WALL-7",
+   "source": "core/KT_INDEX.md KT53",
+   "summary": "Run on ζ_K: name the d = 1 step or the Siegel-excluding step. The run assumes QRH(0.6) for ζ only, never for ζ_K."
+  },
+  {
+   "id": "KT54",
+   "round": "WALL-7",
+   "source": "core/KT_INDEX.md KT54",
+   "summary": "Name the non-S♯ input and its line; run identification on DH."
+  },
+  {
+   "id": "KT55",
+   "round": "WALL-7",
+   "source": "core/KT_INDEX.md KT55",
+   "summary": "Locate integrality and size steps; c ≤ 0.86441; calibrate on G/BDR. Scoped to one variable; several-variable mechanisms are not in scope."
+  },
+  {
+   "id": "KT56",
+   "round": "WALL-7",
+   "source": "core/KT_INDEX.md KT56",
+   "summary": "CI-density small gaps claimed: SUSPECT; 'infinitely often' does not trigger."
+  },
+  {
+   "id": "KT57",
+   "round": "WALL-7",
+   "source": "core/KT_INDEX.md KT57",
+   "summary": "Which bound on Λ; where is the reversal step; none known. Its (W) clause is conditional on a hypothetical off-line zero."
+  },
+  {
+   "id": "KT58",
+   "round": "WALL-5",
+   "source": "core/KT_INDEX.md KT58",
+   "summary": "Run on ℚ(√D)'s ideal system; constraining L(s,χ_D) beyond 2/3 ⇒ KT53(b)."
+  },
+  {
+   "id": "KT59",
+   "round": "WALL-8",
+   "source": "core/KT_INDEX.md KT59",
+   "summary": "Six items in writing before the ζ-run; any item fails: no control."
+  },
+  {
+   "id": "KT60",
+   "round": "WALL-8",
+   "source": "core/KT_INDEX.md KT60",
+   "summary": "Declare the Siegel claim first; (α) dead; (β)/(γ)/(δ) list-checked, synthetic-tested."
+  },
+  {
+   "id": "KT61",
+   "round": "WALL-8",
+   "source": "core/KT_INDEX.md KT61",
+   "summary": "Name the support-side input; a mass bound offered as a support bound: FAIL."
+  },
+  {
+   "id": "KT62",
+   "round": "WALL-9",
+   "source": "core/KT_INDEX.md KT62",
+   "summary": "Siegel-excluding steps (not lacunarity) must fail on BZ-real/BDR/INFL."
+  },
+  {
+   "id": "KT63",
+   "round": "WALL-9",
+   "source": "core/KT_INDEX.md KT63",
+   "summary": "Name the failing brick clause on N8, ζ_A, Révész/BZ, Z_Γ."
+  },
+  {
+   "id": "KT64",
+   "round": "WALL-9",
+   "source": "core/KT_INDEX.md KT64",
+   "summary": "Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted."
+  }
+ ],
  "obstructions": [
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "TAGTEAM"
+   ],
    "id": "AH",
    "source": "core/CORE.md Item Alternative Hypothesis (AH)",
    "statement": "A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any \"statistics ⇒ exclusion\" idea must first say what excludes AH.",
@@ -1005,7 +2194,10 @@
    "title": "The Deuring–Heilbronn direction"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "WALL-2",
+    "WALL-3"
+   ],
    "id": "W",
    "source": "core/CORE.md Item (W)",
    "statement": "RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19).",
@@ -1026,7 +2218,9 @@
    "title": "(Phase)"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "WALL-8"
+   ],
    "id": "pole-budget",
    "source": "core/CORE.md Item Pole budget of D-arith gap (a)",
    "statement": "The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC).",
@@ -1054,7 +2248,10 @@
    "title": "(Sign source over Z)"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "WALL-5",
+    "WALL-8"
+   ],
    "id": "theorem-A",
    "source": "core/CORE.md Item Theorem A / lattice support",
    "statement": "A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise.",
@@ -1062,6 +2259,7 @@
   },
   {
    "closed_rounds": [
+    "WALL-7",
     "RK-2",
     "RK-3"
    ],

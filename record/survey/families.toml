@@ -51,3 +51,10 @@ title = "The window and height-scale rounds (RK-1 to RK-5)"
 summary = "Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see."
 origin = "Route B (positivity), via the Y1 zero-free ladder and RK-1"
 order = 12
+
+[[family]]
+id = "wall"
+title = "The one-clause wall (WALL-1 to WALL-9)"
+summary = "Locating and mapping the single step that RH needs and no tool supplies: given density, the passage from density zero to empty, a lower bound on near-coincidences, tested against the Selberg axioms, Beurling systems, quasicrystals, integrality, Siegel zeros and finite-exception RH."
+origin = "Routes A and B: the Sept-16 roadmap's one-clause wall (§1), made operational from 2026-10-14"
+order = 5

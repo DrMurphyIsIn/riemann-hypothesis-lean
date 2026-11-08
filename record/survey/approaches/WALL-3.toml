@@ -1,0 +1,63 @@
+id = "WALL-3"
+title = """Three frontal attacks on the lower bound"""
+family = "wall"
+question = """Do the three classical sources of lower bounds (Turán power sums with integrality, the functional equation, the resonance method) supply the lower bound on near-coincidences that the wall needs?"""
+status = "CLOSED-NO"
+kt = ["KT20", "KT21", "KT22", "KT23", "KT24", "KT25"]
+obstructions = ["W"]
+lean = []
+reviews = []
+related = ["WALL-2"]
+dates = { opened = 2026-10-14, closed = 2026-10-15 }
+verdict = { text = """The wall HOLDS. Three frontal attacks failed for named reasons; the calibration slot is filled conditionally.""", source = "wall3/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Each of the three classical sources of lower bounds fails for a reason that can be stated as a kill test (KT20–KT25)."""
+label = "NOT-A-PROOF"
+scope = """the three attacks as run; negative results"""
+source = "wall3/gates/gate0.md Verdict"
+
+[[established]]
+text = """Track B fills the 'missing calibration object' slot of KT14: a θ < 1/2 Beurling system with an Euler product, (R), positive weights and an exact zero beyond its natural line (1+θ)/2."""
+label = "CONDITIONAL"
+scope = """conditional on RH; the slot was mis-specified, since (1+θ)/2 is where density theorems stop, not where zeros stop"""
+source = "wall3/gates/gate0.md Verdict"
+
+[[open_items]]
+text = """The sharper target, conditional on the discrete Beurling-RH(θ) conjecture, is the line θ + 1/2, which at θ = 0 is RH."""
+source = "wall3/gates/gate0.md Verdict"
+
+[[evidence]]
+path = "wall3/B/beurling3.md"
+md5_published = "da92a83a8f234f5975d73859e3ff1317"
+md5_original = "c64b2a20d2a1a294dad901d682dabef1"
+
+[[evidence]]
+path = "wall3/E/fe.md"
+md5_published = "8d9bb6c3bd9dd2909f7d3db5af60333f"
+md5_original = "d41fa2040076f71d2933b668ef33175a"
+
+[[evidence]]
+path = "wall3/P/T_REQUEST.md"
+md5_published = "e9f997a9adcfc609ac67ed4136db9ca7"
+md5_original = "bb0dab9fabdf1246b38d381d6ba8e799"
+
+[[evidence]]
+path = "wall3/P/turan.md"
+md5_published = "85a35f50a714261e3a046fd31e6b3cf6"
+md5_original = "8f1aa8d075783ab09e31dd4597547279"
+
+[[evidence]]
+path = "wall3/PLAN.md"
+md5_published = "0051aa00ee9d83c25437f46c2abf16a4"
+md5_original = "6be2db67716d54d19f80342ca620d545"
+
+[[evidence]]
+path = "wall3/R/resonance.md"
+md5_published = "fa43db1805fbedf13ff48fdff285c341"
+md5_original = "e5e4a0720dff9c77023c5467948c1bc9"
+
+[[evidence]]
+path = "wall3/gates/gate0.md"
+md5_published = "59eb127cfca482b174b49c349b56e1b6"
+md5_original = "81ca510a201352eb63301495e8b807b3"

@@ -1,1 +1,307 @@
 # The kill-test index, one [[kt]] per kill test. Filled by the census (Plan 2).
+
+[[kt]]
+id = "KT14"
+round = "WALL-2"
+summary = """Name ingredients; fail on every fake lacking one; refutes only."""
+source = "core/KT_INDEX.md KT14"
+
+[[kt]]
+id = "KT15"
+round = "WALL-2"
+summary = """Definability at unbounded height, or u.a.p. shadow outputs 'finitely many': dead."""
+source = "core/KT_INDEX.md KT15"
+
+[[kt]]
+id = "KT16"
+round = "WALL-2"
+summary = """Run as KT14; say where FE or integrality enters approximation. FOLDED: the index records that there is no kill test 16."""
+source = "core/KT_INDEX.md KT16"
+
+[[kt]]
+id = "KT17"
+round = "WALL-2"
+summary = """Say what is extracted beyond the tempered spectrum; else collapse. (a)'s calibration is FROM MEMORY; DQ-1 X3's evidence for (c) is folded in, not numbered."""
+source = "core/KT_INDEX.md KT17"
+
+[[kt]]
+id = "KT18"
+round = "WALL-2"
+summary = """All ζ-inputs Möbius-, rotation- or Haar-a.e.-invariant: dead."""
+source = "core/KT_INDEX.md KT18"
+
+[[kt]]
+id = "KT19"
+round = "WALL-2"
+summary = """Only input at the ball a limit theorem with error terms: dead. Scoped to objects with density o(T); kills no true theorem."""
+source = "core/KT_INDEX.md KT19"
+
+[[kt]]
+id = "KT20"
+round = "WALL-3"
+summary = """Upper bound derived from a zero-free region containing ρ₀: dead."""
+source = "core/KT_INDEX.md KT20"
+
+[[kt]]
+id = "KT21"
+round = "WALL-3"
+summary = """Positivity plus uniform growth only: reach r*(t) → 0, no exclusion, even under RH-strength uniform growth (PROVED-SKETCH)."""
+source = "core/KT_INDEX.md KT21"
+
+[[kt]]
+id = "KT22"
+round = "WALL-3"
+summary = """FE enters only via reflection, AFE coincidence or χ: dead. Scoped: the named classical uses (Hardy, Selberg, Levinson, Conrey and others) are carved out."""
+source = "core/KT_INDEX.md KT22"
+
+[[kt]]
+id = "KT23"
+round = "WALL-3"
+summary = """Main term a ν_R-expectation at a Haar-null ball: zero, dead."""
+source = "core/KT_INDEX.md KT23"
+
+[[kt]]
+id = "KT24"
+round = "WALL-3"
+summary = """Run on TW/TWI; FE, integer coefficients or θ ≤ 0.382 escape. The refutation by TW is conditional on RH, and by TWI on RH plus Lemma L."""
+source = "core/KT_INDEX.md KT24"
+
+[[kt]]
+id = "KT25"
+round = "WALL-3"
+summary = """Strict mean-square twist-line claim: refuted by TW (equality case), conditional on RH."""
+source = "core/KT_INDEX.md KT25"
+
+[[kt]]
+id = "KT26"
+round = "WALL-4"
+summary = """S-axioms + density only: exhibit the step failing for L(s,Δ)."""
+source = "core/KT_INDEX.md KT26"
+
+[[kt]]
+id = "KT27"
+round = "WALL-4"
+summary = """All inputs on the TW_fix list: dead; name one TW_fix lacks. PROVED, conditional on RH for TW_fix's growth inputs only."""
+source = "core/KT_INDEX.md KT27"
+
+[[kt]]
+id = "KT28"
+round = "WALL-4"
+summary = """All inputs held by Z_Γ, BZ, N8 or ζ_A (unconditional), TW (under RH) or BDR-deletion (under QRH(1 − α/2)): dead."""
+source = "core/KT_INDEX.md KT28"
+
+[[kt]]
+id = "KT29"
+round = "WALL-4"
+summary = """Recurrence inferred from a zero count alone: dead (W2)."""
+source = "core/KT_INDEX.md KT29"
+
+[[kt]]
+id = "KT30"
+round = "WALL-5"
+summary = """'Γ matters because it excludes FF/periodic' claims: redundant, dead. Re-scoped: the old clause (b) was withdrawn."""
+source = "core/KT_INDEX.md KT30"
+
+[[kt]]
+id = "KT31"
+round = "WALL-5"
+summary = """Constructive TW-type object from η ≥ 3/4: wrong."""
+source = "core/KT_INDEX.md KT31"
+
+[[kt]]
+id = "KT32"
+round = "WALL-5"
+summary = """TW-feasibility from HT(3/4), or '3/4 = 3/4' as identity: wrong."""
+source = "core/KT_INDEX.md KT32"
+
+[[kt]]
+id = "KT33"
+round = "WALL-5"
+summary = """No integer multiplicities or sparsity used: refuted by N8/ζ_A; with support ⊆ ℙ, by BDR-deletion, conditional on QRH(η) with η < 1 − α/2."""
+source = "core/KT_INDEX.md KT33"
+
+[[kt]]
+id = "KT34"
+round = "WALL-5"
+summary = """Controlled ratio beating σ+κ/2 or 2σ: error; also check (i),(ii)."""
+source = "core/KT_INDEX.md KT34"
+
+[[kt]]
+id = "KT35"
+round = "WALL-5"
+summary = """Recover ITW's planted η-pole: k ∈ [0.8,1.2]; controls ≤ 0.15."""
+source = "core/KT_INDEX.md KT35"
+
+[[kt]]
+id = "KT36"
+round = "WALL-5"
+summary = """Discrete-conjecture proof must imply β₀ ≥ 1/2 for DZ ch. 17."""
+source = "core/KT_INDEX.md KT36"
+
+[[kt]]
+id = "KT37"
+round = "WALL-5"
+summary = """Run on BDR-deletion; M_P slope α ± 0.02; N-detectors must not separate. The refutation is conditional on QRH(1 − α/2)."""
+source = "core/KT_INDEX.md KT37"
+
+[[kt]]
+id = "KT38"
+round = "WALL-6"
+summary = """Name the FQ hypothesis ζ satisfies; check against F0. Its zero-density clause is under RH (the prime-side mass is unconditional)."""
+source = "core/KT_INDEX.md KT38"
+
+[[kt]]
+id = "KT39"
+round = "WALL-6"
+summary = """Input defined without RH, and must visibly break on DH."""
+source = "core/KT_INDEX.md KT39"
+
+[[kt]]
+id = "KT40"
+round = "WALL-6"
+summary = """Joint twist invariance ⇒ ζ-blind; check the GM ζ₃ zero."""
+source = "core/KT_INDEX.md KT40"
+
+[[kt]]
+id = "KT41"
+round = "WALL-6"
+summary = """Temperedness pre-check; run verbatim on DH first, then TW."""
+source = "core/KT_INDEX.md KT41"
+
+[[kt]]
+id = "KT42"
+round = "WALL-6"
+summary = """Survive Lee–Yang CUE quasicrystals and DH/EP5 GUE statistics."""
+source = "core/KT_INDEX.md KT42"
+
+[[kt]]
+id = "KT43"
+round = "WALL-6"
+summary = """P crystalline, RH-restating, prime-side-stable or single-fake-held: dead."""
+source = "core/KT_INDEX.md KT43"
+
+[[kt]]
+id = "KT44"
+round = "WALL-6"
+summary = """Run on ζ's natural holes; ζ flags ≥ fake's flags: fail."""
+source = "core/KT_INDEX.md KT44"
+
+[[kt]]
+id = "KT45"
+round = "WALL-6"
+summary = """δ > 0 must survive mesh refinement at Lehmer pairs."""
+source = "core/KT_INDEX.md KT45"
+
+[[kt]]
+id = "KT46"
+round = "WALL-6"
+summary = """Name the input separating ζ from DH; 'δ(B) = 0 ∀B' circular."""
+source = "core/KT_INDEX.md KT46"
+
+[[kt]]
+id = "KT47"
+round = "WALL-6"
+summary = """Match DH near-line hole data (β − 1/2 = 0.016–0.045)."""
+source = "core/KT_INDEX.md KT47"
+
+[[kt]]
+id = "KT48"
+round = "WALL-6"
+summary = """Height-only statistics are β-blind; escapes equal RH ∧ simple zeros."""
+source = "core/KT_INDEX.md KT48"
+
+[[kt]]
+id = "KT49"
+round = "WALL-6"
+summary = """Fixed-resolution averages miss o(√N) defects: cannot imply RH. Restricted (unfolded units; the √N constant 0.6–0.85 is COMPUTED)."""
+source = "core/KT_INDEX.md KT49"
+
+[[kt]]
+id = "KT50"
+round = "WALL-6"
+summary = """L²/correlation argument confined to α ≤ 1: killed. Restricted to L² statements; its '⇔ RH' splits into two directions of different status."""
+source = "core/KT_INDEX.md KT50"
+
+[[kt]]
+id = "KT51"
+round = "WALL-6"
+summary = """Gap-size detection killed asymptotically; count against N(T) instead."""
+source = "core/KT_INDEX.md KT51"
+
+[[kt]]
+id = "KT52"
+round = "WALL-6"
+summary = """Euler product used only against sums: a calibration, not a kill test (G and TW calibrate it)."""
+source = "core/KT_INDEX.md KT52"
+
+[[kt]]
+id = "KT53"
+round = "WALL-7"
+summary = """Run on ζ_K: name the d = 1 step or the Siegel-excluding step. The run assumes QRH(0.6) for ζ only, never for ζ_K."""
+source = "core/KT_INDEX.md KT53"
+
+[[kt]]
+id = "KT54"
+round = "WALL-7"
+summary = """Name the non-S♯ input and its line; run identification on DH."""
+source = "core/KT_INDEX.md KT54"
+
+[[kt]]
+id = "KT55"
+round = "WALL-7"
+summary = """Locate integrality and size steps; c ≤ 0.86441; calibrate on G/BDR. Scoped to one variable; several-variable mechanisms are not in scope."""
+source = "core/KT_INDEX.md KT55"
+
+[[kt]]
+id = "KT56"
+round = "WALL-7"
+summary = """CI-density small gaps claimed: SUSPECT; 'infinitely often' does not trigger."""
+source = "core/KT_INDEX.md KT56"
+
+[[kt]]
+id = "KT57"
+round = "WALL-7"
+summary = """Which bound on Λ; where is the reversal step; none known. Its (W) clause is conditional on a hypothetical off-line zero."""
+source = "core/KT_INDEX.md KT57"
+
+[[kt]]
+id = "KT58"
+round = "WALL-5"
+summary = """Run on ℚ(√D)'s ideal system; constraining L(s,χ_D) beyond 2/3 ⇒ KT53(b)."""
+source = "core/KT_INDEX.md KT58"
+
+[[kt]]
+id = "KT59"
+round = "WALL-8"
+summary = """Six items in writing before the ζ-run; any item fails: no control."""
+source = "core/KT_INDEX.md KT59"
+
+[[kt]]
+id = "KT60"
+round = "WALL-8"
+summary = """Declare the Siegel claim first; (α) dead; (β)/(γ)/(δ) list-checked, synthetic-tested."""
+source = "core/KT_INDEX.md KT60"
+
+[[kt]]
+id = "KT61"
+round = "WALL-8"
+summary = """Name the support-side input; a mass bound offered as a support bound: FAIL."""
+source = "core/KT_INDEX.md KT61"
+
+[[kt]]
+id = "KT62"
+round = "WALL-9"
+summary = """Siegel-excluding steps (not lacunarity) must fail on BZ-real/BDR/INFL."""
+source = "core/KT_INDEX.md KT62"
+
+[[kt]]
+id = "KT63"
+round = "WALL-9"
+summary = """Name the failing brick clause on N8, ζ_A, Révész/BZ, Z_Γ."""
+source = "core/KT_INDEX.md KT63"
+
+[[kt]]
+id = "KT64"
+round = "WALL-9"
+summary = """Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted."""
+source = "core/KT_INDEX.md KT64"
