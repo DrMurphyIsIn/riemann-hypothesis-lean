@@ -91,3 +91,75 @@ def test_external_anchor_with_external_record_passes(record, edit):
     edit(record / R1, "lean = []", 'lean = []\nexternal = ["doi:10.5281/zenodo.1"]')
     edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', 'source = "doi:10.5281/zenodo.1 §3"')
     assert errors_of(record) == []
+
+
+CLAIM = 'text = "A scoped barrier at two heights."'
+
+
+@pytest.mark.parametrize("claim", [
+    "This round proves RH.",
+    "RH is proved by the window method.",
+    "A proof of the Riemann Hypothesis.",
+    "We conclude that RH holds.",
+    "The barrier settles RH",
+])
+def test_rh_claims_fail(record, edit, claim):
+    edit(record / R1, CLAIM, f'text = "{claim}"')
+    assert any("claims RH" in e for e in errors_of(record))
+
+
+@pytest.mark.parametrize("ok", [
+    "Nothing here proves RH.",
+    "RH is open, and this is not a proof of RH.",
+    "Windows covering all pole-free tests would prove RH.",
+    "RH holds if and only if the windows exist.",
+    "RH ⇔ Λ = 0; no bound here reaches it.",
+    "It does not prove the Riemann Hypothesis.",
+])
+def test_guarded_rh_statements_pass(record, edit, ok):
+    edit(record / R1, CLAIM, f'text = "{ok}"')
+    assert errors_of(record) == []
+
+
+def test_valid_record_builds(record):
+    assert build.run(record) == 0
+    s = json.loads((record / "survey.json").read_text(encoding="utf-8"))
+    assert s["conjecture1_proved"] is False
+    assert s["statement"] == build.STATEMENT
+    assert s["approaches"][0]["dates"]["opened"] == "2026-11-01"   # the bare TOML date, normalised
+    assert (record / "SURVEY.md").read_text(encoding="utf-8").startswith("# The RH record: a survey of approaches\n")
+
+
+def test_committed_flag_must_be_false(record):
+    assert build.run(record) == 0
+    p = record / "survey.json"
+    s = p.read_text(encoding="utf-8")
+    assert '"conjecture1_proved": false' in s
+    p.write_text(s.replace('"conjecture1_proved": false', '"conjecture1_proved": true'), encoding="utf-8")
+    assert any("conjecture1_proved is True" in e for e in errors_of(record))
+
+
+def test_check_mode(record, edit):
+    assert build.run(record, check=True) == 1          # nothing built yet
+    assert build.run(record) == 0
+    assert build.run(record, check=True) == 0
+    edit(record / "survey/families.toml", 'summary = "A test family."', 'summary = "A changed family."')
+    assert build.run(record, check=True) == 1
+
+
+def test_build_is_deterministic(record):
+    assert build.run(record) == 0
+    first = (record / "survey.json").read_bytes(), (record / "SURVEY.md").read_bytes()
+    assert build.run(record) == 0
+    assert ((record / "survey.json").read_bytes(), (record / "SURVEY.md").read_bytes()) == first
+
+
+def test_closed_rounds_are_computed(record):
+    assert build.run(record) == 0
+    s = json.loads((record / "survey.json").read_text(encoding="utf-8"))
+    assert s["obstructions"][0]["closed_rounds"] == ["R1"]
+
+
+def test_release_requires_private_terms(record):
+    assert any(e.startswith("release:") for e in errors_of(record, release=True))
+    assert build.run(record, release=True) == 1

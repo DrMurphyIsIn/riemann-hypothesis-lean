@@ -192,6 +192,166 @@ def check_sources(data: dict, record: Path) -> list:
     return out
 
 
+_RH = r"(?:RH|the Riemann [Hh]ypothesis|Riemann's [Hh]ypothesis)"
+RH_CLAIM = re.compile("|".join([
+    rf"\b(?:proves?|proved|proving|establish(?:es|ed)?|settles?|settled|resolves?|resolved)\s+{_RH}\b",
+    rf"\b{_RH}\s+(?:is|has been|was)\s+(?:now\s+)?(?:proved|proven|true|settled|resolved|established)\b",
+    rf"\bproof of {_RH}\b",
+    rf"\b{_RH}\s+holds\b",
+]))
+NEG = re.compile(r"\b(?:not|no|never|nothing|none|cannot|without|neither|nor)\b|n't", re.I)
+COND = re.compile(r"\b(?:would|could|might|if|iff|unless|assuming|conditional(?:ly)?|equivalent(?:ly)?)\b|⇔|⇒|⟺",
+                  re.I)
+
+
+def rh_claims(text: str) -> list:
+    """The unguarded RH claims in text. A match is guarded when its sentence has a negation before it, or a
+    conditional or equivalence word anywhere. This is a backstop; the auditor's review of the records is the check."""
+    found = []
+    for m in RH_CLAIM.finditer(text):
+        start = max(text.rfind(c, 0, m.start()) for c in ".;!?\n") + 1
+        ends = [i for i in (text.find(c, m.end()) for c in ".;!?\n") if i != -1]
+        end = min(ends, default=len(text))
+        if NEG.search(text[start:m.start()]) or COND.search(text[start:end]):
+            continue
+        found.append(m.group(0))
+    return found
+
+
+def _strings(obj):
+    if isinstance(obj, str):
+        yield obj
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            yield from _strings(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from _strings(v)
+
+
+def check_no_rh_claim(data: dict) -> list:
+    out = []
+    for kind, name in KIND.items():
+        for r in data[kind]:
+            for s in _strings(r):
+                out += [f"{name} {r['id']}: claims RH ({c!r}); RH is open" for c in rh_claims(s)]
+    return out
+
+
+def check_committed_flag(record: Path) -> list:
+    p = Path(record) / "survey.json"
+    if not p.exists():
+        return []
+    try:
+        flag = json.loads(p.read_text(encoding="utf-8")).get("conjecture1_proved")
+    except (json.JSONDecodeError, AttributeError):
+        return ["survey.json: not a JSON object"]
+    return [] if flag is False else [f"survey.json: conjecture1_proved is {flag!r}; it must be false"]
+
+
+def _natkey(s: str):
+    return [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", s)]
+
+
+def compile_survey(data: dict) -> dict:
+    order = {f["id"]: f["order"] for f in data["families"]}
+    apps = sorted(data["approaches"], key=lambda a: (order[a["family"]], a["dates"]["opened"], _natkey(a["id"])))
+    obs = [dict(o, closed_rounds=[a["id"] for a in apps if o["id"] in a["obstructions"]])
+           for o in sorted(data["obstructions"], key=lambda o: _natkey(o["id"]))]
+    return {
+        "title": "The RH record: a survey of approaches",
+        "statement": STATEMENT,
+        "conjecture1_proved": False,
+        "schema": "record/survey/schema.json",
+        "base": sorted(data["base"], key=lambda b: b["path"]),
+        "families": sorted(data["families"], key=lambda f: (f["order"], f["id"])),
+        "approaches": apps,
+        "obstructions": obs,
+        "kts": sorted(data["kts"], key=lambda k: _natkey(k["id"])),
+    }
+
+
+def dump_json(obj) -> bytes:
+    return (json.dumps(obj, sort_keys=True, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+LABELS_LINE = ("Labels: PROVED (a proof, audited, within its stated scope); CERTIFIED (an interval-arithmetic or kernel "
+               "certificate); CALIBRATION (a computation at named heights or parameters, not uniform); CONDITIONAL (on "
+               "the named hypotheses); EQUIVALENCE (restates what is open); NOT-A-PROOF (a research note or a negative "
+               "read).")
+
+
+def _render_items(title: str, items: list) -> list:
+    if not items:
+        return []
+    out = [f"*{title}:*", ""]
+    for c in items:
+        label = f"[{c['label']}] " if "label" in c else ""
+        scope = f" Scope: {c['scope']}." if "scope" in c else ""
+        out.append(f"- {label}{c['text']}{scope} ({c['source']})")
+    return out + [""]
+
+
+def _render_approach(a: dict) -> list:
+    d = a["dates"]
+    when = d["opened"] + (f" to {d['closed']}" if "closed" in d else "")
+    L = [f"### {a['id']}: {a['title']}", "",
+         f"Status **{a['status']}**; {when}; kill tests {', '.join(a['kt']) or 'none'}; "
+         f"obstructions {', '.join(a['obstructions']) or 'none'}.", "",
+         a["question"], "",
+         f"*Verdict:* {a['verdict']['text']} ({a['verdict']['source']})", ""]
+    L += _render_items("Established", a["established"])
+    L += _render_items("Open", a["open_items"])
+    for t in a.get("tracks", []):
+        L += [f"#### Track {t['id']}: {t['title']}", "",
+              f"*Verdict:* {t['verdict']['text']} ({t['verdict']['source']})", ""]
+        L += _render_items("Established", t.get("established", []))
+        L += _render_items("Open", t.get("open_items", []))
+    docs = a["evidence"] + a["reviews"]
+    if docs:
+        L += ["*Documents:*", ""]
+        L += [f"- [`{e['path']}`](docs/{e['path']}) md5 {e['md5_published']} (original {e['md5_original']})"
+              for e in docs]
+        L.append("")
+    if a.get("external"):
+        L += ["*Published elsewhere:* " + ", ".join(a["external"]), ""]
+    if a["lean"]:
+        L += ["*Registry nodes:* " + ", ".join(f"`{n}`" for n in a["lean"]), ""]
+    return L
+
+
+def render_md(s: dict) -> str:
+    L = [f"# {s['title']}", "",
+         "<!-- GENERATED by scripts/survey/build.py from record/survey/*.toml. Do not edit by hand. -->", "",
+         f"**{s['statement']}** `conjecture1_proved = false`.", "", LABELS_LINE, ""]
+    if s["base"]:
+        L += ["## The base layer", ""]
+        L += [f"- [`survey/base/{b['path']}`](survey/base/{b['path']}): from {b['source_repo']} `{b['source_path']}` "
+              f"at `{b['source_commit']}` (md5 {b['md5_published']}; original {b['md5_original']})" for b in s["base"]]
+        L.append("")
+    by_family = {}
+    for a in s["approaches"]:
+        by_family.setdefault(a["family"], []).append(a)
+    for f in s["families"]:
+        L += [f"## {f['title']}", "", f["summary"], "", f"Origin: {f['origin']}.", ""]
+        apps = by_family.get(f["id"], [])
+        if not apps:
+            L += ["No approach recorded yet.", ""]
+        for a in apps:
+            L += _render_approach(a)
+    if s["obstructions"]:
+        L += ["## Obstructions", ""]
+        for o in s["obstructions"]:
+            rounds = ", ".join(o["closed_rounds"]) or "none recorded"
+            L.append(f"- **{o['id']}: {o['title']}.** {o['statement']} ({o['source']}). Closed rounds: {rounds}.")
+        L.append("")
+    if s["kts"]:
+        L += ["## Kill tests", "", "| id | round | summary | source |", "|---|---|---|---|"]
+        L += [f"| {k['id']} | {k['round']} | {k['summary']} | {k['source']} |" for k in s["kts"]]
+        L.append("")
+    return "\n".join(L).rstrip("\n") + "\n"
+
+
 def collect_errors(record: Path, private_terms=None, release=False):
     """(data, errors, notes): every failing check as a message."""
     data, errors = load(record)
@@ -199,20 +359,37 @@ def collect_errors(record: Path, private_terms=None, release=False):
         errors += check_schema(data, record)
     if not errors:  # the later checks assume the schema's shapes
         errors += check_unique(data) + check_refs(data) + check_files(data, record) + check_sources(data, record)
+        errors += check_no_rh_claim(data)
     censor_errors, notes = censor_scan.check(record, private_terms)
     errors += censor_errors
     if release:
         errors += [f"release: {n}" for n in notes]
+    errors += check_committed_flag(record)
     return data, errors, notes
 
 
 def run(record: Path, check=False, private_terms=None, release=False) -> int:
+    record = Path(record)
     data, errors, notes = collect_errors(record, private_terms, release)
     for n in notes:
         print(f"NOTE: {n}", file=sys.stderr)
-    for e in errors:
-        print(f"FAIL: {e}", file=sys.stderr)
-    return 1 if errors else 0
+    if errors:
+        for e in errors:
+            print(f"FAIL: {e}", file=sys.stderr)
+        return 1
+    survey = compile_survey(data)
+    outputs = {record / "survey.json": dump_json(survey), record / "SURVEY.md": render_md(survey).encode("utf-8")}
+    if check:
+        stale = [p.name for p, b in outputs.items() if not p.exists() or p.read_bytes() != b]
+        if stale:
+            print(f"FAIL: out of date: {', '.join(stale)} (run scripts/survey/build.py)", file=sys.stderr)
+            return 1
+        print("OK: the survey is current")
+        return 0
+    for p, b in outputs.items():
+        p.write_bytes(b)
+    print(f"OK: wrote survey.json (md5 {hashlib.md5(outputs[record / 'survey.json']).hexdigest()}) and SURVEY.md")
+    return 0
 
 
 def main(argv=None) -> int:
