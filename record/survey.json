@@ -1,0 +1,57 @@
+{
+ "approaches": [],
+ "base": [
+  {
+   "md5_original": "3298c97b88ff4ab0db3d42d93806ba2c",
+   "md5_published": "a1121feba1b763c2454a9acf78178248",
+   "path": "RH_ROUTES_RESEARCH_2026-09-16.json",
+   "source_commit": "af4fde8972eb6d4e78c7d9a95933b18b81adf52d",
+   "source_path": "telperion/docs/research/RH_ROUTES_RESEARCH_2026-09-16.json",
+   "source_repo": "DrMurphyIsIn/Arda"
+  },
+  {
+   "md5_original": "d9abaefc76c8e14227d06a04b6932656",
+   "md5_published": "d9abaefc76c8e14227d06a04b6932656",
+   "path": "RH_ROUTES_ROADMAP_2026-09-16.md",
+   "source_commit": "af4fde8972eb6d4e78c7d9a95933b18b81adf52d",
+   "source_path": "telperion/docs/RH_ROUTES_ROADMAP_2026-09-16.md",
+   "source_repo": "DrMurphyIsIn/Arda"
+  }
+ ],
+ "conjecture1_proved": false,
+ "families": [
+  {
+   "id": "route-A",
+   "order": 0,
+   "origin": "the Sept-16 roadmap, section 2",
+   "summary": "Places RH in the membership of the zeta zero set in a class of Fourier quasicrystals. This is an equivalence, not an implication route. A1 classifies the arithmetic Fourier quasicrystals; A2 asks why a multiplicative comb cannot carry a nonzero defect.",
+   "title": "Route A: reverse-Dyson completion"
+  },
+  {
+   "id": "route-B",
+   "order": 1,
+   "origin": "the Sept-16 roadmap, section 3",
+   "summary": "RH as positivity: Li's coefficients are positive for every n (Li 1997), or Weil's form is positive on all admissible test functions (Bombieri-Lagarias 1999). Certified prefixes of the Li sequence are instrumentation, not evidence.",
+   "title": "Route B: positivity (Weil / Li)"
+  },
+  {
+   "id": "route-C",
+   "order": 2,
+   "origin": "the Sept-16 roadmap, section 4",
+   "summary": "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero, so the route's distance to RH is a single certified real number. Every upper bound measures how far the known zero-free regions are from RH.",
+   "title": "Route C: de Bruijn-Newman"
+  },
+  {
+   "id": "route-D",
+   "order": 3,
+   "origin": "the Sept-16 roadmap, section 5",
+   "summary": "The bare existence of an operator is vacuous. All the content lies in the completion or positivity clause, and the roadmap shows that the merge with Route B's wall is exact: the same Hermitian form.",
+   "title": "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
+  }
+ ],
+ "kts": [],
+ "obstructions": [],
+ "schema": "record/survey/schema.json",
+ "statement": "The Riemann Hypothesis is open, and nothing in this dataset proves it.",
+ "title": "The RH record: a survey of approaches"
+}

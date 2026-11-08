@@ -1,0 +1,46 @@
+# The survey's families. Routes A-D are the Sept-16 roadmap's routes (survey/base/RH_ROUTES_ROADMAP_2026-09-16.md,
+# sections 2-5), kept as they stood. The later families are added by the census (Plan 2), at order 4 and above.
+
+[[base]]
+path = "RH_ROUTES_ROADMAP_2026-09-16.md"
+source_repo = "DrMurphyIsIn/Arda"
+source_commit = "af4fde8972eb6d4e78c7d9a95933b18b81adf52d"
+source_path = "telperion/docs/RH_ROUTES_ROADMAP_2026-09-16.md"
+md5_original = "d9abaefc76c8e14227d06a04b6932656"
+md5_published = "d9abaefc76c8e14227d06a04b6932656"
+
+[[base]]
+path = "RH_ROUTES_RESEARCH_2026-09-16.json"
+source_repo = "DrMurphyIsIn/Arda"
+source_commit = "af4fde8972eb6d4e78c7d9a95933b18b81adf52d"
+source_path = "telperion/docs/research/RH_ROUTES_RESEARCH_2026-09-16.json"
+md5_original = "3298c97b88ff4ab0db3d42d93806ba2c"
+md5_published = "a1121feba1b763c2454a9acf78178248"
+
+[[family]]
+id = "route-A"
+title = "Route A: reverse-Dyson completion"
+summary = "Places RH in the membership of the zeta zero set in a class of Fourier quasicrystals. This is an equivalence, not an implication route. A1 classifies the arithmetic Fourier quasicrystals; A2 asks why a multiplicative comb cannot carry a nonzero defect."
+origin = "the Sept-16 roadmap, section 2"
+order = 0
+
+[[family]]
+id = "route-B"
+title = "Route B: positivity (Weil / Li)"
+summary = "RH as positivity: Li's coefficients are positive for every n (Li 1997), or Weil's form is positive on all admissible test functions (Bombieri-Lagarias 1999). Certified prefixes of the Li sequence are instrumentation, not evidence."
+origin = "the Sept-16 roadmap, section 3"
+order = 1
+
+[[family]]
+id = "route-C"
+title = "Route C: de Bruijn-Newman"
+summary = "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero, so the route's distance to RH is a single certified real number. Every upper bound measures how far the known zero-free regions are from RH."
+origin = "the Sept-16 roadmap, section 4"
+order = 2
+
+[[family]]
+id = "route-D"
+title = "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
+summary = "The bare existence of an operator is vacuous. All the content lies in the completion or positivity clause, and the roadmap shows that the merge with Route B's wall is exact: the same Hermitian form."
+origin = "the Sept-16 roadmap, section 5"
+order = 3
