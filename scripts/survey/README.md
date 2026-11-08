@@ -40,9 +40,31 @@ Nothing is written unless all of these hold:
 
 Each hit must be accounted for in `record/CENSOR_LEDGER.tsv`. A file whose prose was reworded gets a `reworded` row
 with its md5 before and after. A false positive gets a `kept` row, which names the hit by a digest, never by its text.
-The scan's messages never print the matched text; `--show` does, for local use only.
+The scan's messages never print the matched text; `--show` does, for local use only. A kept row's digest covers the hit and up to 40 characters
+either side, and each kept row allows exactly one occurrence, so an added occurrence elsewhere is a new hit. The
+scan reads each line with zero-width characters removed and JSON's escaped slashes read as plain slashes, and also
+reads each pair of adjacent lines joined, so a name or path wrapped across a line break is still caught.
+
+A reworded document carries two md5s in its record: `md5_original`, the one the internal reviews cite, and
+`md5_published`. The build requires every such pair to match the document's `reworded` ledger rows, one per
+category, each carrying the file's original and final md5s. A document whose two md5s are equal must have no
+reworded row.
 
 The patterns that would themselves disclose something, such as people's real names, are kept in a private terms file
 outside the repository and passed with `--private-terms` or `$SURVEY_PRIVATE_TERMS`. CI does not have that file, so it
 runs the generic scan only. A release build runs locally with `build.py --check --release`, which refuses to run
-without the file.
+without the file. `censor_scan.py --self-test FIXTURE` checks that every private pattern still fires
+on a private must-fail fixture, kept beside the terms file, which holds one planted string per pattern.
+
+## The RH sentences
+
+The build refuses any record that claims RH. A claim is excused only by a guard in its own clause:
+- a negation on its verb ("does not prove RH"), or a negative subject ("Nothing here proves RH");
+- a modal ("would imply RH");
+- a clause that opens with a conditional ("If X, then RH holds");
+- an equivalence ("RH holds iff ...").
+
+Zero-location statements are claims too, unless they carry a finite range ("every zero with 0 < Im ρ ≤ 8000").
+
+This is a backstop. `build.py --rh-mentions FILE` lists every sentence that mentions RH, guarded or not, for the
+auditor to read.

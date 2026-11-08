@@ -163,3 +163,108 @@ def test_closed_rounds_are_computed(record):
 def test_release_requires_private_terms(record):
     assert any(e.startswith("release:") for e in errors_of(record, release=True))
     assert build.run(record, release=True) == 1
+
+
+# --- bb REVIEW_PLAN1 I-1: line-number anchors in disguise; only item references are anchors
+@pytest.mark.parametrize("src", [
+    "r1/GATE_R1.md :45", "r1/GATE_R1.md :45-50", "r1/GATE_R1.md #L45", "r1/GATE_R1.md L45-L50",
+    "r1/GATE_R1.md §2 :45", "r1/GATE_R1.md ll. 45-50", "r1/GATE_R1.md l.45", "r1/GATE_R1.md (45)",
+])
+def test_disguised_line_anchors_fail(record, edit, src):
+    edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', f'source = "{src}"')
+    errs = errors_of(record)
+    assert any("line number" in e for e in errs), errs
+
+
+@pytest.mark.parametrize("src", [
+    "r1/GATE_R1.md §2.1", "r1/GATE_R1.md §2.1 item 3", "r1/GATE_R1.md Table 1 row D2", "r1/GATE_R1.md Lemma W-1",
+    "r1/GATE_R1.md I-4", "r1/GATE_R1.md (ii)", "r1/GATE_R1.md KT-RK5 item 0c", "r1/GATE_R1.md Theorem M",
+])
+def test_item_anchors_pass(record, edit, src):
+    edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', f'source = "{src}"')
+    assert errors_of(record) == []
+
+
+def test_free_text_item_fails(record, edit):
+    edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', 'source = "r1/GATE_R1.md somewhere near the end"')
+    assert any("not an item reference" in e for e in errors_of(record))
+
+
+# --- bb REVIEW_PLAN1 I-2: overclaims the first guard let through
+OVERCLAIMS = [
+    "Without assuming GRH, we prove RH.",
+    "With no extra hypothesis, RH is proved.",
+    "Theorem A, together with Lemma B, gives RH.",
+    "This implies RH.",
+    "RH follows from Theorem 3.",
+    "Every nontrivial zero of ζ lies on the critical line.",
+    "The proof of RH, which would interest anyone, is complete.",
+    "If one reads §4 carefully, RH is proved.",
+    "GRH is proved for every ζ_K.",
+    "Nothing here is progress on RH, but Theorem 2 proves RH.",
+]
+
+
+@pytest.mark.parametrize("claim", OVERCLAIMS)
+def test_overclaims_fail(record, edit, claim):
+    edit(record / R1, CLAIM, f'text = "{claim}"')
+    assert any("claims RH" in e for e in errors_of(record)), claim
+
+
+@pytest.mark.parametrize("ok", [
+    "If the windows exist, then RH holds.",
+    "Every zero with 0 < Im ρ ≤ 8000 is on the line.",
+])
+def test_scoped_statements_pass(record, edit, ok):
+    edit(record / R1, CLAIM, f'text = "{ok}"')
+    assert errors_of(record) == []
+
+
+def test_every_rh_sentence_goes_on_the_review_list(record, edit, tmp_path):
+    edit(record / R1, CLAIM, 'text = "Nothing here proves RH. The barrier holds at two heights."')
+    out = tmp_path / "mentions.tsv"
+    assert build.run(record, rh_mentions=out) == 0
+    rows = out.read_text(encoding="utf-8").splitlines()
+    assert any(r.endswith("\tNothing here proves RH.") and r.startswith("approach R1") for r in rows), rows
+    assert not any("two heights" in r for r in rows)
+
+
+# --- bb REVIEW_PLAN1 I-5: md5_original is tied to the ledger
+def _set_md5_original(record, value):
+    p = record / R1
+    s = p.read_text(encoding="utf-8")
+    i = s.index('md5_original = "') + len('md5_original = "')
+    p.write_text(s[:i] + value + s[i + 32:], encoding="utf-8")
+
+
+def _ledger_row(record, orig, pub):
+    (record / "CENSOR_LEDGER.tsv").write_text(
+        "file\tcategory\taction\tdigest\tmd5_original\tmd5_published\n"
+        f"docs/r1/GATE_R1.md\tii\treworded\t-\t{orig}\t{pub}\n", encoding="utf-8")
+
+
+def _gate_md5(record):
+    import hashlib
+    return hashlib.md5((record / "docs/r1/GATE_R1.md").read_bytes()).hexdigest()
+
+
+def test_md5_original_without_ledger_row_fails(record):
+    _set_md5_original(record, "a" * 32)
+    assert any("no reworded row" in e for e in errors_of(record))
+
+
+def test_reworded_row_for_unchanged_document_fails(record):
+    _ledger_row(record, "a" * 32, _gate_md5(record))
+    assert any("md5_original" in e and "reworded" in e for e in errors_of(record))
+
+
+def test_reworded_row_with_other_md5s_fails(record):
+    _set_md5_original(record, "a" * 32)
+    _ledger_row(record, "b" * 32, _gate_md5(record))
+    assert any("md5_original" in e for e in errors_of(record))
+
+
+def test_matching_reworded_row_passes(record):
+    _set_md5_original(record, "a" * 32)
+    _ledger_row(record, "a" * 32, _gate_md5(record))
+    assert errors_of(record) == []

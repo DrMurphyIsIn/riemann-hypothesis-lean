@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Build the RH record survey: record/survey/*.toml -> record/survey.json + record/SURVEY.md.
 
-Usage:  python3 scripts/survey/build.py [--record DIR] [--check] [--release] [--private-terms FILE]
+Usage:  python3 scripts/survey/build.py [--record DIR] [--check] [--release] [--private-terms FILE] [--rh-mentions FILE]
 
 Every check in section 2.4 of docs/superpowers/specs/2026-11-08-rh-record-survey-design.md runs first, and nothing is
 written unless all of them pass. --check writes nothing and fails if the committed outputs differ from a rebuild.
---release also requires the private censor terms (censor_scan.py says why they are not committed).
+--release also requires the private censor terms (censor_scan.py says why they are not committed). --rh-mentions writes
+every sentence of the records that mentions RH (guarded or not) to FILE, for the auditor's review; it is not an output.
 
 The Riemann Hypothesis is open. survey.json always carries conjecture1_proved = false, and the build refuses any
 record that says otherwise.
@@ -140,9 +141,46 @@ def check_files(data: dict, record: Path) -> list:
     return out
 
 
+def check_ledger_md5s(data: dict, record: Path) -> list:
+    """md5_original is what a reader matches against the internal reviews, so it must agree with the censor ledger: a
+    document that was reworded has reworded rows carrying exactly its two md5s, and an unchanged one has none."""
+    rows, _ = censor_scan.read_ledger(record)  # format errors are the censor check's to report
+    reworded = {}
+    for r in rows:
+        if r["action"] == "reworded":
+            reworded.setdefault(r["file"], []).append(r)
+    entries = [(f"base {b['path']}", f"survey/base/{b['path']}", b) for b in data["base"]]
+    for a in data["approaches"]:
+        for kind in ("evidence", "reviews"):
+            entries += [(f"approach {a['id']}: {kind} {e['path']}", f"docs/{e['path']}", e) for e in a[kind]]
+    out = []
+    for where, path, e in entries:
+        rs = reworded.get(path, [])
+        pair = (e["md5_original"], e["md5_published"])
+        if pair[0] == pair[1]:
+            if rs:
+                out.append(f"{where}: md5_original equals md5_published, but {censor_scan.LEDGER} has a reworded row "
+                           f"for {path} (line {rs[0]['line']})")
+        elif not rs:
+            out.append(f"{where}: md5_original differs from md5_published, and {censor_scan.LEDGER} has no reworded row "
+                       f"for {path}")
+        else:
+            bad = [r for r in rs if (r["md5_original"], r["md5_published"]) != pair]
+            if bad:
+                out.append(f"{where}: md5_original and md5_published do not match the reworded row for {path} "
+                           f"({censor_scan.LEDGER} line {bad[0]['line']})")
+    return out
+
+
 ANCHOR = re.compile(r"^(?P<doc>\S+)\s+(?P<item>\S.*)$")
-LINE_ITEM = re.compile(r"^(?:L|lines?\s*)?\d+(?:\s*[-–]\s*\d+)?$", re.I)
+# A line-number token anywhere in the item: ":45", "#L45", "L45", "l.45", "ll. 45-50", "line 45", or a bare "(45)".
+LINE_TOKEN = re.compile(r"(?:^|[\s(])(?::\s*\d|#L?\d|L\d+\b|l{1,2}\.\s*\d|lines?\s*\d)|(?:^|\s)\(\d+(?:\s*[-–]\s*\d+)?\)",
+                        re.I)
 LINE_DOC = re.compile(r":\d+(?:-\d+)?$")
+# An item reference: a section, table, row or numbered item, a named result, or a label such as (ii), I-4, P2, KT82.
+ITEM_HEAD = re.compile(r"^(?:§|(?:Tables?|Items?|item|Rows?|row|Lemma|Theorem|Thm|Prop(?:osition)?|Cor(?:ollary)?|"
+                       r"Definition|Def|Remark|Claim|Step|Part|Appendix|Note|Arm|Track|Verdict|verdict|title)\b|"
+                       r"P\d|KT[-\w]*|[A-Z][A-Za-z]{0,4}-\d|\((?:[ivxlc]+|[a-z])\))")
 
 
 def _anchor_errors(where: str, src: str, record: Path, external: set) -> list:
@@ -151,8 +189,11 @@ def _anchor_errors(where: str, src: str, record: Path, external: set) -> list:
         return [f"{where}: source {src!r} must be '<document> <item>', e.g. 'rk5/GATE_RK5.md §2.1'"]
     doc, item = m["doc"], m["item"].strip()
     out = []
-    if LINE_ITEM.match(item) or LINE_DOC.search(doc):
+    if LINE_TOKEN.search(item) or LINE_DOC.search(doc):
         out.append(f"{where}: source {src!r} anchors by line number; anchor by item (a section, table or numbered item)")
+    elif not ITEM_HEAD.match(item):
+        out.append(f"{where}: source {src!r}: {item!r} is not an item reference (start it with §, Table, row, Item, "
+                   "Lemma, Theorem, a label such as (ii), I-4 or P2, or a KT id)")
     if doc.startswith(("doi:", "https://")):
         if doc not in external:
             out.append(f"{where}: source {doc!r} is not one of this approach's external records")
@@ -192,30 +233,90 @@ def check_sources(data: dict, record: Path) -> list:
     return out
 
 
-_RH = r"(?:RH|the Riemann [Hh]ypothesis|Riemann's [Hh]ypothesis)"
+_RH = (r"(?:G?RH|(?:the )?(?:[Gg]enerali[sz]ed |[Ee]xtended )?Riemann [Hh]ypothesis|Riemann's [Hh]ypothesis)")
+_VERB = (r"(?:proves?|proved|proven|proving|establish(?:es|ed|ing)?|settles?|settled|resolves?|resolved|confirms?|"
+         r"confirmed|impl(?:y|ies|ied)|gives?|gave|yields?|yielded|deduces?|deduced|obtains?|obtained|shows?|showed|shown)")
 RH_CLAIM = re.compile("|".join([
-    rf"\b(?:proves?|proved|proving|establish(?:es|ed)?|settles?|settled|resolves?|resolved)\s+{_RH}\b",
-    rf"\b{_RH}\s+(?:is|has been|was)\s+(?:now\s+)?(?:proved|proven|true|settled|resolved|established)\b",
+    rf"\b{_VERB}\s+{_RH}\b",
+    rf"\b{_RH}\s+(?:is|has been|was)\s+(?:now\s+)?(?:proved|proven|true|settled|resolved|established|shown|confirmed)\b",
     rf"\bproof of {_RH}\b",
-    rf"\b{_RH}\s+holds\b",
+    rf"\b{_RH}\s+(?:holds|follows)\b",
 ]))
-NEG = re.compile(r"\b(?:not|no|never|nothing|none|cannot|without|neither|nor)\b|n't", re.I)
-COND = re.compile(r"\b(?:would|could|might|if|iff|unless|assuming|conditional(?:ly)?|equivalent(?:ly)?)\b|⇔|⇒|⟺",
-                  re.I)
+# RH stated without its name. A finite range ("0 < Im ρ ≤ 8000", "up to height T") scopes it to a verification.
+ZERO_CLAIM = re.compile("|".join([
+    r"\b(?:[Aa]ll|[Ee]very)\s+(?:the\s+)?(?:non-?trivial\s+)?zeros?\b[^.;]*?\b(?:lies?|are|is)\s+on\s+the\s+(?:critical\s+)?line\b",
+    r"\b(?:[Aa]ll|[Ee]very)\s+(?:the\s+)?(?:non-?trivial\s+)?zeros?\b[^.;]*?\breal part\s+(?:1/2|½|one half)",
+    r"\b[Nn]o\s+zeros?\s+off\s+the\s+(?:critical\s+)?line\b",
+]))
+FINITE = re.compile(r"[≤<]|\bup to\b|\bbelow\b|\bheight\b|Im\s*ρ|\bT\s*[=≤<]|\bin the window\b")
+# Clauses end at punctuation (a comma included) and at a contrastive conjunction, so that a guard in one clause
+# cannot excuse a claim in the next ("Nothing here is progress on RH, but Theorem 2 proves RH").
+CLAUSE_END = re.compile(r"[.;:!?,\n]|\b(?:but|whereas|however|although|yet)\b")
+NEG_ADJ = re.compile(r"(?:\bnot|\bnever|\bcannot|\bnor|\bno longer|n't)\s+(?:(?:a|an|the|yet|itself|by itself|on its own)\s+){0,2}$",
+                     re.I)
+NEG_SUBJ = re.compile(r"^\s*(?:nothing|none|neither|no\s+[\w-]+)(?:\s+[\w-]+){0,3}\s*$", re.I)
+MODAL_ADJ = re.compile(r"\b(?:would|could|might|may|can)\s+(?:(?:not|also|then|in principle)\s+)?$", re.I)
+COND_OPEN = re.compile(r"^\s*(?:and\s+|so\s+)?(?:if|unless|assuming|suppose|supposing|when|whenever|then)\b", re.I)
+EQUIV = re.compile(r"\b(?:iff|if and only if|equivalent(?:ly)?|exactly when)\b|⇔|⟺", re.I)
+LEAD = re.compile(r"^\s*(?:and|but|so|whereas|however|although|yet)\b\s*", re.I)
+
+
+def _clause(text: str, start: int, end: int) -> tuple:
+    """(prefix, clause): the text of the match's clause before the match, and the whole clause."""
+    cuts = [m.end() for m in CLAUSE_END.finditer(text, 0, start)]
+    c0 = cuts[-1] if cuts else 0
+    m = CLAUSE_END.search(text, end)
+    c1 = m.start() if m else len(text)
+    prefix = LEAD.sub("", text[c0:start], count=1)
+    return prefix, LEAD.sub("", text[c0:c1], count=1)
 
 
 def rh_claims(text: str) -> list:
-    """The unguarded RH claims in text. A match is guarded when its sentence has a negation before it, or a
-    conditional or equivalence word anywhere. This is a backstop; the auditor's review of the records is the check."""
+    """The unguarded RH claims in text. A claim is guarded only by its own clause: a negation that governs its verb
+    ("does not prove RH") or a negative subject ("Nothing here proves RH"), a modal on its verb ("would imply RH"), a
+    clause that opens with a conditional ("if ..., then RH holds"), or an equivalence ("RH holds iff ..."). This is a
+    backstop; the auditor's review of every RH sentence (--rh-mentions) is the check."""
     found = []
     for m in RH_CLAIM.finditer(text):
-        start = max(text.rfind(c, 0, m.start()) for c in ".;!?\n") + 1
-        ends = [i for i in (text.find(c, m.end()) for c in ".;!?\n") if i != -1]
-        end = min(ends, default=len(text))
-        if NEG.search(text[start:m.start()]) or COND.search(text[start:end]):
+        prefix, clause = _clause(text, m.start(), m.end())
+        if (NEG_ADJ.search(prefix) or NEG_SUBJ.match(prefix) or MODAL_ADJ.search(prefix) or COND_OPEN.match(clause)
+                or EQUIV.search(clause)):
+            continue
+        found.append(m.group(0))
+    for m in ZERO_CLAIM.finditer(text):
+        prefix, clause = _clause(text, m.start(), m.end())
+        if FINITE.search(m.group(0)) or FINITE.search(clause) or NEG_ADJ.search(prefix) or MODAL_ADJ.search(prefix) \
+                or COND_OPEN.match(clause):
             continue
         found.append(m.group(0))
     return found
+
+
+MENTION = re.compile(rf"{_RH}|\bcritical line\b|\bon the line\b|\bRe\s*s\s*=\s*(?:1/2|½)|\breal part\s+(?:1/2|½)")
+
+
+def _strings_at(obj, path=""):
+    """(path, string) for every string inside obj."""
+    if isinstance(obj, str):
+        yield path, obj
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            yield from _strings_at(v, f"{path}.{k}" if path else k)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            yield from _strings_at(v, f"{path}[{i}]")
+
+
+def rh_mentions(data: dict) -> list:
+    """(where, sentence) for every sentence of every record that mentions RH, guarded or not."""
+    out = []
+    for kind, name in KIND.items():
+        for r in data[kind]:
+            for path, s in _strings_at(r):
+                for sent in re.findall(r"[^.;!?\n]+[.;!?]?", s):
+                    if MENTION.search(sent):
+                        out.append((f"{name} {r['id']} {path}", " ".join(sent.split())))
+    return out
 
 
 def _strings(obj):
@@ -358,8 +459,8 @@ def collect_errors(record: Path, private_terms=None, release=False):
     if not errors:
         errors += check_schema(data, record)
     if not errors:  # the later checks assume the schema's shapes
-        errors += check_unique(data) + check_refs(data) + check_files(data, record) + check_sources(data, record)
-        errors += check_no_rh_claim(data)
+        errors += check_unique(data) + check_refs(data) + check_files(data, record) + check_ledger_md5s(data, record)
+        errors += check_sources(data, record) + check_no_rh_claim(data)
     censor_errors, notes = censor_scan.check(record, private_terms)
     errors += censor_errors
     if release:
@@ -368,7 +469,11 @@ def collect_errors(record: Path, private_terms=None, release=False):
     return data, errors, notes
 
 
-def run(record: Path, check=False, private_terms=None, release=False) -> int:
+def write_mentions(data: dict, path: Path) -> None:
+    Path(path).write_text("".join(f"{w}\t{s}\n" for w, s in rh_mentions(data)), encoding="utf-8")
+
+
+def run(record: Path, check=False, private_terms=None, release=False, rh_mentions=None) -> int:
     record = Path(record)
     data, errors, notes = collect_errors(record, private_terms, release)
     for n in notes:
@@ -377,6 +482,8 @@ def run(record: Path, check=False, private_terms=None, release=False) -> int:
         for e in errors:
             print(f"FAIL: {e}", file=sys.stderr)
         return 1
+    if rh_mentions:
+        write_mentions(data, rh_mentions)
     survey = compile_survey(data)
     outputs = {record / "survey.json": dump_json(survey), record / "SURVEY.md": render_md(survey).encode("utf-8")}
     if check:
@@ -398,8 +505,10 @@ def main(argv=None) -> int:
     ap.add_argument("--check", action="store_true", help="write nothing; fail if the committed outputs are stale")
     ap.add_argument("--release", action="store_true", help="also require the private censor terms")
     ap.add_argument("--private-terms", type=Path, default=None)
+    ap.add_argument("--rh-mentions", type=Path, default=None, metavar="FILE",
+                    help="write every sentence that mentions RH to FILE, for the auditor's review")
     a = ap.parse_args(argv)
-    return run(a.record, a.check, a.private_terms or censor_scan.env_terms(), a.release)
+    return run(a.record, a.check, a.private_terms or censor_scan.env_terms(), a.release, a.rh_mentions)
 
 
 if __name__ == "__main__":
