@@ -1,1 +1,68 @@
-# The CORE obstruction list, one [[obstruction]] per entry. Filled by the census (Plan 2).
+# The CORE standing named obstructions (core/CORE.md v18.4, md5 066f9c35 as staged; section "Standing named obstructions").
+# One [[obstruction]] per bullet; each statement quotes the bullet's opening. closed_rounds is computed by the build.
+
+[[obstruction]]
+id = "W"
+title = "(W): the missing lower bound"
+statement = """RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19)."""
+source = "core/CORE.md Item (W)"
+
+[[obstruction]]
+id = "AH"
+title = "The Alternative Hypothesis"
+statement = """A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any "statistics ⇒ exclusion" idea must first say what excludes AH."""
+source = "core/CORE.md Item Alternative Hypothesis (AH)"
+
+[[obstruction]]
+id = "DH-direction"
+title = "The Deuring–Heilbronn direction"
+statement = """An off-line zero REPELS nearby zeros; near-coincidences and off-line zeros push Λ the same way."""
+source = "core/CORE.md Item Deuring–Heilbronn direction"
+
+[[obstruction]]
+id = "two-scales"
+title = "Two scales"
+statement = """Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6))."""
+source = "core/CORE.md Item Two scales"
+
+[[obstruction]]
+id = "theorem-A"
+title = "Theorem A and lattice support"
+statement = """A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise."""
+source = "core/CORE.md Item Theorem A / lattice support"
+
+[[obstruction]]
+id = "pole-budget"
+title = "The pole budget of D-arith gap (a)"
+statement = """The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC)."""
+source = "core/CORE.md Item Pole budget of D-arith gap (a)"
+
+[[obstruction]]
+id = "precision"
+title = "(Precision)"
+statement = """Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69)."""
+source = "core/CORE.md Item (Precision)"
+
+[[obstruction]]
+id = "sign-source-Z"
+title = "(Sign source over Z)"
+statement = """Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82)."""
+source = "core/CORE.md Item (Sign source over Z)"
+
+[[obstruction]]
+id = "phase"
+title = "(Phase)"
+statement = """Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71)."""
+source = "core/CORE.md Item (Phase)"
+
+[[obstruction]]
+id = "reach"
+title = "(Reach)"
+statement = """Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72)."""
+source = "core/CORE.md Item (Reach)"
+
+[[obstruction]]
+id = "derived-sign-lost"
+title = "(Derived sign lost)"
+statement = """A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives."""
+source = "core/CORE.md Item (Derived sign lost)"
