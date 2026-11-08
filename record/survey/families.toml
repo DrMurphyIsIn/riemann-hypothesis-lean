@@ -79,3 +79,24 @@ title = "Synthesis and consolidation (SYN-1, the 11-04 audit, the barrier map)"
 summary = "Stepping back from the rounds: what the programme has established, how the walls group, the hypothesis that they are faces of one gap, an audit of the earlier approaches survey against the record, and the sign-source barrier map behind CORE's (Derived sign lost) entry."
 origin = "The closures of WALL-1 to CE-1, and later of ESC-1 to SQ-2"
 order = 8
+
+[[family]]
+id = "heatflow"
+title = "The heat-flowed quasicrystal and the kernel-checked fake (DQ-1, DHZ-1)"
+summary = "DQ-1's waves on the heat-flowed quasicrystal (dives, repairs, combination, the zero-free ladder, the Hodge-index reformulation and the Connes route), and DHZ-1, which made the calibration zoo's off-line zero of the EP5 fake a kernel-checked theorem, with Q78-1 (the dissection of the 7/8 strip) as its scoping round."
+origin = "SYN-1's closure and the calibration zoo (KT12)"
+order = 9
+
+[[family]]
+id = "surface"
+title = "The arithmetic-surface sign source (ESC-1, HE-THETA, HAR-1, NIP-1, SQ-1, SQ-2)"
+summary = "The search for a sign source on arithmetic surfaces: the arithmetic Hodge index without a ζ term, a theta-RR route to the Hodge index, Haran's surface, non-invariant positivity, the square construction and the attempt to build the pairing, closing at the product-formula mirror."
+origin = "DQ-1 M1's escapes (1)-(2) and CORE's (Sign source over Z)"
+order = 10
+
+[[family]]
+id = "orth"
+title = "The orthogonal assaults (ORTH-1, ORTH-2)"
+summary = "Two rounds aimed orthogonally at the product-formula mirror that closed SQ-2: adelic degree defects, convexity, height positivity and stability conditions, then poles, quantum-arithmetic and tensor routes; both held open by the user."
+origin = "SQ-2's closure (metric Theorem M)"
+order = 11

@@ -1,0 +1,151 @@
+id = "DHZ-1"
+title = """A kernel-checked off-line zero of the EP5 fake"""
+family = "heatflow"
+question = """Can a zoo fake of CORE's closure rule be given a kernel-checked off-line zero, so that the barrier it carries becomes a Lean theorem instead of a numerical observation: which F, how to certify the zero, and how to evaluate F rigorously? Folded in: Q78-1, the scoping round that dissected where OpenAI's 7/8 comes from and whether it can be lowered."""
+status = "ADJACENT-RESULT"
+kt = ["KT77"]
+obstructions = []
+lean = []
+related = ["DQ-1"]
+dates = { opened = 2026-10-23, closed = 2026-11-05 }
+verdict = { text = """PASS on bb's close review and independent replay: the EP5 fake's off-line zero and the barrier are kernel-checked, and every KT-DHZ1 v2 item for EP5 is met (DH target 2 and control 2j deferred by the user); the user approved the close after the read-back, and KT-DHZ1 v2 became KT77. A theorem about a calibration object, not about ζ; not progress on RH.""", source = "dhz1/REVIEW_DHZ1_CLOSE.md Verdict" }
+
+[[established]]
+text = """F = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅), defined from Mathlib primitives, has a zero ρ with 0.9328 < Re ρ < 0.9331 and 15.668 < Im ρ < 15.669, unique within 10⁻⁴ of z₀; F satisfies a proved functional equation (degree 2, conductor 20, all three root numbers 1); F has even natural-number Dirichlet coefficients a(n) with a(1) = 2 and a(n) ≤ 2d(n), so F/2 has natural-number coefficients with b(1) = 1 (F_coeff); and no multiplicative b has L-series F/2."""
+label = "CERTIFIED"
+scope = """kernel-checked: Comparator ACCEPT by the Lean kernel and by nanoda 37cb87b7 against the bb-reviewed challenge, axioms propext, Classical.choice and Quot.sound only; the must-reject controls (skipKernelTC, sorry, tampered statement) were rejected; bb's independent replay PASS (REVIEW_DHZ1_CLOSE); the runs were not sandboxed (macOS); not refereed; a calibration object, not ζ; the identification of F with the Epstein zeta function of x² + 5y² is CITED, not proved"""
+source = "dhz1/DHZ1_NOTES.md §2"
+
+[[established]]
+text = """The barrier: relative to the axioms of the class ZetaLikeNoEP (natural-number Dirichlet coefficients with b(1) = 1 and the Ramanujan bound 2d(n), holomorphy off s = 1 with a simple pole of non-zero residue, a Γℝ-type functional equation of degree ≤ 2), F/2 satisfies every axiom and fails only the Euler product, and the Lean theorem `barrier` states that not every member of the class has its strip zeros on Re s = ½. An argument using only class premises that concludes a zero-free statement excluding F/2's ρ is therefore refuted."""
+label = "CERTIFIED"
+scope = """kernel-checked as above; a logical triviality once the zero and the class membership are kernel-checked; it refutes no published argument by itself; it does not touch arguments that use the Euler product or its consequences, ζ's degree-1 conductor-1 Γ-datum (Kaczorowski–Perelli is stated for S#, with finite order: the dated F2 scope note), finite-order growth, or ζ's actual zeros; a calibration object, not ζ"""
+source = "dhz1/DHZ1_NOTES.md §5"
+
+[[established]]
+text = """Q78-1 Track A: in the MODEL of the paper's bookkeeping, 7/8 is the point ℓ = 1/6 on the low-side law σ₀ = 11/12 − ℓ/4; given the paper's L1 and L2 as proved, σ₀ ≥ 13/15 for any high side (O1-low), so no high-side improvement of the public leaderboard's kind can reach σ*(548) = 0.8566156."""
+label = "NOT-A-PROOF"
+scope = """exact within the MODEL (a reconstruction of the paper's bookkeeping, not a theorem about its Lean; COMPUTED exact); O1-low is a known identity from a leaderboard record, re-verified; bb PASS with three corrections (REVIEW_WHY_7_8), including that the floor half of O1 is a high-side result, not a barrier; says nothing about methods outside the paper's lemmas"""
+source = "q78/A/WHY_7_8.md §0"
+
+[[established]]
+text = """Q78-1 Track B (E-B, the H-DUAL falsifier): for the reflected cubic-theta coefficients of the paper's E-B family the reflected dual energy stays at the random-phase level (CANCELLATION), so the H-DUAL premise is false at these scales at the rule's calibrated sensitivity (a single-row aligned component of amplitude 0.3 is detected, 0.1 is not); relaxing the dual-length range would need DUAL-EXT, a square-root-cancellation-on-average statement that the large sieve cannot give."""
+label = "NOT-A-PROOF"
+scope = """a finite-N numerical estimate at H = 2^8–2^12, N/H ≤ 64 (32 at 2^12), N(m) < 2^18; 10 distinct aggregate tests; not a certificate; weaker correlations (about 0.1 per row) are not excluded; weak evidence (F9); bb CONFIRMED (REVIEW_E_B_PROTOCOL Addendum 9), whose final verdict wording governs"""
+source = "q78/B/REVIEW_E_B_PROTOCOL.md §Addendum 9"
+
+[[open_items]]
+text = """DH target 2 (a kernel-checked version of the Arb-certified DH zero above 7/8) and control 2j, deferred by the user."""
+source = "dhz1/REVIEW_DHZ1_CLOSE.md §7"
+
+[[open_items]]
+text = """A sandboxed Linux re-run if wanted, and the Potter–Titchmarsh 1935 and Davenport–Heilbronn 1936 citations, FROM MEMORY in the scope, to be checked at source before any public use."""
+source = "dhz1/REVIEW_DHZ1_CLOSE.md §6"
+
+[[open_items]]
+text = """The Epstein identification of F (track O, not done) is not proved; finite-order growth is not an axiom of the class."""
+source = "dhz1/DHZ1_NOTES.md §3"
+
+[[open_items]]
+text = """Q78-1: DUAL-EXT is unproved, and B4 (pricing it) is an open pointer, not run."""
+source = "q78/B/DUAL_WALL.md §B4: an OPEN POINTER only (not run)"
+
+[[evidence]]
+path = "dhz1/DHZ1_NOTES.md"
+md5_published = "39ff0d1be31f9883ceb4e6545f617e89"
+md5_original = "81ea9af72e7f657e74b5617426ef22d7"
+
+[[evidence]]
+path = "dhz1/DHZ1_SCOPE.md"
+md5_published = "e42196aee91df08056bcd65affecc1e8"
+md5_original = "e8c5ca0955e6967e2fc49a2969561f4b"
+
+[[evidence]]
+path = "dhz1/P0_F0_REPORT.md"
+md5_published = "e1f4a5c6f722d94e997f240617dcf618"
+md5_original = "102fede56f4398e62d33613991dcf36c"
+
+[[evidence]]
+path = "dhz1/X4/PROGRESS_X4.md"
+md5_published = "89c32a656c005da30fec0b2fa79ab417"
+md5_original = "7aee88222d016859224be1492b1db044"
+
+[[evidence]]
+path = "dhz1/X4/REPLAY_X4.md"
+md5_published = "8549ad3cc6d963ff85b474e2b50889dc"
+md5_original = "a995477d8ee657117838c065807acd33"
+
+[[evidence]]
+path = "dhz1/progress.md"
+md5_published = "f3fe7db721af1afbfc6d58d3107cfbf2"
+md5_original = "98ed03245d871ad8d7d8051727fcbb01"
+
+[[evidence]]
+path = "q78/A/WHY_7_8.md"
+md5_published = "3b3f8acf2cc0849fdf30d5e56d5f7a97"
+md5_original = "f2f5f7f72f89364ef9a4e301aaee6e79"
+
+[[evidence]]
+path = "q78/B/B1_FREEZE.md"
+md5_published = "c699fbe64f6465d7e27d5e6d942a8486"
+md5_original = "c699fbe64f6465d7e27d5e6d942a8486"
+
+[[evidence]]
+path = "q78/B/BRIEF_B1_EB.md"
+md5_published = "7ddb58675160c7526bb395c27124a743"
+md5_original = "f42cf8dcfe249a573a183b2aa7b3ee72"
+
+[[evidence]]
+path = "q78/B/DUAL_WALL.md"
+md5_published = "e69285d089e72a11715fe6fdc76d7063"
+md5_original = "e69285d089e72a11715fe6fdc76d7063"
+
+[[evidence]]
+path = "q78/B/E_B_PROTOCOL.md"
+md5_published = "13877d3a19939674625b614b6d2af91e"
+md5_original = "13877d3a19939674625b614b6d2af91e"
+
+[[evidence]]
+path = "q78/Q78_SCOPE.md"
+md5_published = "8b839b76a31f4b0566e38cd7d94954aa"
+md5_original = "2e14ac645c9136fe545ff7b8a4753e31"
+
+[[reviews]]
+path = "dhz1/REVIEW_DHZ1_CLOSE.md"
+md5_published = "c14fe12e8b5852d035806d7881a25c21"
+md5_original = "d2a210a01c6b439e2f155cd1fb66fd3f"
+
+[[reviews]]
+path = "dhz1/REVIEW_DHZ1_F0.md"
+md5_published = "d4ce6ae39992cb9fcaec9676ef2619d2"
+md5_original = "9838c5d5e367a5b4decf83c2861156eb"
+
+[[reviews]]
+path = "dhz1/REVIEW_DHZ1_SCOPE.md"
+md5_published = "04ed2d36c5e49212bed5dad19dc8ddd5"
+md5_original = "078ded9ce0aa30d292c5c24754ebf0bd"
+
+[[reviews]]
+path = "dhz1/REVIEW_KT77_DELTA.md"
+md5_published = "dbb8cebb9a335d181dfa5f42ce500eb4"
+md5_original = "dbb8cebb9a335d181dfa5f42ce500eb4"
+
+[[reviews]]
+path = "q78/A/REVIEW_WHY_7_8.md"
+md5_published = "2777a4df70e4fc264511f20157636465"
+md5_original = "c72ca3f567bd03096ea1d1d102456eca"
+
+[[reviews]]
+path = "q78/B/REVIEW_E_B_PROTOCOL.md"
+md5_published = "1ab002cb16079b14eb705a1907e2800f"
+md5_original = "20691a9e8ce11e29ef7ddb985e43c1f5"
+
+[[reviews]]
+path = "q78/REVIEW_OAI_LS_PAPER.md"
+md5_published = "9fd21caadeec9039876fbf433c7d8cac"
+md5_original = "29c37e1b8108889da02f606d1bc29c87"
+
+[[reviews]]
+path = "q78/REVIEW_Q78_SCOPE_S7.md"
+md5_published = "23079cea8a7035e2b68696f8a3253824"
+md5_original = "c2e07e7701129e8e246a1128e705fddf"

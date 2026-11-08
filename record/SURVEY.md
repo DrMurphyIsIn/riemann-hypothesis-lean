@@ -679,6 +679,581 @@ Why does every construction tried so far fail to supply a sign for Weil's form R
 - [`laneB/b1/REVIEW_CORE_DELTA_v18_4.md`](docs/laneB/b1/REVIEW_CORE_DELTA_v18_4.md) md5 28553ba36d647975ca2843ab98e30917 (original 28553ba36d647975ca2843ab98e30917)
 - [`laneB/b2/REVIEW_BARRIER_MAP.md`](docs/laneB/b2/REVIEW_BARRIER_MAP.md) md5 f0042ff8dac762853cc1429557ed4316 (original f0042ff8dac762853cc1429557ed4316)
 
+## The heat-flowed quasicrystal and the kernel-checked fake (DQ-1, DHZ-1)
+
+DQ-1's waves on the heat-flowed quasicrystal (dives, repairs, combination, the zero-free ladder, the Hodge-index reformulation and the Connes route), and DHZ-1, which made the calibration zoo's off-line zero of the EP5 fake a kernel-checked theorem, with Q78-1 (the dissection of the 7/8 strip) as its scoping round.
+
+Origin: SYN-1's closure and the calibration zoo (KT12).
+
+### DHZ-1: A kernel-checked off-line zero of the EP5 fake
+
+Status **ADJACENT-RESULT**; 2026-10-23 to 2026-11-05; kill tests KT77; obstructions none.
+
+Can a zoo fake of CORE's closure rule be given a kernel-checked off-line zero, so that the barrier it carries becomes a Lean theorem instead of a numerical observation: which F, how to certify the zero, and how to evaluate F rigorously? Folded in: Q78-1, the scoping round that dissected where OpenAI's 7/8 comes from and whether it can be lowered.
+
+*Verdict:* PASS on bb's close review and independent replay: the EP5 fake's off-line zero and the barrier are kernel-checked, and every KT-DHZ1 v2 item for EP5 is met (DH target 2 and control 2j deferred by the user); the user approved the close after the read-back, and KT-DHZ1 v2 became KT77. A theorem about a calibration object, not about ζ; not progress on RH. (dhz1/REVIEW_DHZ1_CLOSE.md Verdict)
+
+*Established:*
+
+- [CERTIFIED] F = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅), defined from Mathlib primitives, has a zero ρ with 0.9328 < Re ρ < 0.9331 and 15.668 < Im ρ < 15.669, unique within 10⁻⁴ of z₀; F satisfies a proved functional equation (degree 2, conductor 20, all three root numbers 1); F has even natural-number Dirichlet coefficients a(n) with a(1) = 2 and a(n) ≤ 2d(n), so F/2 has natural-number coefficients with b(1) = 1 (F_coeff); and no multiplicative b has L-series F/2. Scope: kernel-checked: Comparator ACCEPT by the Lean kernel and by nanoda 37cb87b7 against the bb-reviewed challenge, axioms propext, Classical.choice and Quot.sound only; the must-reject controls (skipKernelTC, sorry, tampered statement) were rejected; bb's independent replay PASS (REVIEW_DHZ1_CLOSE); the runs were not sandboxed (macOS); not refereed; a calibration object, not ζ; the identification of F with the Epstein zeta function of x² + 5y² is CITED, not proved. (dhz1/DHZ1_NOTES.md §2)
+- [CERTIFIED] The barrier: relative to the axioms of the class ZetaLikeNoEP (natural-number Dirichlet coefficients with b(1) = 1 and the Ramanujan bound 2d(n), holomorphy off s = 1 with a simple pole of non-zero residue, a Γℝ-type functional equation of degree ≤ 2), F/2 satisfies every axiom and fails only the Euler product, and the Lean theorem `barrier` states that not every member of the class has its strip zeros on Re s = ½. An argument using only class premises that concludes a zero-free statement excluding F/2's ρ is therefore refuted. Scope: kernel-checked as above; a logical triviality once the zero and the class membership are kernel-checked; it refutes no published argument by itself; it does not touch arguments that use the Euler product or its consequences, ζ's degree-1 conductor-1 Γ-datum (Kaczorowski–Perelli is stated for S#, with finite order: the dated F2 scope note), finite-order growth, or ζ's actual zeros; a calibration object, not ζ. (dhz1/DHZ1_NOTES.md §5)
+- [NOT-A-PROOF] Q78-1 Track A: in the MODEL of the paper's bookkeeping, 7/8 is the point ℓ = 1/6 on the low-side law σ₀ = 11/12 − ℓ/4; given the paper's L1 and L2 as proved, σ₀ ≥ 13/15 for any high side (O1-low), so no high-side improvement of the public leaderboard's kind can reach σ*(548) = 0.8566156. Scope: exact within the MODEL (a reconstruction of the paper's bookkeeping, not a theorem about its Lean; COMPUTED exact); O1-low is a known identity from a leaderboard record, re-verified; bb PASS with three corrections (REVIEW_WHY_7_8), including that the floor half of O1 is a high-side result, not a barrier; says nothing about methods outside the paper's lemmas. (q78/A/WHY_7_8.md §0)
+- [NOT-A-PROOF] Q78-1 Track B (E-B, the H-DUAL falsifier): for the reflected cubic-theta coefficients of the paper's E-B family the reflected dual energy stays at the random-phase level (CANCELLATION), so the H-DUAL premise is false at these scales at the rule's calibrated sensitivity (a single-row aligned component of amplitude 0.3 is detected, 0.1 is not); relaxing the dual-length range would need DUAL-EXT, a square-root-cancellation-on-average statement that the large sieve cannot give. Scope: a finite-N numerical estimate at H = 2^8–2^12, N/H ≤ 64 (32 at 2^12), N(m) < 2^18; 10 distinct aggregate tests; not a certificate; weaker correlations (about 0.1 per row) are not excluded; weak evidence (F9); bb CONFIRMED (REVIEW_E_B_PROTOCOL Addendum 9), whose final verdict wording governs. (q78/B/REVIEW_E_B_PROTOCOL.md §Addendum 9)
+
+*Open:*
+
+- DH target 2 (a kernel-checked version of the Arb-certified DH zero above 7/8) and control 2j, deferred by the user. (dhz1/REVIEW_DHZ1_CLOSE.md §7)
+- A sandboxed Linux re-run if wanted, and the Potter–Titchmarsh 1935 and Davenport–Heilbronn 1936 citations, FROM MEMORY in the scope, to be checked at source before any public use. (dhz1/REVIEW_DHZ1_CLOSE.md §6)
+- The Epstein identification of F (track O, not done) is not proved; finite-order growth is not an axiom of the class. (dhz1/DHZ1_NOTES.md §3)
+- Q78-1: DUAL-EXT is unproved, and B4 (pricing it) is an open pointer, not run. (q78/B/DUAL_WALL.md §B4: an OPEN POINTER only (not run))
+
+*Documents:*
+
+- [`dhz1/DHZ1_NOTES.md`](docs/dhz1/DHZ1_NOTES.md) md5 39ff0d1be31f9883ceb4e6545f617e89 (original 81ea9af72e7f657e74b5617426ef22d7)
+- [`dhz1/DHZ1_SCOPE.md`](docs/dhz1/DHZ1_SCOPE.md) md5 e42196aee91df08056bcd65affecc1e8 (original e8c5ca0955e6967e2fc49a2969561f4b)
+- [`dhz1/P0_F0_REPORT.md`](docs/dhz1/P0_F0_REPORT.md) md5 e1f4a5c6f722d94e997f240617dcf618 (original 102fede56f4398e62d33613991dcf36c)
+- [`dhz1/X4/PROGRESS_X4.md`](docs/dhz1/X4/PROGRESS_X4.md) md5 89c32a656c005da30fec0b2fa79ab417 (original 7aee88222d016859224be1492b1db044)
+- [`dhz1/X4/REPLAY_X4.md`](docs/dhz1/X4/REPLAY_X4.md) md5 8549ad3cc6d963ff85b474e2b50889dc (original a995477d8ee657117838c065807acd33)
+- [`dhz1/progress.md`](docs/dhz1/progress.md) md5 f3fe7db721af1afbfc6d58d3107cfbf2 (original 98ed03245d871ad8d7d8051727fcbb01)
+- [`q78/A/WHY_7_8.md`](docs/q78/A/WHY_7_8.md) md5 3b3f8acf2cc0849fdf30d5e56d5f7a97 (original f2f5f7f72f89364ef9a4e301aaee6e79)
+- [`q78/B/B1_FREEZE.md`](docs/q78/B/B1_FREEZE.md) md5 c699fbe64f6465d7e27d5e6d942a8486 (original c699fbe64f6465d7e27d5e6d942a8486)
+- [`q78/B/BRIEF_B1_EB.md`](docs/q78/B/BRIEF_B1_EB.md) md5 7ddb58675160c7526bb395c27124a743 (original f42cf8dcfe249a573a183b2aa7b3ee72)
+- [`q78/B/DUAL_WALL.md`](docs/q78/B/DUAL_WALL.md) md5 e69285d089e72a11715fe6fdc76d7063 (original e69285d089e72a11715fe6fdc76d7063)
+- [`q78/B/E_B_PROTOCOL.md`](docs/q78/B/E_B_PROTOCOL.md) md5 13877d3a19939674625b614b6d2af91e (original 13877d3a19939674625b614b6d2af91e)
+- [`q78/Q78_SCOPE.md`](docs/q78/Q78_SCOPE.md) md5 8b839b76a31f4b0566e38cd7d94954aa (original 2e14ac645c9136fe545ff7b8a4753e31)
+- [`dhz1/REVIEW_DHZ1_CLOSE.md`](docs/dhz1/REVIEW_DHZ1_CLOSE.md) md5 c14fe12e8b5852d035806d7881a25c21 (original d2a210a01c6b439e2f155cd1fb66fd3f)
+- [`dhz1/REVIEW_DHZ1_F0.md`](docs/dhz1/REVIEW_DHZ1_F0.md) md5 d4ce6ae39992cb9fcaec9676ef2619d2 (original 9838c5d5e367a5b4decf83c2861156eb)
+- [`dhz1/REVIEW_DHZ1_SCOPE.md`](docs/dhz1/REVIEW_DHZ1_SCOPE.md) md5 04ed2d36c5e49212bed5dad19dc8ddd5 (original 078ded9ce0aa30d292c5c24754ebf0bd)
+- [`dhz1/REVIEW_KT77_DELTA.md`](docs/dhz1/REVIEW_KT77_DELTA.md) md5 dbb8cebb9a335d181dfa5f42ce500eb4 (original dbb8cebb9a335d181dfa5f42ce500eb4)
+- [`q78/A/REVIEW_WHY_7_8.md`](docs/q78/A/REVIEW_WHY_7_8.md) md5 2777a4df70e4fc264511f20157636465 (original c72ca3f567bd03096ea1d1d102456eca)
+- [`q78/B/REVIEW_E_B_PROTOCOL.md`](docs/q78/B/REVIEW_E_B_PROTOCOL.md) md5 1ab002cb16079b14eb705a1907e2800f (original 20691a9e8ce11e29ef7ddb985e43c1f5)
+- [`q78/REVIEW_OAI_LS_PAPER.md`](docs/q78/REVIEW_OAI_LS_PAPER.md) md5 9fd21caadeec9039876fbf433c7d8cac (original 29c37e1b8108889da02f606d1bc29c87)
+- [`q78/REVIEW_Q78_SCOPE_S7.md`](docs/q78/REVIEW_Q78_SCOPE_S7.md) md5 23079cea8a7035e2b68696f8a3253824 (original c2e07e7701129e8e246a1128e705fddf)
+
+### DQ-1: Heat-flowed Dyson quasicrystals, and the waves that followed
+
+Status **CLOSED-NO**; 2026-10-31 to 2026-11-03; kill tests KT74, KT75, KT76; obstructions precision, sign-source-Z, reach, phase.
+
+For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the de Bruijn–Newman constant Λ(f_N) of the heat-flowed model behave as N → ∞, and does it relate to Λ(ζ) in a way the zoo fakes do not share? Kept open by the user after the first dive, the round became a sequence of waves: a creative way around every obstruction, and combinations of all the prior rounds.
+
+*Verdict:* No route to RH. DQ-1 has no gate. Its waves produced certified records, proved lemmas, sharpened obstructions and new calibration objects, each claim in the synthesis AI-reviewed by bb, none an operator read-back; nothing here is progress on RH. The round is CLOSED NO on the user's census answer. (dq1/SYNTHESIS_WAVES.md title)
+
+*Established:*
+
+- [PROVED] Theorem M (P2, the LY-1 repair): the Cesàro Euler-model margin equals a sum over the zeros of ζ of the kernel K_L(u) = (e^{uL} − 1)/(u²L) (plus pole and trivial-zero terms), so it is Weil's form on modulated boxes, the object LY-1 Gate 9 asked for; its sign is RH-equivalent and unconditional control stops at the alignment wall (O11: PARTIAL). Scope: standard as an identity (the Cesàro twin of Gonek's (44)); its use is new; an AI proof, bb PASS (REVIEW_P2 item 1, re-derived step by step); one AI reviewer; COMPUTED check to 1e-5. (dq1/P2/memo.md §2.2)
+- [CERTIFIED] Full-class Weil positivity at L = 1.15 using zeros: Q(g) ≥ 1.4125·10⁻⁴³‖g‖² for every complex g ∈ C_c^∞(−1.15, 1.15), with 1.4125e−43 ≤ λ*(1.15) ≤ 4.8118e−43, past Liu's 17/16 and past the H fake's crossing 1.1295; H is certified negative at the same L with identical parameters. Also 3.7558e−35 ≤ λ*(17/16) ≤ 7.5211e−35. Scope: Arb (python-flint), not Lean; inputs: the kernel-checked RH to 11 000, FLINT's isolated indexed zero positions (FLINT trust class), Trudgian's N(T) (CITED-READ); banking: it consumes the kernel-checked RH to height 11 000; bb reproduced it (REVIEW_X1_FINAL PASS), one AI reviewer; the operator-norm lever is Liu's (prior art); 'first' is relative to the literature read; kept internal at the time, release the user's decision. (dq1/X1/memo.md §18)
+- [CERTIFIED] The zero-free ladder (Y1): full-class Weil positivity certified with no zero input on L ∈ [0.5, 1.495] (floor 2.9648e−96 at 1.495, past EP5's crossing), then at L = 1.75, Q(g) ≥ 1.8266·10⁻¹⁶⁷‖g‖² for every complex g ∈ C_c^∞(−1.75, 1.75), while the identical pipeline refuses the DH twin at its head. Recorded in full as Y1-LADDER. Scope: Arb trust class; bb PASS (REVIEW_Y1) and CONFIRMED at 1.75 (REVIEW_Y1_L175), AI reviews, not operator read-backs; at 1.75 bb reproduced the prep and post-product stages and spot-checked the head products (not a full re-run), and the DH-twin refusal was code-read, not re-run (REVIEW_Y1_L175); the 1.495 rung was independently re-run (REVIEW_Y1); a finite fragment with no inductive step; it does not isolate the Euler product as the cause. (dq1/Y1/memo.md §0)
+- [PROVED] W1's visibility-length law with explicit constants (Theorem A): an off-line zero ½ + η + iγ₀ (0 < η ≤ ½, γ₀ ≥ 14) whose companions are all on the line makes Weil's form indefinite on every window longer than L once ηL ≥ max{2, ½ log(4.7 log(γ₀/2π) + 33.1)}. By this law the certified 1.75 rung excludes nothing: at γ₀ = 3·10¹² an exclusion would need L ≥ 5.07 (η = ½). Scope: isolation-conditional; constants rounded outward per bb R1; Binet's formula CITED (re-derived by bb); bb PASS (REVIEW_W1C (a) and (e)), one AI reviewer; the cluster law is SKETCH. (dq1/REVIEW_W1C.md Verdict)
+- [CERTIFIED] Local, configuration-conditional exclusions just above 10¹³, not zero-free regions: P2 certified m_{10⁷}(t) > 0 on [10¹³, 10¹³ + 1000], which excludes a zero with γ₀ ∈ [10¹³ + 50, 10¹³ + 950] and β₀ − ½ ≥ 0.4347 whose neighbours within 1000 lie on the critical line; Z2's Theorem E-iso, from prime-side equality data, lowers the threshold to η* ≤ 0.1522 on [10¹³ + 437.4875, 10¹³ + 562.5125] under the same isolation hypothesis. Scope: Arb (Telperion trust class, not Lean) with cited explicit inputs (HSW, MTY); isolation-conditional; does not beat MTY/VK and says nothing about clusters; a certificate TYPE: on this window it is superseded by the FLINT verification (η* = 0, no isolation clause), so the conclusion is vacuous for ζ; P2's window batch was not re-run by bb (ledger, coverage and the η* table checked); bb PASS (REVIEW_P2_S14) and CONFIRMED (REVIEW_Z2), one AI reviewer. (dq1/Z2/memo.md §0)
+- [CERTIFIED] Every zero of ζ in the window 10¹³ ≤ γ ≤ 10¹³ + 1000 (4471 zeros) is on the critical line and simple. Scope: FLINT trust class: it rests on FLINT's own rigour as FLINT documents it and is not independently certified; the Riemann–Siegel remainder bound and the Turing driver are FLINT 3.0.1's own; bb's independent sign driver shares FLINT's RS evaluator (REVIEW_Y2_FLINT W1); the only implementation-independent check (mpmath) is non-rigorous; bb CONFIRMED in the FLINT trust class (REVIEW_Y2_FLINT); local verification, classical in kind and not new. (dq1/REVIEW_Y2_FLINT.md Verdict)
+- [CERTIFIED] Unconditional Λ_χ < 9/32 for every real primitive χ of odd conductor m ≥ 9.5·10⁶ or even m ≥ 2.1·10⁷: Λ_χ ≤ 0.2807684 (odd) and ≤ 0.2807632 (even) on the stepped ledgers to 10⁸ (Theorem Z3-U), and Λ_χ ≤ 0.2764282 for m ≥ 10⁸ (C2). Scope: Arb class on trust class T3 (AI-written proofs reviewed by one AI reviewer) plus the FGMPS reading (Thm 4.3 / Prop 4.18 beyond 4·10⁵, checked only by the auditor; unrefereed preprints (T4), FGMPS among them); bb CONFIRMED (REVIEW_Z3; R1 scope edit PASS, REVIEW_Z3_R1); reported to the lead, not published; bounds on Λ_χ, not GRH. (dq1/Z3/memo.md §0)
+- [PROVED] Theorem NG (Y4), the basis of KT76 = KT-LF: for a Hilbert–Pólya datum and a finite, 1−ρ̄-closed set S of simple zeros with LF and P₊ on S and ND on the eigen-span, the negative index of B on span{v_ρ} is #{ρ ∈ S : Re ρ > ½}, so every location-free construction is inertia-equivalent to Weil's form there; and the domains on which LF, ND and P are proved must intersect in a fake-free class. Scope: elementary lemmas, bb PASS re-derived (REVIEW_Y4 item 1), one AI reviewer; P₊ and ND on the span added per bb N-3; NG (d) is conditional only. (dq1/REVIEW_Y4.md Verdict)
+- [EQUIVALENCE] Theorem HI with Theorem K∞: for the pole-removed part R of Weil's form, ν₋(R) ≥ 1 unconditionally, and RH ⇔ ν₋(R) = 1. Scope: Weil's criterion restated (a reformulation), not a sign source and not a weaker target; the ⇐ direction uses Theorem K∞ (bb CONFIRMED, REVIEW_Z1), trust class T3: an AI proof reviewed by one AI reviewer. (dq1/KT76_KT-LF.md KT76)
+- [EQUIVALENCE] M1, the Connes route, the classical equivalences it rests on: equality of the global positivity object with Weil's form ⇔ RH (Connes 1999 Thm 5, §VIII); trivial inner factor ⇔ RH (Nyman 1950, Beurling 1955). Scope: classical, cited (Connes 1999 Thm 5 and §VIII; Nyman 1950; Beurling 1955), as bb required (REVIEW_M1_S22_23 R1); not new; no new lever. (dq1/M1/memo.md §23)
+- [NOT-A-PROOF] M1's global positivity object is positive by construction, and its RH content is the Nyman–Beurling outerness criterion (Beurling outerness, trivial inner factor); using it needs an independent handle on the inner factor, which the prime side does not supply. Scope: SKETCH reformulation (bb R1), not new: the identification of the global object's limit with Beurling outerness is argued only as a sketch; lead-authored. (dq1/REVIEW_M1_S22_23.md (c))
+
+*Open:*
+
+- The cluster clause: window positivity excludes isolated off-line zeros, not clusters. Y2 located it (blind-zone theorem: below X = √(t/2π) no positivity test, nor an equality test without far-field control, tells non-local off-line lattices from on-line ones) but did not escape it. (dq1/SYNTHESIS_WAVES.md §11)
+- The obstructions that recurred across agents, offered as CORE-line candidates: location-free eigenvector versus positivity; the isolation/cluster clause; faithful versus easy; dive 1's three-way reason (the first is now Theorem NG / KT76). (dq1/SYNTHESIS_WAVES.md §4)
+- The next rung of the zero-free ladder: the cost of a rung grows doubly exponentially in L (a next rung at L ≈ 1.86 is about 10× the 1.75 cost, COMPUTED extrapolation), and there is no inductive step. (dq1/Y1/memo.md §13.4)
+- Λ_χ < 9/32 below the unconditional wall: for 3 ≤ m ≤ 4·10⁵, Theorem Z3-B gives ≤ 0.27462 only for characters whose barrier (B) is verified, and the per-character barrier project is costed, not run; for 4·10⁵ < m below the wall it also needs a per-character GRH verification to height (X+1)/2, X ≈ 9.2·10⁷/m, besides (B). (dq1/Z3/memo.md §5)
+- M1's escape (1) survives only for a non-toric theta-type arithmetic surface whose section modules grow in rank and whose height pairing is forced at infinitely many places; no such construction is known. (dq1/M1/memo.md §30)
+
+*Documents:*
+
+- [`dq1/COMBINATION_WAVE.md`](docs/dq1/COMBINATION_WAVE.md) md5 ca74b2d19636a480fe92c1036fd166cc (original 1d8aeb859a1e34130f5633bbe2fdd631)
+- [`dq1/DIVE_LOG.md`](docs/dq1/DIVE_LOG.md) md5 e2aa2de8a0d6dad8258c4ccc4d0ce71a (original 6e8fdb857816be6b32626a418bbe02a2)
+- [`dq1/KT76_KT-LF.md`](docs/dq1/KT76_KT-LF.md) md5 f88ef9574aadc8936ca093d1da26f165 (original f88ef9574aadc8936ca093d1da26f165)
+- [`dq1/LEAN/REPORT.md`](docs/dq1/LEAN/REPORT.md) md5 d157ffbfe37f5be31c88171f268b1db0 (original ff28f1184367a1b170f5c9a94be4a449)
+- [`dq1/M1/memo.md`](docs/dq1/M1/memo.md) md5 f85424d628342f743ad8793f37ae58dd (original 44fbc805d0e48a4c02b46945e44746ff)
+- [`dq1/P1/memo.md`](docs/dq1/P1/memo.md) md5 94a38bcb2c534eeeb98c4ae93081a2db (original c3fb1a427555cbe5f78b7155fd6066a6)
+- [`dq1/P2/memo.md`](docs/dq1/P2/memo.md) md5 8c86197d4cb56db330bf847663b8caa3 (original 85ac1daa28897ecb66f0194ed2877fdc)
+- [`dq1/P3/memo.md`](docs/dq1/P3/memo.md) md5 e9cb9dee32d32569c8541711dc04100c (original bc247d4c63125256acfde51efc86eba5)
+- [`dq1/P4/memo.md`](docs/dq1/P4/memo.md) md5 a45a48cb15feea72f910c20c68a96505 (original 93035d9ed5fc679ae2c3de06eade5fc7)
+- [`dq1/P5/SUPERSEDED.md`](docs/dq1/P5/SUPERSEDED.md) md5 f723042e02fb4f0bdc124c31ec22dcbc (original f723042e02fb4f0bdc124c31ec22dcbc)
+- [`dq1/P5/memo.md`](docs/dq1/P5/memo.md) md5 a4cfc52771caa8d278e49bd4d0035f67 (original e3676c4cd7e0dd16a68e1d04c8d33511)
+- [`dq1/PLAN.md`](docs/dq1/PLAN.md) md5 1ba7db3ad77c1a7d943fe7bc2e98026a (original a6cb431c9305bb9dec72c970518ddf2a)
+- [`dq1/R1/memo.md`](docs/dq1/R1/memo.md) md5 9b8b7c3dc7ae51ef6911e970cd95ce2a (original 9b8b7c3dc7ae51ef6911e970cd95ce2a)
+- [`dq1/R2/memo.md`](docs/dq1/R2/memo.md) md5 48a0c53c6c60fb5768237362623397ee (original 7db5a160d12c37213b24c7e85c1e64a7)
+- [`dq1/R3/memo.md`](docs/dq1/R3/memo.md) md5 c3ae86ae506d19591bc714eae1dc9556 (original 8953356b345b3d0cc01750e6ce7bb4da)
+- [`dq1/R4/memo.md`](docs/dq1/R4/memo.md) md5 d62814cee48f5c8fb848df71665adfb5 (original ee94b4abd44c6af6e1fc6bd8caef4e8e)
+- [`dq1/REPAIR_WAVE.md`](docs/dq1/REPAIR_WAVE.md) md5 cc4a0f7ed13ef5e3ddeccc195172be7f (original 80372801cc2a0fe6f4f4da5dc986f142)
+- [`dq1/RESEARCH_DIVE.md`](docs/dq1/RESEARCH_DIVE.md) md5 e756fa1300904fc3c290850f226f1b2d (original 9febf88ed0ff1a05c0b51fa905d6d838)
+- [`dq1/RESEARCH_DIVE_2.md`](docs/dq1/RESEARCH_DIVE_2.md) md5 4eb03d25d76aaf19ff494888a7b0ba99 (original 5e06c5ba9e70332401bb0099f5b7dac7)
+- [`dq1/S1/memo.md`](docs/dq1/S1/memo.md) md5 156733a8266b3288e4228d48e348f1ac (original 117d576a6878239d02674f275a63fb7f)
+- [`dq1/S2/memo.md`](docs/dq1/S2/memo.md) md5 ba67b3b5558949aaef3483bb826def26 (original 7802741e79d0be4db483e384b59627e6)
+- [`dq1/S3/memo.md`](docs/dq1/S3/memo.md) md5 a54daf156d126916199880971e26623f (original f60377f125724e1f7f407fe19be8b0c4)
+- [`dq1/S4/memo.md`](docs/dq1/S4/memo.md) md5 d47a850c0a1ad1e3c3ccd31d62fb748c (original bed7b9c58008bf37014a41e95dbdb2bc)
+- [`dq1/SYNTHESIS.md`](docs/dq1/SYNTHESIS.md) md5 c0c3ad097930e432739d95028cd38fe2 (original c0c3ad097930e432739d95028cd38fe2)
+- [`dq1/SYNTHESIS_WAVES.md`](docs/dq1/SYNTHESIS_WAVES.md) md5 0f820ad8e6da0baf332ea5fe025fa035 (original 22757f67ff714449fa76bdc56ebff6fc)
+- [`dq1/W1/W1C_memo.md`](docs/dq1/W1/W1C_memo.md) md5 c810a8ca272cb37747636befe882c011 (original c810a8ca272cb37747636befe882c011)
+- [`dq1/W1/memo.md`](docs/dq1/W1/memo.md) md5 97d0a3ce0f5db77b85dcbbdfb7a32faa (original 97d0a3ce0f5db77b85dcbbdfb7a32faa)
+- [`dq1/WAVE4.md`](docs/dq1/WAVE4.md) md5 e1054634ef6187b94292ac8de000553f (original 1a847b4fc37057bc6c3072c97fff6e0c)
+- [`dq1/WAVE5.md`](docs/dq1/WAVE5.md) md5 79c64457428de862399dbb5fab5adc34 (original 2ad590b48a2ecf58d26527952f4da759)
+- [`dq1/WAVE6.md`](docs/dq1/WAVE6.md) md5 d3c524e04639091fb2c8de66eadb4882 (original 7e1757237f8ada7a5f75c870784fc5f1)
+- [`dq1/X0/matrix.md`](docs/dq1/X0/matrix.md) md5 114581a5f0b54035a53c2d6bdc4bbe4b (original 114581a5f0b54035a53c2d6bdc4bbe4b)
+- [`dq1/X1/memo.md`](docs/dq1/X1/memo.md) md5 72a93512a092310e8c986a9557f3c22f (original 1a36b1d3b157bf18443a8c24c7aeeb10)
+- [`dq1/X2/memo.md`](docs/dq1/X2/memo.md) md5 5fe363a162e3c8d89b9d075184cb0843 (original 194b3384d9c9e7aebe119def5075a70c)
+- [`dq1/X3/memo.md`](docs/dq1/X3/memo.md) md5 4368c6dacc81c5228f11a6f13b1e9de1 (original c75f22571284cdf9a70099fea2efb00d)
+- [`dq1/X4/memo.md`](docs/dq1/X4/memo.md) md5 37d77f1aaffd58ec6b0b020125ecdd39 (original c9cfae36a7b9bfe683fbe67d9184b9f9)
+- [`dq1/Y0/matrix_v2.md`](docs/dq1/Y0/matrix_v2.md) md5 b40937b2592738b0731d9f19848fbd62 (original 05088ff269c4350568eb16a1b0e336bc)
+- [`dq1/Y1/L186/L186_memo.md`](docs/dq1/Y1/L186/L186_memo.md) md5 a59aa497bfda112c10317379cd09b23d (original 01014c6526434edd9316b9e6d084ef34)
+- [`dq1/Y1/memo.md`](docs/dq1/Y1/memo.md) md5 d31309bde72c3642062b863fb6a0e370 (original d31309bde72c3642062b863fb6a0e370)
+- [`dq1/Y2/memo.md`](docs/dq1/Y2/memo.md) md5 2ece6036ea90472668f29899ad8188eb (original f4b0133c1250c59580943d2685534e7b)
+- [`dq1/Y3/memo.md`](docs/dq1/Y3/memo.md) md5 9e9923917fb3ce85f781a10f6493d95d (original 3779ce49220e4f1c934afcfa6722037a)
+- [`dq1/Y4/memo.md`](docs/dq1/Y4/memo.md) md5 e0d3eca939c9bdb2e3796add5a0096bd (original 9d9dbd1b4c3ca745d16e4781c40ae535)
+- [`dq1/Z0/memo.md`](docs/dq1/Z0/memo.md) md5 200b7456bb1b249349c1d9b15faa6227 (original 0f4f86b3b5faeb4aa0bde716bf9d59dd)
+- [`dq1/Z1/memo.md`](docs/dq1/Z1/memo.md) md5 08a73ccc0f238a19c315ce3900e9cf6b (original 08a73ccc0f238a19c315ce3900e9cf6b)
+- [`dq1/Z2/memo.md`](docs/dq1/Z2/memo.md) md5 165c5724ce9fe0aa95b7315f1f852905 (original 47a3be53082f08f90fb7f068a864a548)
+- [`dq1/Z3/W2B3_memo.md`](docs/dq1/Z3/W2B3_memo.md) md5 d719f07cb29b02adde3a54dd7f628650 (original c5cd8f39d9a8fa9482d1c36e49763a74)
+- [`dq1/Z3/W2M_memo.md`](docs/dq1/Z3/W2M_memo.md) md5 2995b5ebf3c26a8b8b48a60bb2cf3e16 (original 6aedc0f075db04b84a54e77a0c65e995)
+- [`dq1/Z3/memo.md`](docs/dq1/Z3/memo.md) md5 66d1b31c5ff27730bd6f97650b6e9cb7 (original 44cd52585123a7676731db99e24c75ae)
+- [`dq1/Z4/memo.md`](docs/dq1/Z4/memo.md) md5 1227506ad10ca152ece2bcbb2253292d (original 1227506ad10ca152ece2bcbb2253292d)
+- [`dq1/Z5/memo.md`](docs/dq1/Z5/memo.md) md5 fa3db752135268c25c286b603ac5494d (original 04c48458652bc71670b3e08406b6dd92)
+- [`dq1/REVIEW_CORE_V15_DELTA.md`](docs/dq1/REVIEW_CORE_V15_DELTA.md) md5 3a8dc7e5337244b8cb11e7400b36bd44 (original 3e7e0693b3b8f5df6d4fd5a4ccfdf36b)
+- [`dq1/REVIEW_DQ1_DIVE.md`](docs/dq1/REVIEW_DQ1_DIVE.md) md5 079d10c56d20b0c84fdec4bde3242388 (original 079d10c56d20b0c84fdec4bde3242388)
+- [`dq1/REVIEW_KT74_DELTA.md`](docs/dq1/REVIEW_KT74_DELTA.md) md5 ba83f6a16ca93f93dd5fb85efb576322 (original ba83f6a16ca93f93dd5fb85efb576322)
+- [`dq1/REVIEW_KT75_DELTA.md`](docs/dq1/REVIEW_KT75_DELTA.md) md5 faf4ccce12147c2826910229b67275dc (original e51829a5606c6be367c821fcbe1e075a)
+- [`dq1/REVIEW_KT76_DELTA.md`](docs/dq1/REVIEW_KT76_DELTA.md) md5 d33b9b8b5bd9022282f278afcc7740a0 (original d33b9b8b5bd9022282f278afcc7740a0)
+- [`dq1/REVIEW_L186.md`](docs/dq1/REVIEW_L186.md) md5 29def0ed7af22393d3b7d97130f787c6 (original 29def0ed7af22393d3b7d97130f787c6)
+- [`dq1/REVIEW_LEAN_DQ1.md`](docs/dq1/REVIEW_LEAN_DQ1.md) md5 df0a5b85008425a7794d10ef8d5326a5 (original e4e1487784cc2590708d0604a9de83d6)
+- [`dq1/REVIEW_M1.md`](docs/dq1/REVIEW_M1.md) md5 ae2b7b7c8820056d3468475d1cc0075a (original ae2b7b7c8820056d3468475d1cc0075a)
+- [`dq1/REVIEW_M1_S14.md`](docs/dq1/REVIEW_M1_S14.md) md5 f6dfb466ce7e6cd33fffa2125f1c637a (original f6dfb466ce7e6cd33fffa2125f1c637a)
+- [`dq1/REVIEW_M1_S15.md`](docs/dq1/REVIEW_M1_S15.md) md5 51c7475ba391408d4c1aa7996ca84d55 (original 4d90aed0662de851f0c0547838aff879)
+- [`dq1/REVIEW_M1_S16.md`](docs/dq1/REVIEW_M1_S16.md) md5 3b434f32b24a84571f2135dbe32a1807 (original 96347d2cf8c11129a501aec883429742)
+- [`dq1/REVIEW_M1_S17.md`](docs/dq1/REVIEW_M1_S17.md) md5 1c5c50ed6e993f9c9f2c4f578e296faa (original 2deb682b99f87a3ae7ad5ec989a8a755)
+- [`dq1/REVIEW_M1_S19.md`](docs/dq1/REVIEW_M1_S19.md) md5 21bb7a001105d78cd0379c3132b96c16 (original 5754ce8cbdc6642607c878373c374b95)
+- [`dq1/REVIEW_M1_S20.md`](docs/dq1/REVIEW_M1_S20.md) md5 5d6251cfce3030d259052ae4ec1d8c48 (original cd6e8d57832f71a209bb875ee0909900)
+- [`dq1/REVIEW_M1_S21.md`](docs/dq1/REVIEW_M1_S21.md) md5 728569a3a5be2ec7d2d510af7f2ff5de (original 3ab29b62b3e5b507c4d4514f7ddd8ea0)
+- [`dq1/REVIEW_M1_S22_23.md`](docs/dq1/REVIEW_M1_S22_23.md) md5 6249426f42d698905d984ca0410e7584 (original 6249426f42d698905d984ca0410e7584)
+- [`dq1/REVIEW_M1_S24.md`](docs/dq1/REVIEW_M1_S24.md) md5 5f4d5a286859888934530af03359c691 (original 5f4d5a286859888934530af03359c691)
+- [`dq1/REVIEW_M1_S25.md`](docs/dq1/REVIEW_M1_S25.md) md5 e0fa7427cae2d09d99f1581493df55a6 (original e0fa7427cae2d09d99f1581493df55a6)
+- [`dq1/REVIEW_M1_S27.md`](docs/dq1/REVIEW_M1_S27.md) md5 5d678e12a0dcdf4989d13348ac246125 (original c05130ca929dbd702d2fbd68ef8decaf)
+- [`dq1/REVIEW_M1_S28.md`](docs/dq1/REVIEW_M1_S28.md) md5 2d9f300936d205055f3987f961abe066 (original 2d9f300936d205055f3987f961abe066)
+- [`dq1/REVIEW_M1_S29.md`](docs/dq1/REVIEW_M1_S29.md) md5 3076606cdb65cc05740ea0893f1f2771 (original 3076606cdb65cc05740ea0893f1f2771)
+- [`dq1/REVIEW_M1_S30.md`](docs/dq1/REVIEW_M1_S30.md) md5 063728c43b7fd6741b85d171e15e4a9d (original 063728c43b7fd6741b85d171e15e4a9d)
+- [`dq1/REVIEW_P1.md`](docs/dq1/REVIEW_P1.md) md5 b254431edb009385cfa8940e2cf18a84 (original 6d519383545e1f537360271bb93813ba)
+- [`dq1/REVIEW_P2.md`](docs/dq1/REVIEW_P2.md) md5 d1c6e55b709d677a7808743156d965f0 (original af9bf132650398f76ddb2dcdeb1e93d7)
+- [`dq1/REVIEW_P2_S14.md`](docs/dq1/REVIEW_P2_S14.md) md5 7f284aaf1c1e94db9bf0e2fcd8588ba3 (original 5b52d05c672712879ab646903ed76a23)
+- [`dq1/REVIEW_P3.md`](docs/dq1/REVIEW_P3.md) md5 9e0949aa25ac6776b92635efa7a57942 (original d24f063ac194c087a75aec7ce48e5025)
+- [`dq1/REVIEW_P3_DELTA.md`](docs/dq1/REVIEW_P3_DELTA.md) md5 3454f20d90dc7e13613cda35ab8f9d50 (original 3454f20d90dc7e13613cda35ab8f9d50)
+- [`dq1/REVIEW_P4.md`](docs/dq1/REVIEW_P4.md) md5 79830ba871a2b9553b5e3b91ee12d199 (original 1444e9258228589bf5860eb9a3ef7059)
+- [`dq1/REVIEW_P5.md`](docs/dq1/REVIEW_P5.md) md5 72f524362e6d6784b3854ce30869c126 (original e909a59c66f979ca66c1198579ba3ce1)
+- [`dq1/REVIEW_P5_A11.md`](docs/dq1/REVIEW_P5_A11.md) md5 c09e4366cb6ba4447f890d630e6b1ba5 (original e570fc33bbb712272d522bcd72643e88)
+- [`dq1/REVIEW_P5_A12.md`](docs/dq1/REVIEW_P5_A12.md) md5 0970638705dfc635330f67dfe12c6b47 (original f6cade5446ee9202b103447e8d5367e4)
+- [`dq1/REVIEW_P5_DELTA.md`](docs/dq1/REVIEW_P5_DELTA.md) md5 40e6be41999e56ec75fe6cf7b83f3f0d (original 206b88e76dfe510c9e22b325f5de009a)
+- [`dq1/REVIEW_P5_FINAL.md`](docs/dq1/REVIEW_P5_FINAL.md) md5 9ae4f16c0ad5e14730e683a4b7948e4f (original 9ae4f16c0ad5e14730e683a4b7948e4f)
+- [`dq1/REVIEW_PLAN_DQ1.md`](docs/dq1/REVIEW_PLAN_DQ1.md) md5 66d9047401a60c3acfc9704e73e5f0b6 (original 1edd7c26feee885e2f76746589176d22)
+- [`dq1/REVIEW_S1.md`](docs/dq1/REVIEW_S1.md) md5 7063e8a03001dfb2249678c9c1313a16 (original 79c367550dc2ff86a42c320c4246f172)
+- [`dq1/REVIEW_S1_DELTA.md`](docs/dq1/REVIEW_S1_DELTA.md) md5 0f63d08e46fdaf70303559c53d47c0b1 (original 0f63d08e46fdaf70303559c53d47c0b1)
+- [`dq1/REVIEW_S2.md`](docs/dq1/REVIEW_S2.md) md5 d601138cf34a3997594bd9f4362b8a85 (original ac702e36f51a74acceb9c499c365cbe6)
+- [`dq1/REVIEW_S2_DELTA.md`](docs/dq1/REVIEW_S2_DELTA.md) md5 1fc3308e323b5bc0466891cd121b3292 (original 1fc3308e323b5bc0466891cd121b3292)
+- [`dq1/REVIEW_S3.md`](docs/dq1/REVIEW_S3.md) md5 c52ac1204f347ff118941165684eca01 (original 4acc87ec719d26120267f94a84770e06)
+- [`dq1/REVIEW_S3_DELTA.md`](docs/dq1/REVIEW_S3_DELTA.md) md5 08b98e9a82d08cf34cab498bf8f5d9f6 (original 08b98e9a82d08cf34cab498bf8f5d9f6)
+- [`dq1/REVIEW_S4.md`](docs/dq1/REVIEW_S4.md) md5 bdf889a405f69752a735c79c9bc53fb9 (original 03103ace318ca3b10b08897e03f1226d)
+- [`dq1/REVIEW_S4_DELTA.md`](docs/dq1/REVIEW_S4_DELTA.md) md5 ef18cfbcd19b9320d8e61427710d0f85 (original ef18cfbcd19b9320d8e61427710d0f85)
+- [`dq1/REVIEW_W1.md`](docs/dq1/REVIEW_W1.md) md5 32aa2aa36aa72d747e1744d9b12a223c (original 438ebc16da38d17bdfcee2f971370d02)
+- [`dq1/REVIEW_W1C.md`](docs/dq1/REVIEW_W1C.md) md5 3a20fdc9139e4cf221cb5082b969d1bc (original aee8db6e7a6559c2c4caa1a9d2b59fad)
+- [`dq1/REVIEW_W1_S12_PRECHECK.md`](docs/dq1/REVIEW_W1_S12_PRECHECK.md) md5 015d25d29661e222a1422f5927def0ac (original 015d25d29661e222a1422f5927def0ac)
+- [`dq1/REVIEW_W2B3.md`](docs/dq1/REVIEW_W2B3.md) md5 3990acc3575a4909936302b4c089c008 (original e195ebaaa87168742940cc674019cdd2)
+- [`dq1/REVIEW_WAVE5_BRIEF.md`](docs/dq1/REVIEW_WAVE5_BRIEF.md) md5 2aa321120f93e964b475cb61a2d65dce (original 2aa321120f93e964b475cb61a2d65dce)
+- [`dq1/REVIEW_X1.md`](docs/dq1/REVIEW_X1.md) md5 49accb66b1cfc5c07f4c458f24ce19d0 (original 84b1b1aa6e25c1615dba9ab49b002735)
+- [`dq1/REVIEW_X1_D13.md`](docs/dq1/REVIEW_X1_D13.md) md5 74ec41d15f6f007a2b98192bd311b413 (original f739878ad23feed84cd85e09c4b01e00)
+- [`dq1/REVIEW_X1_FINAL.md`](docs/dq1/REVIEW_X1_FINAL.md) md5 b43766b7f61775d497bd1dae2ff50963 (original abf22096b9b7a04a504c66bb5c27a365)
+- [`dq1/REVIEW_X1_PILOT.md`](docs/dq1/REVIEW_X1_PILOT.md) md5 c1b9168620557c20b3bfdb97a083953f (original b7f4c8e0fd0dcc192f579b77eb02dd3d)
+- [`dq1/REVIEW_X1_S1517.md`](docs/dq1/REVIEW_X1_S1517.md) md5 518a8101df31450fcb6a1bb11384bdba (original 427b1cdc51d4a2cd494d612762cfe0c1)
+- [`dq1/REVIEW_X2.md`](docs/dq1/REVIEW_X2.md) md5 6c2dde14339e0cdcd4df6a96e9ede630 (original 0445278efc5c7ee09804165dabc891d1)
+- [`dq1/REVIEW_X2_D13.md`](docs/dq1/REVIEW_X2_D13.md) md5 354c0fb86ecfed596f1ffa2d67c41354 (original 1ea31cf47ac3ed0ecaabb462bb81f5cd)
+- [`dq1/REVIEW_X2_FINAL.md`](docs/dq1/REVIEW_X2_FINAL.md) md5 a40082bb39f99ec1477820508861d40b (original 6a150aeab33ad060fa5e2494f52a2e21)
+- [`dq1/REVIEW_X2_S10.md`](docs/dq1/REVIEW_X2_S10.md) md5 90f024990e96d380570f463b8e5878c7 (original 73f3c3aa99c2ff4ff21dbc219199fee0)
+- [`dq1/REVIEW_X3.md`](docs/dq1/REVIEW_X3.md) md5 7db18eff4cb0345a4ee5ce9bb3cfe2dc (original f9572d449937a3f6e40fb935b7b6f492)
+- [`dq1/REVIEW_X3_DELTA.md`](docs/dq1/REVIEW_X3_DELTA.md) md5 ef14d48c91786e2df60db5342527842a (original 32773aa8af0ed7bb4b5e7c4b850728d0)
+- [`dq1/REVIEW_X4.md`](docs/dq1/REVIEW_X4.md) md5 da171e15829bb05a5e99012acc1fe6a8 (original e711f7e9109da0a39633d1fc0b5dadf8)
+- [`dq1/REVIEW_X4_DELTA.md`](docs/dq1/REVIEW_X4_DELTA.md) md5 9d098af8d3ec435e0abe9b0ce60e68cc (original 9d098af8d3ec435e0abe9b0ce60e68cc)
+- [`dq1/REVIEW_Y0.md`](docs/dq1/REVIEW_Y0.md) md5 b9b6d0336be58aa91ec0f9a98a174886 (original 50ce95950527b54cde672d7450a4e800)
+- [`dq1/REVIEW_Y0_DELTA.md`](docs/dq1/REVIEW_Y0_DELTA.md) md5 c6c4714e8f228593d8a3b6a06f96c9ee (original c6c4714e8f228593d8a3b6a06f96c9ee)
+- [`dq1/REVIEW_Y1.md`](docs/dq1/REVIEW_Y1.md) md5 e09d028fd299b1a1c14fe993764cf491 (original 5dcc2b16a554b6996fd0339eedd9fa85)
+- [`dq1/REVIEW_Y1_L175.md`](docs/dq1/REVIEW_Y1_L175.md) md5 1f384a30030201f92485d2e4ebca3a80 (original 965a9b4cd4b965144a90ced5abf98b01)
+- [`dq1/REVIEW_Y1_L175_DELTA.md`](docs/dq1/REVIEW_Y1_L175_DELTA.md) md5 69260ebaab1771eb16a4f06097b72a13 (original 69260ebaab1771eb16a4f06097b72a13)
+- [`dq1/REVIEW_Y2.md`](docs/dq1/REVIEW_Y2.md) md5 31c6681250aa2e98627c4f0a6195eac4 (original eb9a3c062c1bc613bbc1fc49aad153ff)
+- [`dq1/REVIEW_Y2_DELTA.md`](docs/dq1/REVIEW_Y2_DELTA.md) md5 cc2ecf97cd7778b187334af7ac51c30c (original cc2ecf97cd7778b187334af7ac51c30c)
+- [`dq1/REVIEW_Y2_FLINT.md`](docs/dq1/REVIEW_Y2_FLINT.md) md5 f0a1548c57fb9c152196c0443f8a84a9 (original 8324f5434ab216ed44adafd1d483c172)
+- [`dq1/REVIEW_Y2_FLINT_DELTA.md`](docs/dq1/REVIEW_Y2_FLINT_DELTA.md) md5 1c4096e127786ab556f008b9a4e23a31 (original 1c4096e127786ab556f008b9a4e23a31)
+- [`dq1/REVIEW_Y3.md`](docs/dq1/REVIEW_Y3.md) md5 c99a6e81325e2b39aa0bf4d2be6823b9 (original 799a8fa88bc437435d3aa4eb574d9bcf)
+- [`dq1/REVIEW_Y3_G1.md`](docs/dq1/REVIEW_Y3_G1.md) md5 52825bc6ea286184a7738f8c4d722445 (original 4b4d8aabe932c3e4d2ab675c9e65b8cd)
+- [`dq1/REVIEW_Y4.md`](docs/dq1/REVIEW_Y4.md) md5 638109869f48d1e961948f9848dfb22b (original bd73844d4c8aea3bbe1c5f3ceaa07d55)
+- [`dq1/REVIEW_Z0.md`](docs/dq1/REVIEW_Z0.md) md5 52ab86467423c692f4866a7f616e78b0 (original 888493ecda5cc397f10382b53018aa60)
+- [`dq1/REVIEW_Z0_DELTA.md`](docs/dq1/REVIEW_Z0_DELTA.md) md5 b016b60a54fc1a780cdf3e16a7ef3010 (original b016b60a54fc1a780cdf3e16a7ef3010)
+- [`dq1/REVIEW_Z0_DELTA2.md`](docs/dq1/REVIEW_Z0_DELTA2.md) md5 6f7fd501974cbb9040174c00a2c50ef3 (original 6f7fd501974cbb9040174c00a2c50ef3)
+- [`dq1/REVIEW_Z1.md`](docs/dq1/REVIEW_Z1.md) md5 294268a582184f96e8df8afda5c12f6d (original f143d3a53f9b01d41a3e26d554b52692)
+- [`dq1/REVIEW_Z2.md`](docs/dq1/REVIEW_Z2.md) md5 1ea4b101405e2bc064dfcd100074b9b9 (original 8fdd48ca491a49c382ff19cdeee9350a)
+- [`dq1/REVIEW_Z3.md`](docs/dq1/REVIEW_Z3.md) md5 715357576b338517f728eb2bc5aa8e2a (original e9cdbb5269b0307346f041f953974d12)
+- [`dq1/REVIEW_Z3_R1.md`](docs/dq1/REVIEW_Z3_R1.md) md5 11fafbda2773dfefc07fe2599cb6e3d0 (original 11fafbda2773dfefc07fe2599cb6e3d0)
+- [`dq1/REVIEW_Z4.md`](docs/dq1/REVIEW_Z4.md) md5 f01aabbf3e3778256989a00ff8a6a1d9 (original d69ebee912cc2b49fa3adfb95b1fb2db)
+- [`dq1/REVIEW_Z5.md`](docs/dq1/REVIEW_Z5.md) md5 15590f2b448902ac9fe08aef8e82c977 (original b56b785f8ea3be390810205bc05a897c)
+- [`dq1/REVIEW_Z5_R1.md`](docs/dq1/REVIEW_Z5_R1.md) md5 c3880428b0c9703a18c478229ab1924d (original c3880428b0c9703a18c478229ab1924d)
+
+## The arithmetic-surface sign source (ESC-1, HE-THETA, HAR-1, NIP-1, SQ-1, SQ-2)
+
+The search for a sign source on arithmetic surfaces: the arithmetic Hodge index without a ζ term, a theta-RR route to the Hodge index, Haran's surface, non-invariant positivity, the square construction and the attempt to build the pairing, closing at the product-formula mirror.
+
+Origin: DQ-1 M1's escapes (1)-(2) and CORE's (Sign source over Z).
+
+### HAR-1: Haran's arithmetic surface ℤ ⊗_F ℤ
+
+Status **CLOSED-NO**; 2026-11-03 to 2026-11-04; kill tests KT79; obstructions none.
+
+Is Haran's ℤ ⊗_F ℤ (Non Additive Geometry, 2402.04456), a categorical sum that is not the diagonal, the non-toric arithmetic surface that M1 §30's escape (1) needs: points over pairs of distinct primes or off-diagonal classes, a function-field calibration reproducing C × C, and a pairing with forced prime content and a derived sign?
+
+*Verdict:* CLOSED at KT1 by KT-HAR1 v2.1's own early stop 'no new pairing', PROVED as a stop condition (C1 + C4): Haran defines no divisor or intersection theory on any surface, and every pairing that can be formulated is the classical one transported along π to the totally commutative quotient, or Haran's postulated (8.7.7), which is Weil's form by definition. bb REVIEW_HAR1_H1: sound. Not progress on RH. (har1/H1/H1_memo.md §5)
+
+*Established:*
+
+- [NOT-A-PROOF] In the sources reached, the only intersection-type formula on Haran's surface is the postulated (8.7.7): the pairing of 'Frobenius divisors' is defined to be Weil's explicit-formula quadratic form, with RH hoped for from an unconstructed Riemann–Roch via Castelnuovo–Severi. No divisor, cycle class, Picard group or intersection number is constructed on the surface there. Scope: a negative read of the literature, CITED-READ (Haran 0911.3522 §8.7, the only place; chapters 1–18 of 2402.04456 are not in the posted file); H07 not fetched, H89 unreachable (the source of the Castelnuovo–Severi route); exhaustive over the reachable text only; (8.7.7) is Weil's form by definition, so KT1. (har1/H0/H0_memo.md §4)
+- [PROVED] Theorem A: over a base with addition the sum is classical: over F(F_q) the commutative sum is totally commutative and equals C × C exactly, and the same construction on ℤ gives the diagonal. Scope: bb ✓, with one precision on the totally commutative sum (one added sentence, or Durov's argument). (har1/H1/H1_memo.md §2)
+- [PROVED] For Haran's actual analogue over F[F_q^*], the totally commutative quotient is C × C, a closed subspace of the spec that holds every field-valued point. Scope: B1–B3 PROVED, bb ✓; extra points (B4) NOT FOUND, no truncation computable. (har1/H1/H1_memo.md §3)
+- [PROVED] The fibre of spec(ℤ ⊗_{F{±1}} ℤ) over (p, q) is spec(F(F_p) ⊗ F(F_q)), and it is EMPTY over (2, q) and (q, 2) for q odd (a cross-copy Bézout through the shared −1); over (2, 2) the diagonal point of F_2 ⊗ F_2 = F_2 is there (T1.5). Scope: T1.2, bb ✓; the case p, q both odd and the dimension are NOT FOUND. (har1/H1/H1_memo.md §6)
+- [PROVED] Stop condition: any intersection theory on either side is the classical one transported along π or (8.7.7); on ℤ, π lands on the one-dimensional spec ℤ, so even exotic points over odd (p, q) would carry no divisor theory and no pairing. Scope: PROVED as a stop condition, restated after bb's review in bb's wording; bb delta-checked 8d4ef2a9 against 85ff4783 (2026-11-08); C1 is CITED-READ over the reachable sources (see the negative read of (8.7.7) above); the earlier B5 dichotomy is withdrawn as stated (it is an F_q statement). (har1/H1/H1_memo.md §5)
+
+*Open:*
+
+- T1.3 / B4: points over (p, q) with both odd, and the dimension, are NOT FOUND; by C1 and C4 they cannot rescue the route. (har1/H1/H1_memo.md §7)
+- T2 and T4 were not run: T2 needs a divisor theory (C1: none) and T4 needs classes. (har1/REVIEW_HAR1_H1.md §Recommendations)
+- Haran's own open problems: the existence of the intersection pairing and of Fr, and a Riemann–Roch theorem for the surface. (har1/H0/H0_memo.md §6)
+
+*Documents:*
+
+- [`har1/H0/H0_memo.md`](docs/har1/H0/H0_memo.md) md5 4d48fb7c2cdfec9af2da9c6cdcfb613c (original 4d48fb7c2cdfec9af2da9c6cdcfb613c)
+- [`har1/H1/H1_memo.md`](docs/har1/H1/H1_memo.md) md5 8d4ef2a92aedcd4c1b4c05d4f2d899c8 (original 8d4ef2a92aedcd4c1b4c05d4f2d899c8)
+- [`har1/H1/notes_T1.md`](docs/har1/H1/notes_T1.md) md5 d62208a7d6c614640ed519f45357fe55 (original d62208a7d6c614640ed519f45357fe55)
+- [`har1/H1/notes_T3_base.md`](docs/har1/H1/notes_T3_base.md) md5 042b985e25d85d124ff54f6e1d07a211 (original 042b985e25d85d124ff54f6e1d07a211)
+- [`har1/PLAN.md`](docs/har1/PLAN.md) md5 95869b8b41ce3fd73b42c8dd1b2920a1 (original 95869b8b41ce3fd73b42c8dd1b2920a1)
+- [`har1/REVIEW_HAR1_H1.md`](docs/har1/REVIEW_HAR1_H1.md) md5 1aacce9ef199445b2e7a3a80e7af0d05 (original 1aacce9ef199445b2e7a3a80e7af0d05)
+- [`har1/REVIEW_KT_HAR1.md`](docs/har1/REVIEW_KT_HAR1.md) md5 4675432b44bdb886f676469f26149616 (original 4675432b44bdb886f676469f26149616)
+
+### NIP-1: Non-invariant positivity
+
+Status **CLOSED-NO**; 2026-11-03 to 2026-11-04; kill tests KT80; obstructions precision.
+
+M1 §29 lists '(2) non-invariant positivity' as a surviving escape with no decidable first test on record. Is there a positive functional attached to ζ, not defined from the zeros and not invariant under the scaling flow, that supplies a sign for Weil's form?
+
+*Verdict:* Closed negative, gate default NO. Every non-invariant positivity on record or in the literature attached to ζ is (A) a functional whose equality with W is RH itself, (B) a posited condition sufficient for RH, which fails for ζ, or (C) an RH-equivalent norm. By Theorem N1, escape (2) in state form is the (Precision) obstruction wearing a C*-coat. Not progress on RH. (nip1/SCOPE.md §0)
+
+*Established:*
+
+- [EQUIVALENCE] Theorem N1: a state-type sign source (a dilation representation with a positive functional, invariant or not) that reproduces W(f ∗ f̃) on the window of half-width L exists iff the Weil form is positive semidefinite on that window, and its content is the window form and nothing else. So escape (2) in state form is equivalent to window positivity, and existence does not separate ζ from the zoo (DH has a source exactly on L ≤ L* ≈ 1.713). Scope: PROVED, elementary (Lemma K, Krein's extension for the window form, proved in the scope); bb: the conclusion STANDS and the proof was repaired (R1–R5; REVIEW_NIP1_N1 Add.1: Lemma K PASS, Theorem N1 PASS); object-agnostic, it uses no ζ. (nip1/SCOPE.md §2)
+- [CERTIFIED] de Branges's positivity conditions (3.1) on H(ξ(1−iz)) and (3.3) are false for ζ: at the zero ρ = 1/2 + i·111.0295…, Re[−ξ′(ρ)ξ(1+ρ)] < 0, and Re[ξ(1+282i)/ξ(2+282i)] < 0. Scope: Arb ball arithmetic, 450 bits; bb CERTIFIED, PASS (byte-identical re-run, independent mpmath); de Branges's own papers CITED-SECOND via Conrey–Li; the ordinal '34th' is not certified and not load-bearing. (nip1/T2/MEMO.md §What is certified)
+- [PROVED] Proposition N3: if a Dirichlet series of the family has a zero ρ₀ with real part β₀ > 1/2, every finite combination G of its Nyman–Beurling-type family has ‖χ − G‖ ≥ √(2β₀ − 1)/|ρ₀|: the norm, not a sign, detects an off-line zero, so the equivalence families of class (C) are closed at KT39. Scope: bb PASS (REVIEW_NIP1_T3); bb did not re-read the cited theorem numbers of the family table this round. (nip1/T3/MEMO.md §1)
+- [CALIBRATION] For DH, the off-line zero ρ₀ = 0.8085171824… + 85.6993484853…i is certified simple, and its Nyman–Beurling floor is 0.0091655351876034…; the machinery runs unchanged on DH and fails through the zero, at no axiom. Scope: DH only; Arb, floor certified in (0.00916, 0.00917); bb re-run byte-identical. (nip1/T3/MEMO.md §2)
+
+*Open:*
+
+- Connes's global reduction (type (A), all primes at once) is not closed by anything here; it is located (the S-locality of the global cut-off; its RH content is Beurling outerness). (nip1/SCOPE.md §6)
+- Lagarias 2006 was not reached at source; the de Branges remark cites a theorem number from memory and is not load-bearing. (nip1/SCOPE.md §6)
+
+*Documents:*
+
+- [`nip1/SCOPE.md`](docs/nip1/SCOPE.md) md5 426d43787d7ce8c47d8188b691d1b54a (original 85fdb5e375393e8a4f5a3b02525d9416)
+- [`nip1/T2/MEMO.md`](docs/nip1/T2/MEMO.md) md5 af890db620c9c187e1a0a39c24655994 (original af890db620c9c187e1a0a39c24655994)
+- [`nip1/T3/MEMO.md`](docs/nip1/T3/MEMO.md) md5 cced1c781e297b0a05a84fe87554466a (original cced1c781e297b0a05a84fe87554466a)
+- [`nip1/REVIEW_NIP1_N1.md`](docs/nip1/REVIEW_NIP1_N1.md) md5 ac87d68f4d982d948a4679fc03e265a3 (original ac87d68f4d982d948a4679fc03e265a3)
+- [`nip1/REVIEW_NIP1_T2.md`](docs/nip1/REVIEW_NIP1_T2.md) md5 3b80a935998e73d6ffd2ec30b1ce3966 (original ed0bf836274fb1c25c6715f84777ac73)
+- [`nip1/REVIEW_NIP1_T3.md`](docs/nip1/REVIEW_NIP1_T3.md) md5 819814f4112915b3679ba5fe6c990f3c (original 48831a2616964f0a5d6f12aefc952bc0)
+
+### ESC-1: Closing escape (1) against the published constructions
+
+Status **CLOSED-NO**; 2026-11-04 to 2026-11-05; kill tests none; obstructions sign-source-Z.
+
+M1 §30 left one geometric escape: a non-toric arithmetic surface Spec ℤ ×_{F₁} Spec ℤ whose section modules grow in rank and whose height pairing is forced at infinitely many places. Does any published construction (Bost–Charles's formal-analytic surfaces, Lorscheid's blueprinted square, Haran's ℤ ⊗_F ℤ) supply Z5's lattice with a pairing (M1) and a Hodge index theorem proved from the geometry (M3)?
+
+*Verdict:* NO against each named construction: every published candidate on record fails at a named step (Bost–Charles: the pairing is archimedean in every term; Lorscheid: the toric skeleton with sign, no closed curve beyond fibres; Haran: closed at KT1, by citation of HAR-1). bb PASS (REVIEW_NEXT1104_BATCH §1). Not progress on RH. (next1104/esc1/GATE_ESC1.md §0)
+
+*Established:*
+
+- [PROVED] Theorem A1: on a smooth formal-analytic arithmetic surface Ṽ over Spec ℤ (Bost–Charles 2206.14242), the intersection pairing on Z¹_c(Ṽ) ≅ ℤ ⊕ Dirichlet functions is n₁n₂·d − π⁻¹⟨φ₁, φ₂⟩_Dir. It depends on Ṽ only through the pointed Riemann surface and the number d = d̂eg N̄_P Ṽ, and no prime of ℤ enters: for pseudoconcave Ṽ (d > 0) the derived (1, ∞) sign is kept (for d ≤ 0 the form is positive), but it carries no ζ term. Scope: PROVED in the gate (unaudited there) from Bost–Charles Prop 6.2.1 and Cor 6.2.3, CITED-READ; bb PASS (REVIEW_NEXT1104_BATCH §1), with the scope of bb's check as in nit N2: bb checked the derivation and the 'no finite part' claim against Bost–Charles Cor 6.2.3 as quoted by esc1, and did not re-read 2206.14242. (next1104/esc1/GATE_ESC1.md §1.2)
+- [EQUIVALENCE] Theorem A2: for pseudoconcave Ṽ (d > 0), an ℝ-linear isometric g ↦ D_g from real test functions into the completed Z¹_c(Ṽ), with −⟨D_g, D_g⟩ = R(g), exists iff ν₋(R) ≤ 1, i.e. iff RH; when d̂eg N̄_P ≤ 0 none exists, and none exists into the integral lattice. When it exists it is built from R alone, so it is posited: the KT1 collapse. Scope: nit N1: the iff is for pseudoconcave Ṽ only; the first iff is linear algebra plus F1 and F2, the second is Theorem K∞ (trust class T3); bb checked both directions by hand; SCOUT's T1a non-existence claim is withdrawn by the gate. (next1104/esc1/GATE_ESC1.md §1.3)
+- [PROVED] Theorem A3: Bost–Charles's wider §0.2.3 class (regular noetherian, 'deferred to future work' at source), assuming its deferred intersection theory agrees with Arakelov's finite part, sees finitely many primes per object, so matching every window needs a family of surfaces chosen window by window (posited). Scope: PROVED under the class's own definition and the assumption that its intersection theory agrees with Arakelov's finite part, which the gate writes into A3's statement; unaudited in the gate; bb PASS, noting that conclusion (iii) does not need step (i)'s no-vertical-component clause. (next1104/esc1/GATE_ESC1.md §1.5)
+- [PROVED] Lemmas L1–L3: Lorscheid's blueprinted square X ×_{F_{1²}} X (1204.3129) is the toric skeleton with sign. The local blueprint at (p, q) is F_{1²}[ℕ²] tensored with an infinite-rank torus, its spectrum has four product points, and every graph (the diagonal, the Frobenius powers) is set-theoretically the dense, non-closed diagonal; its only closed curves are the two fibre families (no graph is closed). Scope: PROVED in the gate (unaudited there); L1's sheaf step is the standard fibre-product construction, PROVED given it; level-N tables COMPUTED in exact integers for N ≤ 5 as confirmation only; bb ✓ as far as checked, with bb's wording replacing 'NS = the fibre plane only', since Lorscheid defines no intersection theory. (next1104/esc1/GATE_ESC1.md §2)
+
+*Open:*
+
+- What would still escape: a non-noetherian scheme of definition whose horizontal components meet at every prime, closed curves beyond fibres, and a pairing built from the Euler product, not read off R. The one instance of (α) on record, the Habiro completion of A¹_ℤ along μ_∞, also meets (β) and fails (γ): ruled with NS rank 2 (W2). (next1104/esc1/GATE_ESC1.md §4)
+- The gate examines three objects; its trichotomy of bases omits characteristic-one bases. Connes–Consani's scaling-site square is covered by Z5 B1, not by ESC-1 (bb C1). (next1104/REVIEW_NEXT1104_BATCH.md §1)
+- A2(d), whether the isometric map can take values in the uncompleted Dirichlet space (OPEN, not load-bearing). (next1104/esc1/GATE_ESC1.md §6)
+- A Hilbert–Samuel equality for a bilinear form on Pic of a formal-analytic surface is recorded as the precise shape of a secondary door, not as a candidate. (next1104/esc1/GATE_ESC1.md §4)
+
+*Documents:*
+
+- [`next1104/RULES.md`](docs/next1104/RULES.md) md5 3b69b926951f020ac327d8e27a5152e6 (original e5d145983a3f0d0d63f426db7455c56b)
+- [`next1104/esc1/GATE_ESC1.md`](docs/next1104/esc1/GATE_ESC1.md) md5 e3f02b6798ef27339ae3f53ab54dc6b4 (original 17d43f9fb4643b312a97d71f102c4b46)
+- [`next1104/esc1/PREREG.md`](docs/next1104/esc1/PREREG.md) md5 6aad2c6d66d29ebf014930b563be1320 (original 6aad2c6d66d29ebf014930b563be1320)
+- [`next1104/esc1/PREREG_AMEND.md`](docs/next1104/esc1/PREREG_AMEND.md) md5 e2bd26e65f161621177d69a30232ee6e (original e2bd26e65f161621177d69a30232ee6e)
+- [`next1104/REVIEW_NEXT1104_BATCH.md`](docs/next1104/REVIEW_NEXT1104_BATCH.md) md5 579f125fb5f5e0874cd58ab1207fd9ea (original 88090114dc591defe442772d387982ec)
+
+### HE-THETA: He's theta Riemann–Roch implies the Hodge index inequality
+
+Status **ADJACENT-RESULT**; 2026-11-04 to 2026-11-05; kill tests none; obstructions none.
+
+Does the Mattuck–Tate / Grothendieck proof of the Hodge index theorem run on an arithmetic surface f: X → Spec O_K with He's theta-RR (2512.01811) in place of the geometric Riemann–Roch and Serre duality, and Bost's theta invariants in place of the vanishing lemma, with Néron–Tate heights and Zariski's lemma forbidden?
+
+*Verdict:* Outcome (i), inequality form: the proof goes through once the vanishing lemma is replaced by a lattice bound at bounded rank and effectivity by the product formula on a horizontal curve. What it proves is a known theorem; the content of the test is the mechanism. bb PASS (inequality form; S3 FROM MEMORY), very likely (from memory; to be checked at source) Faltings 1984's own route, not a new mechanism. Not progress on RH. (next1104/he/MEMO.md §0)
+
+*Established:*
+
+- [PROVED] Theorem T (abstract, no scheme): given Euclidean lattices E_n, E′_n and h¹_n ≥ 0 with a theta-RR identity (quadratic term ½n²(M, M), anomaly ≥ −An − B), bounded rank, and jointly injective evaluation maps into Hermitian line bundles over finitely many O_{K_j} with degrees affine-linear in n and norms bounded uniformly in n, then (M, M) ≤ 0. The only non-trivial sign input is the product formula. Scope: PROVED in the memo (unaudited there); bb PASS step by step (REVIEW_NEXT1104_BATCH §2); a re-derivation likely of Faltings 1984's route, to be checked at source, and not a new mechanism; 'only non-trivial sign input' is bb's wording (H1(c)). (next1104/he/MEMO.md §5)
+- [NOT-A-PROOF] On an arithmetic surface X → Spec O_K, a Hermitian line bundle M with deg M_K = 0 has (M, M) ≤ 0, by He's theta-RR, Bost's positivity, a lattice bound at bounded rank and the product formula on one horizontal curve, with no heights, no Zariski lemma and no ample class; a second proof uses Bost–Charles's filtration by vanishing order (Lemma 4.1). This is a known theorem (Faltings–Hriljac; Yuan–Zhang), in inequality form only. Scope: both proofs use S7 (uniform sup/L² comparison), given only as a sketch ('PROVED (sketch, elementary)' in the memo; bb's check of it is one line), and S3 FROM MEMORY (analytic torsion bounded above along the flat family; standard, Quillen; BGS), through the growth inequality; the statement itself is a known theorem (Faltings–Hriljac; Yuan–Zhang); bb PASS with S3 FROM MEMORY; a re-derivation likely of Faltings 1984's route; the equality case is not obtained. (next1104/he/MEMO.md §4)
+- [CONDITIONAL] For the arithmetic square, the sign would follow from Theorem T given (W1) integral section lattices, (W2) bounded rank on the degree-0 classes, (W3) a Riemann–Roch identity with M1's pairing as its quadratic term and (W4) evaluation on a horizontal curve with the product formula; none of (W1)–(W3) is supplied by any construction on record. Scope: conditional on (W1)–(W4), in bb's wording (H1(b)), which replaces the memo's 'M3 collapses into M1 + finite genus'; not progress on RH: (W1)–(W3) are M1's open content plus the finite-genus condition. (next1104/he/MEMO.md §5)
+- [NOT-A-PROOF] The mechanism names no L-function: on the calibration zoo (DH, EP5, Blaschke fakes) it is undefined, failing first at (W1); what would make it ζ-specific is only the construction of (W1)–(W3) for the square. Scope: a calibration observation in the Amendment F6 sense. (next1104/he/MEMO.md §7)
+
+*Open:*
+
+- S3 is to be read at source before any load-bearing use, and Faltings 1984 (Theorem 4) is to be checked at source for whether Theorem T is his proof in theta language. (next1104/he/MEMO.md §9)
+- The equality case ((M, M) = 0 iff M comes from Pic-hat(O_K) up to torsion and fibres) is not obtained by this mechanism. (next1104/he/MEMO.md §9)
+- The proposed edits to Z5 and KT_INDEX were not applied; the proposed KT-HE line is a calibration fact, not a kill test as worded, and its numbering is the user's call. (next1104/REVIEW_NEXT1104_BATCH.md §2)
+
+*Documents:*
+
+- [`next1104/he/MEMO.md`](docs/next1104/he/MEMO.md) md5 1c29045714b12130266811ff27f3ceeb (original 7351bbb1515d17aeadfb4198362edf81)
+- [`next1104/he/PREREG.md`](docs/next1104/he/PREREG.md) md5 a4f3f055dd174dc710236d8a9850e9ef (original 32c18e2091b0c598537e1eebce8b1ed2)
+- [`next1104/he/PREREG_AMEND.md`](docs/next1104/he/PREREG_AMEND.md) md5 30af6e7d2710ab0722978e7206e1d7ac (original 30af6e7d2710ab0722978e7206e1d7ac)
+- [`next1104/he/PROPOSED_EDITS.md`](docs/next1104/he/PROPOSED_EDITS.md) md5 f6350c9e49cf804d38a9a1e7b109a60f (original f6350c9e49cf804d38a9a1e7b109a60f)
+- [`next1104/REVIEW_NEXT1104_BATCH.md`](docs/next1104/REVIEW_NEXT1104_BATCH.md) md5 579f125fb5f5e0874cd58ab1207fd9ea (original 88090114dc591defe442772d387982ec)
+
+### SQ-1: The square construction
+
+Status **CLOSED-NO**; 2026-11-05 to 2026-11-05; kill tests KT81; obstructions sign-source-Z.
+
+Can a construction supply ESC-1's remaining target, (α) horizontal components meeting every prime, (β) closed curves beyond fibres and (γ) a pairing built from the Euler product and not read off R, together with Theorem T's (W1)–(W4), when ζ has infinitely many zeros and Theorem T uses bounded rank?
+
+*Verdict:* NO under KT-SQ1 v2.1 (KT81): no construction meets items 2–7. Item 4 fails for the Hecke towers (Lemma H′), for the cyclotomic/Habiro completion (Theorem H1, with the trace-formula kernel) and for rr (§4.3). bb PASS (REVIEW_GATE_SQ1); closed NO on the user's approval. Not progress on RH. (sq1/GATE_SQ1.md §3)
+
+*Established:*
+
+- [PROVED] Lemma W: Weil's form R has infinite rank on every window, so a finite-genus level pairing is a finite-rank approximation of −R; truncation by zeros is KT1, and truncation by primes does not truncate zeros. The burden is a prime-defined, finite-rank level pairing converging pointwise to −R with an archimedean part fixed by the geometry. Scope: bb ✓ (REVIEW_SQ1_GROWTH, Delta): the truncated rank equals the number of distinct non-real zeros with ρ, ρ̄ counted separately (bb's first precision withdrawn). (sq1/growth/MEMO.md §6.4)
+- [CONDITIONAL] Theorem Z: for a square of the pre-registered type S, the case is decided by liminf N(T(n))/n = 0 (B_n bounded away from 0): for couplings with N(T(n)) = o(n) (towers) the forced rank growth is below the tolerated growth, so infinite genus (W2) is not the obstruction for towers; for N(T(n)) ≥ ηn the Theorem-T route for type S closes (Theorem S), as an inference, not a statement about squares. Scope: a conditional theorem (bb): its positivity conclusion holds only if a type-S square exists, which is the whole problem; early stop (a) correctly NOT triggered. (sq1/growth/MEMO.md §6.2)
+- [CONDITIONAL] Lemma H′: Hecke-generated configurations on modular towers cannot match R: Hecke self-adjointness and T_mT_n = Σ d T_{mn/d²} are incompatible with the dilation group, with error floors ≥ 0.027 (prime comb) and ≥ 0.034 (smeared window target), uniformly in odd level, class, spectral weights and global normalisation. Scope: CONDITIONAL, for non-squarefree odd N, on Menares Cor 3.8 / Shimura Prop 3.32 (unread); N squarefree PROVED (towers along prime levels closed, bb Q1); odd levels only; both floors Arb-certified; for the canonical label scalings m^{−1/2} and σ(m)^{−1/2}, other label scalings K1-excluded; bb: theorem-grade for both targets (REVIEW_SQ1_TOWER, Delta); the scattering-function sentence is the track's CITED-READ, not read by bb. (sq1/GATE_SQ1.md §1)
+- [PROVED] Theorem H1: on the cyclotomic/Habiro configuration, R*_+-equivariance of the radial completion forces the Toeplitz form in log(n/m), blind to deg C_n = φ(n); equivariance fixes the form, not the kernel. Scope: bb ✓ by hand, with Q1: the kernel's uniqueness comes only from the cited trace formula; the datum assignment (scaling by n) is W2 §5.2's design, CITED-RECORD (bb). (sq1/GATE_SQ1.md §1)
+- [CERTIFIED] With the kernel of the cited trace formula (Weil's Γ_ℝ term), the candidate Gram R0 has λ_min(ζ) < 0 on 7 of 12 distinct window families (R0 passes F8–F12); any other kernel, including a conductor shift that passes every family for c > 1.26, is a parameter not fixed by the geometry (K1). The radial completion raises the numerical rank to full: the rank is not the issue, the sign is lost. Scope: λ_min certified on the listed families; the kernel identification is CITED-RECORD (Connes 1999 / Meyer 2005 as transcribed in W2), which bb did not read; R0 does not fail at every informative window (bb E1). (sq1/habiro/MEMO.md §4)
+- [PROVED] Theorem R: for the cyclotomic configuration and every effective D, deg R_D = h⁰_θ − h¹_θ = −½(D, D + K) with the cyclotomic Gram, where (K + C_n)·C_n = log|d_n| (the different) and K_λ·C_n = φ(n) log λ is archimedean; the cyclotomic Gram is the gluing (CRT) index of the structure orders. It is the first RR-type identity on this round's record with a prime-defined quadratic term and no fitted parameter. Scope: EXACT on 1248 divisors; bb by hand and by independent exact computation; 'the first on this round's record' is bb's scope (G5). (sq1/rr/MEMO.md §3)
+- [PROVED] The He-shape surface Riemann–Roch fails on A¹_ℤ: the surface quadratic term is the normal-bundle degree, algebraically trivial and so purely archimedean, and no C¹ metric on the unit-circle fibre reproduces the cyclotomic cross terms. Scope: for C¹ metrics (orbit-sum / Möbius argument, bb's proof); merely continuous metrics are open; the needed jet scale λ_N ≳ N^0.82 at N = 2520 is COMPUTED, ratio rising, not proved unbounded. (sq1/rr/MEMO.md §4)
+- [CERTIFIED] The W2 §4.2 Habiro negative on F1 (labels 1–12, s = 0.04; the baseline window Gram fails on ζ) is kernel-checked (witness v), so any future positive window Gram on that window is measured against a kernel-checked negative. Scope: KERNEL-CHECKED (Lean v4.34.1 + nanoda), one W2 §4.2 window only (habiro_w12_s004); the other §4.2 families are Arb-certified, not kernel-checked; bb PASS; the seam is the Arb enclosure of the W2 formula as coded. (sq1/telp/MEMO.md §4)
+
+*Open:*
+
+- CM-discriminant configurations on modular curves (no mechanism); a dilation-structured configuration whose geometry-fixed archimedean completion gives the right sign; Theorem R's identity extended to a surface Riemann–Roch on an ambient other than A¹_ℤ; whether rr's 'no C¹ metric' extends to continuous metrics. (sq1/GATE_SQ1.md §4)
+
+*Documents:*
+
+- [`sq1/GATE_SQ1.md`](docs/sq1/GATE_SQ1.md) md5 f8b35849cf370fd9913f10b02e62ca61 (original f8b35849cf370fd9913f10b02e62ca61)
+- [`sq1/PLAN.md`](docs/sq1/PLAN.md) md5 29e839d7e782d35753904c0b636671df (original 29e839d7e782d35753904c0b636671df)
+- [`sq1/RULES.md`](docs/sq1/RULES.md) md5 a6cfdb875e27b14a5879db4422756fe6 (original 22f8466938d6b6913401839fbebe5113)
+- [`sq1/growth/MEMO.md`](docs/sq1/growth/MEMO.md) md5 b75148dcd3b72ae123d645e23ec87e8c (original 406500182afd14c7619e60138ab0ca71)
+- [`sq1/growth/PREREG.md`](docs/sq1/growth/PREREG.md) md5 379f9b0c3d1fac7e997ac41639374bd7 (original 06a0446640a2fa39d0504b810ce3d4a4)
+- [`sq1/habiro/MEMO.md`](docs/sq1/habiro/MEMO.md) md5 e6cd15f945e9e3fc473915faca0bfb5c (original ace0e620047f951673bde566b618500c)
+- [`sq1/habiro/PREREG.md`](docs/sq1/habiro/PREREG.md) md5 6d3ee07463f41365eacb1d162f7e8756 (original 9f3524b8b8b90817851de9dfd9d5622d)
+- [`sq1/habiro/PREREG_AMEND.md`](docs/sq1/habiro/PREREG_AMEND.md) md5 fc9bcfc7336b9ad8374d85ebf456fbb3 (original fc9bcfc7336b9ad8374d85ebf456fbb3)
+- [`sq1/rr/MEMO.md`](docs/sq1/rr/MEMO.md) md5 5c2197750f1af02c50778567f22e9449 (original d91281d9c95aca51926c86d17f17f0c2)
+- [`sq1/rr/PREREG.md`](docs/sq1/rr/PREREG.md) md5 6793dcb581df3b2ea977dbc909864d70 (original 6793dcb581df3b2ea977dbc909864d70)
+- [`sq1/telp/MEMO.md`](docs/sq1/telp/MEMO.md) md5 22af5ab3ea24902c0672cac835814259 (original a428944d438816ef993dc1ee48e2911c)
+- [`sq1/telp/PREREG.md`](docs/sq1/telp/PREREG.md) md5 39f34472d5ac3781cc474388a167eb0e (original 759a5e832bdac7e933103592465ce342)
+- [`sq1/tower/MEMO.md`](docs/sq1/tower/MEMO.md) md5 ee38ff15f2af5423d75ead662ddb4888 (original a88c7eb9d5b8ed4c16be285f86f5443f)
+- [`sq1/tower/PREREG.md`](docs/sq1/tower/PREREG.md) md5 d01cb2b8718c3b9baf1af6921d3a4193 (original d01cb2b8718c3b9baf1af6921d3a4193)
+- [`sq1/tower/PREREG_AMEND.md`](docs/sq1/tower/PREREG_AMEND.md) md5 927d50d45d0bb03b14cd20b94be24046 (original 927d50d45d0bb03b14cd20b94be24046)
+- [`sq1/REVIEW_GATE_SQ1.md`](docs/sq1/REVIEW_GATE_SQ1.md) md5 dab118bdfd10b38a801239d5bcc3bad0 (original dab118bdfd10b38a801239d5bcc3bad0)
+- [`sq1/REVIEW_KT_SQ1.md`](docs/sq1/REVIEW_KT_SQ1.md) md5 b5103e7ec6344166f3b8c96c7ab262da (original b5103e7ec6344166f3b8c96c7ab262da)
+- [`sq1/REVIEW_SQ1_CLOSURE.md`](docs/sq1/REVIEW_SQ1_CLOSURE.md) md5 4ccfa04796828a079ae86426d91c2791 (original 9caf069bfd634fdfb1190e6c937a40ad)
+- [`sq1/REVIEW_SQ1_GROWTH.md`](docs/sq1/REVIEW_SQ1_GROWTH.md) md5 83e5544de0e3cf2ebc2a5ca0b7052190 (original 83e5544de0e3cf2ebc2a5ca0b7052190)
+- [`sq1/REVIEW_SQ1_HABIRO.md`](docs/sq1/REVIEW_SQ1_HABIRO.md) md5 eaae818115e5a82801e52ad4c804a300 (original d367cb55f2f0fa036538758b3f2313cf)
+- [`sq1/REVIEW_SQ1_RR.md`](docs/sq1/REVIEW_SQ1_RR.md) md5 afb7f78187b5ed330eecc75efb7104de (original 63e79a6cb3101c0614902eb32a520bfa)
+- [`sq1/REVIEW_SQ1_TELP.md`](docs/sq1/REVIEW_SQ1_TELP.md) md5 6a194b946022703cb02f92284398dc30 (original 6a194b946022703cb02f92284398dc30)
+- [`sq1/REVIEW_SQ1_TOWER.md`](docs/sq1/REVIEW_SQ1_TOWER.md) md5 e3488198ddd6b3a324e59c590eb36425 (original e3488198ddd6b3a324e59c590eb36425)
+
+### SQ-2: Building the pairing
+
+Status **CLOSED-NO**; 2026-11-05 to 2026-11-05; kill tests KT82; obstructions sign-source-Z.
+
+Can a pairing on classes D_n be built from commuting Frobenius lifts (λ-structures) on CM abelian schemes, defined from the primes and the geometry, of finite rank at each level with rank growing, converging pointwise to −R_K, with an archimedean part fixed by the geometry and the right sign at every level, so as to meet KT81?
+
+*Verdict:* NO under KT81 + S1–S4: every construction fails item 4 (cal Thm C, cm Thms B/C, lam Prop F/D, ltower Thm O + Lemma W, kun Thm K, metric Thms M/T); S1 fails everywhere; S2 is met only vacuously or not at all. bb PASS (REVIEW_GATE_SQ2); closed NO on the user's approval. Not progress on RH. (sq2/GATE_SQ2.md §3)
+
+*Established:*
+
+- [NOT-A-PROOF] On genuine positive-genus varieties, a dilation law from commuting Frobenius lifts (λ-structures) occurs only for CM abelian schemes over O_K (real-quadratic bases: surfaces open at source), none over ℤ. Scope: a classification read at source (Borger, Borger–de Smit, Gurney, Borger–Gurney), CITED-READ by the track and not re-proved; bb did not read the sources (REVIEW_SQ2_LAM §Classification) and re-derived only the one-line genus-1 non-existence over ℤ[1/M]. (sq2/lam/MEMO.md §2)
+- [PROVED] Theorem C: on E^k every arithmetic intersection number of k+1 symmetric, canonically (cubical/Néron) metrized bundles is 0; the graphs Γ_α and every geometric polarisation are such, so with the canonical (λ-invariant) metrics the design's Gram is identically 0 at every level. Scope: = Yuan–Zhang 1304.3538 Ex 1.4(3), CITED-READ; bb line by line, without re-reading YZ; reading K1 as the canonical metrics is a K1 stance, not a theorem (bb L2: Fubini–Study on ℙ¹_ℤ is natural and not λ-invariant). (sq2/cal/MEMO.md §3)
+- [PROVED] Theorem M, the canonical-height mirror: on an arithmetic surface, changing the admissible metric moves the Gram of any horizontal family by a rank-≤2 form, so the prime side never enters a metric change and is mirrored by the product formula in every admissible theory; transported metrics on E × E give a rank-2 form (the pole plane when H ∈ ℍ) plus a negative identity (Theorem T). Scope: bb line by line; 'admissible' means one probability measure for all classes (per-class constants allowed); arithmetic surfaces only, and E × E only through Theorem T (transported metrics, Ĥ canonical); exact vanishing remains the λ-invariant case; a per-class measure is a free function, posited (K1). (sq2/metric/MEMO.md §3)
+- [PROVED] On a genuine genus-1 surface the elliptic Habiro torsion multisections carry ζ_K's prime side Λ_K in the finite part at good primes (Prop C), and Faltings–Hriljac (torsion has Néron–Tate height 0) mirrors it away, leaving a full Gram of rank 1 with good reduction everywhere (bounded rank ≤ 1 + #non-identity components otherwise) (Prop D). Scope: good primes only; exact for 𝔭 | 𝔞, with W2's first-step defect otherwise (bb L1); bb line by line and by its own PARI run (21/21 resultant pairs). (sq2/lam/MEMO.md §3)
+- [PROVED] Theorem O: on every λ-compatible family the primitive Gram has rank ≤ 2 and the level Gram rank ≤ 4, so by Lemma W no divisor tower converges to −R_K, smeared or not. Scope: PROVED in the Hermitian model, exact-checked for k ≤ 4; bb by hand; dilation-indexed (one-orbit) families, central one-sided action (bb); Hermitian-model intersection form FROM MEMORY, standard, re-derived by bb; the certified floors (≥ log 5/10 for divisor and codim-k towers) are uniform in the level and parameters, Part B only in the Weil normalisation (bb U1). (sq2/ltower/MEMO.md §3)
+- [PROVED] Theorem K: the codim-k graph classes have pure Beauville weight 0, so their canonical arithmetic Gram is 0 in every codimension (K1 explicit; K2 rule). Scope: Theorem K and the K2 rule bb ✓; Prop W1 is CONDITIONAL and not used. (sq2/kun/MEMO.md §4)
+- [NOT-A-PROOF] No arithmetic Hodge index theorem in codim ≥ 2 is on record for abelian schemes (Künnemann 1995 reduces it to Beilinson's B, C, D_p and proves D_1; open as of Oct 2026, Gu Conj 1.1). Scope: literature survey CITED-READ by the track; bb did not read the sources. (sq2/kun/MEMO.md §2)
+- [PROVED] On E × E with CM by O_K: Γ_α·Γ_β = N(α − β), an exact dilation law whose primitive part is negative definite of rank 2 (Theorem A); with canonical metrics, over K′ = K(E[12]) (good reduction everywhere, Serre–Tate), the arithmetic Gram is N(α − β)·λ(Ĥ) for every auxiliary Ĥ, 0 for the polarisation (Theorem B); a row's kernel is four characters of K^× and no |r|^{it}, t ≠ 0, occurs at any level (Theorem C), so the pairing carries no information about zeros. Scope: bb ✓ (REVIEW_SQ2_CM); Theorem A also checked exactly on 186 labels; Theorem B's good reduction over K′ is taken from Serre–Tate, FROM MEMORY in the memo; Theorem C is per level, the tower being closed by rank ≤ 4 + Lemma W and ltower's floor (bb M3). (sq2/GATE_SQ2.md §1)
+- [CERTIFIED] Every entry of the 3×3 block {Γ_1, Γ_π, Γ_π²} is 0 by the product formula: per torsion annihilator δ the canonical archimedean part is −log N(δ) and the finite part +log N(δ). Scope: the distribution relation certified on six δ, set totals 0 within 1e-76; the primitive split is PROVED modulo the cited distribution relation (bb); the finite/archimedean split is not intrinsic, only the totals are. (sq2/cm/MEMO.md §0a)
+- [CALIBRATION] On ℚ(√−5) both targets (End(E), giving EP5, and the isogeny class, giving ζ_{ℚ(√−5)}) fail at the same steps as h = 1: the design cannot tell an RH-false target from an RH-true one (closure rule (i) fails; S4 MET, no false pass). Scope: the EP5 within-family counterfeit on ℚ(√−5). (sq2/GATE_SQ2.md §2 item 5)
+
+*Open:*
+
+- A non-admissible Green's function (a free function, so posited under K1), or settings outside surfaces and transported metrics. (sq2/GATE_SQ2.md §4)
+- On E × E, the decay of the non-canonical-Ĥ trace term is a sketch. (sq2/REVIEW_SQ2_METRIC.md §R1)
+- The bad primes in the torsion-multisection family (lam Prop C covers good primes only). (sq2/GATE_SQ2.md §4)
+
+*Documents:*
+
+- [`sq2/GATE_SQ2.md`](docs/sq2/GATE_SQ2.md) md5 383be2447336807fd151d0b6cfd31366 (original 383be2447336807fd151d0b6cfd31366)
+- [`sq2/PLAN.md`](docs/sq2/PLAN.md) md5 28d27d8d10b3d54ce588d9b7baba3ac9 (original 28d27d8d10b3d54ce588d9b7baba3ac9)
+- [`sq2/RULES.md`](docs/sq2/RULES.md) md5 fd3bb2c297f903627ee86575aced4424 (original eac63f881aa71e396b0578230514683e)
+- [`sq2/cal/MEMO.md`](docs/sq2/cal/MEMO.md) md5 6752f36e5661f22d7070579e5412dbf1 (original 5b522c2e44a091b1836071ba2a1475aa)
+- [`sq2/cal/PREREG.md`](docs/sq2/cal/PREREG.md) md5 f79addfb49b7a466d894e2c8f4c10a02 (original f79addfb49b7a466d894e2c8f4c10a02)
+- [`sq2/cal/PREREG_AMEND.md`](docs/sq2/cal/PREREG_AMEND.md) md5 50df77274d8f45dc23865c2fe35885b5 (original 50df77274d8f45dc23865c2fe35885b5)
+- [`sq2/cm/MEMO.md`](docs/sq2/cm/MEMO.md) md5 32a06700ba6ad3ea0ef287ed08da7c83 (original 13e597742f92825614d34014d238ba51)
+- [`sq2/cm/PREREG.md`](docs/sq2/cm/PREREG.md) md5 7966359844db6d5035b667e114754ada (original 7966359844db6d5035b667e114754ada)
+- [`sq2/cm/PREREG_AMEND.md`](docs/sq2/cm/PREREG_AMEND.md) md5 9c65ec375f31d6419bf31bf326c08d42 (original 9c65ec375f31d6419bf31bf326c08d42)
+- [`sq2/cm/PREREG_AMEND2.md`](docs/sq2/cm/PREREG_AMEND2.md) md5 532f679156a99ea967237b06f30da31b (original 532f679156a99ea967237b06f30da31b)
+- [`sq2/cm/PREREG_AMEND3.md`](docs/sq2/cm/PREREG_AMEND3.md) md5 f325e672f274d40d3e7ebb3077342586 (original f325e672f274d40d3e7ebb3077342586)
+- [`sq2/cm/PREREG_AMEND3b.md`](docs/sq2/cm/PREREG_AMEND3b.md) md5 6db7d90ff1137fe5bb7a83210bef9e6b (original 6db7d90ff1137fe5bb7a83210bef9e6b)
+- [`sq2/kun/MEMO.md`](docs/sq2/kun/MEMO.md) md5 c5e971d42443f7b9569d9654fe3ec290 (original 334dd0c9e558c6a3e082dba9e82fb0e9)
+- [`sq2/kun/MEMO_ADD1.md`](docs/sq2/kun/MEMO_ADD1.md) md5 c370cfbb20b53a5c5a8fe17199a4d3ec (original c370cfbb20b53a5c5a8fe17199a4d3ec)
+- [`sq2/kun/PREREG.md`](docs/sq2/kun/PREREG.md) md5 c7eb56e5a2dc20dc1f06809dd3cc69fb (original c7eb56e5a2dc20dc1f06809dd3cc69fb)
+- [`sq2/lam/MEMO.md`](docs/sq2/lam/MEMO.md) md5 2ecd6b0008ea877bd808af18f0dd5ac4 (original 73246f3489704851f3e01c6ac9cd30ad)
+- [`sq2/lam/PREREG.md`](docs/sq2/lam/PREREG.md) md5 15ff9fe4f448f8fab37cd6def97d509f (original 15ff9fe4f448f8fab37cd6def97d509f)
+- [`sq2/ltower/MEMO.md`](docs/sq2/ltower/MEMO.md) md5 5d011d5c283e273900dcb7ea369de254 (original 310ccfa2f9dc2cc9b62d712722ee2d3f)
+- [`sq2/ltower/PREREG.md`](docs/sq2/ltower/PREREG.md) md5 68d492d8d71ee1060785a5278914d179 (original 68d492d8d71ee1060785a5278914d179)
+- [`sq2/ltower/PREREG_AMEND.md`](docs/sq2/ltower/PREREG_AMEND.md) md5 6923e1546c61abb629bbbcd752de300e (original 6923e1546c61abb629bbbcd752de300e)
+- [`sq2/metric/MEMO.md`](docs/sq2/metric/MEMO.md) md5 45478283007bbeeb6a64e7555dc67ef9 (original 45478283007bbeeb6a64e7555dc67ef9)
+- [`sq2/metric/PREREG.md`](docs/sq2/metric/PREREG.md) md5 3eafbf591f9b5f6c88236a550738360b (original 3eafbf591f9b5f6c88236a550738360b)
+- [`sq2/metric/PREREG_AMEND.md`](docs/sq2/metric/PREREG_AMEND.md) md5 17fb998a1a777770ad63a2e8b7789caa (original 17fb998a1a777770ad63a2e8b7789caa)
+- [`sq2/REVIEW_GATE_SQ2.md`](docs/sq2/REVIEW_GATE_SQ2.md) md5 5c9c04bdc7e706ceef89a67fc44bd323 (original 5c9c04bdc7e706ceef89a67fc44bd323)
+- [`sq2/REVIEW_SQ2_CAL.md`](docs/sq2/REVIEW_SQ2_CAL.md) md5 4f779d54f62be85accc922ff83c6b8fa (original 4f779d54f62be85accc922ff83c6b8fa)
+- [`sq2/REVIEW_SQ2_CLOSURE.md`](docs/sq2/REVIEW_SQ2_CLOSURE.md) md5 6aef78361ce0dd40cebe30eca2b6be1b (original bcb6b0c515669e86ebc9dc4ee5cfb811)
+- [`sq2/REVIEW_SQ2_CM.md`](docs/sq2/REVIEW_SQ2_CM.md) md5 da658e932b33283496fb8554c210c309 (original da658e932b33283496fb8554c210c309)
+- [`sq2/REVIEW_SQ2_KT.md`](docs/sq2/REVIEW_SQ2_KT.md) md5 33ccea91673b5a5d06e2f0965f64ddcb (original 8417b88f81bd73619c7470de3acb8857)
+- [`sq2/REVIEW_SQ2_KUN.md`](docs/sq2/REVIEW_SQ2_KUN.md) md5 1c99c02602347ef78bb543f333ff3411 (original 1c99c02602347ef78bb543f333ff3411)
+- [`sq2/REVIEW_SQ2_LAM.md`](docs/sq2/REVIEW_SQ2_LAM.md) md5 66c026a0eec7219f31ef110aea2259c4 (original ec54577107c029f4c531ad5e2c47815c)
+- [`sq2/REVIEW_SQ2_LTOWER.md`](docs/sq2/REVIEW_SQ2_LTOWER.md) md5 7479b7dedbbd26d679710af7b2c9b831 (original 7479b7dedbbd26d679710af7b2c9b831)
+- [`sq2/REVIEW_SQ2_METRIC.md`](docs/sq2/REVIEW_SQ2_METRIC.md) md5 b93908897a19d294cf18f9fac787d4de (original b93908897a19d294cf18f9fac787d4de)
+
+## The orthogonal assaults (ORTH-1, ORTH-2)
+
+Two rounds aimed orthogonally at the product-formula mirror that closed SQ-2: adelic degree defects, convexity, height positivity and stability conditions, then poles, quantum-arithmetic and tensor routes; both held open by the user.
+
+Origin: SQ-2's closure (metric Theorem M).
+
+### ORTH-1: An orthogonal assault on the sign source: product-formula defects, convexity, heights of non-torsion objects
+
+Status **HELD-OPEN**; 2026-11-05; kill tests none; obstructions sign-source-Z, precision.
+
+Can a sign source for Weil's form R come from a canonical defect of the product formula, from a positivity theorem for objects of non-zero canonical height, or from a positivity of a different kind (geodesic convexity, stability conditions), proved to lie outside the record's closed obstructions (N1, the canonical-height mirror, Lemma H/H′, Lemma W)?
+
+*Verdict:* NO under KT-ORTH1 v2: no construction passes items 2, 3 and 4 together (heightpos passes item 2); every closure is scoped to its pre-registered class; the open classes have no candidate on record (stab was not assessed: unregistered). Held open by the user (2026-11-05: no CORE edit, no KT number). (orth1/GATE_ORTH1.md §3)
+
+*Established:*
+
+- [PROVED] The product formula's defect is a homomorphism K^× → ℝ in every framework read at source (Theorem L: Chen–Moriwaki adelic curves, BPS/Gubler M-fields, globally valued fields, Sédillot's topological adelic curves); quadratic forms built from it alone, by pairing it with itself or with a posited bilinear form (cases (i)–(ii), class D-lin), are rank one or posited (KT1), so that class closes. Scope: class D-lin only, as registered (PREREG P1, worded per bb L1); the framework definitions are CITED-READ; early stop (a), bb CONFIRMED (REVIEW_ORTH1_DEFECT, a single AI reviewer); case (iii), the defect composed with a canonical bilinear map, is not in this class; the canonical quadratic functional of the local terms (the variance, Theorem C) is a covariance source and reduces to N1; its 'only' is a K1 judgement (bb). (orth1/defect/MEMO.md §6)
+- [PROVED] The geometry-fixed examples (CM 3.2.1–3.2.6, BYDHS (4)) and their algebraic coverings are proper by the identity that is the mirror (Prop F: Chen–Moriwaki's invariance of the arithmetic degree under rational equivalence, whose surface case is metric Theorem M(c)), so their defect is zero. Scope: class D-canon only: the geometry-fixed examples CM 3.2.1–3.2.6, BYDHS (4) and every algebraic covering of them (PREREG P3); CITED-READ at source; early stop (a), bb CONFIRMED (REVIEW_ORTH1_DEFECT). (orth1/defect/MEMO.md §6)
+- [PROVED] For any weights on M_ℚ the defect Gram on the record's families C_d and T_𝔞 is a re-weighted prime side, supported on prime-power label ratios with its sign set by the chosen weights, while R = c(e/d) ≠ 0 at every non-prime-power ratio (c has no rational root), so the defect Gram is never R (Theorem S, the support argument; T_𝔞 at good primes). Scope: class D-fam only (PREREG P2): any weights on M_ℚ (every adelic structure on ℚ; every Chen–Moriwaki covering), the defect Gram on C_d or T_𝔞; the sign is posited (KT1); early stop (a), bb CONFIRMED (REVIEW_ORTH1_DEFECT); non-Galois-invariant archimedean weights on ℚ^ab (O1) are outside it and open. (orth1/defect/MEMO.md §6)
+- [CERTIFIED] For every weight vector the relative distance from R to the defect Gram is ≥ 0.996210463 (pre-registered), and ≥ 0.843088856733 ± 3.1e−13 for every weight vector after freeing the pole plane (A, B, C). Scope: Arb, on labels 1 ≤ d < e ≤ 60 only (1770 pairs), relative to ‖R‖_F; the 0.843 floor (D1) is a post-registration robustness addition matching bb's COMPUTED 266.59; the closure rests on Theorem S's support argument, not on these numbers. (orth1/GATE_ORTH1.md §1)
+- [EQUIVALENCE] In Tate–Connes form (Connes App. II (21)) the zero side is the defect by definition, R = Δ(h ∗ h̃), and its positivity is equivalent to RH for all Grössencharakters (Connes Thm 5); the S-local part on a window is window positivity. Scope: CITED-READ at source (Prop E; the gate, GATE_ORTH1 §2 item 1, states only that the zero side is the defect by definition); early stop (b) (KT1), bb CONFIRMED (REVIEW_ORTH1_DEFECT); the gate drops the memo's 'only' (bb G-3): not proved to be the only such framework. (orth1/defect/MEMO.md §2)
+- [PROVED] In the Lott–Sturm–Villani / Bakry–Émery / Otto class the curvature bound is ζ-free (flat M suffices) and the whole ζ-content sits in the identity Hess F = R, which is N1(c)(ii)'s open object (Theorem C6′). Scope: the LSV/BE/Otto class as registered in PREREG §0 (Lott–Villani (D.11), U ∈ DC_∞); proved from CITED-READ inputs (Lott–Villani, Lott); early stop (a), bb CONFIRMED (REVIEW_ORTH1_CONVEX). (orth1/convex/MEMO.md §1.4)
+- [PROVED] The Bakry–Émery Γ₂ form of a translation-invariant jump structure on the dilation line, integrated against the invariant measure, is a square ‖Lf‖², so it is positive for ζ and for every calibration object alike: zero-blind (Lemma C5(a)). Scope: the C5(a) class only, at the invariant measure (PREREG §2 P4, not §0); bb re-derived it (REVIEW_ORTH1_CONVEX); the Erbar–Maas case ρ ≠ 1 is OPEN. (orth1/convex/MEMO.md §1.5)
+- [EQUIVALENCE] 'R is the Hessian at a point of a convex functional' is equivalent to window positivity with no new input; the flat realisation F = R/2 is R by definition (Prop C1). Scope: early stop (b) (KT1), bb CONFIRMED (REVIEW_ORTH1_CONVEX). (orth1/convex/MEMO.md §1.2)
+- [EQUIVALENCE] The window Weil form is a positive Lévy Dirichlet form plus a rank-2 pole form minus a mass M_L ~ 4e^L (Prop C7), so a curvature argument would have to produce an exponentially growing gap to super-exponential precision, window by window: (Precision). Scope: PROVED by algebra (bb re-derived); a reformulation, not a closure; the TC-1 numbers are the record's window margin restated as r_L = λ_min(H)/M_L (CERTIFIED), not a numerical test of the decomposition (bb C-2); the precision reading is CORE's (Precision), shown by the record's window margin at L = 0.5, 1.0, 1.5 (N = 16) and L = 1 (N = 96), not a uniform theorem. (orth1/convex/MEMO.md §1.6)
+- [PROVED] Theorem HP: for the division points S_m = [m]^{−1}(P) of an integral non-torsion point P, the finite intersection of S_m and S_n at a good prime p is supported on P's elliptic-divisibility primes, with v_p(R(m, n)) = v_p(B_{n−m}) + v_p(B_{n+m}) for coprime labels (d²-scaled for gcd d); the Néron–Tate Gram is mn·ĥ(P), of rank 1 (Lemma W); ζ_K's prime side appears in these families only on torsion, where it is mirrored. ĥ(P) > 0 is derived, so this is the round's one construction that passes item 2; it fails items 3, 4 and 5. Scope: sub-class H-N only, as PREREG §0–§1 state it: ℤ-label division points of a fixed non-torsion P with integral coordinates on a CM elliptic curve over O_K with h_K = 1 (E: y² = x³ − 25x, K = ℚ(i)), at good primes; (ii) at odd good p; the non-coprime d² formula (ii′) PROVED by bb; the torsion clause rests on lam Prop C–D (CITED-RECORD, SQ-2); HP(iii) itself is a sketch (bb); early stop (a), bb CONFIRMED (REVIEW_ORTH1_HEIGHTPOS). (orth1/GATE_ORTH1.md §2 item 3)
+- [NOT-A-PROOF] The registered test on E: y² = x³ − 25x, P = (−4, 6), labels L = {1–9, 11, 13}: support P1 on 55 of 55 pairs, P2 on 257 of 257 cells (237 exact-valuation cells at good p ≠ 3; 20 p = 3 cells in the registered inequality form, all equalities), and the torsion control T1 (lam Prop C) on 10 of 10 pairs in the integral re-run of record (PREREG_AMEND; the first run reported T1 FAIL on all ten pairs, from a normalisation error in the script, not in the predictions). Scope: computed, not certified: exact integer arithmetic (gp, python Fractions), labelled COMPUTED by the memo, nothing Arb-certified; one curve and one point; bb's independent recursion agrees on all 46 coprime and 9 non-coprime pairs. (orth1/heightpos/MEMO.md §5)
+- [NOT-A-PROOF] The Kronecker/Lehmer, Mahler, Zhang/Bilu and related height-positivity rows land on integrality, special values, the zero density of partial sums, or archimedean energies. Scope: a literature reading only: hypotheses written after the reading, so the rows close nothing (PREREG_AMEND §2); the rows are scored in GATE_ORTH1 §1; the Mahler row uses Dubon 2026, an unaudited preprint. (orth1/heightpos/MEMO.md §0)
+- [NOT-A-PROOF] Governance: the convex gate question G-C, as pre-registered, was vacuous (every PSD form is a state form, GNS / Lemma K), so its closure clause was not applied; a gate question must be one that a successful source would fail; hypotheses written after the reasoning close nothing (pre-registration timing checked by mtime). Scope: process record (bb G-6). (orth1/GATE_ORTH1.md §2 item 4)
+
+*Open:*
+
+- defect: O1, non-Galois-invariant archimedean weights on ℚ^ab (Theorem L case (iii) beyond D-fam); O2, uncountable / pseudo-absolute-value bases beyond Nevanlinna. (orth1/GATE_ORTH1.md §1)
+- convex: non-LSV convexity whose convexity theorem carries ζ (Erbar–Maas at ρ ≠ 1, RCD, Fisher–Rao / Hellinger–Kantorovich); no candidate. (orth1/GATE_ORTH1.md §1)
+- heightpos: ideal labels over O_K; h_K > 1 (incl. the ℚ(√−5) S4 check); bad primes; the archimedean part; non-integral P. (orth1/GATE_ORTH1.md §1)
+- stab: stability conditions as a sign source were not assessed (an unregistered note only; DEFERRED, closes nothing); the direction remains open on the record. (orth1/GATE_ORTH1.md §1)
+- Proposed in GATE_ORTH1 §4, not in force; set aside for now by the user's HOLD OPEN (2026-11-05, no CORE edit, no KT number yet): KT83, the CORE note on (Sign source over Z), the optional SYNTHESIS note 2 (iii′). (orth1/GATE_ORTH1.md §4)
+
+*Documents:*
+
+- [`orth1/GATE_ORTH1.md`](docs/orth1/GATE_ORTH1.md) md5 a54decbd926b9d8f3da90304ae26b3c8 (original a54decbd926b9d8f3da90304ae26b3c8)
+- [`orth1/PLAN.md`](docs/orth1/PLAN.md) md5 3952943d6038b9d490441bd54f867e11 (original 3952943d6038b9d490441bd54f867e11)
+- [`orth1/RULES.md`](docs/orth1/RULES.md) md5 59109a9e6ca22d5f1a7b4f642cc57c6c (original 21e04f367114cf2533b2c5484498bf34)
+- [`orth1/convex/MEMO.md`](docs/orth1/convex/MEMO.md) md5 16cdf44c58f28bcaad7e95c7526e67f6 (original d41f780989de0e0fdaeee1a171ac6a77)
+- [`orth1/convex/MEMO_ADDENDUM.md`](docs/orth1/convex/MEMO_ADDENDUM.md) md5 5e5d909cbc8418ed47a9695b710cada3 (original 4080c047c545bb2eba9d76be2e90ff08)
+- [`orth1/convex/PREREG.md`](docs/orth1/convex/PREREG.md) md5 3a8f0518352ac45a10912496364a479f (original 45bfad6bf7d9467031b8774e98d3dcc6)
+- [`orth1/convex/PREREG_LEAD.md`](docs/orth1/convex/PREREG_LEAD.md) md5 dbf545c635ef9bcd186ce35e3f50c3fa (original dbf545c635ef9bcd186ce35e3f50c3fa)
+- [`orth1/convex/VERDICT_V2.md`](docs/orth1/convex/VERDICT_V2.md) md5 a62f5191d3baca1c552f62bc8478cbdc (original a62f5191d3baca1c552f62bc8478cbdc)
+- [`orth1/defect/MEMO.md`](docs/orth1/defect/MEMO.md) md5 bcd30933ed4840859a3d0ec52da5eb79 (original bcd30933ed4840859a3d0ec52da5eb79)
+- [`orth1/defect/PREREG.md`](docs/orth1/defect/PREREG.md) md5 f9589d076457aa22c1965e3d24debd55 (original d7f8b8c2b322dfff4740cf2d4547a5e2)
+- [`orth1/defect/PREREG_LEAD.md`](docs/orth1/defect/PREREG_LEAD.md) md5 93b0a9e0ef8c867830d49da34b469c7a (original 93b0a9e0ef8c867830d49da34b469c7a)
+- [`orth1/heightpos/MEMO.md`](docs/orth1/heightpos/MEMO.md) md5 0ee6b65ae1b8e44f6de3164e9954c907 (original 0ee6b65ae1b8e44f6de3164e9954c907)
+- [`orth1/heightpos/PREREG.md`](docs/orth1/heightpos/PREREG.md) md5 2afce90551a3420fc51ce7d4e0c0f48b (original 2afce90551a3420fc51ce7d4e0c0f48b)
+- [`orth1/heightpos/PREREG_AMEND.md`](docs/orth1/heightpos/PREREG_AMEND.md) md5 01963a4a32e5beaee5184595309d09ed (original 01963a4a32e5beaee5184595309d09ed)
+- [`orth1/heightpos/PREREG_LEAD.md`](docs/orth1/heightpos/PREREG_LEAD.md) md5 9a4f898a406c928df86b6a1a0436d6e1 (original 9a4f898a406c928df86b6a1a0436d6e1)
+- [`orth1/heightpos/VERDICT_V2.md`](docs/orth1/heightpos/VERDICT_V2.md) md5 0e3ec5934f4ac38c7087af761439ff8c (original 0e3ec5934f4ac38c7087af761439ff8c)
+- [`orth1/stab/MEMO.md`](docs/orth1/stab/MEMO.md) md5 c8d331fa06da08e3cfd0950f85a996e4 (original 904633f0ea4f9bec9cacb71aeb9b68fc)
+- [`orth1/stab/NOTE_STAB.md`](docs/orth1/stab/NOTE_STAB.md) md5 a8c9480ed32263ce4745fd24056b1035 (original a8c9480ed32263ce4745fd24056b1035)
+- [`orth1/stab/PREREG.md`](docs/orth1/stab/PREREG.md) md5 4bbcd7efb665c8b78a7de4b51bd9ea15 (original 657fe2cb98548fe58e1f338bbd025679)
+- [`orth1/REVIEW_GATE_ORTH1.md`](docs/orth1/REVIEW_GATE_ORTH1.md) md5 c1d3d3372d05e1a5530f4143a938cd70 (original c1d3d3372d05e1a5530f4143a938cd70)
+- [`orth1/REVIEW_ORTH1_CONVEX.md`](docs/orth1/REVIEW_ORTH1_CONVEX.md) md5 e95098e27d8ade56a455fc491e5ef69f (original e95098e27d8ade56a455fc491e5ef69f)
+- [`orth1/REVIEW_ORTH1_DEFECT.md`](docs/orth1/REVIEW_ORTH1_DEFECT.md) md5 d2a07fd32e44ab89bb2bd0b85cafc978 (original 70e4b514b37bd1b2baf6ac5465933f33)
+- [`orth1/REVIEW_ORTH1_HEIGHTPOS.md`](docs/orth1/REVIEW_ORTH1_HEIGHTPOS.md) md5 02eadc5126b923b041581c3c7df603fe (original 627036ef3d1a64f5b5788ce36a9d1899)
+- [`orth1/REVIEW_ORTH1_KT.md`](docs/orth1/REVIEW_ORTH1_KT.md) md5 f59ad2b50c28574a3f0188934b1465bb (original f59ad2b50c28574a3f0188934b1465bb)
+
+### ORTH-2: A second orthogonal assault: the pole, Deligne's tensor powers, and non-Galois-invariant weights on ℚ^ab
+
+Status **HELD-OPEN**; 2026-11-05; kill tests none; obstructions derived-sign-lost.
+
+Is the loss of sign at ζ's pole forced, or can a K1-fixed treatment of the pole keep a sign that still carries ζ's zeros? Does Deligne's Weil I mechanism (real coefficients, Rankin squaring, Landau's first real singularity, tensor powers k → ∞) have an analogue over Spec ℤ whose limit constrains Re ρ? Do non-Galois-invariant archimedean weights on ℚ^ab (ORTH-1's open class O1) give a sign source?
+
+*Verdict:* NO under KT-ORTH2: no construction passes items 2, 3 and 4 together (pole P1 passes item 2 and is blind, Prop B); every closure is scoped to its pre-registered class; P4 is not a candidate (its positivity is posited, not derived, so item 2 fails). Held open by the user (2026-11-05: no CORE edit, no KT number). (orth2/GATE_ORTH2.md §3)
+
+*Established:*
+
+- [PROVED] The pole sub-classes close: P1 (pole dropped) has a kernel ≥ 0 for every θ and for every Λ ≥ 0 system, BDR-deletion included, with its Landau point at s = 1, so it is blind (Prop B); P2 (pole kept as a correction) sums to K_θ, which is signed, and at log level is R by definition; every registered pole removal in P3(H) has sign-changing coefficients (Theorem C). Scope: the registered sub-classes P1, P2 and P3(H) (H0–H2) of class P only (PREREG §0); early stop (a), each on a registered prediction; 6″ MET; bb CONFIRMED (REVIEW_ORTH2_POLE). (orth2/GATE_ORTH2.md §1)
+- [PROVED] For every θ > 0 Suzuki's archimedean kernel g_θ changes sign somewhere on (0, ∞), through exp(−2θ/(s−1)) (Theorem W), and K_θ itself is signed for every θ > 0 (Theorem C with D = s − 1), while the Γ-part Γ_θ is a positive measure (Prop 1). In class P the factor that carries the pole is signed (Theorem W / Lemma R), and a factor that cancels it is signed when the removal is in P3(H) (Theorem C for the cancelling branch; combined in Theorem S). Scope: class P; Theorems W and S are post-PREREG, so they are results that close nothing (6″); Theorem S does not show that no argument from prime data could prove positivity (bb P-2); bb CONFIRMED (REVIEW_ORTH2_POLE). (orth2/GATE_ORTH2.md §2 item 1)
+- [CERTIFIED] Certified negatives of Suzuki's kernel g_θ: 'before log 2' at θ = 2 (B1), with C2 at θ = 3/2 (28/25) and θ = 3 (59/50). Scope: Arb, at the named θ and points only; 'before log 2' at θ = 2 is Lane B1's certificate (CITED-RECORD laneB/b1), not re-run here; g_θ < 0 before log 2 is certified at θ = 2 only. (orth2/pole/MEMO.md §5)
+- [CERTIFIED] First negatives of the registered pole removals at θ = 2: (s−1)ζ density −3.5935634 at x = 1/10, η's a(2) = −2.7725887, the bare P4 density −0.2152401 at x = 1/10. Scope: Arb, at the named θ and points only; the (1 − 3^{1−s})ζ negative at n = 3 is exact (PROVED). (orth2/pole/MEMO.md §3)
+- [PROVED] A Landau line: for a symbol exp(−cF′/F)·B with c > 0, B analytic and zero-free on Re s > σ_B and σ_c > σ_B, Landau's first real singularity is a real pole of F; for ζ it is s = 1, so such positivity carries no zero content. For tensor-power families in T₀ the same holds (Theorem A), and the k → ∞ limit gains nothing in k: the cap κ ≤ (1 − 1/√2)² (twist-free) holds for any per-zero growth input, the t-shape is the input's, and by Theorem B′ a gain beyond width ≍ 1/log t needs an input Beurling systems lack. Scope: pole: the Corollary's hypotheses; pole half: the Corollary follows from Lemmas L and R, both bb ✓ (REVIEW_ORTH2_POLE); its hypotheses are as scoped by bb (REVIEW_GATE_ORTH2 G-2); tensor: sub-class T₀ only (PREREG §1, (T0.1)–(T0.3)); Theorem B given the standard inputs (C_H cited, not re-derived), Theorem B′ via the DMV Beurling system (CITED-RECORD); early stop (a) for T₀, bb CONFIRMED (REVIEW_ORTH2_TENSOR); 6″ md5 log NOT MET, mtime accepted; the registered (L2) was unpassable by a success (6′(a) defect, AMEND2), and the closure rests on the registered P2. (orth2/GATE_ORTH2.md §2 item 2)
+- [CERTIFIED] For the Fejér family Sym^k E_t × Sym^k E_t the log-penalty constant κ_k = (√(2k) − √(k+1))²/(k(k+1)) is CERTIFIED for 2 ≤ k ≤ 64 (maximum at k = 4), and k·κ_k → (√2 − 1)² by the closed form. Scope: Arb, 2 ≤ k ≤ 64 only; the limit follows from the closed form, not from the certificate; κ_k is the log-penalty constant, not the k-cap (1 − 1/√2)². (orth2/tensor/MEMO.md §0)
+- [NOT-A-PROOF] The Weil I step with no analogue: Landau's comparison of local Frobenius eigenvalues with the global pole cannot be formulated inside class T (every local factor is ζ's own), and rationality with known poles is missing. Scope: a reading of Deligne 1974 at source (CITED-READ), inside class T only; an object outside T whose local factors carry ζ's zeros (O4) is OPEN, none on record. (orth2/GATE_ORTH2.md §1)
+- [PROVED] Relocating the pole to β < 1 gives a zero-detector, not a sign source: if the kernel K^{(β)}_θ is ≥ 0 then ζ(s) ≠ 0 for Re s > β (Prop P4), and for every β < 1 the positivity is false at small θ (Lemma S). Scope: Prop P4 registered; Lemma S post-PREREG (closes nothing by 6″) and silent for θ ≥ 1; bb re-derived Prop P4 (REVIEW_ORTH2_POLE); at β = 1/2 the positivity is posited, an RH-strength hypothesis, so item 2 fails. (orth2/GATE_ORTH2.md §2 item 3)
+- [NOT-A-PROOF] The registered scan C5 (θ = 2, β = 1/2) found K^{(1/2)}_2 positive on (0, 4] (minimum 0.39 at x = 0.01, Outcome B), and DH's P4 kernel positive on the window (0, 9), though Prop P4 forces it negative somewhere. Scope: computed, not certified (float scans); Outcome B leaves P4 OPEN per the PREREG. (orth2/pole/MEMO.md §0)
+- [PROVED] On the 𝔾_m-torsion family every case-(iii) defect Gram is an integral of log|cyclotomic unit| (complex L(1, χ) values) against a posited archimedean measure, plus a re-weighted prime side; it vanishes exactly on infinitely many pairs while R ≠ 0, so 'R ≥ c·Q with Q ≥ 0 PROVED' is never met (Theorems Q, Z). Scope: class Q0 only (H1–H3, PREREG §0); early stop (a), bb CONFIRMED on mtime evidence (6″ md5 log NOT MET, REVIEW_ORTH2_QAB); the Kummer–Dirichlet formula was corrected and re-certified post-registration after bb Q-2; the L(1, χ) form is PROVED for primitive χ and CERTIFIED (complex balls, post-review) at 10 (f, n); the imprimitive Euler factor in general is FROM MEMORY, not load-bearing; on prime-power rows the integrand is a cyclotomic number, not a unit. (orth2/GATE_ORTH2.md §2 item 4)
+- [CERTIFIED] For every archimedean measure in class Q0, ‖R − Q_S‖/‖R‖ ≥ 0.81224 (≥ 0.67057 with the pole plane freed per level). Scope: Arb, ordered pairs 1 ≤ d ≠ e ≤ 60, non-prime-power rows, via the per-level relaxation; the pole-freed floor is from run v2, after a dependent column was dropped (a deviation from PREREG §3; same span, bb accepted; v1 output not kept). (orth2/qab/MEMO.md §0)
+- [NOT-A-PROOF] Governance: two of three tracks missed the pre-run md5 log because the lead amendment reached them after they had finished (bb accepted the mtime evidence); tensor's registered k → ∞ test was unpassable by a success; lesson: send lead amendments before launching agents and have bb pre-check each PREREG test for passability. Scope: process record. (orth2/GATE_ORTH2.md §2 item 5)
+
+*Open:*
+
+- pole: is K^{(1/2)}_θ ≥ 0 for all x, for some θ ≥ 1? (a posited, RH-strength positivity; whether RH implies it is unknown; no derivation route on record); EP5 beyond n = 2000; the G calibration not run. (orth2/GATE_ORTH2.md §1)
+- tensor: T ∖ T₀ (shifts at a zero's ordinate, O5; non-T₀ families for the k → ∞ test); real zeros of Dirichlet L (O3); an object outside T whose local factors carry ζ's zeros (O4); keeping the other zeros (circular). (orth2/GATE_ORTH2.md §1)
+- qab: non-torsion points on ℚ̄; non-𝔾_m B (Siegel / elliptic units, where S4 enters); point-dependent weights; the diagonal; ORTH-1's O2. (orth2/GATE_ORTH2.md §1)
+- Held open by the user (2026-11-05). If later closed: KT84 by the rule or KT83 as an exception; CORE candidates (a) (Derived sign lost) (ii) and (b) the Landau line, conditional on a close. (orth2/GATE_ORTH2.md §4)
+
+*Documents:*
+
+- [`orth2/GATE_ORTH2.md`](docs/orth2/GATE_ORTH2.md) md5 d444ed0e4c8a34294532f1472508cd27 (original d444ed0e4c8a34294532f1472508cd27)
+- [`orth2/PLAN.md`](docs/orth2/PLAN.md) md5 8922611a1d77730be1219cbbf63722a0 (original 8922611a1d77730be1219cbbf63722a0)
+- [`orth2/PREREG_LOG.md`](docs/orth2/PREREG_LOG.md) md5 269ace7090b9caf017f38293ddd4451e (original 269ace7090b9caf017f38293ddd4451e)
+- [`orth2/RULES.md`](docs/orth2/RULES.md) md5 41fa388a2ec640eb3696b3d129cb4fe4 (original f0269b86340346d45a9f9fdd8ed83da2)
+- [`orth2/pole/CORE_DELTA_PROPOSAL.md`](docs/orth2/pole/CORE_DELTA_PROPOSAL.md) md5 bf83f0152c7888bbd7d9aa03b7129e9a (original bf83f0152c7888bbd7d9aa03b7129e9a)
+- [`orth2/pole/MEMO.md`](docs/orth2/pole/MEMO.md) md5 4ce511ac44785544cab83cb0cc8abc20 (original 4ce511ac44785544cab83cb0cc8abc20)
+- [`orth2/pole/PREREG.md`](docs/orth2/pole/PREREG.md) md5 838e0db668c3e1c9216649e77ddfebf9 (original 2e5fead0c5f20da54be89b6eac341971)
+- [`orth2/pole/PREREG_LEAD.md`](docs/orth2/pole/PREREG_LEAD.md) md5 447fbee51342b61ddcdc2b888e4ce0e8 (original 447fbee51342b61ddcdc2b888e4ce0e8)
+- [`orth2/pole/PREREG_LEAD_AMEND.md`](docs/orth2/pole/PREREG_LEAD_AMEND.md) md5 fed7aa5abd3f4eec8d74c7a5cd062359 (original fed7aa5abd3f4eec8d74c7a5cd062359)
+- [`orth2/qab/MEMO.md`](docs/orth2/qab/MEMO.md) md5 bf9df2f05d0001df3888aa4e585e51d5 (original 30e3f1e56afaf38ca8a41f55a26dfbfb)
+- [`orth2/qab/PREREG.md`](docs/orth2/qab/PREREG.md) md5 74c82b529e29155eef45ada832ca439d (original e8881b365ca16c6c05a9a6b7261d3e27)
+- [`orth2/qab/PREREG_AMEND.md`](docs/orth2/qab/PREREG_AMEND.md) md5 0f7b9b359b83c295cac3aaceaf3ff17a (original 0f7b9b359b83c295cac3aaceaf3ff17a)
+- [`orth2/qab/PREREG_LEAD.md`](docs/orth2/qab/PREREG_LEAD.md) md5 c6d2385b3ff2802e07750321607bc9fc (original c6d2385b3ff2802e07750321607bc9fc)
+- [`orth2/qab/PREREG_LEAD_AMEND.md`](docs/orth2/qab/PREREG_LEAD_AMEND.md) md5 8b6f05109cd4667d9624f0067b6ea8fb (original 8b6f05109cd4667d9624f0067b6ea8fb)
+- [`orth2/tensor/MEMO.md`](docs/orth2/tensor/MEMO.md) md5 f63c874ac7954e3b7ae4c45e3b58f732 (original f63c874ac7954e3b7ae4c45e3b58f732)
+- [`orth2/tensor/PREREG.md`](docs/orth2/tensor/PREREG.md) md5 626c1754d40a4e27106f970ff813d0c2 (original 736283b0c7b892ff5cab1fcac182010d)
+- [`orth2/tensor/PREREG_AMEND.md`](docs/orth2/tensor/PREREG_AMEND.md) md5 cbbe0c4ce110776602fcb7a747baaf98 (original cbbe0c4ce110776602fcb7a747baaf98)
+- [`orth2/tensor/PREREG_AMEND2.md`](docs/orth2/tensor/PREREG_AMEND2.md) md5 66edfa069d5af41946e67ff583f9b138 (original 66edfa069d5af41946e67ff583f9b138)
+- [`orth2/tensor/PREREG_LEAD.md`](docs/orth2/tensor/PREREG_LEAD.md) md5 6a2617950ab38371e260d4aa2cd4d75c (original 6a2617950ab38371e260d4aa2cd4d75c)
+- [`orth2/tensor/PREREG_LEAD_AMEND.md`](docs/orth2/tensor/PREREG_LEAD_AMEND.md) md5 190e8ebb8b18669f564bc45e46ac2f22 (original 190e8ebb8b18669f564bc45e46ac2f22)
+- [`orth2/REVIEW_GATE_ORTH2.md`](docs/orth2/REVIEW_GATE_ORTH2.md) md5 531bdc2b1f7b50be21b1a39e9711550b (original 531bdc2b1f7b50be21b1a39e9711550b)
+- [`orth2/REVIEW_ORTH2_KT.md`](docs/orth2/REVIEW_ORTH2_KT.md) md5 9e8a1daf7f30e58356fe037ea3ba25af (original 9e8a1daf7f30e58356fe037ea3ba25af)
+- [`orth2/REVIEW_ORTH2_POLE.md`](docs/orth2/REVIEW_ORTH2_POLE.md) md5 66e666041702f43e4517666f3c6629b9 (original 66e666041702f43e4517666f3c6629b9)
+- [`orth2/REVIEW_ORTH2_QAB.md`](docs/orth2/REVIEW_ORTH2_QAB.md) md5 d27b4f8d3d368340048fcd02962821b9 (original d27b4f8d3d368340048fcd02962821b9)
+- [`orth2/REVIEW_ORTH2_TENSOR.md`](docs/orth2/REVIEW_ORTH2_TENSOR.md) md5 6c70be0aac5bac111f95b33d0bd70c1d (original 6c70be0aac5bac111f95b33d0bd70c1d)
+
 ## The window and height-scale rounds (RK-1 to RK-5)
 
 Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see.
@@ -931,12 +1506,12 @@ From a blind three-way exchange: is there one companion configuration that no de
 - **AH: The Alternative Hypothesis.** A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any "statistics ⇒ exclusion" idea must first say what excludes AH. (core/CORE.md Item Alternative Hypothesis (AH)). Closed rounds: TAGTEAM.
 - **DH-direction: The Deuring–Heilbronn direction.** An off-line zero REPELS nearby zeros; near-coincidences and off-line zeros push Λ the same way. (core/CORE.md Item Deuring–Heilbronn direction). Closed rounds: none recorded.
 - **W: (W): the missing lower bound.** RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19). (core/CORE.md Item (W)). Closed rounds: WALL-2, WALL-3.
-- **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: BARRIER-MAP.
-- **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: MQ-1.
+- **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: BARRIER-MAP, ORTH-2.
+- **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: MQ-1, DQ-1.
 - **pole-budget: The pole budget of D-arith gap (a).** The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC). (core/CORE.md Item Pole budget of D-arith gap (a)). Closed rounds: WALL-8.
-- **precision: (Precision).** Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69). (core/CORE.md Item (Precision)). Closed rounds: CX-1, WW-1, KF-1.
-- **reach: (Reach).** Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72). (core/CORE.md Item (Reach)). Closed rounds: CE-1.
-- **sign-source-Z: (Sign source over Z).** Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82). (core/CORE.md Item (Sign source over Z)). Closed rounds: FF-1, QC-1.
+- **precision: (Precision).** Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69). (core/CORE.md Item (Precision)). Closed rounds: CX-1, WW-1, KF-1, DQ-1, NIP-1, ORTH-1.
+- **reach: (Reach).** Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72). (core/CORE.md Item (Reach)). Closed rounds: CE-1, DQ-1.
+- **sign-source-Z: (Sign source over Z).** Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82). (core/CORE.md Item (Sign source over Z)). Closed rounds: FF-1, QC-1, DQ-1, ESC-1, SQ-1, SQ-2, ORTH-1.
 - **theorem-A: Theorem A and lattice support.** A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise. (core/CORE.md Item Theorem A / lattice support). Closed rounds: WALL-5, WALL-8.
 - **two-scales: Two scales.** Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6)). (core/CORE.md Item Two scales). Closed rounds: WALL-7, RK-2, RK-3.
 
@@ -1004,3 +1579,11 @@ From a blind three-way exchange: is there one companion configuration that no de
 | KT71 | MQ-1 | structured large values below 9/13; provisional label KT-MQ1 v2; requires KT70 items 0–7 + Q1–Q4 | core/KT_INDEX.md KT71 |
 | KT72 | CE-1 | the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3 | core/KT_INDEX.md KT72 |
 | KT73 | SYN-1 | combined test for future rounds; provisional label KT-SYN | core/KT_INDEX.md KT73 |
+| KT74 | DQ-1 | Kronecker–Hurwitz twist-invariance of log-n-frequency real-rootedness; bb's lemma, published (⇒) form Alon–Cohen–Vinzant 2303.03201 Cor 3.3; classical. Defining text dq1/REVIEW_DQ1_DIVE.md §6 "Proposed row". | core/KT_INDEX.md KT74 |
+| KT75 | DQ-1 | (DQ-1 S4, Lemma E) Unitary axis = Euler edge: self-adjoint / Lax–Phillips positivity of Eisenstein spectral theory on a congruence surface reaches only Re w ≥ 1; run on the Blaschke fakes b = 0.8, 0.55 and on DH; escape = put the critical line on a unitary axis via CM periods / BG and supply completeness or lower-bound positivity, failing on EP5 = E(i√5,s) at ψ-isotypy. See also KT17(c). | core/KT_INDEX.md KT75 |
+| KT76 | DQ-1 | (DQ-1 Y4) Location-free eigenvector test KT-LF: a Hilbert–Pólya-type sign source states its validity domain for LF, ND and P and names the failing clause for every zoo fake in the triple intersection, which must be fake-free (NG (c)); conditional continuity clause NG (d); calibrators DH κ(1.75) ≥ 2 CERTIFIED, Blaschke F_{1,0.3} COMPUTED, homotopy members; escape = P per arithmetic object, HI as pointer only. | core/KT_INDEX.md KT76 |
+| KT77 | DHZ-1 | Kernel-checked off-line zero of the EP5 fake F = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅): 22 frozen statements incl. F_offline_zero, F_offline_zero_unique, the proved FE (degree 2, conductor 20, root number 1), F_no_euler_product and `barrier`; Comparator ACCEPT on Lean's kernel and nanoda 37cb87b7; must-reject controls; DH target 2 deferred. Defining text dhz1/DHZ1_SCOPE.md §7 KT-DHZ1 v2 with the dated F2 note. | core/KT_INDEX.md KT77 |
+| KT79 | HAR-1 | Haran's ℤ ⊗_F ℤ as M1 escape (1); provisional label KT-HAR1 v2.1, items 0–8 incl. the function-field calibration and the early stop "no new pairing"; round CLOSED at KT1 by its own no-new-pairing stop | core/KT_INDEX.md KT79 |
+| KT80 | NIP-1 | non-invariant positivity as M1 escape (2); provisional label KT-NIP1 v1, items 0–7; Theorem N1: a state-type sign source on window L exists iff the window form is PSD; round closed negative | core/KT_INDEX.md KT80 |
+| KT81 | SQ-1 | a construction supplying ESC-1's target (α) every prime met, (β) curves beyond fibres, (γ) a pairing with finite and archimedean parts fixed by the geometry, plus Theorem T's (W1)–(W4) or the growth version (W2′); provisional label KT-SQ1 v2.1, items 0–8, closure rule (i)–(v); round CLOSED NO | core/KT_INDEX.md KT81 |
+| KT82 | SQ-2 | KT81 applied verbatim to a construction from commuting Frobenius lifts on CM abelian schemes, with S1 ζ/ζ_K content, S2 a genuine cited Hodge index, S3 a locator for the trivial character, S4 the EP5 guard on ℚ(√−5) (End(E)-only must fail; the isogeny-class sum may pass), and the T3 conditions on R_K; round CLOSED NO | core/KT_INDEX.md KT82 |

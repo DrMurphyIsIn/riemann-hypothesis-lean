@@ -359,3 +359,51 @@ id = "KT73"
 round = "SYN-1"
 summary = """combined test for future rounds; provisional label KT-SYN"""
 source = "core/KT_INDEX.md KT73"
+
+[[kt]]
+id = "KT74"
+round = "DQ-1"
+summary = """Kronecker–Hurwitz twist-invariance of log-n-frequency real-rootedness; bb's lemma, published (⇒) form Alon–Cohen–Vinzant 2303.03201 Cor 3.3; classical. Defining text dq1/REVIEW_DQ1_DIVE.md §6 "Proposed row"."""
+source = "core/KT_INDEX.md KT74"
+
+[[kt]]
+id = "KT75"
+round = "DQ-1"
+summary = """(DQ-1 S4, Lemma E) Unitary axis = Euler edge: self-adjoint / Lax–Phillips positivity of Eisenstein spectral theory on a congruence surface reaches only Re w ≥ 1; run on the Blaschke fakes b = 0.8, 0.55 and on DH; escape = put the critical line on a unitary axis via CM periods / BG and supply completeness or lower-bound positivity, failing on EP5 = E(i√5,s) at ψ-isotypy. See also KT17(c)."""
+source = "core/KT_INDEX.md KT75"
+
+[[kt]]
+id = "KT76"
+round = "DQ-1"
+summary = """(DQ-1 Y4) Location-free eigenvector test KT-LF: a Hilbert–Pólya-type sign source states its validity domain for LF, ND and P and names the failing clause for every zoo fake in the triple intersection, which must be fake-free (NG (c)); conditional continuity clause NG (d); calibrators DH κ(1.75) ≥ 2 CERTIFIED, Blaschke F_{1,0.3} COMPUTED, homotopy members; escape = P per arithmetic object, HI as pointer only."""
+source = "core/KT_INDEX.md KT76"
+
+[[kt]]
+id = "KT77"
+round = "DHZ-1"
+summary = """Kernel-checked off-line zero of the EP5 fake F = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅): 22 frozen statements incl. F_offline_zero, F_offline_zero_unique, the proved FE (degree 2, conductor 20, root number 1), F_no_euler_product and `barrier`; Comparator ACCEPT on Lean's kernel and nanoda 37cb87b7; must-reject controls; DH target 2 deferred. Defining text dhz1/DHZ1_SCOPE.md §7 KT-DHZ1 v2 with the dated F2 note."""
+source = "core/KT_INDEX.md KT77"
+
+[[kt]]
+id = "KT79"
+round = "HAR-1"
+summary = """Haran's ℤ ⊗_F ℤ as M1 escape (1); provisional label KT-HAR1 v2.1, items 0–8 incl. the function-field calibration and the early stop "no new pairing"; round CLOSED at KT1 by its own no-new-pairing stop"""
+source = "core/KT_INDEX.md KT79"
+
+[[kt]]
+id = "KT80"
+round = "NIP-1"
+summary = """non-invariant positivity as M1 escape (2); provisional label KT-NIP1 v1, items 0–7; Theorem N1: a state-type sign source on window L exists iff the window form is PSD; round closed negative"""
+source = "core/KT_INDEX.md KT80"
+
+[[kt]]
+id = "KT81"
+round = "SQ-1"
+summary = """a construction supplying ESC-1's target (α) every prime met, (β) curves beyond fibres, (γ) a pairing with finite and archimedean parts fixed by the geometry, plus Theorem T's (W1)–(W4) or the growth version (W2′); provisional label KT-SQ1 v2.1, items 0–8, closure rule (i)–(v); round CLOSED NO"""
+source = "core/KT_INDEX.md KT81"
+
+[[kt]]
+id = "KT82"
+round = "SQ-2"
+summary = """KT81 applied verbatim to a construction from commuting Frobenius lifts on CM abelian schemes, with S1 ζ/ζ_K content, S2 a genuine cited Hodge index, S3 a locator for the trivial character, S4 the EP5 guard on ℚ(√−5) (End(E)-only must fail; the isogeny-class sum may pass), and the T3 conditions on R_K; round CLOSED NO"""
+source = "core/KT_INDEX.md KT82"

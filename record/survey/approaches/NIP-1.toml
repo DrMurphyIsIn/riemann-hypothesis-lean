@@ -1,0 +1,72 @@
+id = "NIP-1"
+title = """Non-invariant positivity"""
+family = "surface"
+question = """M1 §29 lists '(2) non-invariant positivity' as a surviving escape with no decidable first test on record. Is there a positive functional attached to ζ, not defined from the zeros and not invariant under the scaling flow, that supplies a sign for Weil's form?"""
+status = "CLOSED-NO"
+kt = ["KT80"]
+obstructions = ["precision"]
+lean = []
+dates = { opened = 2026-11-03, closed = 2026-11-04 }
+verdict = { text = """Closed negative, gate default NO. Every non-invariant positivity on record or in the literature attached to ζ is (A) a functional whose equality with W is RH itself, (B) a posited condition sufficient for RH, which fails for ζ, or (C) an RH-equivalent norm. By Theorem N1, escape (2) in state form is the (Precision) obstruction wearing a C*-coat. Not progress on RH.""", source = "nip1/SCOPE.md §0" }
+
+[[established]]
+text = """Theorem N1: a state-type sign source (a dilation representation with a positive functional, invariant or not) that reproduces W(f ∗ f̃) on the window of half-width L exists iff the Weil form is positive semidefinite on that window, and its content is the window form and nothing else. So escape (2) in state form is equivalent to window positivity, and existence does not separate ζ from the zoo (DH has a source exactly on L ≤ L* ≈ 1.713)."""
+label = "EQUIVALENCE"
+scope = """PROVED, elementary (Lemma K, Krein's extension for the window form, proved in the scope); bb: the conclusion STANDS and the proof was repaired (R1–R5; REVIEW_NIP1_N1 Add.1: Lemma K PASS, Theorem N1 PASS); object-agnostic, it uses no ζ"""
+source = "nip1/SCOPE.md §2"
+
+[[established]]
+text = """de Branges's positivity conditions (3.1) on H(ξ(1−iz)) and (3.3) are false for ζ: at the zero ρ = 1/2 + i·111.0295…, Re[−ξ′(ρ)ξ(1+ρ)] < 0, and Re[ξ(1+282i)/ξ(2+282i)] < 0."""
+label = "CERTIFIED"
+scope = """Arb ball arithmetic, 450 bits; bb CERTIFIED, PASS (byte-identical re-run, independent mpmath); de Branges's own papers CITED-SECOND via Conrey–Li; the ordinal '34th' is not certified and not load-bearing"""
+source = "nip1/T2/MEMO.md §What is certified"
+
+[[established]]
+text = """Proposition N3: if a Dirichlet series of the family has a zero ρ₀ with real part β₀ > 1/2, every finite combination G of its Nyman–Beurling-type family has ‖χ − G‖ ≥ √(2β₀ − 1)/|ρ₀|: the norm, not a sign, detects an off-line zero, so the equivalence families of class (C) are closed at KT39."""
+label = "PROVED"
+scope = """bb PASS (REVIEW_NIP1_T3); bb did not re-read the cited theorem numbers of the family table this round"""
+source = "nip1/T3/MEMO.md §1"
+
+[[established]]
+text = """For DH, the off-line zero ρ₀ = 0.8085171824… + 85.6993484853…i is certified simple, and its Nyman–Beurling floor is 0.0091655351876034…; the machinery runs unchanged on DH and fails through the zero, at no axiom."""
+label = "CALIBRATION"
+scope = """DH only; Arb, floor certified in (0.00916, 0.00917); bb re-run byte-identical"""
+source = "nip1/T3/MEMO.md §2"
+
+[[open_items]]
+text = """Connes's global reduction (type (A), all primes at once) is not closed by anything here; it is located (the S-locality of the global cut-off; its RH content is Beurling outerness)."""
+source = "nip1/SCOPE.md §6"
+
+[[open_items]]
+text = """Lagarias 2006 was not reached at source; the de Branges remark cites a theorem number from memory and is not load-bearing."""
+source = "nip1/SCOPE.md §6"
+
+[[evidence]]
+path = "nip1/SCOPE.md"
+md5_published = "426d43787d7ce8c47d8188b691d1b54a"
+md5_original = "85fdb5e375393e8a4f5a3b02525d9416"
+
+[[evidence]]
+path = "nip1/T2/MEMO.md"
+md5_published = "af890db620c9c187e1a0a39c24655994"
+md5_original = "af890db620c9c187e1a0a39c24655994"
+
+[[evidence]]
+path = "nip1/T3/MEMO.md"
+md5_published = "cced1c781e297b0a05a84fe87554466a"
+md5_original = "cced1c781e297b0a05a84fe87554466a"
+
+[[reviews]]
+path = "nip1/REVIEW_NIP1_N1.md"
+md5_published = "ac87d68f4d982d948a4679fc03e265a3"
+md5_original = "ac87d68f4d982d948a4679fc03e265a3"
+
+[[reviews]]
+path = "nip1/REVIEW_NIP1_T2.md"
+md5_published = "3b80a935998e73d6ffd2ec30b1ce3966"
+md5_original = "ed0bf836274fb1c25c6715f84777ac73"
+
+[[reviews]]
+path = "nip1/REVIEW_NIP1_T3.md"
+md5_published = "819814f4112915b3679ba5fe6c990f3c"
+md5_original = "48831a2616964f0a5d6f12aefc952bc0"

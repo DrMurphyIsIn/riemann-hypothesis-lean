@@ -1,0 +1,225 @@
+id = "ORTH-2"
+title = """A second orthogonal assault: the pole, Deligne's tensor powers, and non-Galois-invariant weights on ℚ^ab"""
+family = "orth"
+question = """Is the loss of sign at ζ's pole forced, or can a K1-fixed treatment of the pole keep a sign that still carries ζ's zeros? Does Deligne's Weil I mechanism (real coefficients, Rankin squaring, Landau's first real singularity, tensor powers k → ∞) have an analogue over Spec ℤ whose limit constrains Re ρ? Do non-Galois-invariant archimedean weights on ℚ^ab (ORTH-1's open class O1) give a sign source?"""
+status = "HELD-OPEN"
+kt = []
+obstructions = ["derived-sign-lost"]
+lean = []
+related = ["ORTH-1", "SQ-2", "BARRIER-MAP"]
+dates = { opened = 2026-11-05 }
+verdict = { text = """NO under KT-ORTH2: no construction passes items 2, 3 and 4 together (pole P1 passes item 2 and is blind, Prop B); every closure is scoped to its pre-registered class; P4 is not a candidate (its positivity is posited, not derived, so item 2 fails). Held open by the user (2026-11-05: no CORE edit, no KT number).""", source = "orth2/GATE_ORTH2.md §3" }
+
+[[established]]
+text = """The pole sub-classes close: P1 (pole dropped) has a kernel ≥ 0 for every θ and for every Λ ≥ 0 system, BDR-deletion included, with its Landau point at s = 1, so it is blind (Prop B); P2 (pole kept as a correction) sums to K_θ, which is signed, and at log level is R by definition; every registered pole removal in P3(H) has sign-changing coefficients (Theorem C)."""
+label = "PROVED"
+scope = """the registered sub-classes P1, P2 and P3(H) (H0–H2) of class P only (PREREG §0); early stop (a), each on a registered prediction; 6″ MET; bb CONFIRMED (REVIEW_ORTH2_POLE)"""
+source = "orth2/GATE_ORTH2.md §1"
+
+[[established]]
+text = """For every θ > 0 Suzuki's archimedean kernel g_θ changes sign somewhere on (0, ∞), through exp(−2θ/(s−1)) (Theorem W), and K_θ itself is signed for every θ > 0 (Theorem C with D = s − 1), while the Γ-part Γ_θ is a positive measure (Prop 1). In class P the factor that carries the pole is signed (Theorem W / Lemma R), and a factor that cancels it is signed when the removal is in P3(H) (Theorem C for the cancelling branch; combined in Theorem S)."""
+label = "PROVED"
+scope = """class P; Theorems W and S are post-PREREG, so they are results that close nothing (6″); Theorem S does not show that no argument from prime data could prove positivity (bb P-2); bb CONFIRMED (REVIEW_ORTH2_POLE)"""
+source = "orth2/GATE_ORTH2.md §2 item 1"
+
+[[established]]
+text = """Certified negatives of Suzuki's kernel g_θ: 'before log 2' at θ = 2 (B1), with C2 at θ = 3/2 (28/25) and θ = 3 (59/50)."""
+label = "CERTIFIED"
+scope = """Arb, at the named θ and points only; 'before log 2' at θ = 2 is Lane B1's certificate (CITED-RECORD laneB/b1), not re-run here; g_θ < 0 before log 2 is certified at θ = 2 only"""
+source = "orth2/pole/MEMO.md §5"
+
+[[established]]
+text = """First negatives of the registered pole removals at θ = 2: (s−1)ζ density −3.5935634 at x = 1/10, η's a(2) = −2.7725887, the bare P4 density −0.2152401 at x = 1/10."""
+label = "CERTIFIED"
+scope = """Arb, at the named θ and points only; the (1 − 3^{1−s})ζ negative at n = 3 is exact (PROVED)"""
+source = "orth2/pole/MEMO.md §3"
+
+[[established]]
+text = """A Landau line: for a symbol exp(−cF′/F)·B with c > 0, B analytic and zero-free on Re s > σ_B and σ_c > σ_B, Landau's first real singularity is a real pole of F; for ζ it is s = 1, so such positivity carries no zero content. For tensor-power families in T₀ the same holds (Theorem A), and the k → ∞ limit gains nothing in k: the cap κ ≤ (1 − 1/√2)² (twist-free) holds for any per-zero growth input, the t-shape is the input's, and by Theorem B′ a gain beyond width ≍ 1/log t needs an input Beurling systems lack."""
+label = "PROVED"
+scope = """pole: the Corollary's hypotheses; pole half: the Corollary follows from Lemmas L and R, both bb ✓ (REVIEW_ORTH2_POLE); its hypotheses are as scoped by bb (REVIEW_GATE_ORTH2 G-2); tensor: sub-class T₀ only (PREREG §1, (T0.1)–(T0.3)); Theorem B given the standard inputs (C_H cited, not re-derived), Theorem B′ via the DMV Beurling system (CITED-RECORD); early stop (a) for T₀, bb CONFIRMED (REVIEW_ORTH2_TENSOR); 6″ md5 log NOT MET, mtime accepted; the registered (L2) was unpassable by a success (6′(a) defect, AMEND2), and the closure rests on the registered P2"""
+source = "orth2/GATE_ORTH2.md §2 item 2"
+
+[[established]]
+text = """For the Fejér family Sym^k E_t × Sym^k E_t the log-penalty constant κ_k = (√(2k) − √(k+1))²/(k(k+1)) is CERTIFIED for 2 ≤ k ≤ 64 (maximum at k = 4), and k·κ_k → (√2 − 1)² by the closed form."""
+label = "CERTIFIED"
+scope = """Arb, 2 ≤ k ≤ 64 only; the limit follows from the closed form, not from the certificate; κ_k is the log-penalty constant, not the k-cap (1 − 1/√2)²"""
+source = "orth2/tensor/MEMO.md §0"
+
+[[established]]
+text = """The Weil I step with no analogue: Landau's comparison of local Frobenius eigenvalues with the global pole cannot be formulated inside class T (every local factor is ζ's own), and rationality with known poles is missing."""
+label = "NOT-A-PROOF"
+scope = """a reading of Deligne 1974 at source (CITED-READ), inside class T only; an object outside T whose local factors carry ζ's zeros (O4) is OPEN, none on record"""
+source = "orth2/GATE_ORTH2.md §1"
+
+[[established]]
+text = """Relocating the pole to β < 1 gives a zero-detector, not a sign source: if the kernel K^{(β)}_θ is ≥ 0 then ζ(s) ≠ 0 for Re s > β (Prop P4), and for every β < 1 the positivity is false at small θ (Lemma S)."""
+label = "PROVED"
+scope = """Prop P4 registered; Lemma S post-PREREG (closes nothing by 6″) and silent for θ ≥ 1; bb re-derived Prop P4 (REVIEW_ORTH2_POLE); at β = 1/2 the positivity is posited, an RH-strength hypothesis, so item 2 fails"""
+source = "orth2/GATE_ORTH2.md §2 item 3"
+
+[[established]]
+text = """The registered scan C5 (θ = 2, β = 1/2) found K^{(1/2)}_2 positive on (0, 4] (minimum 0.39 at x = 0.01, Outcome B), and DH's P4 kernel positive on the window (0, 9), though Prop P4 forces it negative somewhere."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified (float scans); Outcome B leaves P4 OPEN per the PREREG"""
+source = "orth2/pole/MEMO.md §0"
+
+[[established]]
+text = """On the 𝔾_m-torsion family every case-(iii) defect Gram is an integral of log|cyclotomic unit| (complex L(1, χ) values) against a posited archimedean measure, plus a re-weighted prime side; it vanishes exactly on infinitely many pairs while R ≠ 0, so 'R ≥ c·Q with Q ≥ 0 PROVED' is never met (Theorems Q, Z)."""
+label = "PROVED"
+scope = """class Q0 only (H1–H3, PREREG §0); early stop (a), bb CONFIRMED on mtime evidence (6″ md5 log NOT MET, REVIEW_ORTH2_QAB); the Kummer–Dirichlet formula was corrected and re-certified post-registration after bb Q-2; the L(1, χ) form is PROVED for primitive χ and CERTIFIED (complex balls, post-review) at 10 (f, n); the imprimitive Euler factor in general is FROM MEMORY, not load-bearing; on prime-power rows the integrand is a cyclotomic number, not a unit"""
+source = "orth2/GATE_ORTH2.md §2 item 4"
+
+[[established]]
+text = """For every archimedean measure in class Q0, ‖R − Q_S‖/‖R‖ ≥ 0.81224 (≥ 0.67057 with the pole plane freed per level)."""
+label = "CERTIFIED"
+scope = """Arb, ordered pairs 1 ≤ d ≠ e ≤ 60, non-prime-power rows, via the per-level relaxation; the pole-freed floor is from run v2, after a dependent column was dropped (a deviation from PREREG §3; same span, bb accepted; v1 output not kept)"""
+source = "orth2/qab/MEMO.md §0"
+
+[[established]]
+text = """Governance: two of three tracks missed the pre-run md5 log because the lead amendment reached them after they had finished (bb accepted the mtime evidence); tensor's registered k → ∞ test was unpassable by a success; lesson: send lead amendments before launching agents and have bb pre-check each PREREG test for passability."""
+label = "NOT-A-PROOF"
+scope = """process record"""
+source = "orth2/GATE_ORTH2.md §2 item 5"
+
+[[open_items]]
+text = """pole: is K^{(1/2)}_θ ≥ 0 for all x, for some θ ≥ 1? (a posited, RH-strength positivity; whether RH implies it is unknown; no derivation route on record); EP5 beyond n = 2000; the G calibration not run."""
+source = "orth2/GATE_ORTH2.md §1"
+
+[[open_items]]
+text = """tensor: T ∖ T₀ (shifts at a zero's ordinate, O5; non-T₀ families for the k → ∞ test); real zeros of Dirichlet L (O3); an object outside T whose local factors carry ζ's zeros (O4); keeping the other zeros (circular)."""
+source = "orth2/GATE_ORTH2.md §1"
+
+[[open_items]]
+text = """qab: non-torsion points on ℚ̄; non-𝔾_m B (Siegel / elliptic units, where S4 enters); point-dependent weights; the diagonal; ORTH-1's O2."""
+source = "orth2/GATE_ORTH2.md §1"
+
+[[open_items]]
+text = """Held open by the user (2026-11-05). If later closed: KT84 by the rule or KT83 as an exception; CORE candidates (a) (Derived sign lost) (ii) and (b) the Landau line, conditional on a close."""
+source = "orth2/GATE_ORTH2.md §4"
+
+[[evidence]]
+path = "orth2/GATE_ORTH2.md"
+md5_published = "d444ed0e4c8a34294532f1472508cd27"
+md5_original = "d444ed0e4c8a34294532f1472508cd27"
+
+[[evidence]]
+path = "orth2/PLAN.md"
+md5_published = "8922611a1d77730be1219cbbf63722a0"
+md5_original = "8922611a1d77730be1219cbbf63722a0"
+
+[[evidence]]
+path = "orth2/PREREG_LOG.md"
+md5_published = "269ace7090b9caf017f38293ddd4451e"
+md5_original = "269ace7090b9caf017f38293ddd4451e"
+
+[[evidence]]
+path = "orth2/RULES.md"
+md5_published = "41fa388a2ec640eb3696b3d129cb4fe4"
+md5_original = "f0269b86340346d45a9f9fdd8ed83da2"
+
+[[evidence]]
+path = "orth2/pole/CORE_DELTA_PROPOSAL.md"
+md5_published = "bf83f0152c7888bbd7d9aa03b7129e9a"
+md5_original = "bf83f0152c7888bbd7d9aa03b7129e9a"
+
+[[evidence]]
+path = "orth2/pole/MEMO.md"
+md5_published = "4ce511ac44785544cab83cb0cc8abc20"
+md5_original = "4ce511ac44785544cab83cb0cc8abc20"
+earlier_md5 = ["d4aef521"]
+
+[[evidence]]
+path = "orth2/pole/PREREG.md"
+md5_published = "838e0db668c3e1c9216649e77ddfebf9"
+md5_original = "2e5fead0c5f20da54be89b6eac341971"
+
+[[evidence]]
+path = "orth2/pole/PREREG_LEAD.md"
+md5_published = "447fbee51342b61ddcdc2b888e4ce0e8"
+md5_original = "447fbee51342b61ddcdc2b888e4ce0e8"
+
+[[evidence]]
+path = "orth2/pole/PREREG_LEAD_AMEND.md"
+md5_published = "fed7aa5abd3f4eec8d74c7a5cd062359"
+md5_original = "fed7aa5abd3f4eec8d74c7a5cd062359"
+
+[[evidence]]
+path = "orth2/qab/MEMO.md"
+md5_published = "bf9df2f05d0001df3888aa4e585e51d5"
+md5_original = "30e3f1e56afaf38ca8a41f55a26dfbfb"
+
+[[evidence]]
+path = "orth2/qab/PREREG.md"
+md5_published = "74c82b529e29155eef45ada832ca439d"
+md5_original = "e8881b365ca16c6c05a9a6b7261d3e27"
+
+[[evidence]]
+path = "orth2/qab/PREREG_AMEND.md"
+md5_published = "0f7b9b359b83c295cac3aaceaf3ff17a"
+md5_original = "0f7b9b359b83c295cac3aaceaf3ff17a"
+
+[[evidence]]
+path = "orth2/qab/PREREG_LEAD.md"
+md5_published = "c6d2385b3ff2802e07750321607bc9fc"
+md5_original = "c6d2385b3ff2802e07750321607bc9fc"
+
+[[evidence]]
+path = "orth2/qab/PREREG_LEAD_AMEND.md"
+md5_published = "8b6f05109cd4667d9624f0067b6ea8fb"
+md5_original = "8b6f05109cd4667d9624f0067b6ea8fb"
+
+[[evidence]]
+path = "orth2/tensor/MEMO.md"
+md5_published = "f63c874ac7954e3b7ae4c45e3b58f732"
+md5_original = "f63c874ac7954e3b7ae4c45e3b58f732"
+
+[[evidence]]
+path = "orth2/tensor/PREREG.md"
+md5_published = "626c1754d40a4e27106f970ff813d0c2"
+md5_original = "736283b0c7b892ff5cab1fcac182010d"
+
+[[evidence]]
+path = "orth2/tensor/PREREG_AMEND.md"
+md5_published = "cbbe0c4ce110776602fcb7a747baaf98"
+md5_original = "cbbe0c4ce110776602fcb7a747baaf98"
+
+[[evidence]]
+path = "orth2/tensor/PREREG_AMEND2.md"
+md5_published = "66edfa069d5af41946e67ff583f9b138"
+md5_original = "66edfa069d5af41946e67ff583f9b138"
+
+[[evidence]]
+path = "orth2/tensor/PREREG_LEAD.md"
+md5_published = "6a2617950ab38371e260d4aa2cd4d75c"
+md5_original = "6a2617950ab38371e260d4aa2cd4d75c"
+
+[[evidence]]
+path = "orth2/tensor/PREREG_LEAD_AMEND.md"
+md5_published = "190e8ebb8b18669f564bc45e46ac2f22"
+md5_original = "190e8ebb8b18669f564bc45e46ac2f22"
+
+[[reviews]]
+path = "orth2/REVIEW_GATE_ORTH2.md"
+md5_published = "531bdc2b1f7b50be21b1a39e9711550b"
+md5_original = "531bdc2b1f7b50be21b1a39e9711550b"
+
+[[reviews]]
+path = "orth2/REVIEW_ORTH2_KT.md"
+md5_published = "9e8a1daf7f30e58356fe037ea3ba25af"
+md5_original = "9e8a1daf7f30e58356fe037ea3ba25af"
+
+[[reviews]]
+path = "orth2/REVIEW_ORTH2_POLE.md"
+md5_published = "66e666041702f43e4517666f3c6629b9"
+md5_original = "66e666041702f43e4517666f3c6629b9"
+
+[[reviews]]
+path = "orth2/REVIEW_ORTH2_QAB.md"
+md5_published = "d27b4f8d3d368340048fcd02962821b9"
+md5_original = "d27b4f8d3d368340048fcd02962821b9"
+
+[[reviews]]
+path = "orth2/REVIEW_ORTH2_TENSOR.md"
+md5_published = "6c70be0aac5bac111f95b33d0bd70c1d"
+md5_original = "6c70be0aac5bac111f95b33d0bd70c1d"

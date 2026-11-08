@@ -1,0 +1,76 @@
+id = "ESC-1"
+title = """Closing escape (1) against the published constructions"""
+family = "surface"
+question = """M1 §30 left one geometric escape: a non-toric arithmetic surface Spec ℤ ×_{F₁} Spec ℤ whose section modules grow in rank and whose height pairing is forced at infinitely many places. Does any published construction (Bost–Charles's formal-analytic surfaces, Lorscheid's blueprinted square, Haran's ℤ ⊗_F ℤ) supply Z5's lattice with a pairing (M1) and a Hodge index theorem proved from the geometry (M3)?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = ["sign-source-Z"]
+lean = []
+related = ["SQ-1", "HE-THETA", "HAR-1"]
+dates = { opened = 2026-11-04, closed = 2026-11-05 }
+verdict = { text = """NO against each named construction: every published candidate on record fails at a named step (Bost–Charles: the pairing is archimedean in every term; Lorscheid: the toric skeleton with sign, no closed curve beyond fibres; Haran: closed at KT1, by citation of HAR-1). bb PASS (REVIEW_NEXT1104_BATCH §1). Not progress on RH.""", source = "next1104/esc1/GATE_ESC1.md §0" }
+
+[[established]]
+text = """Theorem A1: on a smooth formal-analytic arithmetic surface Ṽ over Spec ℤ (Bost–Charles 2206.14242), the intersection pairing on Z¹_c(Ṽ) ≅ ℤ ⊕ Dirichlet functions is n₁n₂·d − π⁻¹⟨φ₁, φ₂⟩_Dir. It depends on Ṽ only through the pointed Riemann surface and the number d = d̂eg N̄_P Ṽ, and no prime of ℤ enters: for pseudoconcave Ṽ (d > 0) the derived (1, ∞) sign is kept (for d ≤ 0 the form is positive), but it carries no ζ term."""
+label = "PROVED"
+scope = """PROVED in the gate (unaudited there) from Bost–Charles Prop 6.2.1 and Cor 6.2.3, CITED-READ; bb PASS (REVIEW_NEXT1104_BATCH §1), with the scope of bb's check as in nit N2: bb checked the derivation and the 'no finite part' claim against Bost–Charles Cor 6.2.3 as quoted by esc1, and did not re-read 2206.14242"""
+source = "next1104/esc1/GATE_ESC1.md §1.2"
+
+[[established]]
+text = """Theorem A2: for pseudoconcave Ṽ (d > 0), an ℝ-linear isometric g ↦ D_g from real test functions into the completed Z¹_c(Ṽ), with −⟨D_g, D_g⟩ = R(g), exists iff ν₋(R) ≤ 1, i.e. iff RH; when d̂eg N̄_P ≤ 0 none exists, and none exists into the integral lattice. When it exists it is built from R alone, so it is posited: the KT1 collapse."""
+label = "EQUIVALENCE"
+scope = """nit N1: the iff is for pseudoconcave Ṽ only; the first iff is linear algebra plus F1 and F2, the second is Theorem K∞ (trust class T3); bb checked both directions by hand; SCOUT's T1a non-existence claim is withdrawn by the gate"""
+source = "next1104/esc1/GATE_ESC1.md §1.3"
+
+[[established]]
+text = """Theorem A3: Bost–Charles's wider §0.2.3 class (regular noetherian, 'deferred to future work' at source), assuming its deferred intersection theory agrees with Arakelov's finite part, sees finitely many primes per object, so matching every window needs a family of surfaces chosen window by window (posited)."""
+label = "PROVED"
+scope = """PROVED under the class's own definition and the assumption that its intersection theory agrees with Arakelov's finite part, which the gate writes into A3's statement; unaudited in the gate; bb PASS, noting that conclusion (iii) does not need step (i)'s no-vertical-component clause"""
+source = "next1104/esc1/GATE_ESC1.md §1.5"
+
+[[established]]
+text = """Lemmas L1–L3: Lorscheid's blueprinted square X ×_{F_{1²}} X (1204.3129) is the toric skeleton with sign. The local blueprint at (p, q) is F_{1²}[ℕ²] tensored with an infinite-rank torus, its spectrum has four product points, and every graph (the diagonal, the Frobenius powers) is set-theoretically the dense, non-closed diagonal; its only closed curves are the two fibre families (no graph is closed)."""
+label = "PROVED"
+scope = """PROVED in the gate (unaudited there); L1's sheaf step is the standard fibre-product construction, PROVED given it; level-N tables COMPUTED in exact integers for N ≤ 5 as confirmation only; bb ✓ as far as checked, with bb's wording replacing 'NS = the fibre plane only', since Lorscheid defines no intersection theory"""
+source = "next1104/esc1/GATE_ESC1.md §2"
+
+[[open_items]]
+text = """What would still escape: a non-noetherian scheme of definition whose horizontal components meet at every prime, closed curves beyond fibres, and a pairing built from the Euler product, not read off R. The one instance of (α) on record, the Habiro completion of A¹_ℤ along μ_∞, also meets (β) and fails (γ): ruled with NS rank 2 (W2)."""
+source = "next1104/esc1/GATE_ESC1.md §4"
+
+[[open_items]]
+text = """The gate examines three objects; its trichotomy of bases omits characteristic-one bases. Connes–Consani's scaling-site square is covered by Z5 B1, not by ESC-1 (bb C1)."""
+source = "next1104/REVIEW_NEXT1104_BATCH.md §1"
+
+[[open_items]]
+text = """A2(d), whether the isometric map can take values in the uncompleted Dirichlet space (OPEN, not load-bearing)."""
+source = "next1104/esc1/GATE_ESC1.md §6"
+
+[[open_items]]
+text = """A Hilbert–Samuel equality for a bilinear form on Pic of a formal-analytic surface is recorded as the precise shape of a secondary door, not as a candidate."""
+source = "next1104/esc1/GATE_ESC1.md §4"
+
+[[evidence]]
+path = "next1104/RULES.md"
+md5_published = "3b69b926951f020ac327d8e27a5152e6"
+md5_original = "e5d145983a3f0d0d63f426db7455c56b"
+
+[[evidence]]
+path = "next1104/esc1/GATE_ESC1.md"
+md5_published = "e3f02b6798ef27339ae3f53ab54dc6b4"
+md5_original = "17d43f9fb4643b312a97d71f102c4b46"
+
+[[evidence]]
+path = "next1104/esc1/PREREG.md"
+md5_published = "6aad2c6d66d29ebf014930b563be1320"
+md5_original = "6aad2c6d66d29ebf014930b563be1320"
+
+[[evidence]]
+path = "next1104/esc1/PREREG_AMEND.md"
+md5_published = "e2bd26e65f161621177d69a30232ee6e"
+md5_original = "e2bd26e65f161621177d69a30232ee6e"
+
+[[reviews]]
+path = "next1104/REVIEW_NEXT1104_BATCH.md"
+md5_published = "579f125fb5f5e0874cd58ab1207fd9ea"
+md5_original = "88090114dc591defe442772d387982ec"

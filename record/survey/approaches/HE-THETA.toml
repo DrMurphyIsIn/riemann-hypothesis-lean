@@ -1,0 +1,72 @@
+id = "HE-THETA"
+title = """He's theta Riemann–Roch implies the Hodge index inequality"""
+family = "surface"
+question = """Does the Mattuck–Tate / Grothendieck proof of the Hodge index theorem run on an arithmetic surface f: X → Spec O_K with He's theta-RR (2512.01811) in place of the geometric Riemann–Roch and Serre duality, and Bost's theta invariants in place of the vanishing lemma, with Néron–Tate heights and Zariski's lemma forbidden?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+related = ["ESC-1"]
+dates = { opened = 2026-11-04, closed = 2026-11-05 }
+verdict = { text = """Outcome (i), inequality form: the proof goes through once the vanishing lemma is replaced by a lattice bound at bounded rank and effectivity by the product formula on a horizontal curve. What it proves is a known theorem; the content of the test is the mechanism. bb PASS (inequality form; S3 FROM MEMORY), very likely (from memory; to be checked at source) Faltings 1984's own route, not a new mechanism. Not progress on RH.""", source = "next1104/he/MEMO.md §0" }
+
+[[established]]
+text = """Theorem T (abstract, no scheme): given Euclidean lattices E_n, E′_n and h¹_n ≥ 0 with a theta-RR identity (quadratic term ½n²(M, M), anomaly ≥ −An − B), bounded rank, and jointly injective evaluation maps into Hermitian line bundles over finitely many O_{K_j} with degrees affine-linear in n and norms bounded uniformly in n, then (M, M) ≤ 0. The only non-trivial sign input is the product formula."""
+label = "PROVED"
+scope = """PROVED in the memo (unaudited there); bb PASS step by step (REVIEW_NEXT1104_BATCH §2); a re-derivation likely of Faltings 1984's route, to be checked at source, and not a new mechanism; 'only non-trivial sign input' is bb's wording (H1(c))"""
+source = "next1104/he/MEMO.md §5"
+
+[[established]]
+text = """On an arithmetic surface X → Spec O_K, a Hermitian line bundle M with deg M_K = 0 has (M, M) ≤ 0, by He's theta-RR, Bost's positivity, a lattice bound at bounded rank and the product formula on one horizontal curve, with no heights, no Zariski lemma and no ample class; a second proof uses Bost–Charles's filtration by vanishing order (Lemma 4.1). This is a known theorem (Faltings–Hriljac; Yuan–Zhang), in inequality form only."""
+label = "NOT-A-PROOF"
+scope = """both proofs use S7 (uniform sup/L² comparison), given only as a sketch ('PROVED (sketch, elementary)' in the memo; bb's check of it is one line), and S3 FROM MEMORY (analytic torsion bounded above along the flat family; standard, Quillen; BGS), through the growth inequality; the statement itself is a known theorem (Faltings–Hriljac; Yuan–Zhang); bb PASS with S3 FROM MEMORY; a re-derivation likely of Faltings 1984's route; the equality case is not obtained"""
+source = "next1104/he/MEMO.md §4"
+
+[[established]]
+text = """For the arithmetic square, the sign would follow from Theorem T given (W1) integral section lattices, (W2) bounded rank on the degree-0 classes, (W3) a Riemann–Roch identity with M1's pairing as its quadratic term and (W4) evaluation on a horizontal curve with the product formula; none of (W1)–(W3) is supplied by any construction on record."""
+label = "CONDITIONAL"
+scope = """conditional on (W1)–(W4), in bb's wording (H1(b)), which replaces the memo's 'M3 collapses into M1 + finite genus'; not progress on RH: (W1)–(W3) are M1's open content plus the finite-genus condition"""
+source = "next1104/he/MEMO.md §5"
+
+[[established]]
+text = """The mechanism names no L-function: on the calibration zoo (DH, EP5, Blaschke fakes) it is undefined, failing first at (W1); what would make it ζ-specific is only the construction of (W1)–(W3) for the square."""
+label = "NOT-A-PROOF"
+scope = """a calibration observation in the Amendment F6 sense"""
+source = "next1104/he/MEMO.md §7"
+
+[[open_items]]
+text = """S3 is to be read at source before any load-bearing use, and Faltings 1984 (Theorem 4) is to be checked at source for whether Theorem T is his proof in theta language."""
+source = "next1104/he/MEMO.md §9"
+
+[[open_items]]
+text = """The equality case ((M, M) = 0 iff M comes from Pic-hat(O_K) up to torsion and fibres) is not obtained by this mechanism."""
+source = "next1104/he/MEMO.md §9"
+
+[[open_items]]
+text = """The proposed edits to Z5 and KT_INDEX were not applied; the proposed KT-HE line is a calibration fact, not a kill test as worded, and its numbering is the user's call."""
+source = "next1104/REVIEW_NEXT1104_BATCH.md §2"
+
+[[evidence]]
+path = "next1104/he/MEMO.md"
+md5_published = "1c29045714b12130266811ff27f3ceeb"
+md5_original = "7351bbb1515d17aeadfb4198362edf81"
+
+[[evidence]]
+path = "next1104/he/PREREG.md"
+md5_published = "a4f3f055dd174dc710236d8a9850e9ef"
+md5_original = "32c18e2091b0c598537e1eebce8b1ed2"
+
+[[evidence]]
+path = "next1104/he/PREREG_AMEND.md"
+md5_published = "30af6e7d2710ab0722978e7206e1d7ac"
+md5_original = "30af6e7d2710ab0722978e7206e1d7ac"
+
+[[evidence]]
+path = "next1104/he/PROPOSED_EDITS.md"
+md5_published = "f6350c9e49cf804d38a9a1e7b109a60f"
+md5_original = "f6350c9e49cf804d38a9a1e7b109a60f"
+
+[[reviews]]
+path = "next1104/REVIEW_NEXT1104_BATCH.md"
+md5_published = "579f125fb5f5e0874cd58ab1207fd9ea"
+md5_original = "88090114dc591defe442772d387982ec"

@@ -1,0 +1,243 @@
+id = "SQ-2"
+title = """Building the pairing"""
+family = "surface"
+question = """Can a pairing on classes D_n be built from commuting Frobenius lifts (λ-structures) on CM abelian schemes, defined from the primes and the geometry, of finite rank at each level with rank growing, converging pointwise to −R_K, with an archimedean part fixed by the geometry and the right sign at every level, so as to meet KT81?"""
+status = "CLOSED-NO"
+kt = ["KT82"]
+obstructions = ["sign-source-Z"]
+lean = []
+related = ["SQ-1"]
+dates = { opened = 2026-11-05, closed = 2026-11-05 }
+verdict = { text = """NO under KT81 + S1–S4: every construction fails item 4 (cal Thm C, cm Thms B/C, lam Prop F/D, ltower Thm O + Lemma W, kun Thm K, metric Thms M/T); S1 fails everywhere; S2 is met only vacuously or not at all. bb PASS (REVIEW_GATE_SQ2); closed NO on the user's approval. Not progress on RH.""", source = "sq2/GATE_SQ2.md §3" }
+
+[[established]]
+text = """On genuine positive-genus varieties, a dilation law from commuting Frobenius lifts (λ-structures) occurs only for CM abelian schemes over O_K (real-quadratic bases: surfaces open at source), none over ℤ."""
+label = "NOT-A-PROOF"
+scope = """a classification read at source (Borger, Borger–de Smit, Gurney, Borger–Gurney), CITED-READ by the track and not re-proved; bb did not read the sources (REVIEW_SQ2_LAM §Classification) and re-derived only the one-line genus-1 non-existence over ℤ[1/M]"""
+source = "sq2/lam/MEMO.md §2"
+
+[[established]]
+text = """Theorem C: on E^k every arithmetic intersection number of k+1 symmetric, canonically (cubical/Néron) metrized bundles is 0; the graphs Γ_α and every geometric polarisation are such, so with the canonical (λ-invariant) metrics the design's Gram is identically 0 at every level."""
+label = "PROVED"
+scope = """= Yuan–Zhang 1304.3538 Ex 1.4(3), CITED-READ; bb line by line, without re-reading YZ; reading K1 as the canonical metrics is a K1 stance, not a theorem (bb L2: Fubini–Study on ℙ¹_ℤ is natural and not λ-invariant)"""
+source = "sq2/cal/MEMO.md §3"
+
+[[established]]
+text = """Theorem M, the canonical-height mirror: on an arithmetic surface, changing the admissible metric moves the Gram of any horizontal family by a rank-≤2 form, so the prime side never enters a metric change and is mirrored by the product formula in every admissible theory; transported metrics on E × E give a rank-2 form (the pole plane when H ∈ ℍ) plus a negative identity (Theorem T)."""
+label = "PROVED"
+scope = """bb line by line; 'admissible' means one probability measure for all classes (per-class constants allowed); arithmetic surfaces only, and E × E only through Theorem T (transported metrics, Ĥ canonical); exact vanishing remains the λ-invariant case; a per-class measure is a free function, posited (K1)"""
+source = "sq2/metric/MEMO.md §3"
+
+[[established]]
+text = """On a genuine genus-1 surface the elliptic Habiro torsion multisections carry ζ_K's prime side Λ_K in the finite part at good primes (Prop C), and Faltings–Hriljac (torsion has Néron–Tate height 0) mirrors it away, leaving a full Gram of rank 1 with good reduction everywhere (bounded rank ≤ 1 + #non-identity components otherwise) (Prop D)."""
+label = "PROVED"
+scope = """good primes only; exact for 𝔭 | 𝔞, with W2's first-step defect otherwise (bb L1); bb line by line and by its own PARI run (21/21 resultant pairs)"""
+source = "sq2/lam/MEMO.md §3"
+
+[[established]]
+text = """Theorem O: on every λ-compatible family the primitive Gram has rank ≤ 2 and the level Gram rank ≤ 4, so by Lemma W no divisor tower converges to −R_K, smeared or not."""
+label = "PROVED"
+scope = """PROVED in the Hermitian model, exact-checked for k ≤ 4; bb by hand; dilation-indexed (one-orbit) families, central one-sided action (bb); Hermitian-model intersection form FROM MEMORY, standard, re-derived by bb; the certified floors (≥ log 5/10 for divisor and codim-k towers) are uniform in the level and parameters, Part B only in the Weil normalisation (bb U1)"""
+source = "sq2/ltower/MEMO.md §3"
+
+[[established]]
+text = """Theorem K: the codim-k graph classes have pure Beauville weight 0, so their canonical arithmetic Gram is 0 in every codimension (K1 explicit; K2 rule)."""
+label = "PROVED"
+scope = """Theorem K and the K2 rule bb ✓; Prop W1 is CONDITIONAL and not used"""
+source = "sq2/kun/MEMO.md §4"
+
+[[established]]
+text = """No arithmetic Hodge index theorem in codim ≥ 2 is on record for abelian schemes (Künnemann 1995 reduces it to Beilinson's B, C, D_p and proves D_1; open as of Oct 2026, Gu Conj 1.1)."""
+label = "NOT-A-PROOF"
+scope = """literature survey CITED-READ by the track; bb did not read the sources"""
+source = "sq2/kun/MEMO.md §2"
+
+[[established]]
+text = """On E × E with CM by O_K: Γ_α·Γ_β = N(α − β), an exact dilation law whose primitive part is negative definite of rank 2 (Theorem A); with canonical metrics, over K′ = K(E[12]) (good reduction everywhere, Serre–Tate), the arithmetic Gram is N(α − β)·λ(Ĥ) for every auxiliary Ĥ, 0 for the polarisation (Theorem B); a row's kernel is four characters of K^× and no |r|^{it}, t ≠ 0, occurs at any level (Theorem C), so the pairing carries no information about zeros."""
+label = "PROVED"
+scope = """bb ✓ (REVIEW_SQ2_CM); Theorem A also checked exactly on 186 labels; Theorem B's good reduction over K′ is taken from Serre–Tate, FROM MEMORY in the memo; Theorem C is per level, the tower being closed by rank ≤ 4 + Lemma W and ltower's floor (bb M3)"""
+source = "sq2/GATE_SQ2.md §1"
+
+[[established]]
+text = """Every entry of the 3×3 block {Γ_1, Γ_π, Γ_π²} is 0 by the product formula: per torsion annihilator δ the canonical archimedean part is −log N(δ) and the finite part +log N(δ)."""
+label = "CERTIFIED"
+scope = """the distribution relation certified on six δ, set totals 0 within 1e-76; the primitive split is PROVED modulo the cited distribution relation (bb); the finite/archimedean split is not intrinsic, only the totals are"""
+source = "sq2/cm/MEMO.md §0a"
+
+[[established]]
+text = """On ℚ(√−5) both targets (End(E), giving EP5, and the isogeny class, giving ζ_{ℚ(√−5)}) fail at the same steps as h = 1: the design cannot tell an RH-false target from an RH-true one (closure rule (i) fails; S4 MET, no false pass)."""
+label = "CALIBRATION"
+scope = """the EP5 within-family counterfeit on ℚ(√−5)"""
+source = "sq2/GATE_SQ2.md §2 item 5"
+
+[[open_items]]
+text = """A non-admissible Green's function (a free function, so posited under K1), or settings outside surfaces and transported metrics."""
+source = "sq2/GATE_SQ2.md §4"
+
+[[open_items]]
+text = """On E × E, the decay of the non-canonical-Ĥ trace term is a sketch."""
+source = "sq2/REVIEW_SQ2_METRIC.md §R1"
+
+[[open_items]]
+text = """The bad primes in the torsion-multisection family (lam Prop C covers good primes only)."""
+source = "sq2/GATE_SQ2.md §4"
+
+[[evidence]]
+path = "sq2/GATE_SQ2.md"
+md5_published = "383be2447336807fd151d0b6cfd31366"
+md5_original = "383be2447336807fd151d0b6cfd31366"
+
+[[evidence]]
+path = "sq2/PLAN.md"
+md5_published = "28d27d8d10b3d54ce588d9b7baba3ac9"
+md5_original = "28d27d8d10b3d54ce588d9b7baba3ac9"
+
+[[evidence]]
+path = "sq2/RULES.md"
+md5_published = "fd3bb2c297f903627ee86575aced4424"
+md5_original = "eac63f881aa71e396b0578230514683e"
+
+[[evidence]]
+path = "sq2/cal/MEMO.md"
+md5_published = "6752f36e5661f22d7070579e5412dbf1"
+md5_original = "5b522c2e44a091b1836071ba2a1475aa"
+
+[[evidence]]
+path = "sq2/cal/PREREG.md"
+md5_published = "f79addfb49b7a466d894e2c8f4c10a02"
+md5_original = "f79addfb49b7a466d894e2c8f4c10a02"
+
+[[evidence]]
+path = "sq2/cal/PREREG_AMEND.md"
+md5_published = "50df77274d8f45dc23865c2fe35885b5"
+md5_original = "50df77274d8f45dc23865c2fe35885b5"
+
+[[evidence]]
+path = "sq2/cm/MEMO.md"
+md5_published = "32a06700ba6ad3ea0ef287ed08da7c83"
+md5_original = "13e597742f92825614d34014d238ba51"
+
+[[evidence]]
+path = "sq2/cm/PREREG.md"
+md5_published = "7966359844db6d5035b667e114754ada"
+md5_original = "7966359844db6d5035b667e114754ada"
+
+[[evidence]]
+path = "sq2/cm/PREREG_AMEND.md"
+md5_published = "9c65ec375f31d6419bf31bf326c08d42"
+md5_original = "9c65ec375f31d6419bf31bf326c08d42"
+
+[[evidence]]
+path = "sq2/cm/PREREG_AMEND2.md"
+md5_published = "532f679156a99ea967237b06f30da31b"
+md5_original = "532f679156a99ea967237b06f30da31b"
+
+[[evidence]]
+path = "sq2/cm/PREREG_AMEND3.md"
+md5_published = "f325e672f274d40d3e7ebb3077342586"
+md5_original = "f325e672f274d40d3e7ebb3077342586"
+
+[[evidence]]
+path = "sq2/cm/PREREG_AMEND3b.md"
+md5_published = "6db7d90ff1137fe5bb7a83210bef9e6b"
+md5_original = "6db7d90ff1137fe5bb7a83210bef9e6b"
+
+[[evidence]]
+path = "sq2/kun/MEMO.md"
+md5_published = "c5e971d42443f7b9569d9654fe3ec290"
+md5_original = "334dd0c9e558c6a3e082dba9e82fb0e9"
+
+[[evidence]]
+path = "sq2/kun/MEMO_ADD1.md"
+md5_published = "c370cfbb20b53a5c5a8fe17199a4d3ec"
+md5_original = "c370cfbb20b53a5c5a8fe17199a4d3ec"
+
+[[evidence]]
+path = "sq2/kun/PREREG.md"
+md5_published = "c7eb56e5a2dc20dc1f06809dd3cc69fb"
+md5_original = "c7eb56e5a2dc20dc1f06809dd3cc69fb"
+
+[[evidence]]
+path = "sq2/lam/MEMO.md"
+md5_published = "2ecd6b0008ea877bd808af18f0dd5ac4"
+md5_original = "73246f3489704851f3e01c6ac9cd30ad"
+
+[[evidence]]
+path = "sq2/lam/PREREG.md"
+md5_published = "15ff9fe4f448f8fab37cd6def97d509f"
+md5_original = "15ff9fe4f448f8fab37cd6def97d509f"
+
+[[evidence]]
+path = "sq2/ltower/MEMO.md"
+md5_published = "5d011d5c283e273900dcb7ea369de254"
+md5_original = "310ccfa2f9dc2cc9b62d712722ee2d3f"
+
+[[evidence]]
+path = "sq2/ltower/PREREG.md"
+md5_published = "68d492d8d71ee1060785a5278914d179"
+md5_original = "68d492d8d71ee1060785a5278914d179"
+
+[[evidence]]
+path = "sq2/ltower/PREREG_AMEND.md"
+md5_published = "6923e1546c61abb629bbbcd752de300e"
+md5_original = "6923e1546c61abb629bbbcd752de300e"
+
+[[evidence]]
+path = "sq2/metric/MEMO.md"
+md5_published = "45478283007bbeeb6a64e7555dc67ef9"
+md5_original = "45478283007bbeeb6a64e7555dc67ef9"
+
+[[evidence]]
+path = "sq2/metric/PREREG.md"
+md5_published = "3eafbf591f9b5f6c88236a550738360b"
+md5_original = "3eafbf591f9b5f6c88236a550738360b"
+
+[[evidence]]
+path = "sq2/metric/PREREG_AMEND.md"
+md5_published = "17fb998a1a777770ad63a2e8b7789caa"
+md5_original = "17fb998a1a777770ad63a2e8b7789caa"
+
+[[reviews]]
+path = "sq2/REVIEW_GATE_SQ2.md"
+md5_published = "5c9c04bdc7e706ceef89a67fc44bd323"
+md5_original = "5c9c04bdc7e706ceef89a67fc44bd323"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_CAL.md"
+md5_published = "4f779d54f62be85accc922ff83c6b8fa"
+md5_original = "4f779d54f62be85accc922ff83c6b8fa"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_CLOSURE.md"
+md5_published = "6aef78361ce0dd40cebe30eca2b6be1b"
+md5_original = "bcb6b0c515669e86ebc9dc4ee5cfb811"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_CM.md"
+md5_published = "da658e932b33283496fb8554c210c309"
+md5_original = "da658e932b33283496fb8554c210c309"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_KT.md"
+md5_published = "33ccea91673b5a5d06e2f0965f64ddcb"
+md5_original = "8417b88f81bd73619c7470de3acb8857"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_KUN.md"
+md5_published = "1c99c02602347ef78bb543f333ff3411"
+md5_original = "1c99c02602347ef78bb543f333ff3411"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_LAM.md"
+md5_published = "66c026a0eec7219f31ef110aea2259c4"
+md5_original = "ec54577107c029f4c531ad5e2c47815c"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_LTOWER.md"
+md5_published = "7479b7dedbbd26d679710af7b2c9b831"
+md5_original = "7479b7dedbbd26d679710af7b2c9b831"
+
+[[reviews]]
+path = "sq2/REVIEW_SQ2_METRIC.md"
+md5_published = "b93908897a19d294cf18f9fac787d4de"
+md5_original = "b93908897a19d294cf18f9fac787d4de"
