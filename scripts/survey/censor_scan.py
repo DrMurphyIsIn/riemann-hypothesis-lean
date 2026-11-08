@@ -39,7 +39,7 @@ LEDGER = "CENSOR_LEDGER.tsv"
 LEDGER_HEADER = ["file", "category", "action", "digest", "md5_original", "md5_published"]
 TEXT_SUFFIXES = {".md", ".toml", ".json", ".tsv", ".txt", ".csv", ".py", ".lean", ".yml", ".yaml"}
 IGNORED_NAMES = {".DS_Store", ".gitkeep"}
-CATEGORIES = ("i", "ii", "iii", "iv", "v", "vi")
+CATEGORIES = ("i", "ii", "iii", "iv", "v", "vi", "vii")   # (vii): third-party licensed code removed from a copy
 _END = r"[^\s`'\"()<>\[\]]"
 PATTERNS = {
     "i": [r"\bglimmerdeep[-_]ledger\b"],
@@ -58,6 +58,7 @@ PATTERNS = {
     "v": [r"(?i)\b(?:patient|medical record|date of birth|social security)\b",
           r"(?<![\d.])\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}(?![\d.])"],
     "vi": [r"(?i)\bdirect messages?\b", r"\bDMs?\b"],
+    "vii": [],   # no generic pattern: excerpts are identified by hand and recorded as "reworded" rows
 }
 
 

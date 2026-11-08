@@ -80,7 +80,7 @@ def test_private_terms_add_patterns(record, tmp_path):
 
 def test_bad_private_terms_line_fails(record, tmp_path):
     terms = tmp_path / "terms.tsv"
-    terms.write_text("vii\tsomething\n", encoding="utf-8")
+    terms.write_text("viii\tsomething\n", encoding="utf-8")
     errors, _ = censor_scan.check(record, terms)
     assert any("private terms line 1" in e for e in errors), errors
 
@@ -181,3 +181,10 @@ def test_private_terms_self_test(tmp_path):
     assert errors and all("line 3" in e for e in errors) and not any("John" in e for e in errors), errors
     fixture.write_text("Jane Example\nJohn Other\n", encoding="utf-8")
     assert censor_scan.self_test(terms, fixture) == []
+
+
+# --- Plan 2 Task 5: category (vii), third-party licensed code removed from a published copy (e.g. an AGPL excerpt)
+def test_licence_category_is_a_ledger_category(record):
+    p = record / "docs/r1/GATE_R1.md"
+    _ledger(record, ["docs/r1/GATE_R1.md", "vii", "reworded", "-", "0" * 32, censor_scan.md5_file(p)])
+    assert censor_scan.check(record)[0] == []
