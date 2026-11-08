@@ -304,3 +304,20 @@ def test_f2_statements_pass(record, edit, ok):
 def test_parenthesised_label_anchor_passes(record, edit):
     edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', 'source = "r1/GATE_R1.md (R-3a)"')
     assert errors_of(record) == []
+
+
+# --- bb REVIEW_PLAN1 (eb770f5e) minor: the noun-form modal guard is narrowed to a/any/no + modal + a need-type verb
+@pytest.mark.parametrize("claim", [
+    "The proof of RH may be found in §3.",
+    "Our proof of RH might surprise readers.",
+    "This proof of RH could be checked in Lean.",
+])
+def test_noun_modal_overclaims_fail(record, edit, claim):
+    edit(record / R1, CLAIM, f'text = "{claim}"')
+    assert any("claims RH" in e for e in errors_of(record)), claim
+
+
+@pytest.mark.parametrize("ok", ["Any proof of RH would require a sign source.", "No proof of RH could avoid the archimedean place."])
+def test_noun_modal_need_statements_pass(record, edit, ok):
+    edit(record / R1, CLAIM, f'text = "{ok}"')
+    assert errors_of(record) == []

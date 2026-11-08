@@ -260,7 +260,10 @@ CLAUSE_END = re.compile(r"[.;:!?,\n]|\b(?:but|whereas|however|although|yet)\b")
 NEG_ADJ = re.compile(r"(?:\bnot|\bnever|\bcannot|\bnor|\bno longer|\bno|n't)\s+(?:(?:a|an|the|yet|itself|by itself|on its own)\s+){0,2}$",
                      re.I)
 NEG_SUBJ = re.compile(r"^\s*(?:nothing|none|neither|no\s+[\w-]+)(?:\s+[\w-]+){0,3}\s*$", re.I)
-MODAL_AFTER = re.compile(r"^\s*(?:would|could|might|may)\b", re.I)  # "a proof of RH would need ..."
+# "A/Any proof of RH would need ...": an indefinite proof, a modal, and a need-type verb (bb REVIEW_PLAN1 eb770f5e)
+MODAL_AFTER = re.compile(r"^\s*(?:would|could|might|may)\s+(?:(?:first|still|also)\s+)?"
+                         r"(?:need|require|have to|demand|take|involve)\b", re.I)
+INDEFINITE = re.compile(r"\b(?:a|an|any|no)\s+$", re.I)
 MODAL_ADJ = re.compile(r"\b(?:would|could|might|may|can)\s+(?:(?:not|also|then|in principle)\s+)?$", re.I)
 COND_OPEN = re.compile(r"^\s*(?:and\s+|so\s+)?(?:if|unless|assuming|suppose|supposing|when|whenever|then)\b", re.I)
 EQUIV = re.compile(r"\b(?:iff|if and only if|equivalent(?:ly)?|exactly when)\b|⇔|⟺", re.I)
@@ -286,7 +289,7 @@ def rh_claims(text: str) -> list:
     for m in RH_CLAIM.finditer(text):
         prefix, clause, suffix = _clause(text, m.start(), m.end())
         if (NEG_ADJ.search(prefix) or NEG_SUBJ.match(prefix) or MODAL_ADJ.search(prefix) or COND_OPEN.match(clause)
-                or EQUIV.search(clause) or (m.group(0).startswith("proof of") and MODAL_AFTER.match(suffix))):
+                or EQUIV.search(clause) or (m.group(0).startswith("proof of") and INDEFINITE.search(prefix) and MODAL_AFTER.match(suffix))):
             continue
         found.append(m.group(0))
     for m in ZERO_CLAIM.finditer(text):
