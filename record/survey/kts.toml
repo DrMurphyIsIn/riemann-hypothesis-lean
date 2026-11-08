@@ -305,3 +305,33 @@ id = "KT64"
 round = "WALL-9"
 summary = """Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted."""
 source = "core/KT_INDEX.md KT64"
+
+[[kt]]
+id = "KT65"
+round = "FF-1"
+summary = """Bombieri–Stepanov over Spec Z; provisional label KT-FF1 v2, with errata E1, E2"""
+source = "core/KT_INDEX.md KT65"
+
+[[kt]]
+id = "KT66"
+round = "WW-1"
+summary = """Weil positivity window by window; provisional label KT-WW1 v2, with erratum Ew1"""
+source = "core/KT_INDEX.md KT66"
+
+[[kt]]
+id = "KT67"
+round = "QC-1"
+summary = """toric smooth-number model; provisional label KT-QC1 v2, with errata Eq1 superseded, Eq2"""
+source = "core/KT_INDEX.md KT67"
+
+[[kt]]
+id = "KT68"
+round = "CX-1"
+summary = """the WW-1 crux; provisional label KT-CX1 v2, with errata Ec1, Ec2"""
+source = "core/KT_INDEX.md KT68"
+
+[[kt]]
+id = "KT69"
+round = "KF-1"
+summary = """Krein layer flow; provisional label KT-KF1 v2"""
+source = "core/KT_INDEX.md KT69"

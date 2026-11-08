@@ -1,0 +1,73 @@
+id = "FF-1"
+title = """The function-field route: Bombieri–Stepanov over Spec ℤ"""
+family = "transfer"
+question = """Does Bombieri–Stepanov's proof of Weil's theorem for curves transfer to Spec ℤ: can a candidate reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn fake at a named step?"""
+status = "CLOSED-NO"
+kt = ["KT65"]
+obstructions = ["sign-source-Z"]
+lean = []
+reviews = []
+dates = { opened = 2026-10-17, closed = 2026-10-17 }
+verdict = { text = """NO. No candidate mechanism passes KT-FF1 v2; both stop rules fire.""", source = "ff1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Bombieri–Stepanov uses positivity through one principle, L(E) = 0 for deg E < 0, applied three times; its direct output is an upper bound, and the lower bound needs covers or a substitute."""
+label = "NOT-A-PROOF"
+scope = """a reading of Bombieri (Sém. Bourbaki 430), CITED-READ, with computations in BS's regime on named curves"""
+source = "ff1/gates/gate0.md §What the round established item 1"
+
+[[established]]
+text = """The positivity step transfers to ℤ but does not point the right way: transcribed faithfully, the three uses become a vanishing statement, a tautological dimension count and an upper bound in Chebyshev's direction."""
+label = "NOT-A-PROOF"
+scope = """Lemma Z's specialisation is PROVED; the transcription is an analogy, and it is load-bearing"""
+source = "ff1/gates/gate0.md §What the round established item 2"
+
+[[established]]
+text = """No construction on record supplies together a Riemann–Roch at a scale where it bounds ψ, a Frobenius whose relative fixed set carries a ψ-type count, and a non-circular genus unbounded along the scales."""
+label = "NOT-A-PROOF"
+scope = """a literature-survey result, not a theorem"""
+source = "ff1/gates/gate0.md §What the round established item 3"
+
+[[open_items]]
+text = """The three missing pieces over ℤ: a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, and a non-circular unbounded genus."""
+source = "ff1/gates/gate0.md §What the round established item 3"
+
+[[evidence]]
+path = "ff1/A/anatomy.md"
+md5_published = "bf508450bf8d48ac3410a5bf22c378c6"
+md5_original = "e80a62f246a88086dba28beae7d239ee"
+
+[[evidence]]
+path = "ff1/B/ingredients.md"
+md5_published = "e0057146151032b1286bc92d567c81fe"
+md5_original = "870b074aff5b14211e5ecc764598cb9d"
+
+[[evidence]]
+path = "ff1/C/harness.md"
+md5_published = "430fea6fddfa2a9b7b578de8124d53ff"
+md5_original = "4216a609b915bf224942a151719deae1"
+
+[[evidence]]
+path = "ff1/D/compare.md"
+md5_published = "f8c07e73a71310bffe23a7192e06cf7f"
+md5_original = "ba6b653ef6efc222a1120e5b4db9e0e9"
+
+[[evidence]]
+path = "ff1/D/lemma_s_step2.md"
+md5_published = "396fd5db80d9aa0c17299f01b9bef4f6"
+md5_original = "1ef30aef446e20ae27fa0512a9bffe27"
+
+[[evidence]]
+path = "ff1/E/lemma_z.md"
+md5_published = "ef1239cc4ee785c1247b116f73a292c8"
+md5_original = "526ecad6b290b277b79b9070be3d5c2b"
+
+[[evidence]]
+path = "ff1/PLAN.md"
+md5_published = "a48ed31cb1058cceaf1733afc3b3f787"
+md5_original = "5dfdcdbca360d7705115e439185d2ff6"
+
+[[evidence]]
+path = "ff1/gates/gate0.md"
+md5_published = "12d47e68b96db76b394a3a631223ba36"
+md5_original = "fba0a8b6035b9fddd94a17237bc14978"

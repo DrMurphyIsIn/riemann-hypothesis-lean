@@ -875,6 +875,441 @@
   },
   {
    "dates": {
+    "closed": "2026-10-18",
+    "opened": "2026-10-17"
+   },
+   "established": [
+    {
+     "label": "CERTIFIED",
+     "scope": "certified upper bounds (X3 Table 2, not re-run by bb); bb re-certified only certificate (a) at 0.54/0.549 and X1a's pinning at both T1 ends",
+     "source": "cx1/gates/gate0.md §What the round established item 2",
+     "text": "Positivity pins Λ(2) upward to a relative tolerance of at most 6.3e−6 at L = 0.54, falling to 1.2e−28 at 2L = 2; ζ's certified margin is 10⁷–10¹⁶ times smaller than W3's radical envelope on the T2 grid."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "outer bounds certified; both ends re-certified by bb",
+     "source": "cx1/gates/gate0.md §What the round established item 3",
+     "text": "Theorem T1: at T1 the admissible set of c(2) collapses onto log 2 in ζ's frame (log 2 + [−1.19e−4, +6.5e−6] at 2L = 1.07), so any class theorem there containing ζ is ζ's own positivity plus statements about other frames."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "Lemma P PROVED (constant-free); the windows certified; the class form only, per the scope sentence (the method cannot refute inequalities that use ζ's exact data)",
+     "source": "cx1/gates/gate0.md §What the round established item 4",
+     "text": "Theorem P: no inequality whose premises admit the comb Λ + 2^{−k}δ_{log 2} proves positivity at any L ≥ 0.4; every pointwise PNT bound valid for ζ on the range admits Λ + tδ_{log 2} for 0 ≤ t ≤ 0.9057 (Lemma P)."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "e45cf3fa333dbfd3e0536e8cacf640ac",
+     "md5_published": "28ca99b6687f5f3382fe14f95f530a1a",
+     "path": "cx1/PLAN.md"
+    },
+    {
+     "md5_original": "4cd6221f7c4e1514c2eb01e6d558b05a",
+     "md5_published": "bd5b05343c2750231520ffb9eb3191bf",
+     "path": "cx1/X1a/cstar.md"
+    },
+    {
+     "md5_original": "04279fc6d7d50c63c30eae2cd98a8579",
+     "md5_published": "ec2fb302e02faba2bd494d75d54211f2",
+     "path": "cx1/X1b/lattice.md"
+    },
+    {
+     "md5_original": "73bd2984eceeb24ae65a4501504742a8",
+     "md5_published": "f552f68ebb4bdf4b1aea75f36534c9a3",
+     "path": "cx1/X2/scoring.md"
+    },
+    {
+     "md5_original": "69be69f969028bbc390996549a2ca64b",
+     "md5_published": "344a1eb20b22bb29b8933a96176de199",
+     "path": "cx1/X3/ledger.md"
+    },
+    {
+     "md5_original": "97f38c8d1122335ce2052c691b1cf33e",
+     "md5_published": "d07a004a6969450771e148b256c8e1a6",
+     "path": "cx1/X4/obstruction.md"
+    },
+    {
+     "md5_original": "b579e2c97173733d9b7ae6e7f2f31c2d",
+     "md5_published": "a65f23d541f1c57826b46f5a414ad62d",
+     "path": "cx1/X5/rigidity.md"
+    },
+    {
+     "md5_original": "9c270b4bc2998bd68cd38277b0e9671e",
+     "md5_published": "e3121ba3c868a92e733006f9a6d4ad94",
+     "path": "cx1/gates/gate0.md"
+    },
+    {
+     "md5_original": "b8a3b17a362b9768a257bd7072da4d17",
+     "md5_published": "b8a3b17a362b9768a257bd7072da4d17",
+     "path": "cx1/notes/rigidity.md"
+    }
+   ],
+   "family": "transfer",
+   "id": "CX-1",
+   "kt": [
+    "KT68"
+   ],
+   "lean": [],
+   "obstructions": [
+    "precision"
+   ],
+   "open_items": [
+    {
+     "source": "cx1/gates/gate0.md Verdict",
+     "text": "The full obstruction is NOT reached: nine lattice nodes keeping Λ ≥ 0 and the Γ-FE have no fake on record and no collapse theorem read."
+    }
+   ],
+   "question": "Is there a class theorem over a non-collapsing class, or a uniform ζ-only inequality, that beats the radical bound beyond 2L = 1.07?",
+   "related": [
+    "WW-1"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The WW-1 crux, attacked directly",
+   "verdict": {
+    "source": "cx1/gates/gate0.md Verdict",
+    "text": "NO. No Type (A) class theorem over a non-collapsing class and no Type (B) uniform ζ-only inequality passes KT-CX1 v2; the round's output is X4's obstruction, in the class form only."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-17",
+    "opened": "2026-10-17"
+   },
+   "established": [
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a reading of Bombieri (Sém. Bourbaki 430), CITED-READ, with computations in BS's regime on named curves",
+     "source": "ff1/gates/gate0.md §What the round established item 1",
+     "text": "Bombieri–Stepanov uses positivity through one principle, L(E) = 0 for deg E < 0, applied three times; its direct output is an upper bound, and the lower bound needs covers or a substitute."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "Lemma Z's specialisation is PROVED; the transcription is an analogy, and it is load-bearing",
+     "source": "ff1/gates/gate0.md §What the round established item 2",
+     "text": "The positivity step transfers to ℤ but does not point the right way: transcribed faithfully, the three uses become a vanishing statement, a tautological dimension count and an upper bound in Chebyshev's direction."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature-survey result, not a theorem",
+     "source": "ff1/gates/gate0.md §What the round established item 3",
+     "text": "No construction on record supplies together a Riemann–Roch at a scale where it bounds ψ, a Frobenius whose relative fixed set carries a ψ-type count, and a non-circular genus unbounded along the scales."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "e80a62f246a88086dba28beae7d239ee",
+     "md5_published": "bf508450bf8d48ac3410a5bf22c378c6",
+     "path": "ff1/A/anatomy.md"
+    },
+    {
+     "md5_original": "870b074aff5b14211e5ecc764598cb9d",
+     "md5_published": "e0057146151032b1286bc92d567c81fe",
+     "path": "ff1/B/ingredients.md"
+    },
+    {
+     "md5_original": "4216a609b915bf224942a151719deae1",
+     "md5_published": "430fea6fddfa2a9b7b578de8124d53ff",
+     "path": "ff1/C/harness.md"
+    },
+    {
+     "md5_original": "ba6b653ef6efc222a1120e5b4db9e0e9",
+     "md5_published": "f8c07e73a71310bffe23a7192e06cf7f",
+     "path": "ff1/D/compare.md"
+    },
+    {
+     "md5_original": "1ef30aef446e20ae27fa0512a9bffe27",
+     "md5_published": "396fd5db80d9aa0c17299f01b9bef4f6",
+     "path": "ff1/D/lemma_s_step2.md"
+    },
+    {
+     "md5_original": "526ecad6b290b277b79b9070be3d5c2b",
+     "md5_published": "ef1239cc4ee785c1247b116f73a292c8",
+     "path": "ff1/E/lemma_z.md"
+    },
+    {
+     "md5_original": "5dfdcdbca360d7705115e439185d2ff6",
+     "md5_published": "a48ed31cb1058cceaf1733afc3b3f787",
+     "path": "ff1/PLAN.md"
+    },
+    {
+     "md5_original": "fba0a8b6035b9fddd94a17237bc14978",
+     "md5_published": "12d47e68b96db76b394a3a631223ba36",
+     "path": "ff1/gates/gate0.md"
+    }
+   ],
+   "family": "transfer",
+   "id": "FF-1",
+   "kt": [
+    "KT65"
+   ],
+   "lean": [],
+   "obstructions": [
+    "sign-source-Z"
+   ],
+   "open_items": [
+    {
+     "source": "ff1/gates/gate0.md §What the round established item 3",
+     "text": "The three missing pieces over ℤ: a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, and a non-circular unbounded genus."
+    }
+   ],
+   "question": "Does Bombieri–Stepanov's proof of Weil's theorem for curves transfer to Spec ℤ: can a candidate reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn fake at a named step?",
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The function-field route: Bombieri–Stepanov over Spec ℤ",
+   "verdict": {
+    "source": "ff1/gates/gate0.md Verdict",
+    "text": "NO. No candidate mechanism passes KT-FF1 v2; both stop rules fire."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-18",
+    "opened": "2026-10-17"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "elementary; bb's QL1 is an independent unrefereed derivation",
+     "source": "qc1/gates/gate0.md §What the round established item 1",
+     "text": "A Kurasov–Sarnak functional equation forces the polynomial's support into a divisor box, so the design's simplex of y-smooth n ≤ x admits no Kurasov–Sarnak pair for x, y ≥ 3."
+    },
+    {
+     "label": "PROVED",
+     "scope": "the three boundaries on record agree only up to a power of log t",
+     "source": "qc1/gates/gate0.md §What the round established item 2",
+     "text": "The Lee–Yang regime and the regime that resembles ζ are disjoint (Q3 Lemma 1)."
+    },
+    {
+     "label": "PROVED",
+     "scope": "Lemma 3 bounds only the prime content",
+     "source": "qc1/gates/gate0.md §What the round established item 3",
+     "text": "Q4 Lemma 3: the prime content of any Kurasov–Sarnak-pair model at height T is at most log log log T + O(1)."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "bb's sketch; Selberg's variance is FROM MEMORY",
+     "source": "qc1/gates/gate0.md §What the round established item 3",
+     "text": "Every Kurasov–Sarnak-pair model misses ζ's fluctuations (against the log log T variance of S(T))."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "ca4d871a393efd6c0bf3741379592c01",
+     "md5_published": "acd1fe5050f916ae46acd21ac6bd416b",
+     "path": "qc1/PLAN.md"
+    },
+    {
+     "md5_original": "a8472dede5452a409229111859b02a83",
+     "md5_published": "f409959f9f1cdda09ebe0138604ec337",
+     "path": "qc1/Q1/screen.md"
+    },
+    {
+     "md5_original": "607bf54f57d8b5a414ec5209f04af4be",
+     "md5_published": "400960062ef23bebe028e60ce375da14",
+     "path": "qc1/Q2/toric.md"
+    },
+    {
+     "md5_original": "7298591046bc38d8157fc000c203dea0",
+     "md5_published": "ba6ae73ee03600116d952d1aec6f0097",
+     "path": "qc1/Q3/theory.md"
+    },
+    {
+     "md5_original": "bc450feea603ea0195c7f6b11afa3d1a",
+     "md5_published": "d51f0e4366b69dd86f2a69d49f7e6e44",
+     "path": "qc1/Q4/density_product.md"
+    },
+    {
+     "earlier_md5": [
+      "babd3fd6"
+     ],
+     "md5_original": "1ec8ba30760dc125c57be97cb1a04030",
+     "md5_published": "d6e2e89e1085bb1eea30f59244f732e6",
+     "path": "qc1/gates/gate0.md"
+    }
+   ],
+   "family": "transfer",
+   "id": "QC-1",
+   "kt": [
+    "KT67"
+   ],
+   "lean": [],
+   "obstructions": [
+    "sign-source-Z"
+   ],
+   "open_items": [],
+   "question": "Can a toric (smooth-number) quasicrystal model combine a Riemann–Roch / genus polytope with Lee–Yang positivity, and converge to ζ with something proved?",
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The toric smooth-number model",
+   "verdict": {
+    "source": "qc1/gates/gate0.md Verdict",
+    "text": "NO. No candidate passes KT-QC1 v2: no candidate states a conclusion for ζ with anything PROVED about M_x → ζ, and the stage-0 screen clause also fires."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-17",
+    "opened": "2026-10-17"
+   },
+   "established": [
+    {
+     "label": "CERTIFIED",
+     "scope": "27 certified negative Rayleigh quotients, upper bounds on the crossing; the mechanism reading is COMPUTED and unverified",
+     "source": "ww1/gates/gate0.md §What the round established item 1",
+     "text": "Each calibration fake's window positivity breaks at a certified crossing: TW 0.358, EPQ2 0.4139, G 0.5531 and 1.1295 (two readings), EP5 1.4939, Davenport–Heilbronn 1.75."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "the negative value is certified (bb re-ran it: −0.0146); the positivity end 0.3716 is a float bisection",
+     "source": "ww1/gates/gate0.md §What the round established item 2",
+     "text": "The archimedean side plus the pole is certified negative at L = 0.377, so no 'archimedean dominates the primes' inequality gives positivity past about L = 0.3716."
+    },
+    {
+     "label": "CONDITIONAL",
+     "scope": "PROVED modulo the admissibility of Φ and h_L, which is assumed",
+     "source": "ww1/gates/gate0.md §What the round established item 3",
+     "text": "λ_min(L) ≤ W(h_L)/‖Φ_L‖² unconditionally, at every computed L."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a sketch for all L; the constant chase is owed; the fitted law is COMPUTED and CONJECTURED",
+     "source": "ww1/gates/gate0.md §What the round established item 3",
+     "text": "The margin lies below the doubly exponential envelope 16π⁴e^{9L}e^{−2πe^{2L}} for all L."
+    },
+    {
+     "label": "PROVED",
+     "scope": "Lemmas 1 and 2 verified by bb; the other routes fail per route as recorded",
+     "source": "ww1/gates/gate0.md §What the round established item 4",
+     "text": "No inductive step: the larger window's form contains the smaller one exactly (Lemma 1), and the Schur-complement route is an exact relabelling (Lemma 2)."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "3ccd8fee501c28bfe4e220b6d816e5b2",
+     "md5_published": "0411d478df9bdf5db46bea7348da9d57",
+     "path": "ww1/PLAN.md"
+    },
+    {
+     "md5_original": "dbdd71d9334a29ff4bda75734a715a4c",
+     "md5_published": "a70740a790893b7edfce5c988579cb6f",
+     "path": "ww1/W1/crossings.md"
+    },
+    {
+     "md5_original": "5902abd89f8d3aa37fe119a35f51914c",
+     "md5_published": "863947e7f7d666ffc16a859cb37a14b8",
+     "path": "ww1/W2/hecke_step.md"
+    },
+    {
+     "md5_original": "57e5a0df0351359152ecbaea6053e598",
+     "md5_published": "b2773707179aa5e024bbcd8055f1c813",
+     "path": "ww1/W3/margin.md"
+    },
+    {
+     "md5_original": "d0027e61dc0218b0038f4f8674b96e79",
+     "md5_published": "30204ca433be968b45395e6072a971d8",
+     "path": "ww1/W4/window.md"
+    },
+    {
+     "md5_original": "bf01c550da757454ac77ab08ae5a1c2a",
+     "md5_published": "bf5df92a574db8685a33d6a60b3b941d",
+     "path": "ww1/gates/gate0.md"
+    }
+   ],
+   "family": "transfer",
+   "id": "WW-1",
+   "kt": [
+    "KT66"
+   ],
+   "lean": [],
+   "obstructions": [
+    "precision"
+   ],
+   "open_items": [
+    {
+     "source": "ww1/gates/gate0.md §What the round established item 3",
+     "text": "An inductive step needs prime data at ζ's margin, which lies below the doubly exponential envelope at every computed L."
+    }
+   ],
+   "question": "Is there an inductive step that carries Weil positivity from one window to the next, so that positivity on all windows (equivalent to RH) follows window by window?",
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "Weil positivity window by window",
+   "verdict": {
+    "source": "ww1/gates/gate0.md Verdict",
+    "text": "NO. No candidate inductive step passes KT-WW1 v2; the common failure is item 3."
+   }
+  },
+  {
+   "dates": {
+    "closed": "2026-10-18",
+    "opened": "2026-10-18"
+   },
+   "established": [
+    {
+     "label": "EQUIVALENCE",
+     "scope": "PROVED in W1's normalisation; Suzuki CITED-READ",
+     "source": "kf1/gates/gate0.md §What the round established item 2",
+     "text": "The applicable continuum frame is Krein's screw-function class and de Branges chains: positivity on the window of type L holds exactly when the chain exists to type L."
+    },
+    {
+     "label": "PROVED",
+     "scope": "under a simple bottom eigenvalue",
+     "source": "kf1/gates/gate0.md §What the round established item 3",
+     "text": "The prime kick is a kink, not a jump: λ_L is continuous across L = (log m)/2, and the atom changes the slope by −4Λ(m)m^{−1/2}g(L)g(−L)/‖g‖²."
+    },
+    {
+     "label": "PROVED",
+     "scope": "F1–F3 PROVED (F3 at first order); the attainment factors and the class tolerances are COMPUTED",
+     "source": "kf1/gates/gate0.md §What the round established item 5",
+     "text": "The precision law in flow coordinates: the flow's relative conditioning is 1/λ_min, so a kick step needs the atoms at the relative precision of the tolerance law."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "3173ddec1fc67f924e3a6bec8191ed5e",
+     "md5_published": "96daabf3f7fc9dd95ee547fd1509b96f",
+     "path": "kf1/K1/theory.md"
+    },
+    {
+     "md5_original": "7241041ad5ca1eb15306d9795810eb2d",
+     "md5_published": "a20887e2e6b6494ca7d090409eefa521",
+     "path": "kf1/PLAN.md"
+    },
+    {
+     "earlier_md5": [
+      "4b2c9313"
+     ],
+     "md5_original": "ee8466137b0bd047b289775049d91f9f",
+     "md5_published": "0c685ef3181fbd10becaecd2e7ae25ea",
+     "path": "kf1/gates/gate0.md"
+    }
+   ],
+   "family": "transfer",
+   "id": "KF-1",
+   "kt": [
+    "KT69"
+   ],
+   "lean": [],
+   "obstructions": [
+    "precision"
+   ],
+   "open_items": [],
+   "question": "Does the Levinson–Krein recursion, with the primes entering as kicks at log m, carry an invariant that propagates window positivity?",
+   "related": [
+    "WW-1"
+   ],
+   "reviews": [],
+   "status": "CLOSED-NO",
+   "title": "The Krein layer flow",
+   "verdict": {
+    "source": "kf1/gates/gate0.md Verdict",
+    "text": "NO. No candidate passes KT-KF1 v2; the round stops on K1 (the user's ruling): the flow's relative conditioning with respect to the data is 1/λ_min."
+   }
+  },
+  {
+   "dates": {
     "closed": "2026-11-06",
     "opened": "2026-11-05"
    },
@@ -1861,6 +2296,13 @@
    "title": "The one-clause wall (WALL-1 to WALL-9)"
   },
   {
+   "id": "transfer",
+   "order": 6,
+   "origin": "Route B (positivity) and the function-field analogy",
+   "summary": "Can a positivity mechanism that proves the function-field Riemann hypothesis, or Weil positivity on growing windows, be transferred to ζ? The round closes at two named obstructions: positivity transfers but nothing orients it over ℤ, and window positivity has no inductive step because the needed prime data lie below a doubly exponential margin.",
+   "title": "Transfers and windows (FF-1, WW-1, QC-1, CX-1, KF-1)"
+  },
+  {
    "id": "rk",
    "order": 12,
    "origin": "Route B (positivity), via the Y1 zero-free ladder and RK-1",
@@ -2174,6 +2616,36 @@
    "round": "WALL-9",
    "source": "core/KT_INDEX.md KT64",
    "summary": "Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted."
+  },
+  {
+   "id": "KT65",
+   "round": "FF-1",
+   "source": "core/KT_INDEX.md KT65",
+   "summary": "Bombieri–Stepanov over Spec Z; provisional label KT-FF1 v2, with errata E1, E2"
+  },
+  {
+   "id": "KT66",
+   "round": "WW-1",
+   "source": "core/KT_INDEX.md KT66",
+   "summary": "Weil positivity window by window; provisional label KT-WW1 v2, with erratum Ew1"
+  },
+  {
+   "id": "KT67",
+   "round": "QC-1",
+   "source": "core/KT_INDEX.md KT67",
+   "summary": "toric smooth-number model; provisional label KT-QC1 v2, with errata Eq1 superseded, Eq2"
+  },
+  {
+   "id": "KT68",
+   "round": "CX-1",
+   "source": "core/KT_INDEX.md KT68",
+   "summary": "the WW-1 crux; provisional label KT-CX1 v2, with errata Ec1, Ec2"
+  },
+  {
+   "id": "KT69",
+   "round": "KF-1",
+   "source": "core/KT_INDEX.md KT69",
+   "summary": "Krein layer flow; provisional label KT-KF1 v2"
   }
  ],
  "obstructions": [
@@ -2227,7 +2699,11 @@
    "title": "The pole budget of D-arith gap (a)"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "CX-1",
+    "WW-1",
+    "KF-1"
+   ],
    "id": "precision",
    "source": "core/CORE.md Item (Precision)",
    "statement": "Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69).",
@@ -2241,7 +2717,10 @@
    "title": "(Reach)"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "FF-1",
+    "QC-1"
+   ],
    "id": "sign-source-Z",
    "source": "core/CORE.md Item (Sign source over Z)",
    "statement": "Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82).",

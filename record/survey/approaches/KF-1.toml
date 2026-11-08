@@ -1,0 +1,47 @@
+id = "KF-1"
+title = """The Krein layer flow"""
+family = "transfer"
+question = """Does the Levinson–Krein recursion, with the primes entering as kicks at log m, carry an invariant that propagates window positivity?"""
+status = "CLOSED-NO"
+kt = ["KT69"]
+obstructions = ["precision"]
+lean = []
+reviews = []
+open_items = []
+related = ["WW-1"]
+dates = { opened = 2026-10-18, closed = 2026-10-18 }
+verdict = { text = """NO. No candidate passes KT-KF1 v2; the round stops on K1 (the user's ruling): the flow's relative conditioning with respect to the data is 1/λ_min.""", source = "kf1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """The applicable continuum frame is Krein's screw-function class and de Branges chains: positivity on the window of type L holds exactly when the chain exists to type L."""
+label = "EQUIVALENCE"
+scope = """PROVED in W1's normalisation; Suzuki CITED-READ"""
+source = "kf1/gates/gate0.md §What the round established item 2"
+
+[[established]]
+text = """The prime kick is a kink, not a jump: λ_L is continuous across L = (log m)/2, and the atom changes the slope by −4Λ(m)m^{−1/2}g(L)g(−L)/‖g‖²."""
+label = "PROVED"
+scope = """under a simple bottom eigenvalue"""
+source = "kf1/gates/gate0.md §What the round established item 3"
+
+[[established]]
+text = """The precision law in flow coordinates: the flow's relative conditioning is 1/λ_min, so a kick step needs the atoms at the relative precision of the tolerance law."""
+label = "PROVED"
+scope = """F1–F3 PROVED (F3 at first order); the attainment factors and the class tolerances are COMPUTED"""
+source = "kf1/gates/gate0.md §What the round established item 5"
+
+[[evidence]]
+path = "kf1/K1/theory.md"
+md5_published = "96daabf3f7fc9dd95ee547fd1509b96f"
+md5_original = "3173ddec1fc67f924e3a6bec8191ed5e"
+
+[[evidence]]
+path = "kf1/PLAN.md"
+md5_published = "a20887e2e6b6494ca7d090409eefa521"
+md5_original = "7241041ad5ca1eb15306d9795810eb2d"
+
+[[evidence]]
+path = "kf1/gates/gate0.md"
+md5_published = "0c685ef3181fbd10becaecd2e7ae25ea"
+md5_original = "ee8466137b0bd047b289775049d91f9f"
+earlier_md5 = ["4b2c9313"]

@@ -58,3 +58,10 @@ title = "The one-clause wall (WALL-1 to WALL-9)"
 summary = "Locating and mapping the single step that RH needs and no tool supplies: given density, the passage from density zero to empty, a lower bound on near-coincidences, tested against the Selberg axioms, Beurling systems, quasicrystals, integrality, Siegel zeros and finite-exception RH."
 origin = "Routes A and B: the Sept-16 roadmap's one-clause wall (§1), made operational from 2026-10-14"
 order = 5
+
+[[family]]
+id = "transfer"
+title = "Transfers and windows (FF-1, WW-1, QC-1, CX-1, KF-1)"
+summary = "Can a positivity mechanism that proves the function-field Riemann hypothesis, or Weil positivity on growing windows, be transferred to ζ? The round closes at two named obstructions: positivity transfers but nothing orients it over ℤ, and window positivity has no inductive step because the needed prime data lie below a doubly exponential margin."
+origin = "Route B (positivity) and the function-field analogy"
+order = 6
