@@ -593,6 +593,92 @@ Are the four faces of SYN-1's one wall (precision, phase, sign source, direction
 - [`par1/C/REVIEW_C_siegel.md`](docs/par1/C/REVIEW_C_siegel.md) md5 e8e64d3248861ef7a3bd9fb185c7994d (original e8e64d3248861ef7a3bd9fb185c7994d)
 - [`par1/gates/REVIEW_GATE0.md`](docs/par1/gates/REVIEW_GATE0.md) md5 6a97a898e12ecf593c3a4351d194b41a (original 6a97a898e12ecf593c3a4351d194b41a)
 
+## Synthesis and consolidation (SYN-1, the 11-04 audit, the barrier map)
+
+Stepping back from the rounds: what the programme has established, how the walls group, the hypothesis that they are faces of one gap, an audit of the earlier approaches survey against the record, and the sign-source barrier map behind CORE's (Derived sign lost) entry.
+
+Origin: The closures of WALL-1 to CE-1, and later of ESC-1 to SQ-2.
+
+### SYN-1: Synthesis of the walls
+
+Status **CLOSED-NO**; 2026-10-19 to 2026-10-19; kill tests KT73; obstructions none.
+
+After WALL-1 to CE-1, what has the programme established, how do the walls group by family, and are they faces of one gap?
+
+*Verdict:* SYN-1 is CLOSED on the user's decision after the auditor's review. RH is open. The synthesis states the positive record, the walls by family, a classification of twenty mechanisms (not exhaustive), and the hypothesis, labelled SYNTHESIS and unproved, that the walls are four faces of one gap. The 'one wall' is not in CORE's standing-obstruction list (the user's decision). (synthesis/SYN1_RECORD.md title)
+
+*Established:*
+
+- [NOT-A-PROOF] The walls, by family, and a classification of twenty mechanisms. Scope: a synthesis; not exhaustive. (synthesis/SYNTHESIS.md §3)
+- [NOT-A-PROOF] The hypothesis that the walls are four faces of one gap (precision, phase, sign source, direction). Scope: labelled SYNTHESIS, unproved; tested by PAR-1, which did not support the parity reading. (synthesis/SYNTHESIS.md §4)
+- [NOT-A-PROOF] KT-SYN: a combined kill test for future rounds (KT73). Scope: a test, adopted on the user's approval. (synthesis/SYNTHESIS.md §5)
+
+*Open:*
+
+- What the synthesis does not establish. (synthesis/SYNTHESIS.md §7)
+
+*Documents:*
+
+- [`synthesis/ATLAS.md`](docs/synthesis/ATLAS.md) md5 587f802dbcc6847a7c3b48aa254e7a69 (original ef00b6525ed343bbf9ce48da563fd424)
+- [`synthesis/SYN1_RECORD.md`](docs/synthesis/SYN1_RECORD.md) md5 d12d71ff1477106db20b2ef6b0f6d06d (original d12d71ff1477106db20b2ef6b0f6d06d)
+- [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 3e552900f83b2d77493f8920b55139d5 (original 77d6840902dcc3704e5d958741334c4c)
+- [`core/CORE.md`](docs/core/CORE.md) md5 93f889a822ca5e781efdde94160a9848 (original 066f9c3515661afeaa01fa21e4cff396)
+- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 21ad454620224af392100799ea71b475 (original 9859ad51ebbdf6e4de1e83660fb9f566)
+- [`synthesis/REVIEW_SYN2_WITNESSES.md`](docs/synthesis/REVIEW_SYN2_WITNESSES.md) md5 bd212843deb844580610a6124aeeb7b5 (original a35bc2de7bf328e5e71f55eb6b2b944c)
+
+### AUDIT-1104: The 11-04 audit and scouting reads
+
+Status **ADJACENT-RESULT**; 2026-11-04 to 2026-11-04; kill tests none; obstructions none.
+
+Measured against the record, what did the 2 November RH-approaches survey omit or get wrong, and what new geometries, positivity mechanisms or recent literature might supply a sign source?
+
+*Verdict:* An AI audit of the 2 November RH-approaches survey against the record (9 omissions, 14 stale or wrong rows, 11 rows advanced since, the obstruction map; re-open NO for all five parked items), with three scouting reads. None is progress on RH. (review_1104/AUDIT.md §0)
+
+*Established:*
+
+- [NOT-A-PROOF] The 2 November survey's omissions, stale rows and later advances, item by item, and the obstruction map as it stood. Scope: an AI audit, not an operator read-back; read-only. (review_1104/AUDIT.md §0)
+- [NOT-A-PROOF] New geometries and positivity mechanisms scored against the sign-source requirements; the leading witnesses were later checked: Suzuki's kernel certified in lane B, Brändén–Huh verified in the auditor's witness review. Scope: scout-level, not reviewed by bb. (review_1104/EXOTIC.md §1)
+- [NOT-A-PROOF] Literature 2023–2026 scored against the six requirements and the surviving escape. Scope: scout-level; negative searches are UNVERIFIED as negatives. (review_1104/SCOUT.md §4)
+- [NOT-A-PROOF] Lee–Yang, quasicrystal and Dyson-programme variations against the walls. Scope: a creative scout, not reviewed by bb; its computations are uncertified. (review_1104/DYSON.md §3)
+
+*Open:*
+
+- Three engine barriers or controls not covered by any current kill test (the Weng control and counterfeit lift, residue degeneration, the B24/S40 lemmas). (review_1104/AUDIT.md §0)
+
+*Documents:*
+
+- [`review_1104/AUDIT.md`](docs/review_1104/AUDIT.md) md5 c5561a29aeef02c52a0789c07c0c7222 (original ebc2d5c092565560339090207e1b432f)
+- [`review_1104/DYSON.md`](docs/review_1104/DYSON.md) md5 1ab741d6f6a0f3bc2a74d0b963e2c7bb (original 20e72504e4f50c6bb0db557584891e89)
+- [`review_1104/EXOTIC.md`](docs/review_1104/EXOTIC.md) md5 b567c6ea2fc3e43e2e6d170d4645d39b (original d225b29993472413e603c890b2ade162)
+- [`review_1104/SCOUT.md`](docs/review_1104/SCOUT.md) md5 b22643ad33fff97992ce15a54517fd95 (original aaac8530efffa0eedc2f6fa62630816e)
+
+### BARRIER-MAP: The sign-source barrier map and the (Derived sign lost) witnesses
+
+Status **ADJACENT-RESULT**; 2026-11-05 to 2026-11-05; kill tests none; obstructions derived-sign-lost.
+
+Why does every construction tried so far fail to supply a sign for Weil's form R, and where does each fail? Can SYNTHESIS note 2's witnesses be certified, so that the pattern can enter CORE?
+
+*Verdict:* A negative-results map that adds no theorem of its own, and the certification of note 2's witnesses, after which (Derived sign lost) was promoted to CORE v18.4 as a SYNTHESIS pattern, not a theorem. (core/laneB/b2/BARRIER_MAP.md title)
+
+*Established:*
+
+- [CERTIFIED] Suzuki's archimedean kernel at θ = 2 is negative before log 2: K₂(3/5) < 0 and K₂(13/20) < 0. Scope: Arb (acb_calc_integrate, prec 80); bb reproduced it on a second contour and by Suzuki's §4 series; K₂ = g₂ on [0, log 2) by Suzuki (1.13), CITED-READ. (laneB/b1/MEMO.md §5)
+- [NOT-A-PROOF] Every construction on record that derives a sign for R from the primes loses it by multiplicativity or at the completion, and every construction that sees the zeros carries no sign beyond what verification gives. Scope: a SYNTHESIS pattern, not a theorem; its three witnesses are bb-verified. (core/CORE.md Item (Derived sign lost))
+- [NOT-A-PROOF] Every construction tried since ESC-1, with the step at which it fails. Scope: a map that compresses its sources and keeps their labels. (core/laneB/b2/BARRIER_MAP.md §3)
+
+*Open:*
+
+- What remains open, with no candidate. (core/laneB/b2/BARRIER_MAP.md §4)
+
+*Documents:*
+
+- [`laneB/b1/CORE_DELTA_v18_4.md`](docs/laneB/b1/CORE_DELTA_v18_4.md) md5 9cefa5d1cb95310cc18b45fb91513a80 (original 9cefa5d1cb95310cc18b45fb91513a80)
+- [`laneB/b1/MEMO.md`](docs/laneB/b1/MEMO.md) md5 ae530897c0b21c8676a2d06609ad52d9 (original 494a75a12ce7dc892b2a436d4c9b2ada)
+- [`laneB/b1/PREREG.md`](docs/laneB/b1/PREREG.md) md5 cad89b0a4afdb9cc161362c651eaaca8 (original 89e1fbedec8941ef756092502b61674d)
+- [`core/laneB/b2/BARRIER_MAP.md`](docs/core/laneB/b2/BARRIER_MAP.md) md5 44584071fa3c13b2ae2fe425bd4a8a17 (original d73ef91e4450cff6211530e5cff8334e)
+- [`laneB/b1/REVIEW_CORE_DELTA_v18_4.md`](docs/laneB/b1/REVIEW_CORE_DELTA_v18_4.md) md5 28553ba36d647975ca2843ab98e30917 (original 28553ba36d647975ca2843ab98e30917)
+- [`laneB/b2/REVIEW_BARRIER_MAP.md`](docs/laneB/b2/REVIEW_BARRIER_MAP.md) md5 f0042ff8dac762853cc1429557ed4316 (original f0042ff8dac762853cc1429557ed4316)
+
 ## The window and height-scale rounds (RK-1 to RK-5)
 
 Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see.
@@ -845,7 +931,7 @@ From a blind three-way exchange: is there one companion configuration that no de
 - **AH: The Alternative Hypothesis.** A point process in (1/2)ℤ mimics every known correlation statistic, so no pair- or n-level correlation input can deliver a near-coincidence COUNT; any "statistics ⇒ exclusion" idea must first say what excludes AH. (core/CORE.md Item Alternative Hypothesis (AH)). Closed rounds: TAGTEAM.
 - **DH-direction: The Deuring–Heilbronn direction.** An off-line zero REPELS nearby zeros; near-coincidences and off-line zeros push Λ the same way. (core/CORE.md Item Deuring–Heilbronn direction). Closed rounds: none recorded.
 - **W: (W): the missing lower bound.** RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19). (core/CORE.md Item (W)). Closed rounds: WALL-2, WALL-3.
-- **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: none recorded.
+- **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: BARRIER-MAP.
 - **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: MQ-1.
 - **pole-budget: The pole budget of D-arith gap (a).** The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC). (core/CORE.md Item Pole budget of D-arith gap (a)). Closed rounds: WALL-8.
 - **precision: (Precision).** Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69). (core/CORE.md Item (Precision)). Closed rounds: CX-1, WW-1, KF-1.
@@ -917,3 +1003,4 @@ From a blind three-way exchange: is there one companion configuration that no de
 | KT70 | LV-1 | large values and zero density; provisional label KT-LV1 v2, §B "Allow, labelled", §C restriction | core/KT_INDEX.md KT70 |
 | KT71 | MQ-1 | structured large values below 9/13; provisional label KT-MQ1 v2; requires KT70 items 0–7 + Q1–Q4 | core/KT_INDEX.md KT71 |
 | KT72 | CE-1 | the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3 | core/KT_INDEX.md KT72 |
+| KT73 | SYN-1 | combined test for future rounds; provisional label KT-SYN | core/KT_INDEX.md KT73 |

@@ -72,3 +72,10 @@ title = "Zero density, large values, parity and the counterexample side (LV-1, M
 summary = "The quantitative side of the wall: an external zero-density claim verified as a kernel-checked artefact, the exact large-value target below 39/17 and a located obstruction to it, the region where any counterexample must lie with a certified window above the verified range, and a test of whether the one wall is the parity problem."
 origin = "WALL-2's lower-bound face (the missing count) and SYN-1's four faces"
 order = 7
+
+[[family]]
+id = "synthesis"
+title = "Synthesis and consolidation (SYN-1, the 11-04 audit, the barrier map)"
+summary = "Stepping back from the rounds: what the programme has established, how the walls group, the hypothesis that they are faces of one gap, an audit of the earlier approaches survey against the record, and the sign-source barrier map behind CORE's (Derived sign lost) entry."
+origin = "The closures of WALL-1 to CE-1, and later of ESC-1 to SQ-2"
+order = 8

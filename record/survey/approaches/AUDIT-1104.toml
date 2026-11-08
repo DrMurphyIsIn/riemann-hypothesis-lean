@@ -1,0 +1,60 @@
+id = "AUDIT-1104"
+title = """The 11-04 audit and scouting reads"""
+family = "synthesis"
+question = """Measured against the record, what did the 2 November RH-approaches survey omit or get wrong, and what new geometries, positivity mechanisms or recent literature might supply a sign source?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["SYN-1"]
+dates = { opened = 2026-11-04, closed = 2026-11-04 }
+verdict = { text = """An AI audit of the 2 November RH-approaches survey against the record (9 omissions, 14 stale or wrong rows, 11 rows advanced since, the obstruction map; re-open NO for all five parked items), with three scouting reads. None is progress on RH.""", source = "review_1104/AUDIT.md §0" }
+
+[[established]]
+text = """The 2 November survey's omissions, stale rows and later advances, item by item, and the obstruction map as it stood."""
+label = "NOT-A-PROOF"
+scope = """an AI audit, not an operator read-back; read-only"""
+source = "review_1104/AUDIT.md §0"
+
+[[established]]
+text = """New geometries and positivity mechanisms scored against the sign-source requirements; the leading witnesses were later checked: Suzuki's kernel certified in lane B, Brändén–Huh verified in the auditor's witness review."""
+label = "NOT-A-PROOF"
+scope = """scout-level, not reviewed by bb"""
+source = "review_1104/EXOTIC.md §1"
+
+[[established]]
+text = """Literature 2023–2026 scored against the six requirements and the surviving escape."""
+label = "NOT-A-PROOF"
+scope = """scout-level; negative searches are UNVERIFIED as negatives"""
+source = "review_1104/SCOUT.md §4"
+
+[[established]]
+text = """Lee–Yang, quasicrystal and Dyson-programme variations against the walls."""
+label = "NOT-A-PROOF"
+scope = """a creative scout, not reviewed by bb; its computations are uncertified"""
+source = "review_1104/DYSON.md §3"
+
+[[open_items]]
+text = """Three engine barriers or controls not covered by any current kill test (the Weng control and counterfeit lift, residue degeneration, the B24/S40 lemmas)."""
+source = "review_1104/AUDIT.md §0"
+
+[[evidence]]
+path = "review_1104/AUDIT.md"
+md5_published = "c5561a29aeef02c52a0789c07c0c7222"
+md5_original = "ebc2d5c092565560339090207e1b432f"
+
+[[evidence]]
+path = "review_1104/DYSON.md"
+md5_published = "1ab741d6f6a0f3bc2a74d0b963e2c7bb"
+md5_original = "20e72504e4f50c6bb0db557584891e89"
+
+[[evidence]]
+path = "review_1104/EXOTIC.md"
+md5_published = "b567c6ea2fc3e43e2e6d170d4645d39b"
+md5_original = "d225b29993472413e603c890b2ade162"
+
+[[evidence]]
+path = "review_1104/SCOUT.md"
+md5_published = "b22643ad33fff97992ce15a54517fd95"
+md5_original = "aaac8530efffa0eedc2f6fa62630816e"

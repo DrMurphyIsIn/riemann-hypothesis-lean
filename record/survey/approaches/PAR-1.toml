@@ -6,6 +6,7 @@ status = "HELD-OPEN"
 kt = []
 obstructions = []
 lean = []
+related = ["SYN-1"]
 dates = { opened = 2026-10-20 }
 verdict = { text = """Proposed (the gate is not final; the user holds the round open): NO candidate; the hypothesis 'the four faces are Selberg's parity problem' is not supported.""", source = "par1/gates/gate0.md Verdict (proposed)" }
 

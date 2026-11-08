@@ -353,3 +353,9 @@ id = "KT72"
 round = "CE-1"
 summary = """the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3"""
 source = "core/KT_INDEX.md KT72"
+
+[[kt]]
+id = "KT73"
+round = "SYN-1"
+summary = """combined test for future rounds; provisional label KT-SYN"""
+source = "core/KT_INDEX.md KT73"
