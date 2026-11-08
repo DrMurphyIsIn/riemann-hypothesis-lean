@@ -1,0 +1,28 @@
+# Check the RH record survey: the tooling's own tests, then that record/survey.json and record/SURVEY.md are current
+# and every build check passes. GitHub-hosted; read-only; no secrets. The private censor terms are not available here,
+# so CI runs the generic scan only; release builds run locally with --release (scripts/survey/README.md).
+name: survey
+
+on:
+  push:
+    branches: [main]
+    paths: ["record/**", "scripts/survey/**", ".github/workflows/survey.yml"]
+  pull_request:
+    paths: ["record/**", "scripts/survey/**", ".github/workflows/survey.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/survey/requirements.txt
+      - run: python -m pytest -q -p no:cacheprovider scripts/survey/tests
+      - run: python scripts/survey/build.py --check
