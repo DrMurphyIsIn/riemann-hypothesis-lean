@@ -1,0 +1,221 @@
+id = "RK-4"
+title = """Multi-height window laws against the phase ceiling"""
+family = "rk"
+question = """Can the one prime-derived positivity, applied across heights 0, T, 2T, … by de la Vallée Poussin's 3 + 4cos θ + cos 2θ ≥ 0, beat the single-height phase ceiling?"""
+status = "HELD-OPEN"
+kt = []
+obstructions = []
+lean = []
+related = ["RK-3", "RK-5"]
+dates = { opened = 2026-11-07 }
+verdict = { text = """NO under KT-RK4. There is no exclusion and no surviving candidate; the STOPs were all pre-registered and each was ruled NOT a candidate.""", source = "rk4/GATE_RK4.md §3" }
+
+[[established]]
+text = """Multi-height positivity is capped at the single-height ceiling in the window frame: L^P_ceil = L_ceil + O(1/log T); the only gain is on the sign-changing cone."""
+label = "PROVED"
+scope = """class-uniform laws in frame (A)"""
+source = "rk4/GATE_RK4.md §2 item 1"
+
+[[established]]
+text = """One admissible companion cancels each tested detector (Prop M-C; V3 72/72)."""
+label = "CERTIFIED"
+scope = """per tested detector; a single configuration cancelling all of the class is OPEN"""
+source = "rk4/GATE_RK4.md §2 item 1"
+
+[[established]]
+text = """Turán power sums are companion-robust only at L ≳ 0.15 log T (a necessity, V2-A); for X ≲ 1.5–2.8 log T an admissible progression caps their GUARANTEED signal, which does not stop a detector firing at Turán's threshold (V2-B, scoped). Exponential-sum growth is inert in frame (A) (V3)."""
+label = "PROVED"
+scope = """V2-A; V2-B on the (0, 2πn) subclass; V3 in frame (A)"""
+source = "rk4/GATE_RK4.md §2 item 2"
+
+[[established]]
+text = """The cluster case is the window frame's obstruction: a cluster law is (Iso_k)-conditional (a COMPUTED count) and classically dominated (a SKETCH)."""
+label = "NOT-A-PROOF"
+scope = """V1: SKETCH + COMPUTED"""
+source = "rk4/GATE_RK4.md §2 item 2"
+
+[[established]]
+text = """In frame (B), positivity alone gives the classical region, DMV-capped, and growth input gives VK by the standard route; the window frame adds nothing to either."""
+label = "NOT-A-PROOF"
+scope = """a reading of the frame: it recovers classical results only"""
+source = "rk4/GATE_RK4.md §2 item 3"
+
+[[established]]
+text = """A closed-form slip (I_s with sinh for cosh) passed the agent's checks and bb's Phase I review; it was fixed, every affected certificate was re-run with no verdict change, and the quadrature regression rule is now binding."""
+label = "NOT-A-PROOF"
+scope = """process record"""
+source = "rk4/GATE_RK4.md §2 item 4"
+
+[[open_items]]
+text = """The ∀P barrier for the class 𝒟; (R2) ranges with ν/n ≥ 2π; V4, a joint configuration for 𝒟 ∪ (R2); C-ζ at 1e6."""
+source = "rk4/GATE_RK4.md §4"
+
+[[evidence]]
+path = "rk4/GATE_RK4.md"
+md5_published = "2258fc6ff7380369cb839346c3ef5245"
+md5_original = "2258fc6ff7380369cb839346c3ef5245"
+
+[[evidence]]
+path = "rk4/M/MEMO.md"
+md5_published = "002865896fa64ac23db1326e4d9c4775"
+md5_original = "16b8de49773ace964f1499c05e2f3ded"
+
+[[evidence]]
+path = "rk4/M/PREREG.md"
+md5_published = "1457cebead31f6f0fa3c696e62f3efa3"
+md5_original = "1457cebead31f6f0fa3c696e62f3efa3"
+
+[[evidence]]
+path = "rk4/M/PREREG_LEAD.md"
+md5_published = "996a34208e657b98d9ebaadb08b92e64"
+md5_original = "996a34208e657b98d9ebaadb08b92e64"
+
+[[evidence]]
+path = "rk4/M/PREREG_LEAD_AMEND.md"
+md5_published = "285257f0fb22f3cf0585d6a72dfa90c5"
+md5_original = "285257f0fb22f3cf0585d6a72dfa90c5"
+
+[[evidence]]
+path = "rk4/M/V1/MEMO.md"
+md5_published = "e8534e33ce00107ee3b4b3fd379bae24"
+md5_original = "e8534e33ce00107ee3b4b3fd379bae24"
+
+[[evidence]]
+path = "rk4/M/V1/PREREG.md"
+md5_published = "dd1bd65285dea515a8dacc76f285bce8"
+md5_original = "dd1bd65285dea515a8dacc76f285bce8"
+
+[[evidence]]
+path = "rk4/M/V1/STOP_NOTE.md"
+md5_published = "d00227ca6faae5f5e780ff54ed4de4ab"
+md5_original = "d00227ca6faae5f5e780ff54ed4de4ab"
+
+[[evidence]]
+path = "rk4/N/MEMO.md"
+md5_published = "1ddde1a7c2983139ee52092e926bdcc5"
+md5_original = "848f5de4c539a40c6628cfbd9f1644fc"
+
+[[evidence]]
+path = "rk4/N/PREREG.md"
+md5_published = "22cd78fde2c36321ea9389032c6db61d"
+md5_original = "d20c093969ac0072d86ad921086c8bd5"
+
+[[evidence]]
+path = "rk4/N/PREREG_LEAD.md"
+md5_published = "46a11e2af62d746fab5e3d3ac03828ae"
+md5_original = "46a11e2af62d746fab5e3d3ac03828ae"
+
+[[evidence]]
+path = "rk4/N/PREREG_LEAD_AMEND.md"
+md5_published = "56783fc561cf1f4b3db414ca5a3be0b7"
+md5_original = "56783fc561cf1f4b3db414ca5a3be0b7"
+
+[[evidence]]
+path = "rk4/N/V2/MEMO.md"
+md5_published = "82c0e4ccc5916f3a141fe73a2dfead5a"
+md5_original = "82c0e4ccc5916f3a141fe73a2dfead5a"
+
+[[evidence]]
+path = "rk4/N/V2/PREREG.md"
+md5_published = "eedff72072484a751ba68c7ed991f4f0"
+md5_original = "eedff72072484a751ba68c7ed991f4f0"
+
+[[evidence]]
+path = "rk4/N/V2/PREREG_AMEND.md"
+md5_published = "1c3edf5e2636bf76b880034df295664d"
+md5_original = "1c3edf5e2636bf76b880034df295664d"
+
+[[evidence]]
+path = "rk4/N/V4/MEMO.md"
+md5_published = "80eaa746a1a86d26171c83e681c243a4"
+md5_original = "80eaa746a1a86d26171c83e681c243a4"
+
+[[evidence]]
+path = "rk4/N/V4/PREREG.md"
+md5_published = "2193bca7f3b0f018df19f735881f9fb3"
+md5_original = "2193bca7f3b0f018df19f735881f9fb3"
+
+[[evidence]]
+path = "rk4/PLAN.md"
+md5_published = "ac2dc7ae0b223b72499e159c4ed26fe5"
+md5_original = "ac2dc7ae0b223b72499e159c4ed26fe5"
+
+[[evidence]]
+path = "rk4/PLAN_II.md"
+md5_published = "72579e6889895f9705c96e0a4c629997"
+md5_original = "72579e6889895f9705c96e0a4c629997"
+
+[[evidence]]
+path = "rk4/PREREG_LOG.md"
+md5_published = "63304d93e087f93d307b2fd552e161a7"
+md5_original = "63304d93e087f93d307b2fd552e161a7"
+
+[[evidence]]
+path = "rk4/RULES.md"
+md5_published = "5a620f7a84909be08cd9999369492a38"
+md5_original = "2fd495128c144c8c7d5119f90220a4a2"
+
+[[evidence]]
+path = "rk4/V3/MEMO.md"
+md5_published = "19a57274d405f9ce9db18bd7e904bae2"
+md5_original = "19a57274d405f9ce9db18bd7e904bae2"
+
+[[evidence]]
+path = "rk4/V3/PREREG.md"
+md5_published = "65fb603eb045fa45e3c2a6e632097a44"
+md5_original = "65fb603eb045fa45e3c2a6e632097a44"
+
+[[evidence]]
+path = "rk4/V3/PREREG_AMEND.md"
+md5_published = "27b12cb790cecc0b520b5e5c27418c6c"
+md5_original = "27b12cb790cecc0b520b5e5c27418c6c"
+
+[[reviews]]
+path = "rk4/REVIEW_GATE_RK4.md"
+md5_published = "3323537d6b3e6f8e2ab0cb8238c54351"
+md5_original = "3323537d6b3e6f8e2ab0cb8238c54351"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_ISFIX.md"
+md5_published = "2a18487098be32e9f5bc123d67c2fc82"
+md5_original = "2fd254dbbeadc10f5929c3ee1dcbac13"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_PHASE_I.md"
+md5_published = "b836c2b83ae34a17d5bd4152e0f6295e"
+md5_original = "b836c2b83ae34a17d5bd4152e0f6295e"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_PLAN_II.md"
+md5_published = "d27804d7b9ac4641c8f1c959d644cf5d"
+md5_original = "d27804d7b9ac4641c8f1c959d644cf5d"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_PLAN_KT.md"
+md5_published = "6e3d3c5e68571ee69136e3f3b6a20ad0"
+md5_original = "6e3d3c5e68571ee69136e3f3b6a20ad0"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_V1_PREREG.md"
+md5_published = "0f56b340bad7ea4c8ec9a2770162706a"
+md5_original = "0f56b340bad7ea4c8ec9a2770162706a"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_V2.md"
+md5_published = "cdbe056e423cb63a20bbf273e5916dea"
+md5_original = "cdbe056e423cb63a20bbf273e5916dea"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_V2_PREREG.md"
+md5_published = "b36d852dda3eea4102cf882246c868a4"
+md5_original = "b36d852dda3eea4102cf882246c868a4"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_V3.md"
+md5_published = "1e8180092b924038c673b746a19e6fa7"
+md5_original = "1e8180092b924038c673b746a19e6fa7"
+
+[[reviews]]
+path = "rk4/REVIEW_RK4_V3_PREREG.md"
+md5_published = "2f23972118addaa2391fed3590508810"
+md5_original = "2f23972118addaa2391fed3590508810"

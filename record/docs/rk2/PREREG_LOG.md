@@ -1,0 +1,19 @@
+2026-11-06 13:44:06 B PREREG 62a6aadda45c6307257c37a20357427a (mtime 13:43:49) logged by lead on receipt
+2026-11-06 13:45:05 A0 PREREG 85353850949c67925fe662af0c73766d (mtime 13:44:53) logged by lead on receipt
+2026-11-06 13:48:36 B PREREG_AMEND1 447770f8e99effc38d0e0994352f8fe3 (mtime 13:48:19) logged by lead on receipt; method change only (Rouché), predictions unchanged per agent
+2026-11-06 13:50:15 C PREREG 0cb64570b2e14578de86406f1c2a4016 (mtime 13:49:58) logged by lead on receipt; note agent counts 18 positive certificates (17 zeta_K + EP5 E2) vs bb's '19 table cells'
+2026-11-06 13:51:16 B PREREG_AMEND2 ca6f2e95f54104971223ced6ad6cf708 (mtime 13:50:49) POST-OBSERVATION (disclosed): extension to 9 h=2 discriminants to find a real-zero pair; P2 real-half MISS recorded
+2026-11-06 14:00:57 B PREREG_AMEND3 2ed254b5248cb11592c69a11694f4ed9 (mtime 14:00:47): precision 512->1024 for witness certification (prec-512 balls uncertified, nothing decided); interim 16 pairs, real zeros D=-232,-235,-403,-427
+2026-11-06 14:01:05 A0 PREREG_AMEND1 aaab653a9dd5df2dc12b79ec477e6eec (mtime 14:00:50) received before FC3/FC4/FC5 runs (feasibility: eta=0.1 infeasible, eta=0.2 added; method fixed)
+2026-11-06 14:04:27 B PREREG_AMEND4 770eabf32cb17c83e3e9abce9ec6685a (mtime 14:03:51) before any WINDOW run: lite refusal, shift fallback, cost rule N_cut<=4500, 2.2 CPU-h cap; 11 pairs with certified crossings L_w in [1.28, 2.39]
+2026-11-06 14:09:39 A0 PREREG_AMEND2 ce50687a81a4cea1141e2335a293d780 (mtime 14:09:25) received before the F_t counterfeit run; folds KT-RK2 v1.1 edits (arrived after A0's first report)
+2026-11-06 14:12:59 CORRECTION (bb REVIEW_RK2_A0 7f4bffca): the AMEND1 line above says 'received before FC3/FC4/FC5 runs'; in fact a0_fc4 finished 14:01:02, 3 s BEFORE the lead logged receipt (14:01:05). AMEND1's mtime (14:00:50) precedes the run; accepted on mtime (feasibility-only amend).
+2026-11-06 14:48:24 LEAD CORRECTION to PREREG_LEAD_A1 (ce941ac7), relayed to rk2-A1 before its PREREG/runs: T2 predictor = least NON-INERT prime (bb pre-flag; ramified primes break the all-inert pattern, Cor O'); -986339803 has least non-inert 31 (ramified), not a near-ceiling candidate.
+2026-11-06 14:57:17 A1 PREREG_A1 17fc4be5 (mtime 14:56:54) logged by lead on receipt, before runs; H_lead stated with p_s (pre-correction); amend to p_ni requested before non-control runs
+2026-11-06 15:05:19 B PREREG_AMEND5 ada39445fbd1b4768b8facc3c72aaa52 (mtime 15:05:08) POST-CRASH planning only: D-40 lo crashed (beta<=0, common lambda); fallback = other member design else FAIL at C4; soundness controls behaving as registered
+2026-11-06 15:23:04 A1 PREREG_AMEND_A1 2c65aaa1bb03aae976413d4c88a0af79 (mtime 15:22:50): H_lead restated with p_ni; 10 T2 pairs; filed after controls + 6 T1 cells, BEFORE any T2 cell (disclosed); track STOPPED at T1 pending shift-rule AMEND
+2026-11-06 15:23:52 LEAD AUTHORISED A1 shift-rule AMEND (bb REVIEW_A1_STOP f9b04956, 5 conditions); T1 STOP to be shown in the round report
+2026-11-06 15:24:32 A1 PREREG_AMEND_A1b 63b622b6c785c136adac9f35d572d6b1 (mtime 15:24:22) received before any rerun; bb conditions 1-5 adopted
+2026-11-06 15:46:06 A1 PREREG_AMEND_A1c 4d6f3d30e60a5b92d45f1e46132e3045 (mtime 15:45:51) feasibility, before governed cells: T1 rerun PASSED after A1b (-45208, -121972 at c=0.9 est, labelled shift fallback; -261627, -424708 at 0.99); OVER_CAP beta fallback, beta-capped pairs = UNDECIDED; K-3163 L=0.34 design crash (empty comb) rerun, STOP if it fails
+2026-11-06 16:16:19 A1 STOP #2 (own-code crash in AMEND_A1c: empty-comb cell -3163 L=0.34, H3 guard A>=lambda); STOP #1 resolved; T1 48/48, T1-O 28/28; T3 no hit; H_lead window clause FALSIFIED, H_A1 HIT; memo 5c34b07e
+2026-11-06 16:16:39 A1 PREREG_AMEND_A1d eaa36e70e3c02b8d14fa071b1879b51f (mtime 16:16:31) received before runs: empty-comb fix + 8 contrast reruns, cap 0.5 CPU-h

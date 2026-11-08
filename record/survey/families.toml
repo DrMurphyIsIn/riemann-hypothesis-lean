@@ -44,3 +44,10 @@ title = "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
 summary = "The bare existence of an operator is vacuous. All the content lies in the completion or positivity clause, and the roadmap shows that the merge with Route B's wall is exact: the same Hermitian form."
 origin = "the Sept-16 roadmap, section 5"
 order = 3
+
+[[family]]
+id = "rk"
+title = "The window and height-scale rounds (RK-1 to RK-5)"
+summary = "Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see."
+origin = "Route B (positivity), via the Y1 zero-free ladder and RK-1"
+order = 12

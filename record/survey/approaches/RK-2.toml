@@ -1,0 +1,238 @@
+id = "RK-2"
+title = """The second scale: conductor families of R_K certificates"""
+family = "rk"
+question = """What RK-1 has that ζ does not: a second scale. Does the conductor family of R_K window certificates give the two-scale exclusion that CORE's 'Two scales' says ζ alone lacks?"""
+status = "HELD-OPEN"
+kt = []
+obstructions = ["two-scales"]
+lean = []
+external = ["doi:10.5281/zenodo.24053448"]
+related = ["RK-1", "RK-3"]
+dates = { opened = 2026-11-06 }
+verdict = { text = """Proposed NO two-scale exclusion under KT-RK2 (DRAFT gate): A0's quantified gap (Theorem G) and class ceiling (Theorem O / O′) are the record content; the window route to Siegel zeros is blocked at an unconditional least-split-prime bound at scale (log|D|)². The user holds RK-2 open.""", source = "rk2/GATE_RK2.md §3" }
+
+[[established]]
+text = """Theorem C (D-uniform certification, class C, no χ-cancellation): L_cert = log log|D| − c, with c ∈ [1.11, 1.23]."""
+label = "PROVED"
+scope = """imaginary quadratic fields, class C"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """Theorem G: L_det − L_cert ≥ 1.7998 for every η and ℓ ≤ 9015 (log 6 asymptotically)."""
+label = "PROVED"
+scope = """ℓ ≤ 9015"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """Theorem O and Corollary O′: a class ceiling at log log|D| + O(1), from the all-inert and all-split counterfeits; beating it, for D with no small prime factor, needs a least SPLIT prime ≤ ≈1.3 (log|D|)², at the Ankeny/Bach scale."""
+label = "PROVED"
+scope = """window-certification laws for the imaginary quadratic family"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """Theorem D′: the far field is via HSW 2102.04663; below h₀ it is a hypothesis."""
+label = "CONDITIONAL"
+scope = """below h₀ the far field is assumed, not proved"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """Sixteen (ζ_K, principal-form Epstein) pairs, each with an Arb-certified off-line zero; crossings certified for 11 pairs (L_w ∈ [1.28, 2.39]), 5 OPEN; the Euler-product clause (vi) is necessary but not sufficient."""
+label = "CALIBRATION"
+scope = """the 16 pairs as listed"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """T1: Theorem C certified below every certified cell (T1 49/49, T1-O 28/28, K4 0 violations in about 420 cells); T2: fields whose small primes are all inert certify further than size-matched contrasts in 17 of 18 pairs (14 of 18 on the p_ni pairs per bb's recount), but the margins are NOT robust."""
+label = "CALIBRATION"
+scope = """the registered cells and pairs"""
+source = "rk2/GATE_RK2.md §1"
+
+[[established]]
+text = """Least-prime data for fundamental D < 0, |D| ≤ 10⁹: Corollary O′'s requirement holds with room in every computed field except small Heegner-type cases; under GRH it holds at the Ankeny scale; it is unproved unconditionally."""
+label = "CALIBRATION"
+scope = """|D| ≤ 10⁹; the GRH statement is cited, not proved here"""
+source = "rk2/GATE_RK2.md §2"
+
+[[established]]
+text = """Row C, the Lean package of Weil floors for four imaginary quadratic fields on fixed windows, was published as riemann-hypothesis-lean v1.1.0."""
+label = "CONDITIONAL"
+scope = """finite windows; conditional on named Arb and paper hypotheses; not progress on RH or GRH"""
+source = "doi:10.5281/zenodo.24053448 §11"
+
+[[open_items]]
+text = """A sharp detector against the ceiling (decided by O(1) constants), and the far field below h₀."""
+source = "rk2/GATE_RK2.md §1"
+
+[[open_items]]
+text = """The user's decisions: the CORE 'Two scales' sentence, closure-rule clause (vi), a KT number, and close or hold."""
+source = "rk2/GATE_RK2.md §4"
+
+[[evidence]]
+path = "rk2/A/MEMO.md"
+md5_published = "5b3f7003e007a3ca6702c77971b45782"
+md5_original = "f90f81c4ff924d76c5f566f8e294093b"
+
+[[evidence]]
+path = "rk2/A/PREREG.md"
+md5_published = "89bd158eae691c833796a44964cdc51e"
+md5_original = "85353850949c67925fe662af0c73766d"
+
+[[evidence]]
+path = "rk2/A/PREREG_AMEND1.md"
+md5_published = "aaab653a9dd5df2dc12b79ec477e6eec"
+md5_original = "aaab653a9dd5df2dc12b79ec477e6eec"
+
+[[evidence]]
+path = "rk2/A/PREREG_AMEND2.md"
+md5_published = "ce50687a81a4cea1141e2335a293d780"
+md5_original = "ce50687a81a4cea1141e2335a293d780"
+
+[[evidence]]
+path = "rk2/A/PREREG_LEAD.md"
+md5_published = "3dbdc01d8048fa03cb876fcaf5110e4e"
+md5_original = "3dbdc01d8048fa03cb876fcaf5110e4e"
+
+[[evidence]]
+path = "rk2/A/PREREG_LEAD_A1.md"
+md5_published = "ce941ac7dfa6db260268708fdd23acab"
+md5_original = "ce941ac7dfa6db260268708fdd23acab"
+
+[[evidence]]
+path = "rk2/A/a1/MEMO.md"
+md5_published = "8359e6ef0c971d862ecdc80f01c6a0d9"
+md5_original = "8359e6ef0c971d862ecdc80f01c6a0d9"
+
+[[evidence]]
+path = "rk2/A/a1/PREREG_A1.md"
+md5_published = "17fc4be52eccc9e9cf1fcba5c3b66403"
+md5_original = "17fc4be52eccc9e9cf1fcba5c3b66403"
+
+[[evidence]]
+path = "rk2/A/a1/PREREG_AMEND_A1.md"
+md5_published = "2c65aaa1bb03aae976413d4c88a0af79"
+md5_original = "2c65aaa1bb03aae976413d4c88a0af79"
+
+[[evidence]]
+path = "rk2/A/a1/PREREG_AMEND_A1b.md"
+md5_published = "63b622b6c785c136adac9f35d572d6b1"
+md5_original = "63b622b6c785c136adac9f35d572d6b1"
+
+[[evidence]]
+path = "rk2/A/a1/PREREG_AMEND_A1c.md"
+md5_published = "4d6f3d30e60a5b92d45f1e46132e3045"
+md5_original = "4d6f3d30e60a5b92d45f1e46132e3045"
+
+[[evidence]]
+path = "rk2/A/a1/PREREG_AMEND_A1d.md"
+md5_published = "eaa36e70e3c02b8d14fa071b1879b51f"
+md5_original = "eaa36e70e3c02b8d14fa071b1879b51f"
+
+[[evidence]]
+path = "rk2/B/MEMO.md"
+md5_published = "fad25f2560eb8fffa69c56106495bb62"
+md5_original = "fad25f2560eb8fffa69c56106495bb62"
+
+[[evidence]]
+path = "rk2/B/PREREG.md"
+md5_published = "62a6aadda45c6307257c37a20357427a"
+md5_original = "62a6aadda45c6307257c37a20357427a"
+
+[[evidence]]
+path = "rk2/B/PREREG_AMEND1.md"
+md5_published = "447770f8e99effc38d0e0994352f8fe3"
+md5_original = "447770f8e99effc38d0e0994352f8fe3"
+
+[[evidence]]
+path = "rk2/B/PREREG_AMEND2.md"
+md5_published = "ca6f2e95f54104971223ced6ad6cf708"
+md5_original = "ca6f2e95f54104971223ced6ad6cf708"
+
+[[evidence]]
+path = "rk2/B/PREREG_AMEND3.md"
+md5_published = "2ed254b5248cb11592c69a11694f4ed9"
+md5_original = "2ed254b5248cb11592c69a11694f4ed9"
+
+[[evidence]]
+path = "rk2/B/PREREG_AMEND4.md"
+md5_published = "770eabf32cb17c83e3e9abce9ec6685a"
+md5_original = "770eabf32cb17c83e3e9abce9ec6685a"
+
+[[evidence]]
+path = "rk2/B/PREREG_AMEND5.md"
+md5_published = "ada39445fbd1b4768b8facc3c72aaa52"
+md5_original = "ada39445fbd1b4768b8facc3c72aaa52"
+
+[[evidence]]
+path = "rk2/B/PREREG_LEAD.md"
+md5_published = "c16a03e2fbb86df142b9611337ffa97a"
+md5_original = "c16a03e2fbb86df142b9611337ffa97a"
+
+[[evidence]]
+path = "rk2/C/MEMO.md"
+md5_published = "c486ca8df908cf4d5a2462e249df39db"
+md5_original = "c486ca8df908cf4d5a2462e249df39db"
+
+[[evidence]]
+path = "rk2/C/PREREG.md"
+md5_published = "1aa9d765afd0281823295a3ff780cdc0"
+md5_original = "0cb64570b2e14578de86406f1c2a4016"
+
+[[evidence]]
+path = "rk2/C/PREREG_LEAD.md"
+md5_published = "13f4649f7528b4546a9a8eb0cf2eda35"
+md5_original = "7d21197e3ac8d4ab59ef87493997b35c"
+
+[[evidence]]
+path = "rk2/GATE_RK2.md"
+md5_published = "67b9adf65de3576d1d9dda792a08ffed"
+md5_original = "67b9adf65de3576d1d9dda792a08ffed"
+
+[[evidence]]
+path = "rk2/PLAN.md"
+md5_published = "7dba0289804274d8ee841ce65298204c"
+md5_original = "7dba0289804274d8ee841ce65298204c"
+
+[[evidence]]
+path = "rk2/PREREG_LOG.md"
+md5_published = "dd9fe3d56e7977b7f5044e83b6a0332a"
+md5_original = "dd9fe3d56e7977b7f5044e83b6a0332a"
+
+[[evidence]]
+path = "rk2/RULES.md"
+md5_published = "e4570936c1c5b3600551881139d57439"
+md5_original = "76bfa64287a901f4fd9d1478c9b55d92"
+
+[[reviews]]
+path = "rk2/A/REVIEW_RK2_A0.md"
+md5_published = "da87f008c5affa1bb54a9feda27a7c41"
+md5_original = "da87f008c5affa1bb54a9feda27a7c41"
+
+[[reviews]]
+path = "rk2/A/a1/REVIEW_A1_FINAL.md"
+md5_published = "edb5554a276ab8e0fee92aed43132f5d"
+md5_original = "edb5554a276ab8e0fee92aed43132f5d"
+
+[[reviews]]
+path = "rk2/A/a1/REVIEW_A1_STOP.md"
+md5_published = "f9b04956d625d8ad835f94362d571cb1"
+md5_original = "f9b04956d625d8ad835f94362d571cb1"
+
+[[reviews]]
+path = "rk2/B/REVIEW_RK2_B.md"
+md5_published = "4f028653fd74e4852cae459429b01a41"
+md5_original = "4f028653fd74e4852cae459429b01a41"
+
+[[reviews]]
+path = "rk2/C/REVIEW_RK2_C.md"
+md5_published = "0aa7e49718b05b218202e231de1f3e7c"
+md5_original = "ba507fd67276ccc9b22cef4cf9f7763f"
+
+[[reviews]]
+path = "rk2/C/REVIEW_RK2_RELEASE_v110.md"
+md5_published = "651b77a71317c0df138e5f8eb9dbfcde"
+md5_original = "7b6b0feb56c088c2fcd143377e7c2f79"
+
+[[reviews]]
+path = "rk2/REVIEW_RK2_KT.md"
+md5_published = "00b32c06b1ca882b18bebc0509b5e9a7"
+md5_original = "00b32c06b1ca882b18bebc0509b5e9a7"

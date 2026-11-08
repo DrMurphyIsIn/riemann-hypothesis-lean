@@ -1,5 +1,937 @@
 {
- "approaches": [],
+ "approaches": [
+  {
+   "dates": {
+    "closed": "2026-11-06",
+    "opened": "2026-11-05"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "imaginary quadratic K; fixed windows V_L",
+     "source": "rk1/MEMO.md §2",
+     "text": "Theorem RK gives a computable sufficient condition for R_K ≥ c‖g‖² on the whole class V_L, with no zero data: Y1's chain (C1)–(C9) rebuilt for ζ_K."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "the tabled fields and windows only (ARB); the Lean theorems are conditional on named ARB/PROVED hypotheses; L > 1.75 entries are ζ_K windows, not ζ windows",
+     "source": "rk1/MEMO.md §0",
+     "text": "R_K(g) ≥ c‖g‖² for every complex g ∈ C_c^∞(−L, L), certified for ℚ(i), ℚ(√−3), ℚ(√−5) and ℚ(√−23) at windows from L = 1.0 to 2.4 (2.25 for ℚ(√−3)); the L = 1.0 head floors are also kernel-checked."
+    },
+    {
+     "label": "CALIBRATION",
+     "scope": "the method certifies windows; it does not detect the Euler product",
+     "source": "rk1/MEMO.md §4",
+     "text": "Every control behaved as registered: EP5 is refused at its certified crossing L* = 1.493945 while ζ_{ℚ(√−5)} passes with the same parameters; EP5 below its crossing passes; DH at 1.75 is refused."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "6ea566d5863f4f97ee50b74e60bb5b8a",
+     "md5_published": "6ea566d5863f4f97ee50b74e60bb5b8a",
+     "path": "rk1/INCIDENTS.md"
+    },
+    {
+     "md5_original": "1a52a8168b668b5ac9c3083e148ecc36",
+     "md5_published": "66203fa53c513ccea6a7e987e5ef962a",
+     "path": "rk1/MEMO.md"
+    },
+    {
+     "md5_original": "c475c3579f5bb94604bbf0d6db7708b8",
+     "md5_published": "c475c3579f5bb94604bbf0d6db7708b8",
+     "path": "rk1/PREREG.md"
+    },
+    {
+     "md5_original": "033763631b24992bd84ce8c740c27f1f",
+     "md5_published": "033763631b24992bd84ce8c740c27f1f",
+     "path": "rk1/PREREG_AMEND1.md"
+    },
+    {
+     "md5_original": "8708230c1d0f5e3b75f25b1012efe453",
+     "md5_published": "2be87b9bcd881a75db50f7a1a53b6558",
+     "path": "rk1/PREREG_AMEND2.md"
+    },
+    {
+     "md5_original": "f6d2cca7fcd7e5a21458ad621abb8220",
+     "md5_published": "f6d2cca7fcd7e5a21458ad621abb8220",
+     "path": "rk1/PREREG_AMEND3.md"
+    },
+    {
+     "md5_original": "31ff233c5ed00d2bcc3d20717b5c833f",
+     "md5_published": "31ff233c5ed00d2bcc3d20717b5c833f",
+     "path": "rk1/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "af0fdf2e889157de5faf4f9d10ac57ed",
+     "md5_published": "af0fdf2e889157de5faf4f9d10ac57ed",
+     "path": "rk1/PREREG_LOG.md"
+    }
+   ],
+   "family": "rk",
+   "id": "RK-1",
+   "kt": [],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "rk1/MEMO.md §8",
+     "text": "Kernel head floors at L ≥ 2 (the row-sum check is O(m³) in the kernel)."
+    },
+    {
+     "source": "rk1/MEMO.md §8",
+     "text": "A kernel Schur bound, and Ω_K and tail brackets in Lean."
+    },
+    {
+     "source": "rk1/MEMO.md §8",
+     "text": "The K-3 L = 2.4 cell, not run under the stretch rule."
+    }
+   ],
+   "question": "Can Weil's Hermitian form R_K be certified positive on a WHOLE window class V_L = C_c^∞(−L, L) for an imaginary quadratic field K, with no zero data?",
+   "reviews": [
+    {
+     "md5_original": "cc014a4268a588b9d1ad884d30b7f31a",
+     "md5_published": "cc014a4268a588b9d1ad884d30b7f31a",
+     "path": "rk1/REVIEW_RK1.md"
+    }
+   ],
+   "status": "CLOSED-NO",
+   "title": "Certified positivity of Weil's form R_K on whole window classes, K imaginary quadratic",
+   "verdict": {
+    "source": "rk1/MEMO.md §7",
+    "text": "No gate: the round certified FIXED windows only (bb REVIEW_RK1: PASS, CONFIRMED). R_K ≥ 0 on every window V_L is GRH for ζ_K (Weil's criterion), and nothing here approaches it."
+   }
+  },
+  {
+   "dates": {
+    "opened": "2026-11-06"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "imaginary quadratic fields, class C",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "Theorem C (D-uniform certification, class C, no χ-cancellation): L_cert = log log|D| − c, with c ∈ [1.11, 1.23]."
+    },
+    {
+     "label": "PROVED",
+     "scope": "ℓ ≤ 9015",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "Theorem G: L_det − L_cert ≥ 1.7998 for every η and ℓ ≤ 9015 (log 6 asymptotically)."
+    },
+    {
+     "label": "PROVED",
+     "scope": "window-certification laws for the imaginary quadratic family",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "Theorem O and Corollary O′: a class ceiling at log log|D| + O(1), from the all-inert and all-split counterfeits; beating it, for D with no small prime factor, needs a least SPLIT prime ≤ ≈1.3 (log|D|)², at the Ankeny/Bach scale."
+    },
+    {
+     "label": "CONDITIONAL",
+     "scope": "below h₀ the far field is assumed, not proved",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "Theorem D′: the far field is via HSW 2102.04663; below h₀ it is a hypothesis."
+    },
+    {
+     "label": "CALIBRATION",
+     "scope": "the 16 pairs as listed",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "Sixteen (ζ_K, principal-form Epstein) pairs, each with an Arb-certified off-line zero; crossings certified for 11 pairs (L_w ∈ [1.28, 2.39]), 5 OPEN; the Euler-product clause (vi) is necessary but not sufficient."
+    },
+    {
+     "label": "CALIBRATION",
+     "scope": "the registered cells and pairs",
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "T1: Theorem C certified below every certified cell (T1 49/49, T1-O 28/28, K4 0 violations in about 420 cells); T2: fields whose small primes are all inert certify further than size-matched contrasts in 17 of 18 pairs (14 of 18 on the p_ni pairs per bb's recount), but the margins are NOT robust."
+    },
+    {
+     "label": "CALIBRATION",
+     "scope": "|D| ≤ 10⁹; the GRH statement is cited, not proved here",
+     "source": "rk2/GATE_RK2.md §2",
+     "text": "Least-prime data for fundamental D < 0, |D| ≤ 10⁹: Corollary O′'s requirement holds with room in every computed field except small Heegner-type cases; under GRH it holds at the Ankeny scale; it is unproved unconditionally."
+    },
+    {
+     "label": "CONDITIONAL",
+     "scope": "finite windows; conditional on named Arb and paper hypotheses; not progress on RH or GRH",
+     "source": "doi:10.5281/zenodo.24053448 §11",
+     "text": "Row C, the Lean package of Weil floors for four imaginary quadratic fields on fixed windows, was published as riemann-hypothesis-lean v1.1.0."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "f90f81c4ff924d76c5f566f8e294093b",
+     "md5_published": "5b3f7003e007a3ca6702c77971b45782",
+     "path": "rk2/A/MEMO.md"
+    },
+    {
+     "md5_original": "85353850949c67925fe662af0c73766d",
+     "md5_published": "89bd158eae691c833796a44964cdc51e",
+     "path": "rk2/A/PREREG.md"
+    },
+    {
+     "md5_original": "aaab653a9dd5df2dc12b79ec477e6eec",
+     "md5_published": "aaab653a9dd5df2dc12b79ec477e6eec",
+     "path": "rk2/A/PREREG_AMEND1.md"
+    },
+    {
+     "md5_original": "ce50687a81a4cea1141e2335a293d780",
+     "md5_published": "ce50687a81a4cea1141e2335a293d780",
+     "path": "rk2/A/PREREG_AMEND2.md"
+    },
+    {
+     "md5_original": "3dbdc01d8048fa03cb876fcaf5110e4e",
+     "md5_published": "3dbdc01d8048fa03cb876fcaf5110e4e",
+     "path": "rk2/A/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "ce941ac7dfa6db260268708fdd23acab",
+     "md5_published": "ce941ac7dfa6db260268708fdd23acab",
+     "path": "rk2/A/PREREG_LEAD_A1.md"
+    },
+    {
+     "md5_original": "8359e6ef0c971d862ecdc80f01c6a0d9",
+     "md5_published": "8359e6ef0c971d862ecdc80f01c6a0d9",
+     "path": "rk2/A/a1/MEMO.md"
+    },
+    {
+     "md5_original": "17fc4be52eccc9e9cf1fcba5c3b66403",
+     "md5_published": "17fc4be52eccc9e9cf1fcba5c3b66403",
+     "path": "rk2/A/a1/PREREG_A1.md"
+    },
+    {
+     "md5_original": "2c65aaa1bb03aae976413d4c88a0af79",
+     "md5_published": "2c65aaa1bb03aae976413d4c88a0af79",
+     "path": "rk2/A/a1/PREREG_AMEND_A1.md"
+    },
+    {
+     "md5_original": "63b622b6c785c136adac9f35d572d6b1",
+     "md5_published": "63b622b6c785c136adac9f35d572d6b1",
+     "path": "rk2/A/a1/PREREG_AMEND_A1b.md"
+    },
+    {
+     "md5_original": "4d6f3d30e60a5b92d45f1e46132e3045",
+     "md5_published": "4d6f3d30e60a5b92d45f1e46132e3045",
+     "path": "rk2/A/a1/PREREG_AMEND_A1c.md"
+    },
+    {
+     "md5_original": "eaa36e70e3c02b8d14fa071b1879b51f",
+     "md5_published": "eaa36e70e3c02b8d14fa071b1879b51f",
+     "path": "rk2/A/a1/PREREG_AMEND_A1d.md"
+    },
+    {
+     "md5_original": "fad25f2560eb8fffa69c56106495bb62",
+     "md5_published": "fad25f2560eb8fffa69c56106495bb62",
+     "path": "rk2/B/MEMO.md"
+    },
+    {
+     "md5_original": "62a6aadda45c6307257c37a20357427a",
+     "md5_published": "62a6aadda45c6307257c37a20357427a",
+     "path": "rk2/B/PREREG.md"
+    },
+    {
+     "md5_original": "447770f8e99effc38d0e0994352f8fe3",
+     "md5_published": "447770f8e99effc38d0e0994352f8fe3",
+     "path": "rk2/B/PREREG_AMEND1.md"
+    },
+    {
+     "md5_original": "ca6f2e95f54104971223ced6ad6cf708",
+     "md5_published": "ca6f2e95f54104971223ced6ad6cf708",
+     "path": "rk2/B/PREREG_AMEND2.md"
+    },
+    {
+     "md5_original": "2ed254b5248cb11592c69a11694f4ed9",
+     "md5_published": "2ed254b5248cb11592c69a11694f4ed9",
+     "path": "rk2/B/PREREG_AMEND3.md"
+    },
+    {
+     "md5_original": "770eabf32cb17c83e3e9abce9ec6685a",
+     "md5_published": "770eabf32cb17c83e3e9abce9ec6685a",
+     "path": "rk2/B/PREREG_AMEND4.md"
+    },
+    {
+     "md5_original": "ada39445fbd1b4768b8facc3c72aaa52",
+     "md5_published": "ada39445fbd1b4768b8facc3c72aaa52",
+     "path": "rk2/B/PREREG_AMEND5.md"
+    },
+    {
+     "md5_original": "c16a03e2fbb86df142b9611337ffa97a",
+     "md5_published": "c16a03e2fbb86df142b9611337ffa97a",
+     "path": "rk2/B/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "c486ca8df908cf4d5a2462e249df39db",
+     "md5_published": "c486ca8df908cf4d5a2462e249df39db",
+     "path": "rk2/C/MEMO.md"
+    },
+    {
+     "md5_original": "0cb64570b2e14578de86406f1c2a4016",
+     "md5_published": "1aa9d765afd0281823295a3ff780cdc0",
+     "path": "rk2/C/PREREG.md"
+    },
+    {
+     "md5_original": "7d21197e3ac8d4ab59ef87493997b35c",
+     "md5_published": "13f4649f7528b4546a9a8eb0cf2eda35",
+     "path": "rk2/C/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "67b9adf65de3576d1d9dda792a08ffed",
+     "md5_published": "67b9adf65de3576d1d9dda792a08ffed",
+     "path": "rk2/GATE_RK2.md"
+    },
+    {
+     "md5_original": "7dba0289804274d8ee841ce65298204c",
+     "md5_published": "7dba0289804274d8ee841ce65298204c",
+     "path": "rk2/PLAN.md"
+    },
+    {
+     "md5_original": "dd9fe3d56e7977b7f5044e83b6a0332a",
+     "md5_published": "dd9fe3d56e7977b7f5044e83b6a0332a",
+     "path": "rk2/PREREG_LOG.md"
+    },
+    {
+     "md5_original": "76bfa64287a901f4fd9d1478c9b55d92",
+     "md5_published": "e4570936c1c5b3600551881139d57439",
+     "path": "rk2/RULES.md"
+    }
+   ],
+   "external": [
+    "doi:10.5281/zenodo.24053448"
+   ],
+   "family": "rk",
+   "id": "RK-2",
+   "kt": [],
+   "lean": [],
+   "obstructions": [
+    "two-scales"
+   ],
+   "open_items": [
+    {
+     "source": "rk2/GATE_RK2.md §1",
+     "text": "A sharp detector against the ceiling (decided by O(1) constants), and the far field below h₀."
+    },
+    {
+     "source": "rk2/GATE_RK2.md §4",
+     "text": "The user's decisions: the CORE 'Two scales' sentence, closure-rule clause (vi), a KT number, and close or hold."
+    }
+   ],
+   "question": "What RK-1 has that ζ does not: a second scale. Does the conductor family of R_K window certificates give the two-scale exclusion that CORE's 'Two scales' says ζ alone lacks?",
+   "related": [
+    "RK-1",
+    "RK-3"
+   ],
+   "reviews": [
+    {
+     "md5_original": "da87f008c5affa1bb54a9feda27a7c41",
+     "md5_published": "da87f008c5affa1bb54a9feda27a7c41",
+     "path": "rk2/A/REVIEW_RK2_A0.md"
+    },
+    {
+     "md5_original": "edb5554a276ab8e0fee92aed43132f5d",
+     "md5_published": "edb5554a276ab8e0fee92aed43132f5d",
+     "path": "rk2/A/a1/REVIEW_A1_FINAL.md"
+    },
+    {
+     "md5_original": "f9b04956d625d8ad835f94362d571cb1",
+     "md5_published": "f9b04956d625d8ad835f94362d571cb1",
+     "path": "rk2/A/a1/REVIEW_A1_STOP.md"
+    },
+    {
+     "md5_original": "4f028653fd74e4852cae459429b01a41",
+     "md5_published": "4f028653fd74e4852cae459429b01a41",
+     "path": "rk2/B/REVIEW_RK2_B.md"
+    },
+    {
+     "md5_original": "ba507fd67276ccc9b22cef4cf9f7763f",
+     "md5_published": "0aa7e49718b05b218202e231de1f3e7c",
+     "path": "rk2/C/REVIEW_RK2_C.md"
+    },
+    {
+     "md5_original": "7b6b0feb56c088c2fcd143377e7c2f79",
+     "md5_published": "651b77a71317c0df138e5f8eb9dbfcde",
+     "path": "rk2/C/REVIEW_RK2_RELEASE_v110.md"
+    },
+    {
+     "md5_original": "00b32c06b1ca882b18bebc0509b5e9a7",
+     "md5_published": "00b32c06b1ca882b18bebc0509b5e9a7",
+     "path": "rk2/REVIEW_RK2_KT.md"
+    }
+   ],
+   "status": "HELD-OPEN",
+   "title": "The second scale: conductor families of R_K certificates",
+   "verdict": {
+    "source": "rk2/GATE_RK2.md §3",
+    "text": "Proposed NO two-scale exclusion under KT-RK2 (DRAFT gate): A0's quantified gap (Theorem G) and class ceiling (Theorem O / O′) are the record content; the window route to Siegel zeros is blocked at an unconditional least-split-prime bound at scale (log|D|)². The user holds RK-2 open."
+   }
+  },
+  {
+   "dates": {
+    "opened": "2026-11-06"
+   },
+   "established": [
+    {
+     "label": "CERTIFIED",
+     "scope": "the frequency-localised class S_L(κ); Theorem C_T on L ≤ 8; c_O on log(T/2π) ∈ [10, 3021]",
+     "source": "rk3/GATE_RK3.md §1",
+     "text": "For ζ at height T, window positivity on the frequency-localised class reaches L_cert(T) = log log(T/2π) − c, c ∈ [0.014, 0.28], with no pole penalty, and an aligned class member sits at the ceiling log log(T/2π) + c_O."
+    },
+    {
+     "label": "PROVED",
+     "scope": "a necessary condition for window laws only, not a general requirement; Corollary O′_T and Theorem R (rk3/H/MEMO.md) are PROVED and bb CONFIRMED; the 'reach' clause describes the known constructions, not an impossibility; H0 reuses RK-2's method, so this is a second family, not an independent one",
+     "source": "rk3/GATE_RK3.md §2 item 1",
+     "text": "For a window-certification law to pass that ceiling it is necessary to control the Euler-product pattern on primes up to about (conductor-log)²; the constructive guarantees reach only about conductor-log, and no memo proves that patterns are not realisable beyond that."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "ℓ ∈ [11.55, 2995); class-uniform laws, not per-field computations; it survives Deuring–Heilbronn input",
+     "source": "rk3/GATE_RK3.md §2 item 2",
+     "text": "Theorem B0: every Λ ≥ 0-majorant detector fires only where an all-split class member is already indefinite."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "Landau–Page strength, no more",
+     "source": "rk3/GATE_RK3.md §1",
+     "text": "Deuring–Heilbronn repulsion (BGTZ Cor 1.1) never proves Theorem D′'s far field; the natural DH detector fires only at L ≥ 66."
+    },
+    {
+     "label": "CALIBRATION",
+     "scope": "a positive control; neither input has a Spec ℤ analogue on record",
+     "source": "rk3/GATE_RK3.md §1",
+     "text": "Over function fields the corresponding control is a theorem (Weil's spectral bounds along the whole tower plus rationality) and the ceiling is passed; R_C ≥ 0 is certified at every L on 39 curves of genus 1–30."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "a1eb458f19c3bea499886897b41ed036",
+     "md5_published": "05f633e9e4d8e2d33bcabfc8825fc2af",
+     "path": "rk3/DH/MEMO.md"
+    },
+    {
+     "md5_original": "549e25ea644d9e4c8937d461058c7111",
+     "md5_published": "6c207a16053a9aa397436fbbec35fe39",
+     "path": "rk3/DH/PREREG.md"
+    },
+    {
+     "md5_original": "9cf3bbf92201f32916c7bf5158c5a885",
+     "md5_published": "9cf3bbf92201f32916c7bf5158c5a885",
+     "path": "rk3/DH/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "56d4887a1a457bccf2851961c68f5cf2",
+     "md5_published": "4aee107ef1cedb3554e7426da03dbf78",
+     "path": "rk3/F/MEMO.md"
+    },
+    {
+     "md5_original": "6f9cb4e710cf04b9abc8b2bb38442251",
+     "md5_published": "e6c6cd58fa94540b3979b252852e1301",
+     "path": "rk3/F/PREREG.md"
+    },
+    {
+     "md5_original": "81a8fd822ae773877c7a16cb346cf857",
+     "md5_published": "81a8fd822ae773877c7a16cb346cf857",
+     "path": "rk3/F/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "e530b3abf69b94d9363c3a8e6a7518ff",
+     "md5_published": "e530b3abf69b94d9363c3a8e6a7518ff",
+     "path": "rk3/GATE_RK3.md"
+    },
+    {
+     "md5_original": "59543d19154315d93f333488125c8ef9",
+     "md5_published": "0155bb368c327652d07282ae2a6b815d",
+     "path": "rk3/H/MEMO.md"
+    },
+    {
+     "md5_original": "1a423e307388538ebccaf4d9c50701c3",
+     "md5_published": "1a423e307388538ebccaf4d9c50701c3",
+     "path": "rk3/H/PREREG.md"
+    },
+    {
+     "md5_original": "462e70111ba0b1ca1226b67566fe2759",
+     "md5_published": "462e70111ba0b1ca1226b67566fe2759",
+     "path": "rk3/H/PREREG_AMEND.md"
+    },
+    {
+     "md5_original": "dedab6e616beb893b74d11ea1427288c",
+     "md5_published": "dedab6e616beb893b74d11ea1427288c",
+     "path": "rk3/H/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "c3709403a4a2b1fdf41142729475ed24",
+     "md5_published": "c3709403a4a2b1fdf41142729475ed24",
+     "path": "rk3/PLAN.md"
+    },
+    {
+     "md5_original": "171f0b42ae4e7699bacc0f207e867b60",
+     "md5_published": "171f0b42ae4e7699bacc0f207e867b60",
+     "path": "rk3/PREREG_LOG.md"
+    },
+    {
+     "md5_original": "0db83922d813f6ce9d17a6a0ddc3061c",
+     "md5_published": "f8e42652c7e0211d94b7587fd50716f4",
+     "path": "rk3/RULES.md"
+    },
+    {
+     "md5_original": "56bca47c44911c1e58caa02fa4d3f0e8",
+     "md5_published": "157f4552b18a5bc722002ffb1151062b",
+     "path": "rk3/S/MEMO.md"
+    },
+    {
+     "md5_original": "1a001fa3d3f7bef6fc4fd2129cdfd6f6",
+     "md5_published": "117f809651a893e082e787a1ecd37fa2",
+     "path": "rk3/S/PREREG.md"
+    },
+    {
+     "md5_original": "830b60a680ab59b882e4ed9a5646ced2",
+     "md5_published": "830b60a680ab59b882e4ed9a5646ced2",
+     "path": "rk3/S/PREREG_AMEND.md"
+    },
+    {
+     "md5_original": "54cc4eb560e43253d7b3580742f6d9b4",
+     "md5_published": "54cc4eb560e43253d7b3580742f6d9b4",
+     "path": "rk3/S/PREREG_LEAD.md"
+    }
+   ],
+   "family": "rk",
+   "id": "RK-3",
+   "kt": [],
+   "lean": [],
+   "obstructions": [
+    "two-scales"
+   ],
+   "open_items": [
+    {
+     "source": "rk3/GATE_RK3.md §2 item 2",
+     "text": "Detectors outside the majorant family: non-majorant (counting), density / large-sieve, and non-local class-information detectors."
+    },
+    {
+     "source": "rk3/GATE_RK3.md §4",
+     "text": "Multi-height (3-4-1-type) laws, the Weil-island Lean check of F, and real quadratic fields."
+    }
+   ],
+   "question": "Can height T serve ζ as the second scale that RK-2 found in the conductor, so that window laws at height T exclude an off-line zero?",
+   "related": [
+    "RK-2",
+    "RK-4"
+   ],
+   "reviews": [
+    {
+     "md5_original": "d5c30a3d71b17c52ee15814f17fecb86",
+     "md5_published": "feef4f97f44ee7352f1c736decda5f7c",
+     "path": "rk3/DH/REVIEW_RK3_DH.md"
+    },
+    {
+     "md5_original": "80e101729deca50719449fe852a9ac2a",
+     "md5_published": "80e101729deca50719449fe852a9ac2a",
+     "path": "rk3/F/REVIEW_RK3_F.md"
+    },
+    {
+     "md5_original": "5686710c6ecbe3901b07bc0b4ab41c74",
+     "md5_published": "7fe86da381b622fd8ad1c69b006a21a4",
+     "path": "rk3/H/REVIEW_RK3_H0.md"
+    },
+    {
+     "md5_original": "1374ab7d4f81ea842db94895dedfd2ff",
+     "md5_published": "1374ab7d4f81ea842db94895dedfd2ff",
+     "path": "rk3/REVIEW_GATE_RK3.md"
+    },
+    {
+     "md5_original": "a18fee7241b9fdbd67f86066edfcb383",
+     "md5_published": "a18fee7241b9fdbd67f86066edfcb383",
+     "path": "rk3/REVIEW_RK3_PLAN_SYN.md"
+    },
+    {
+     "md5_original": "8265ab2dde8b05b1f3a42b10f0c1675e",
+     "md5_published": "8265ab2dde8b05b1f3a42b10f0c1675e",
+     "path": "rk3/REVIEW_RK3_SOURCES_ADDENDUM.md"
+    },
+    {
+     "md5_original": "6fdf94db05b0c46dc138a9c7d821d026",
+     "md5_published": "c9945636dceb7e7ab443db594ddd56eb",
+     "path": "rk3/S/REVIEW_RK3_S.md"
+    }
+   ],
+   "status": "HELD-OPEN",
+   "title": "Height as the second scale for ζ",
+   "verdict": {
+    "source": "rk3/GATE_RK3.md §3",
+    "text": "NO under KT-RK3. No height-scale exclusion, no candidate, no STOP triggered; all four tracks are bb-CONFIRMED."
+   }
+  },
+  {
+   "dates": {
+    "opened": "2026-11-07"
+   },
+   "established": [
+    {
+     "label": "PROVED",
+     "scope": "class-uniform laws in frame (A)",
+     "source": "rk4/GATE_RK4.md §2 item 1",
+     "text": "Multi-height positivity is capped at the single-height ceiling in the window frame: L^P_ceil = L_ceil + O(1/log T); the only gain is on the sign-changing cone."
+    },
+    {
+     "label": "CERTIFIED",
+     "scope": "per tested detector; a single configuration cancelling all of the class is OPEN",
+     "source": "rk4/GATE_RK4.md §2 item 1",
+     "text": "One admissible companion cancels each tested detector (Prop M-C; V3 72/72)."
+    },
+    {
+     "label": "PROVED",
+     "scope": "V2-A; V2-B on the (0, 2πn) subclass; V3 in frame (A)",
+     "source": "rk4/GATE_RK4.md §2 item 2",
+     "text": "Turán power sums are companion-robust only at L ≳ 0.15 log T (a necessity, V2-A); for X ≲ 1.5–2.8 log T an admissible progression caps their GUARANTEED signal, which does not stop a detector firing at Turán's threshold (V2-B, scoped). Exponential-sum growth is inert in frame (A) (V3)."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "V1: SKETCH + COMPUTED",
+     "source": "rk4/GATE_RK4.md §2 item 2",
+     "text": "The cluster case is the window frame's obstruction: a cluster law is (Iso_k)-conditional (a COMPUTED count) and classically dominated (a SKETCH)."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a reading of the frame: it recovers classical results only",
+     "source": "rk4/GATE_RK4.md §2 item 3",
+     "text": "In frame (B), positivity alone gives the classical region, DMV-capped, and growth input gives VK by the standard route; the window frame adds nothing to either."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "process record",
+     "source": "rk4/GATE_RK4.md §2 item 4",
+     "text": "A closed-form slip (I_s with sinh for cosh) passed the agent's checks and bb's Phase I review; it was fixed, every affected certificate was re-run with no verdict change, and the quadrature regression rule is now binding."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "2258fc6ff7380369cb839346c3ef5245",
+     "md5_published": "2258fc6ff7380369cb839346c3ef5245",
+     "path": "rk4/GATE_RK4.md"
+    },
+    {
+     "md5_original": "16b8de49773ace964f1499c05e2f3ded",
+     "md5_published": "002865896fa64ac23db1326e4d9c4775",
+     "path": "rk4/M/MEMO.md"
+    },
+    {
+     "md5_original": "1457cebead31f6f0fa3c696e62f3efa3",
+     "md5_published": "1457cebead31f6f0fa3c696e62f3efa3",
+     "path": "rk4/M/PREREG.md"
+    },
+    {
+     "md5_original": "996a34208e657b98d9ebaadb08b92e64",
+     "md5_published": "996a34208e657b98d9ebaadb08b92e64",
+     "path": "rk4/M/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "285257f0fb22f3cf0585d6a72dfa90c5",
+     "md5_published": "285257f0fb22f3cf0585d6a72dfa90c5",
+     "path": "rk4/M/PREREG_LEAD_AMEND.md"
+    },
+    {
+     "md5_original": "e8534e33ce00107ee3b4b3fd379bae24",
+     "md5_published": "e8534e33ce00107ee3b4b3fd379bae24",
+     "path": "rk4/M/V1/MEMO.md"
+    },
+    {
+     "md5_original": "dd1bd65285dea515a8dacc76f285bce8",
+     "md5_published": "dd1bd65285dea515a8dacc76f285bce8",
+     "path": "rk4/M/V1/PREREG.md"
+    },
+    {
+     "md5_original": "d00227ca6faae5f5e780ff54ed4de4ab",
+     "md5_published": "d00227ca6faae5f5e780ff54ed4de4ab",
+     "path": "rk4/M/V1/STOP_NOTE.md"
+    },
+    {
+     "md5_original": "848f5de4c539a40c6628cfbd9f1644fc",
+     "md5_published": "1ddde1a7c2983139ee52092e926bdcc5",
+     "path": "rk4/N/MEMO.md"
+    },
+    {
+     "md5_original": "d20c093969ac0072d86ad921086c8bd5",
+     "md5_published": "22cd78fde2c36321ea9389032c6db61d",
+     "path": "rk4/N/PREREG.md"
+    },
+    {
+     "md5_original": "46a11e2af62d746fab5e3d3ac03828ae",
+     "md5_published": "46a11e2af62d746fab5e3d3ac03828ae",
+     "path": "rk4/N/PREREG_LEAD.md"
+    },
+    {
+     "md5_original": "56783fc561cf1f4b3db414ca5a3be0b7",
+     "md5_published": "56783fc561cf1f4b3db414ca5a3be0b7",
+     "path": "rk4/N/PREREG_LEAD_AMEND.md"
+    },
+    {
+     "md5_original": "82c0e4ccc5916f3a141fe73a2dfead5a",
+     "md5_published": "82c0e4ccc5916f3a141fe73a2dfead5a",
+     "path": "rk4/N/V2/MEMO.md"
+    },
+    {
+     "md5_original": "eedff72072484a751ba68c7ed991f4f0",
+     "md5_published": "eedff72072484a751ba68c7ed991f4f0",
+     "path": "rk4/N/V2/PREREG.md"
+    },
+    {
+     "md5_original": "1c3edf5e2636bf76b880034df295664d",
+     "md5_published": "1c3edf5e2636bf76b880034df295664d",
+     "path": "rk4/N/V2/PREREG_AMEND.md"
+    },
+    {
+     "md5_original": "80eaa746a1a86d26171c83e681c243a4",
+     "md5_published": "80eaa746a1a86d26171c83e681c243a4",
+     "path": "rk4/N/V4/MEMO.md"
+    },
+    {
+     "md5_original": "2193bca7f3b0f018df19f735881f9fb3",
+     "md5_published": "2193bca7f3b0f018df19f735881f9fb3",
+     "path": "rk4/N/V4/PREREG.md"
+    },
+    {
+     "md5_original": "ac2dc7ae0b223b72499e159c4ed26fe5",
+     "md5_published": "ac2dc7ae0b223b72499e159c4ed26fe5",
+     "path": "rk4/PLAN.md"
+    },
+    {
+     "md5_original": "72579e6889895f9705c96e0a4c629997",
+     "md5_published": "72579e6889895f9705c96e0a4c629997",
+     "path": "rk4/PLAN_II.md"
+    },
+    {
+     "md5_original": "63304d93e087f93d307b2fd552e161a7",
+     "md5_published": "63304d93e087f93d307b2fd552e161a7",
+     "path": "rk4/PREREG_LOG.md"
+    },
+    {
+     "md5_original": "2fd495128c144c8c7d5119f90220a4a2",
+     "md5_published": "5a620f7a84909be08cd9999369492a38",
+     "path": "rk4/RULES.md"
+    },
+    {
+     "md5_original": "19a57274d405f9ce9db18bd7e904bae2",
+     "md5_published": "19a57274d405f9ce9db18bd7e904bae2",
+     "path": "rk4/V3/MEMO.md"
+    },
+    {
+     "md5_original": "65fb603eb045fa45e3c2a6e632097a44",
+     "md5_published": "65fb603eb045fa45e3c2a6e632097a44",
+     "path": "rk4/V3/PREREG.md"
+    },
+    {
+     "md5_original": "27b12cb790cecc0b520b5e5c27418c6c",
+     "md5_published": "27b12cb790cecc0b520b5e5c27418c6c",
+     "path": "rk4/V3/PREREG_AMEND.md"
+    }
+   ],
+   "family": "rk",
+   "id": "RK-4",
+   "kt": [],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "rk4/GATE_RK4.md §4",
+     "text": "The ∀P barrier for the class 𝒟; (R2) ranges with ν/n ≥ 2π; V4, a joint configuration for 𝒟 ∪ (R2); C-ζ at 1e6."
+    }
+   ],
+   "question": "Can the one prime-derived positivity, applied across heights 0, T, 2T, … by de la Vallée Poussin's 3 + 4cos θ + cos 2θ ≥ 0, beat the single-height phase ceiling?",
+   "related": [
+    "RK-3",
+    "RK-5"
+   ],
+   "reviews": [
+    {
+     "md5_original": "3323537d6b3e6f8e2ab0cb8238c54351",
+     "md5_published": "3323537d6b3e6f8e2ab0cb8238c54351",
+     "path": "rk4/REVIEW_GATE_RK4.md"
+    },
+    {
+     "md5_original": "2fd254dbbeadc10f5929c3ee1dcbac13",
+     "md5_published": "2a18487098be32e9f5bc123d67c2fc82",
+     "path": "rk4/REVIEW_RK4_ISFIX.md"
+    },
+    {
+     "md5_original": "b836c2b83ae34a17d5bd4152e0f6295e",
+     "md5_published": "b836c2b83ae34a17d5bd4152e0f6295e",
+     "path": "rk4/REVIEW_RK4_PHASE_I.md"
+    },
+    {
+     "md5_original": "d27804d7b9ac4641c8f1c959d644cf5d",
+     "md5_published": "d27804d7b9ac4641c8f1c959d644cf5d",
+     "path": "rk4/REVIEW_RK4_PLAN_II.md"
+    },
+    {
+     "md5_original": "6e3d3c5e68571ee69136e3f3b6a20ad0",
+     "md5_published": "6e3d3c5e68571ee69136e3f3b6a20ad0",
+     "path": "rk4/REVIEW_RK4_PLAN_KT.md"
+    },
+    {
+     "md5_original": "0f56b340bad7ea4c8ec9a2770162706a",
+     "md5_published": "0f56b340bad7ea4c8ec9a2770162706a",
+     "path": "rk4/REVIEW_RK4_V1_PREREG.md"
+    },
+    {
+     "md5_original": "cdbe056e423cb63a20bbf273e5916dea",
+     "md5_published": "cdbe056e423cb63a20bbf273e5916dea",
+     "path": "rk4/REVIEW_RK4_V2.md"
+    },
+    {
+     "md5_original": "b36d852dda3eea4102cf882246c868a4",
+     "md5_published": "b36d852dda3eea4102cf882246c868a4",
+     "path": "rk4/REVIEW_RK4_V2_PREREG.md"
+    },
+    {
+     "md5_original": "1e8180092b924038c673b746a19e6fa7",
+     "md5_published": "1e8180092b924038c673b746a19e6fa7",
+     "path": "rk4/REVIEW_RK4_V3.md"
+    },
+    {
+     "md5_original": "2f23972118addaa2391fed3590508810",
+     "md5_published": "2f23972118addaa2391fed3590508810",
+     "path": "rk4/REVIEW_RK4_V3_PREREG.md"
+    }
+   ],
+   "status": "HELD-OPEN",
+   "title": "Multi-height window laws against the phase ceiling",
+   "verdict": {
+    "source": "rk4/GATE_RK4.md §3",
+    "text": "NO under KT-RK4. There is no exclusion and no surviving candidate; the STOPs were all pre-registered and each was ruled NOT a candidate."
+   }
+  },
+  {
+   "dates": {
+    "opened": "2026-11-07"
+   },
+   "established": [
+    {
+     "label": "CALIBRATION",
+     "scope": "two heights only; method scope, nothing about ζ's actual zeros; admissibility against KLN, Bellotti, HSW and Littlewood (2.3); the 10¹⁰⁰ DMV check was not performed; bb audited the lemmas as the single auditor",
+     "source": "rk5/GATE_RK5.md §2 item 1",
+     "text": "One explicit companion configuration (a Gaussian-profile pair lattice) is non-firing on every detector of the trimmed linear class (two-bump detectors, the N-cone, and S_L(4) off the cone with L ≤ 29.17; Turán detectors excluded) at T = 10¹⁰⁰ and 10¹⁰⁰⁰, in the band L ≤ min(8 log log T, 0.95·¼ log(T/2π)), at all registered depths."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "a literature read of seven sources; the arithmetic pre-check is certified",
+     "source": "rk5/GATE_RK5.md §2 item 3",
+     "text": "No unconditional misalignment theorem in the seven sources read (two OPEN) reaches the ceiling's range; moving the ceiling would need forced misalignment on at least K_min = 31 (10¹⁰⁰) / 611 (10¹⁰⁰⁰) primes and a weighted mean of (1 − cos) of at least 0.041 / 0.014."
+    },
+    {
+     "label": "NOT-A-PROOF",
+     "scope": "process record",
+     "source": "rk5/GATE_RK5.md §2 item 4",
+     "text": "The blind three-way exchange worked; its breaches, W's post-observation fixes, and two overwritten first versions are all disclosed, and none changes a verdict."
+    }
+   ],
+   "evidence": [
+    {
+     "md5_original": "8de692c1c9187f4f2dc066ec99c2a737",
+     "md5_published": "0ab4056f403cdcf92d14669ad1c54e94",
+     "path": "rk5/D2/MEMO.md"
+    },
+    {
+     "md5_original": "92023f0fae89f1fb9d1c8bcd894be421",
+     "md5_published": "92023f0fae89f1fb9d1c8bcd894be421",
+     "path": "rk5/D2/PREREG.md"
+    },
+    {
+     "md5_original": "9c4c3ff128dca57da71e0e0fb3082eb1",
+     "md5_published": "9c4c3ff128dca57da71e0e0fb3082eb1",
+     "path": "rk5/GATE_RK5.md"
+    },
+    {
+     "md5_original": "dc6e53c4663862233aafb1c6a75c3f73",
+     "md5_published": "dc6e53c4663862233aafb1c6a75c3f73",
+     "path": "rk5/LOG.md"
+    },
+    {
+     "md5_original": "ff1616adbdd0faf1e04bc0cd1b6aa68b",
+     "md5_published": "ff1616adbdd0faf1e04bc0cd1b6aa68b",
+     "path": "rk5/PLAN.md"
+    },
+    {
+     "md5_original": "70373c15b8241f1d0b7a77f0e1845274",
+     "md5_published": "4fdf2b6ee1e6a6479c27e8285fa6f751",
+     "path": "rk5/W/MEMO.md"
+    },
+    {
+     "md5_original": "1e2e96ea72435cedcb5a2e854d5caeb8",
+     "md5_published": "1e2e96ea72435cedcb5a2e854d5caeb8",
+     "path": "rk5/W/PREREG.md"
+    },
+    {
+     "md5_original": "27134d545036274f45c1b2664545d879",
+     "md5_published": "27134d545036274f45c1b2664545d879",
+     "path": "rk5/W/PREREG_AMEND.md"
+    }
+   ],
+   "family": "rk",
+   "id": "RK-5",
+   "kt": [],
+   "lean": [],
+   "obstructions": [],
+   "open_items": [
+    {
+     "source": "rk5/GATE_RK5.md §2 item 2",
+     "text": "Arm 2, the Turán detectors: the decider closes only for ν ≤ 2·10⁴ (calibration only, unaudited)."
+    },
+    {
+     "source": "rk5/GATE_RK5.md §2 item 1",
+     "text": "RK-4 V4's joint 𝒟 ∪ (R2) item stays OPEN."
+    },
+    {
+     "source": "rk5/GATE_RK5.md §4",
+     "text": "A Lean statement of the barrier (phase 2) needs the user's word; an independent re-audit is optional."
+    },
+    {
+     "source": "rk6/REVIEW_RK6_PLAN.md §1",
+     "text": "Note on the published RK-5 plan and its review: their 'classical Turán, known' scoring (PLAN §1a crossover; REVIEW_RK5_PLAN R-10(iii)) was WITHDRAWN by the auditor on 2026-11-08 in the RK-6 review (a window-currency ∀Z∃d at depth ε ≥ ε₁ is never 'known': it is a STOP or an admissibility defect). No RK-5 result used it, so no RK-5 entry changes."
+    }
+   ],
+   "question": "From a blind three-way exchange: is there one companion configuration that no detector of RK-4's class can see past (an ∃∀ barrier), and is there an unconditional misalignment theorem that would move the ceiling?",
+   "related": [
+    "RK-4"
+   ],
+   "reviews": [
+    {
+     "md5_original": "1e84bc48a498522c9020ae88c724a9d4",
+     "md5_published": "1e84bc48a498522c9020ae88c724a9d4",
+     "path": "rk5/REVIEW_GATE_RK5.md"
+    },
+    {
+     "md5_original": "1b62441aec84061622b65fc4b5388e60",
+     "md5_published": "9f216d824516282818ac0861122dee66",
+     "path": "rk5/REVIEW_RK5_D2_MEMO.md"
+    },
+    {
+     "md5_original": "b6f8355c1af1e6563c0c70704a07e1ae",
+     "md5_published": "b6f8355c1af1e6563c0c70704a07e1ae",
+     "path": "rk5/REVIEW_RK5_D2_PREREG.md"
+    },
+    {
+     "md5_original": "ad5fdbb2e92ea7c167f067527108a53e",
+     "md5_published": "aba8ac5af8cb854cddfb12a794216935",
+     "path": "rk5/REVIEW_RK5_PLAN.md"
+    },
+    {
+     "md5_original": "2c242dd76f4749e1c63c142066ff384a",
+     "md5_published": "a25aec837fbce32306e5c87306f08a59",
+     "path": "rk5/REVIEW_RK5_W_MEMO.md"
+    },
+    {
+     "md5_original": "ad89fc4a966af041a12a40d5fc7fec51",
+     "md5_published": "ccb099e74b8580ceb20689216c5ec1e3",
+     "path": "rk5/REVIEW_RK5_W_PREREG.md"
+    },
+    {
+     "md5_original": "b482ed7cce39f85b996bcc0e24b4885e",
+     "md5_published": "b482ed7cce39f85b996bcc0e24b4885e",
+     "path": "rk6/REVIEW_RK6_PLAN.md"
+    }
+   ],
+   "status": "HELD-OPEN",
+   "title": "Joint consolidation: a band-restricted barrier and the misalignment read",
+   "verdict": {
+    "source": "rk5/GATE_RK5.md §3",
+    "text": "NO under KT-RK5. There is no exclusion and no candidate. The barrier of §2.1 is proved AT THE TWO HEIGHTS T = 10¹⁰⁰ and 10¹⁰⁰⁰ (calibration, not T-uniform) for the trimmed class."
+   }
+  }
+ ],
  "base": [
   {
    "md5_original": "3298c97b88ff4ab0db3d42d93806ba2c",
@@ -47,6 +979,13 @@
    "origin": "the Sept-16 roadmap, section 5",
    "summary": "The bare existence of an operator is vacuous. All the content lies in the completion or positivity clause, and the roadmap shows that the merge with Route B's wall is exact: the same Hermitian form.",
    "title": "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
+  },
+  {
+   "id": "rk",
+   "order": 12,
+   "origin": "Route B (positivity), via the Y1 zero-free ladder and RK-1",
+   "summary": "Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see.",
+   "title": "The window and height-scale rounds (RK-1 to RK-5)"
   }
  ],
  "kts": [],
@@ -122,7 +1061,10 @@
    "title": "Theorem A and lattice support"
   },
   {
-   "closed_rounds": [],
+   "closed_rounds": [
+    "RK-2",
+    "RK-3"
+   ],
    "id": "two-scales",
    "source": "core/CORE.md Item Two scales",
    "statement": "Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6)).",
