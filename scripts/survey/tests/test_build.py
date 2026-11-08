@@ -321,3 +321,11 @@ def test_noun_modal_overclaims_fail(record, edit, claim):
 def test_noun_modal_need_statements_pass(record, edit, ok):
     edit(record / R1, CLAIM, f'text = "{ok}"')
     assert errors_of(record) == []
+
+
+# --- Plan 2 Task 4: the record cites earlier revisions by 8-hex md5 prefix (e.g. KF-1's recorded gate 4b2c9313)
+@pytest.mark.parametrize("value,ok", [("4b2c9313", True), ("4b2c9313" + "0" * 24, True), ("4b2c931", False), ("4B2C9313", False)])
+def test_earlier_md5_accepts_prefix_or_full(record, edit, value, ok):
+    edit(record / R1, 'md5_original = "', f'earlier_md5 = ["{value}"]\nmd5_original = "')
+    errs = errors_of(record)
+    assert (errs == []) == ok, errs
