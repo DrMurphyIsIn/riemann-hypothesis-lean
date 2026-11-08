@@ -1,0 +1,146 @@
+id = "PAR-1"
+title = """Is the one wall Selberg's parity problem?"""
+family = "density"
+question = """Are the four faces of SYN-1's one wall (precision, phase, sign source, direction) Selberg's parity problem?"""
+status = "HELD-OPEN"
+kt = []
+obstructions = []
+lean = []
+dates = { opened = 2026-10-20 }
+verdict = { text = """Proposed (the gate is not final; the user holds the round open): NO candidate; the hypothesis 'the four faces are Selberg's parity problem' is not supported.""", source = "par1/gates/gate0.md Verdict (proposed)" }
+
+[[established]]
+text = """The precision face is refuted at window scale, citation-free via the A2 witness; the prime-sum form of the direction face is refuted with it."""
+label = "NOT-A-PROOF"
+scope = """from a proposed (not final) gate; A1 strengthens it with citations owed"""
+source = "par1/gates/gate0.md Verdict (proposed)"
+
+[[established]]
+text = """The phase face is not parity-shaped (formally undecided); the sign-source and direction faces are undecided."""
+label = "NOT-A-PROOF"
+scope = """from a proposed gate"""
+source = "par1/gates/gate0.md Verdict (proposed)"
+
+[[open_items]]
+text = """The D3 twin's certification; the (W) face; whether any unconditional sixth-moment saving is known for T^{1/3} < N < T^{1/2}."""
+source = "par1/gates/gate0.md §What the round leaves (proposed, for the user)"
+
+[[evidence]]
+path = "par1/A/note.md"
+md5_published = "541ea0d55891fd81d9e7cae16848dbb1"
+md5_original = "f55b1060f4740c1d335e2284706d5bef"
+
+[[evidence]]
+path = "par1/A/rs_source.md"
+md5_published = "a6a750ba2a8215dd1cacc249073bb0ff"
+md5_original = "a6a750ba2a8215dd1cacc249073bb0ff"
+
+[[evidence]]
+path = "par1/B/B1a_sieve.md"
+md5_published = "74312ac8f2823cc720f78fae6c01bf02"
+md5_original = "74312ac8f2823cc720f78fae6c01bf02"
+
+[[evidence]]
+path = "par1/B/B1b_map.md"
+md5_published = "8552c99b0e492c5c7e49c60a5cc06dac"
+md5_original = "8552c99b0e492c5c7e49c60a5cc06dac"
+
+[[evidence]]
+path = "par1/B/B1c_MP24.md"
+md5_published = "d09224247a824c487f164582e264a156"
+md5_original = "d09224247a824c487f164582e264a156"
+
+[[evidence]]
+path = "par1/B/B1d_twin_level.md"
+md5_published = "a837a0e9321f9b0a29ad8b5c93beea9e"
+md5_original = "a837a0e9321f9b0a29ad8b5c93beea9e"
+
+[[evidence]]
+path = "par1/B/B2_frontier.md"
+md5_published = "731a4a4dd2d7205ce029790b90595a27"
+md5_original = "731a4a4dd2d7205ce029790b90595a27"
+
+[[evidence]]
+path = "par1/B/B3_reduction.md"
+md5_published = "d01250b30e027509479f7580bd6a6114"
+md5_original = "d01250b30e027509479f7580bd6a6114"
+
+[[evidence]]
+path = "par1/B/BRIEF.md"
+md5_published = "d489cea7ec90ceec573868feb86ca54f"
+md5_original = "b717e5f6d408149299a1a50af09b2fbe"
+
+[[evidence]]
+path = "par1/B/BRIEF_TWIN.md"
+md5_published = "eb413a674c11eb32a97c323b2037f193"
+md5_original = "945958ff3b730acbe53a1a7b069b1c4d"
+
+[[evidence]]
+path = "par1/C/addendum_siegel.md"
+md5_published = "fc58dcb8a0c21a061b5fb7ba7e264830"
+md5_original = "fc58dcb8a0c21a061b5fb7ba7e264830"
+
+[[evidence]]
+path = "par1/C/memo.md"
+md5_published = "da1135a000435ef3fbe2be340a96c75a"
+md5_original = "da1135a000435ef3fbe2be340a96c75a"
+
+[[evidence]]
+path = "par1/PLAN.md"
+md5_published = "0ee156c449de8ddd90d0e05ffdc07ffd"
+md5_original = "9fabf7aee62b6f99834dd6a73f799021"
+
+[[evidence]]
+path = "par1/gates/gate0.md"
+md5_published = "0dd08dbd0c45a103eeef4c9623b2d8a7"
+md5_original = "d483fa4a15d5967f744001ad4721ab29"
+
+[[reviews]]
+path = "par1/A/REVIEW_A.md"
+md5_published = "424d7013e7e0634afe78e9fb3530ae7d"
+md5_original = "578a22d28487e18999e99de639f2cf14"
+
+[[reviews]]
+path = "par1/B/REVIEW_B1a.md"
+md5_published = "73367269cfec22dc1fef8932c768cc55"
+md5_original = "73367269cfec22dc1fef8932c768cc55"
+
+[[reviews]]
+path = "par1/B/REVIEW_B1b.md"
+md5_published = "c7e707412e8a2f88c15d818fdbeb8eb3"
+md5_original = "c7e707412e8a2f88c15d818fdbeb8eb3"
+
+[[reviews]]
+path = "par1/B/REVIEW_B1c.md"
+md5_published = "3f60d21c02fec6295ae63f2b903ffe36"
+md5_original = "3f60d21c02fec6295ae63f2b903ffe36"
+
+[[reviews]]
+path = "par1/B/REVIEW_B1d.md"
+md5_published = "b382a2886f74f41408ccd93515e593db"
+md5_original = "b382a2886f74f41408ccd93515e593db"
+
+[[reviews]]
+path = "par1/B/REVIEW_B2.md"
+md5_published = "d66bc6e4e93d1e042154abd47b4ea477"
+md5_original = "d66bc6e4e93d1e042154abd47b4ea477"
+
+[[reviews]]
+path = "par1/B/REVIEW_B3.md"
+md5_published = "625bf89ad7157470f06f13fea058b1e1"
+md5_original = "625bf89ad7157470f06f13fea058b1e1"
+
+[[reviews]]
+path = "par1/C/REVIEW_C.md"
+md5_published = "a68f342110a447525ab60e8beaed0cb5"
+md5_original = "a68f342110a447525ab60e8beaed0cb5"
+
+[[reviews]]
+path = "par1/C/REVIEW_C_siegel.md"
+md5_published = "e8e64d3248861ef7a3bd9fb185c7994d"
+md5_original = "e8e64d3248861ef7a3bd9fb185c7994d"
+
+[[reviews]]
+path = "par1/gates/REVIEW_GATE0.md"
+md5_published = "6a97a898e12ecf593c3a4351d194b41a"
+md5_original = "6a97a898e12ecf593c3a4351d194b41a"

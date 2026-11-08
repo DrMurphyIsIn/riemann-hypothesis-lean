@@ -23,7 +23,7 @@ scope = """the negative value is certified (bb re-ran it: −0.0146); the positi
 source = "ww1/gates/gate0.md §What the round established item 2"
 
 [[established]]
-text = """λ_min(L) ≤ W(h_L)/‖Φ_L‖² unconditionally, at every computed L."""
+text = """λ_min(L) ≤ W(h_L)/‖Φ_L‖² at every computed L (no RH-type hypothesis)."""
 label = "CONDITIONAL"
 scope = """PROVED modulo the admissibility of Φ and h_L, which is assumed"""
 source = "ww1/gates/gate0.md §What the round established item 3"

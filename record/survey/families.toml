@@ -65,3 +65,10 @@ title = "Transfers and windows (FF-1, WW-1, QC-1, CX-1, KF-1)"
 summary = "Can a positivity mechanism that proves the function-field Riemann hypothesis, or Weil positivity on growing windows, be transferred to ζ? The round closes at two named obstructions: positivity transfers but nothing orients it over ℤ, and window positivity has no inductive step because the needed prime data lie below a doubly exponential margin."
 origin = "Route B (positivity) and the function-field analogy"
 order = 6
+
+[[family]]
+id = "density"
+title = "Zero density, large values, parity and the counterexample side (LV-1, MQ-1, CE-1, PAR-1)"
+summary = "The quantitative side of the wall: an external zero-density claim verified as a kernel-checked artefact, the exact large-value target below 39/17 and a located obstruction to it, the region where any counterexample must lie with a certified window above the verified range, and a test of whether the one wall is the parity problem."
+origin = "WALL-2's lower-bound face (the missing count) and SYN-1's four faces"
+order = 7

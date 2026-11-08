@@ -418,7 +418,7 @@ Is there an inductive step that carries Weil positivity from one window to the n
 
 - [CERTIFIED] Each calibration fake's window positivity breaks at a certified crossing: TW 0.358, EPQ2 0.4139, G 0.5531 and 1.1295 (two readings), EP5 1.4939, Davenport–Heilbronn 1.75. Scope: 27 certified negative Rayleigh quotients, upper bounds on the crossing; the mechanism reading is COMPUTED and unverified. (ww1/gates/gate0.md §What the round established item 1)
 - [CERTIFIED] The archimedean side plus the pole is certified negative at L = 0.377, so no 'archimedean dominates the primes' inequality gives positivity past about L = 0.3716. Scope: the negative value is certified (bb re-ran it: −0.0146); the positivity end 0.3716 is a float bisection. (ww1/gates/gate0.md §What the round established item 2)
-- [CONDITIONAL] λ_min(L) ≤ W(h_L)/‖Φ_L‖² unconditionally, at every computed L. Scope: PROVED modulo the admissibility of Φ and h_L, which is assumed. (ww1/gates/gate0.md §What the round established item 3)
+- [CONDITIONAL] λ_min(L) ≤ W(h_L)/‖Φ_L‖² at every computed L (no RH-type hypothesis). Scope: PROVED modulo the admissibility of Φ and h_L, which is assumed. (ww1/gates/gate0.md §What the round established item 3)
 - [NOT-A-PROOF] The margin lies below the doubly exponential envelope 16π⁴e^{9L}e^{−2πe^{2L}} for all L. Scope: a sketch for all L; the constant chase is owed; the fitted law is COMPUTED and CONJECTURED. (ww1/gates/gate0.md §What the round established item 3)
 - [PROVED] No inductive step: the larger window's form contains the smaller one exactly (Lemma 1), and the Schur-complement route is an exact relabelling (Lemma 2). Scope: Lemmas 1 and 2 verified by bb; the other routes fail per route as recorded. (ww1/gates/gate0.md §What the round established item 4)
 
@@ -454,6 +454,144 @@ Does the Levinson–Krein recursion, with the primes entering as kicks at log m,
 - [`kf1/K1/theory.md`](docs/kf1/K1/theory.md) md5 96daabf3f7fc9dd95ee547fd1509b96f (original 3173ddec1fc67f924e3a6bec8191ed5e)
 - [`kf1/PLAN.md`](docs/kf1/PLAN.md) md5 a20887e2e6b6494ca7d090409eefa521 (original 7241041ad5ca1eb15306d9795810eb2d)
 - [`kf1/gates/gate0.md`](docs/kf1/gates/gate0.md) md5 0c685ef3181fbd10becaecd2e7ae25ea (original ee8466137b0bd047b289775049d91f9f)
+
+## Zero density, large values, parity and the counterexample side (LV-1, MQ-1, CE-1, PAR-1)
+
+The quantitative side of the wall: an external zero-density claim verified as a kernel-checked artefact, the exact large-value target below 39/17 and a located obstruction to it, the region where any counterexample must lie with a certified window above the verified range, and a test of whether the one wall is the parity problem.
+
+Origin: WALL-2's lower-bound face (the missing count) and SYN-1's four faces.
+
+### LV-1: Large values and zero density: verifying an external 39/17 claim
+
+Status **CLOSED-NO**; 2026-10-18 to 2026-10-18; kill tests KT70; obstructions none.
+
+Is the public Lean artefact claiming N(σ, T) ≪ T^{(39/17)(1−σ)+ε} (pinned at commit ee2a8a32) a correct kernel-checked proof of the statement it claims, where does its new input enter, and can the team improve on it?
+
+*Verdict:* Gate (a): VERIFIED (bridge-verified at commit ee2a8a32), with an extraordinary-claim caveat: kernel-checked, not refereed. Gate (b), an improvement of the team's own: none. Not progress on RH: a zero-density bound never gives N(σ, T) = 0. (lv1/gates/gate0.md §Gate (a): the external 39/17 claim)
+
+*Established:*
+
+- [CERTIFIED] An independently written blind statement of the bound, derived by a one-way bridge from the artefact's theorem at the pinned commit, is accepted by the Lean kernel and by nanoda, with only propext, Classical.choice and Quot.sound; tampered statements and a forbidden axiom are rejected; the build was replayed independently by bb and rebuilt from source. Scope: kernel-checked, not refereed; about the artefact at the pinned commit; the trust base is named in the gate. (lv1/gates/gate0.md §Gate (a): the external 39/17 claim)
+- [NOT-A-PROOF] The proof's cone contains a large-value estimate (R) beyond the published record, which on its own would give the density hypothesis for every σ > 3/4; (R)'s argument was reconstructed with no gap found; another component's only in outline. Scope: a mathematical read of the artefact (V0d); not refereed; one component not fully reconstructed. (lv1/gates/gate0.md §Gate (a): the external 39/17 claim)
+- [NOT-A-PROOF] No ℓ²-normalised extremal family in Bourgain 1991/1993/2002, Enflo–Gurariy–Seoane-Sepúlveda 2014 or Guth–Maynard 2024 lies in (R)'s range, and the ℓ² form of (R) is accepted by both kernels. Scope: a literature read for the named families (V0e); the kernel acceptance is local and not refereed. (lv1/gates/gate0.md §Gate (a): the external 39/17 claim)
+- [NOT-A-PROOF] The exact large-value map of the published bounds: the improvement windows, and C1 (LV(σ, 17/13) ≤ 3 − 3σ on (9/13, 46/65)) suffices for 39/17 by Tao–Trudgian–Yang Cor. 43; no structured example lies in the open gap. Scope: L1: an exact map of cited bounds; C1′ is CONJECTURED. (lv1/gates/gate0.md §What the round established besides (a))
+- [CERTIFIED] Telperion's controls on the artefacts: 24 of 24 statement mutants are rejected at the statement match, and 72 exponent-arithmetic statements of the record are kernel-checked. Scope: the mutants test the gate's syntactic strictness, not logic, for the weaker and equivalent ones. (lv1/gates/gate0.md §What the round established besides (a))
+
+*Open:*
+
+- The truth of the mathematics beyond the kernel (no referee; one component's analysis not fully reconstructed), the DH-strip primaries, and the named trust base. (lv1/gates/gate0.md §Not verified)
+- Two upstream issues in the Tao–Trudgian–Yang exponent database (a Bourgain row that bounds nothing; a sign error), checked by bb and held on the record by the user's ruling. (lv1/gates/gate0.md §What the round established besides (a))
+
+*Documents:*
+
+- [`lv1/L0/baseline.md`](docs/lv1/L0/baseline.md) md5 107bf937e3e9c4889a22566ba577d799 (original dd260879c50f6d09ffd57c478c4aae8e)
+- [`lv1/L1/largevalues.md`](docs/lv1/L1/largevalues.md) md5 bca00245a10c1b79ea6f21893940d6df (original cb4d6a98ef2785b8ad0b0eef75dcef05)
+- [`lv1/PLAN.md`](docs/lv1/PLAN.md) md5 cadfdece85c74257cca77fb2a9360ec6 (original 6fa6d28be09b48ac4726db8fa33c3594)
+- [`lv1/T1/telperion.md`](docs/lv1/T1/telperion.md) md5 73eedb3f450e0ea927ead054b5d60ef8 (original 2c6c934b9f9882f309ddf8e9dde20bfa)
+- [`lv1/V0/build/verify.md`](docs/lv1/V0/build/verify.md) md5 751fee1acfe433fca039688baa785685 (original f0d9554986227e6398b2e832cad811a5)
+- [`lv1/V0/l2test/l2test.md`](docs/lv1/V0/l2test/l2test.md) md5 3204ce9a568ce850bfbad1d3dafeb6e6 (original 6614cee3792918d9595e4d5d589b27d5)
+- [`lv1/V0/mathread/mathread.md`](docs/lv1/V0/mathread/mathread.md) md5 15dca901480e3c98fbb87e400a846917 (original b32f3a49c5a4beba9680f6d5870de48e)
+- [`lv1/V0/srcbuild/srcbuild.md`](docs/lv1/V0/srcbuild/srcbuild.md) md5 8aa4c2e09bee5ff64c471a4c551b25f0 (original c4eb78e5cf110e7e2f958ef592498a3e)
+- [`lv1/gates/gate0.md`](docs/lv1/gates/gate0.md) md5 b90e2ddd1cf594473f5182e0e853e70f (original 24b6058f4d488568cc0c13addfc5b6ba)
+
+### MQ-1: Structured large values below 9/13
+
+Status **CLOSED-NO**; 2026-10-18 to 2026-10-18; kill tests KT71; obstructions phase.
+
+Is there a coefficient-agnostic large-value estimate beating the mean-value theorem just below σ = 9/13, proved by a structural dichotomy, that moves the uniform zero-density exponent below 39/17?
+
+*Verdict:* NO. No candidate large-value estimate was proposed; the round's output is the exact target (M1) and a located obstruction for the Farey / random-energy route (M2), in the scope M2's record states and no wider. (mq1/gates/gate0.md Verdict)
+
+*Established:*
+
+- [PROVED] The exact target: A* = 39/17 − δ needs LV(s, t) ≤ (3 − 3s)t/τ0* on the stated window, a deficit over the mean-value theorem of about 0.57δ. Scope: derived via Tao–Trudgian–Yang Cor. 43 (cited); with Erratum 1. (mq1/gates/gate0.md §Gate 0 question and answer)
+- [PROVED] The quasicrystal branch is empty: every MVT-size large-value set in the window has additive energy at the random floor, so a Meyer / BSG / Freiman branch of any dichotomy has nothing to act on. Scope: via Guth–Maynard Prop. 11.1 and Cauchy–Schwarz. (mq1/gates/gate0.md §Gate 0 question and answer)
+- [PROVED] The Farey / random-energy route is obstructed: every D-agnostic bound of the |R|-functional stays at or above the mean-value theorem. Scope: in M2's recorded scope only: methods keeping R's phases, methods using D itself, and methods not based on the r = 3 trace are not addressed. (mq1/gates/gate0.md §Gate 0 question and answer)
+
+*Open:*
+
+- The unaligned Farey configuration is neither exhibited nor excluded; methods that keep the phases of R that Guth–Maynard discard are not addressed. (mq1/gates/gate0.md §Gate 0 question and answer)
+
+*Documents:*
+
+- [`mq1/M0/calibration.md`](docs/mq1/M0/calibration.md) md5 cff6301ea849a829952af2046ee76d3a (original 82600a4a463f4829edd4386ed2ad2b33)
+- [`mq1/M0b/evolve.md`](docs/mq1/M0b/evolve.md) md5 1f005fca17fe5cb33734e2bd3be68cb4 (original 558756fea2ed93b928a95a9eea5e8c47)
+- [`mq1/M1/target.md`](docs/mq1/M1/target.md) md5 801baa0897ae89e4299307c5240ef87d (original d587523bbef4d3cc97ea2c52e8e098d6)
+- [`mq1/M2/attempt.md`](docs/mq1/M2/attempt.md) md5 1769dad9d15d33a902574b89e2f4a89d (original 5dfa3034455bcd19c504ce26e8adb0ac)
+- [`mq1/PLAN.md`](docs/mq1/PLAN.md) md5 81ebc2781ca627db571ed88b43abf1a2 (original d91dc6b59856d6e8a5d6ffda1db0c659)
+- [`mq1/gates/gate0.md`](docs/mq1/gates/gate0.md) md5 a263d399010c1dde0643b04497a39c74 (original a50e33448526be284834609617e2694b)
+
+### CE-1: The counterexample side
+
+Status **CLOSED-NO**; 2026-10-19 to 2026-10-19; kill tests KT72; obstructions reach.
+
+Where must any counterexample to RH lie, is every zero in a fresh window just above the verified range on the line, and how far must any RH-equivalent criterion be searched before a violation could show?
+
+*Verdict:* No counterexample. The outputs are a region statement B, a certified window, and a table of detection horizons, each in its stated scope. (ce1/gates/gate0.md Verdict)
+
+*Established:*
+
+- [NOT-A-PROOF] Any off-line zero β + iγ (γ > 0) has γ > 3 000 175 332 800 and δ(γ) ≤ β ≤ 1 − δ(γ), outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β. Scope: an assembly of refereed results read at source (Mossinghoff–Trudgian–Yang 2024, Yang 2024, Platt–Trudgian 2021) with certified arithmetic; the reflection lemmas are kernel-checked; bb: PARTIAL, four textual points, none changing a decisive value. (ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers)
+- [CERTIFIED] All 20000 zeros in the window just above 3·10¹² (ending at H0 + 4671.51) are simple and on the critical line. Scope: 128-bit Arb Riemann–Siegel with a kernel-checked remainder bound and Turing's method; REPRODUCED by bb; with Platt–Trudgian, every zero up to that height is on the line, an extension of about 1.6·10⁻⁹ in relative height; published as the dataset doi:10.5281/zenodo.23486196. (ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers)
+- [NOT-A-PROOF] Every computed range of the RH-equivalent criteria lies far below their detection horizons, so no search below them can disprove the hypothesis. Scope: the contrarian's horizons, not reviewed by bb: the Robin, Lagarias and Nicolas horizons are HEURISTIC, and Li's (via Oesterlé) is CITED-SECOND. (ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers)
+
+*Documents:*
+
+- [`ce1/PLAN.md`](docs/ce1/PLAN.md) md5 f710e3aa61711eabc5c83cf875f75965 (original 1ad9c95f9a9233da8d9faed958186e7c)
+- [`ce1/gates/gate0.md`](docs/ce1/gates/gate0.md) md5 76a1ad37bad46bf059b9bba0ccf34dd8 (original 7d48a44173d4e793d88830ed92b87fab)
+- [`ce1/incoming/2026-10-19/CE1_MEMO.md`](docs/ce1/incoming/2026-10-19/CE1_MEMO.md) md5 89bdeebeaf25037be46bd846be616f1f (original 2479f4973ccc96ae07bafcc145fc6c2a)
+- [`ce1/lean_rerun/report.md`](docs/ce1/lean_rerun/report.md) md5 f67b641a136bffa0f181869e5c04545c (original 8c0041e02cbe7c2dd27ef9da715fe27f)
+- [`ce1/relay/RELAY_RECORD_2026-10-19.md`](docs/ce1/relay/RELAY_RECORD_2026-10-19.md) md5 5cac00e63af3bf68b86010ca19a5e0f9 (original 467e8b15b49ce28771a5ccfba2301471)
+- [`ce1/turing_constant/memo.md`](docs/ce1/turing_constant/memo.md) md5 8f3684235f5c62e7ff1d6f88c79c462d (original c85377f58a4bee129cc93ac8e0c8a7dc)
+- [`ce1/paper/REVIEW_v3.md`](docs/ce1/paper/REVIEW_v3.md) md5 b5fae17657ed81451c2e85e7ea8c396c (original 37c61977dc58c3846c4064fb12d635ae)
+- [`ce1/paper/REVIEW_v3_delta.md`](docs/ce1/paper/REVIEW_v3_delta.md) md5 4b9958577a0d139f56eae8ceba88cc55 (original f3e0921ce0fc22e79617342c1cc1b187)
+- [`ce1/paper/REVIEW_v3_deposit.md`](docs/ce1/paper/REVIEW_v3_deposit.md) md5 4647cc191e8997bdbd6646b590d14426 (original 49b354f9114d822482a75ea1ef063510)
+
+*Published elsewhere:* doi:10.5281/zenodo.23486196
+
+### PAR-1: Is the one wall Selberg's parity problem?
+
+Status **HELD-OPEN**; 2026-10-20; kill tests none; obstructions none.
+
+Are the four faces of SYN-1's one wall (precision, phase, sign source, direction) Selberg's parity problem?
+
+*Verdict:* Proposed (the gate is not final; the user holds the round open): NO candidate; the hypothesis 'the four faces are Selberg's parity problem' is not supported. (par1/gates/gate0.md Verdict (proposed))
+
+*Established:*
+
+- [NOT-A-PROOF] The precision face is refuted at window scale, citation-free via the A2 witness; the prime-sum form of the direction face is refuted with it. Scope: from a proposed (not final) gate; A1 strengthens it with citations owed. (par1/gates/gate0.md Verdict (proposed))
+- [NOT-A-PROOF] The phase face is not parity-shaped (formally undecided); the sign-source and direction faces are undecided. Scope: from a proposed gate. (par1/gates/gate0.md Verdict (proposed))
+
+*Open:*
+
+- The D3 twin's certification; the (W) face; whether any unconditional sixth-moment saving is known for T^{1/3} < N < T^{1/2}. (par1/gates/gate0.md §What the round leaves (proposed, for the user))
+
+*Documents:*
+
+- [`par1/A/note.md`](docs/par1/A/note.md) md5 541ea0d55891fd81d9e7cae16848dbb1 (original f55b1060f4740c1d335e2284706d5bef)
+- [`par1/A/rs_source.md`](docs/par1/A/rs_source.md) md5 a6a750ba2a8215dd1cacc249073bb0ff (original a6a750ba2a8215dd1cacc249073bb0ff)
+- [`par1/B/B1a_sieve.md`](docs/par1/B/B1a_sieve.md) md5 74312ac8f2823cc720f78fae6c01bf02 (original 74312ac8f2823cc720f78fae6c01bf02)
+- [`par1/B/B1b_map.md`](docs/par1/B/B1b_map.md) md5 8552c99b0e492c5c7e49c60a5cc06dac (original 8552c99b0e492c5c7e49c60a5cc06dac)
+- [`par1/B/B1c_MP24.md`](docs/par1/B/B1c_MP24.md) md5 d09224247a824c487f164582e264a156 (original d09224247a824c487f164582e264a156)
+- [`par1/B/B1d_twin_level.md`](docs/par1/B/B1d_twin_level.md) md5 a837a0e9321f9b0a29ad8b5c93beea9e (original a837a0e9321f9b0a29ad8b5c93beea9e)
+- [`par1/B/B2_frontier.md`](docs/par1/B/B2_frontier.md) md5 731a4a4dd2d7205ce029790b90595a27 (original 731a4a4dd2d7205ce029790b90595a27)
+- [`par1/B/B3_reduction.md`](docs/par1/B/B3_reduction.md) md5 d01250b30e027509479f7580bd6a6114 (original d01250b30e027509479f7580bd6a6114)
+- [`par1/B/BRIEF.md`](docs/par1/B/BRIEF.md) md5 d489cea7ec90ceec573868feb86ca54f (original b717e5f6d408149299a1a50af09b2fbe)
+- [`par1/B/BRIEF_TWIN.md`](docs/par1/B/BRIEF_TWIN.md) md5 eb413a674c11eb32a97c323b2037f193 (original 945958ff3b730acbe53a1a7b069b1c4d)
+- [`par1/C/addendum_siegel.md`](docs/par1/C/addendum_siegel.md) md5 fc58dcb8a0c21a061b5fb7ba7e264830 (original fc58dcb8a0c21a061b5fb7ba7e264830)
+- [`par1/C/memo.md`](docs/par1/C/memo.md) md5 da1135a000435ef3fbe2be340a96c75a (original da1135a000435ef3fbe2be340a96c75a)
+- [`par1/PLAN.md`](docs/par1/PLAN.md) md5 0ee156c449de8ddd90d0e05ffdc07ffd (original 9fabf7aee62b6f99834dd6a73f799021)
+- [`par1/gates/gate0.md`](docs/par1/gates/gate0.md) md5 0dd08dbd0c45a103eeef4c9623b2d8a7 (original d483fa4a15d5967f744001ad4721ab29)
+- [`par1/A/REVIEW_A.md`](docs/par1/A/REVIEW_A.md) md5 424d7013e7e0634afe78e9fb3530ae7d (original 578a22d28487e18999e99de639f2cf14)
+- [`par1/B/REVIEW_B1a.md`](docs/par1/B/REVIEW_B1a.md) md5 73367269cfec22dc1fef8932c768cc55 (original 73367269cfec22dc1fef8932c768cc55)
+- [`par1/B/REVIEW_B1b.md`](docs/par1/B/REVIEW_B1b.md) md5 c7e707412e8a2f88c15d818fdbeb8eb3 (original c7e707412e8a2f88c15d818fdbeb8eb3)
+- [`par1/B/REVIEW_B1c.md`](docs/par1/B/REVIEW_B1c.md) md5 3f60d21c02fec6295ae63f2b903ffe36 (original 3f60d21c02fec6295ae63f2b903ffe36)
+- [`par1/B/REVIEW_B1d.md`](docs/par1/B/REVIEW_B1d.md) md5 b382a2886f74f41408ccd93515e593db (original b382a2886f74f41408ccd93515e593db)
+- [`par1/B/REVIEW_B2.md`](docs/par1/B/REVIEW_B2.md) md5 d66bc6e4e93d1e042154abd47b4ea477 (original d66bc6e4e93d1e042154abd47b4ea477)
+- [`par1/B/REVIEW_B3.md`](docs/par1/B/REVIEW_B3.md) md5 625bf89ad7157470f06f13fea058b1e1 (original 625bf89ad7157470f06f13fea058b1e1)
+- [`par1/C/REVIEW_C.md`](docs/par1/C/REVIEW_C.md) md5 a68f342110a447525ab60e8beaed0cb5 (original a68f342110a447525ab60e8beaed0cb5)
+- [`par1/C/REVIEW_C_siegel.md`](docs/par1/C/REVIEW_C_siegel.md) md5 e8e64d3248861ef7a3bd9fb185c7994d (original e8e64d3248861ef7a3bd9fb185c7994d)
+- [`par1/gates/REVIEW_GATE0.md`](docs/par1/gates/REVIEW_GATE0.md) md5 6a97a898e12ecf593c3a4351d194b41a (original 6a97a898e12ecf593c3a4351d194b41a)
 
 ## The window and height-scale rounds (RK-1 to RK-5)
 
@@ -708,10 +846,10 @@ From a blind three-way exchange: is there one companion configuration that no de
 - **DH-direction: The Deuring–Heilbronn direction.** An off-line zero REPELS nearby zeros; near-coincidences and off-line zeros push Λ the same way. (core/CORE.md Item Deuring–Heilbronn direction). Closed rounds: none recorded.
 - **W: (W): the missing lower bound.** RH needs a LOWER bound on near-coincidences; every tool gives upper bounds; (W) for every admissible disc is ⇔ RH, per disc it is a conditional lower bound (KT19). (core/CORE.md Item (W)). Closed rounds: WALL-2, WALL-3.
 - **derived-sign-lost: (Derived sign lost).** A SYNTHESIS pattern, not a theorem, over the record through v.18.3: every construction on record that DERIVES a sign for Weil's form R (or for a ζ-indexed object) from the primes loses it in one of two ways (trivialised by multiplicativity, or destroyed by the completion), and every construction that sees the zeros carries no sign beyond what verification already gives. (core/CORE.md Item (Derived sign lost)). Closed rounds: none recorded.
-- **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: none recorded.
+- **phase: (Phase).** Every D-agnostic large-value route through |R| stays at or above the mean-value theorem, in M2's recorded scope, the phases of R being discarded at GM Prop. 7.1; the unaligned Farey configuration is neither exhibited nor excluded (KT71). (core/CORE.md Item (Phase)). Closed rounds: MQ-1.
 - **pole-budget: The pole budget of D-arith gap (a).** The pole budget of D-arith gap (a) (WALL-8 B, KT59) cannot be paid by a Heilbronn-type mechanism (Lemma B1, PROVED; other structures HEURISTIC). (core/CORE.md Item Pole budget of D-arith gap (a)). Closed rounds: WALL-8.
 - **precision: (Precision).** Window-by-window Weil positivity has no inductive step; a step needs prime data at ζ's margin, which lies below a doubly exponential envelope at every computed L (for all L a sketch; Lemma 3 term by term and Theorem W3.2's constant chase not verified), and the Krein layer flow's relative conditioning is 1/λ_min (KT66, KT68, KT69). (core/CORE.md Item (Precision)). Closed rounds: CX-1, WW-1, KF-1.
-- **reach: (Reach).** Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72). (core/CORE.md Item (Reach)). Closed rounds: none recorded.
+- **reach: (Reach).** Any off-line zero ρ = β + iγ (γ > 0) lies in region B: γ > 3·10¹² + 4671 (jointly with Platt–Trudgian) and δ(γ) ≤ β ≤ 1 − δ(γ), i.e. outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β (KT72). (core/CORE.md Item (Reach)). Closed rounds: CE-1.
 - **sign-source-Z: (Sign source over Z).** Bombieri–Stepanov positivity transfers to Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type fixed count, a non-circular unbounded genus) are a literature-survey result, not a theorem; the toric model's Lee–Yang and ζ-like regimes are disjoint (KT65, KT67). The entry is extended by ESC-1, SQ-1 (KT81) and SQ-2 (KT82). (core/CORE.md Item (Sign source over Z)). Closed rounds: FF-1, QC-1.
 - **theorem-A: Theorem A and lattice support.** A positive-degree Γ-FE is impossible for lattice frequencies (WALL-5 D2). Finite rank r ≥ 2 (WALL-8 A, KT61): settled for integer frequencies in d = 1, and in d = 2 at q_F ∈ {1, 2, 3, 4}, OPEN otherwise. (core/CORE.md Item Theorem A / lattice support). Closed rounds: WALL-5, WALL-8.
 - **two-scales: Two scales.** Conrey–Iwaniec needs a second conductor; ζ alone has one scale (WALL-7 W §5(c), VERIFIED against CI (10.4)/(10.6)). (core/CORE.md Item Two scales). Closed rounds: WALL-7, RK-2, RK-3.
@@ -776,3 +914,6 @@ From a blind three-way exchange: is there one companion configuration that no de
 | KT67 | QC-1 | toric smooth-number model; provisional label KT-QC1 v2, with errata Eq1 superseded, Eq2 | core/KT_INDEX.md KT67 |
 | KT68 | CX-1 | the WW-1 crux; provisional label KT-CX1 v2, with errata Ec1, Ec2 | core/KT_INDEX.md KT68 |
 | KT69 | KF-1 | Krein layer flow; provisional label KT-KF1 v2 | core/KT_INDEX.md KT69 |
+| KT70 | LV-1 | large values and zero density; provisional label KT-LV1 v2, §B "Allow, labelled", §C restriction | core/KT_INDEX.md KT70 |
+| KT71 | MQ-1 | structured large values below 9/13; provisional label KT-MQ1 v2; requires KT70 items 0–7 + Q1–Q4 | core/KT_INDEX.md KT71 |
+| KT72 | CE-1 | the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3 | core/KT_INDEX.md KT72 |

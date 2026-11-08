@@ -335,3 +335,21 @@ id = "KT69"
 round = "KF-1"
 summary = """Krein layer flow; provisional label KT-KF1 v2"""
 source = "core/KT_INDEX.md KT69"
+
+[[kt]]
+id = "KT70"
+round = "LV-1"
+summary = """large values and zero density; provisional label KT-LV1 v2, §B "Allow, labelled", §C restriction"""
+source = "core/KT_INDEX.md KT70"
+
+[[kt]]
+id = "KT71"
+round = "MQ-1"
+summary = """structured large values below 9/13; provisional label KT-MQ1 v2; requires KT70 items 0–7 + Q1–Q4"""
+source = "core/KT_INDEX.md KT71"
+
+[[kt]]
+id = "KT72"
+round = "CE-1"
+summary = """the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3"""
+source = "core/KT_INDEX.md KT72"

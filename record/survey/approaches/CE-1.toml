@@ -1,0 +1,75 @@
+id = "CE-1"
+title = """The counterexample side"""
+family = "density"
+question = """Where must any counterexample to RH lie, is every zero in a fresh window just above the verified range on the line, and how far must any RH-equivalent criterion be searched before a violation could show?"""
+status = "CLOSED-NO"
+kt = ["KT72"]
+obstructions = ["reach"]
+lean = []
+open_items = []
+external = ["doi:10.5281/zenodo.23486196"]
+dates = { opened = 2026-10-19, closed = 2026-10-19 }
+verdict = { text = """No counterexample. The outputs are a region statement B, a certified window, and a table of detection horizons, each in its stated scope.""", source = "ce1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Any off-line zero β + iγ (γ > 0) has γ > 3 000 175 332 800 and δ(γ) ≤ β ≤ 1 − δ(γ), outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β."""
+label = "NOT-A-PROOF"
+scope = """an assembly of refereed results read at source (Mossinghoff–Trudgian–Yang 2024, Yang 2024, Platt–Trudgian 2021) with certified arithmetic; the reflection lemmas are kernel-checked; bb: PARTIAL, four textual points, none changing a decisive value"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[established]]
+text = """All 20000 zeros in the window just above 3·10¹² (ending at H0 + 4671.51) are simple and on the critical line."""
+label = "CERTIFIED"
+scope = """128-bit Arb Riemann–Siegel with a kernel-checked remainder bound and Turing's method; REPRODUCED by bb; with Platt–Trudgian, every zero up to that height is on the line, an extension of about 1.6·10⁻⁹ in relative height; published as the dataset doi:10.5281/zenodo.23486196"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[established]]
+text = """Every computed range of the RH-equivalent criteria lies far below their detection horizons, so no search below them can disprove the hypothesis."""
+label = "NOT-A-PROOF"
+scope = """the contrarian's horizons, not reviewed by bb: the Robin, Lagarias and Nicolas horizons are HEURISTIC, and Li's (via Oesterlé) is CITED-SECOND"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[evidence]]
+path = "ce1/PLAN.md"
+md5_published = "f710e3aa61711eabc5c83cf875f75965"
+md5_original = "1ad9c95f9a9233da8d9faed958186e7c"
+
+[[evidence]]
+path = "ce1/gates/gate0.md"
+md5_published = "76a1ad37bad46bf059b9bba0ccf34dd8"
+md5_original = "7d48a44173d4e793d88830ed92b87fab"
+
+[[evidence]]
+path = "ce1/incoming/2026-10-19/CE1_MEMO.md"
+md5_published = "89bdeebeaf25037be46bd846be616f1f"
+md5_original = "2479f4973ccc96ae07bafcc145fc6c2a"
+
+[[evidence]]
+path = "ce1/lean_rerun/report.md"
+md5_published = "f67b641a136bffa0f181869e5c04545c"
+md5_original = "8c0041e02cbe7c2dd27ef9da715fe27f"
+
+[[evidence]]
+path = "ce1/relay/RELAY_RECORD_2026-10-19.md"
+md5_published = "5cac00e63af3bf68b86010ca19a5e0f9"
+md5_original = "467e8b15b49ce28771a5ccfba2301471"
+
+[[evidence]]
+path = "ce1/turing_constant/memo.md"
+md5_published = "8f3684235f5c62e7ff1d6f88c79c462d"
+md5_original = "c85377f58a4bee129cc93ac8e0c8a7dc"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3.md"
+md5_published = "b5fae17657ed81451c2e85e7ea8c396c"
+md5_original = "37c61977dc58c3846c4064fb12d635ae"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3_delta.md"
+md5_published = "4b9958577a0d139f56eae8ceba88cc55"
+md5_original = "f3e0921ce0fc22e79617342c1cc1b187"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3_deposit.md"
+md5_published = "4647cc191e8997bdbd6646b590d14426"
+md5_original = "49b354f9114d822482a75ea1ef063510"
