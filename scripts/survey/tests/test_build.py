@@ -268,3 +268,39 @@ def test_matching_reworded_row_passes(record):
     _set_md5_original(record, "a" * 32)
     _ledger_row(record, "a" * 32, _gate_md5(record))
     assert errors_of(record) == []
+
+
+# --- bb REVIEW_PLAN1 (bfcb25cf) F-1: more overclaim forms; F-2: two false positives; minor: (R-3a) labels
+F1_OVERCLAIMS = [
+    "RH is therefore true.",
+    "RH is a theorem.",
+    "RH: PROVED.",
+    "RH now follows.",
+    "The Riemann conjecture holds.",
+    "Riemann's conjecture is proved.",
+    "All zeros of ζ lie on Re s = 1/2.",
+    "All nontrivial zeros have real part one half.",
+]
+
+
+@pytest.mark.parametrize("claim", F1_OVERCLAIMS)
+def test_f1_overclaims_fail(record, edit, claim):
+    edit(record / R1, CLAIM, f'text = "{claim}"')
+    assert any("claims RH" in e for e in errors_of(record)), claim
+
+
+@pytest.mark.parametrize("claim", ["The Riemann conjecture holds.", "All nontrivial zeros have real part one half."])
+def test_f1_synonyms_are_listed(claim):
+    data = {"families": [], "approaches": [], "obstructions": [], "kts": [{"id": "K", "summary": claim}]}
+    assert build.rh_mentions(data) == [("kill test K summary", claim)]
+
+
+@pytest.mark.parametrize("ok", ["No proof of RH is claimed.", "A proof of RH would need a sign source."])
+def test_f2_statements_pass(record, edit, ok):
+    edit(record / R1, CLAIM, f'text = "{ok}"')
+    assert errors_of(record) == []
+
+
+def test_parenthesised_label_anchor_passes(record, edit):
+    edit(record / R1, 'source = "r1/GATE_R1.md §2.1"', 'source = "r1/GATE_R1.md (R-3a)"')
+    assert errors_of(record) == []

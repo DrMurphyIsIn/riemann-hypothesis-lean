@@ -180,7 +180,7 @@ LINE_DOC = re.compile(r":\d+(?:-\d+)?$")
 # An item reference: a section, table, row or numbered item, a named result, or a label such as (ii), I-4, P2, KT82.
 ITEM_HEAD = re.compile(r"^(?:§|(?:Tables?|Items?|item|Rows?|row|Lemma|Theorem|Thm|Prop(?:osition)?|Cor(?:ollary)?|"
                        r"Definition|Def|Remark|Claim|Step|Part|Appendix|Note|Arm|Track|Verdict|verdict|title)\b|"
-                       r"P\d|KT[-\w]*|[A-Z][A-Za-z]{0,4}-\d|\((?:[ivxlc]+|[a-z])\))")
+                       r"P\d|KT[-\w]*|[A-Z][A-Za-z]{0,4}-\d|\([A-Za-z][\w.-]{0,12}\))")
 
 
 def _anchor_errors(where: str, src: str, record: Path, external: set) -> list:
@@ -233,28 +233,34 @@ def check_sources(data: dict, record: Path) -> list:
     return out
 
 
-_RH = (r"(?:G?RH|(?:the )?(?:[Gg]enerali[sz]ed |[Ee]xtended )?Riemann [Hh]ypothesis|Riemann's [Hh]ypothesis)")
+_RH = (r"(?:G?RH|(?:the )?(?:[Gg]enerali[sz]ed |[Ee]xtended )?Riemann [Hh]ypothesis|Riemann's [Hh]ypothesis|"
+       r"(?:the )?Riemann(?:'s)? [Cc]onjecture)")
 _VERB = (r"(?:proves?|proved|proven|proving|establish(?:es|ed|ing)?|settles?|settled|resolves?|resolved|confirms?|"
          r"confirmed|impl(?:y|ies|ied)|gives?|gave|yields?|yielded|deduces?|deduced|obtains?|obtained|shows?|showed|shown)")
 RH_CLAIM = re.compile("|".join([
     rf"\b{_VERB}\s+{_RH}\b",
-    rf"\b{_RH}\s+(?:is|has been|was)\s+(?:now\s+)?(?:proved|proven|true|settled|resolved|established|shown|confirmed)\b",
+    rf"\b{_RH}\s+(?:is|has been|was)\s+(?:(?:now|therefore|thus|hence|then|indeed)\s+)?"
+    rf"(?:proved|proven|true|settled|resolved|established|shown|confirmed|a theorem)\b",
+    rf"\b{_RH}\s*:\s*(?:PROVED|PROVEN|TRUE|proved|proven|true)\b",
     rf"\bproof of {_RH}\b",
-    rf"\b{_RH}\s+(?:holds|follows)\b",
+    rf"\b{_RH}\s+(?:(?:now|therefore|thus|hence|then)\s+)?(?:holds|follows)\b",
 ]))
 # RH stated without its name. A finite range ("0 < Im ρ ≤ 8000", "up to height T") scopes it to a verification.
 ZERO_CLAIM = re.compile("|".join([
     r"\b(?:[Aa]ll|[Ee]very)\s+(?:the\s+)?(?:non-?trivial\s+)?zeros?\b[^.;]*?\b(?:lies?|are|is)\s+on\s+the\s+(?:critical\s+)?line\b",
     r"\b(?:[Aa]ll|[Ee]very)\s+(?:the\s+)?(?:non-?trivial\s+)?zeros?\b[^.;]*?\breal part\s+(?:1/2|½|one half)",
     r"\b[Nn]o\s+zeros?\s+off\s+the\s+(?:critical\s+)?line\b",
+    r"\b(?:[Aa]ll|[Ee]very)\s+(?:the\s+)?(?:non-?trivial\s+)?zeros?\b[^.;]*?\b(?:lies?|are|is)\s+on\s+(?:the\s+line\s+)?"
+    r"Re\s*\(?s\)?\s*=\s*(?:1/2|½)",
 ]))
 FINITE = re.compile(r"[≤<]|\bup to\b|\bbelow\b|\bheight\b|Im\s*ρ|\bT\s*[=≤<]|\bin the window\b")
 # Clauses end at punctuation (a comma included) and at a contrastive conjunction, so that a guard in one clause
 # cannot excuse a claim in the next ("Nothing here is progress on RH, but Theorem 2 proves RH").
 CLAUSE_END = re.compile(r"[.;:!?,\n]|\b(?:but|whereas|however|although|yet)\b")
-NEG_ADJ = re.compile(r"(?:\bnot|\bnever|\bcannot|\bnor|\bno longer|n't)\s+(?:(?:a|an|the|yet|itself|by itself|on its own)\s+){0,2}$",
+NEG_ADJ = re.compile(r"(?:\bnot|\bnever|\bcannot|\bnor|\bno longer|\bno|n't)\s+(?:(?:a|an|the|yet|itself|by itself|on its own)\s+){0,2}$",
                      re.I)
 NEG_SUBJ = re.compile(r"^\s*(?:nothing|none|neither|no\s+[\w-]+)(?:\s+[\w-]+){0,3}\s*$", re.I)
+MODAL_AFTER = re.compile(r"^\s*(?:would|could|might|may)\b", re.I)  # "a proof of RH would need ..."
 MODAL_ADJ = re.compile(r"\b(?:would|could|might|may|can)\s+(?:(?:not|also|then|in principle)\s+)?$", re.I)
 COND_OPEN = re.compile(r"^\s*(?:and\s+|so\s+)?(?:if|unless|assuming|suppose|supposing|when|whenever|then)\b", re.I)
 EQUIV = re.compile(r"\b(?:iff|if and only if|equivalent(?:ly)?|exactly when)\b|⇔|⟺", re.I)
@@ -262,13 +268,13 @@ LEAD = re.compile(r"^\s*(?:and|but|so|whereas|however|although|yet)\b\s*", re.I)
 
 
 def _clause(text: str, start: int, end: int) -> tuple:
-    """(prefix, clause): the text of the match's clause before the match, and the whole clause."""
+    """(prefix, clause, suffix): the match's clause before the match, the whole clause, and the clause after it."""
     cuts = [m.end() for m in CLAUSE_END.finditer(text, 0, start)]
     c0 = cuts[-1] if cuts else 0
     m = CLAUSE_END.search(text, end)
     c1 = m.start() if m else len(text)
     prefix = LEAD.sub("", text[c0:start], count=1)
-    return prefix, LEAD.sub("", text[c0:c1], count=1)
+    return prefix, LEAD.sub("", text[c0:c1], count=1), text[end:c1]
 
 
 def rh_claims(text: str) -> list:
@@ -278,13 +284,13 @@ def rh_claims(text: str) -> list:
     backstop; the auditor's review of every RH sentence (--rh-mentions) is the check."""
     found = []
     for m in RH_CLAIM.finditer(text):
-        prefix, clause = _clause(text, m.start(), m.end())
+        prefix, clause, suffix = _clause(text, m.start(), m.end())
         if (NEG_ADJ.search(prefix) or NEG_SUBJ.match(prefix) or MODAL_ADJ.search(prefix) or COND_OPEN.match(clause)
-                or EQUIV.search(clause)):
+                or EQUIV.search(clause) or (m.group(0).startswith("proof of") and MODAL_AFTER.match(suffix))):
             continue
         found.append(m.group(0))
     for m in ZERO_CLAIM.finditer(text):
-        prefix, clause = _clause(text, m.start(), m.end())
+        prefix, clause, _ = _clause(text, m.start(), m.end())
         if FINITE.search(m.group(0)) or FINITE.search(clause) or NEG_ADJ.search(prefix) or MODAL_ADJ.search(prefix) \
                 or COND_OPEN.match(clause):
             continue
@@ -292,7 +298,8 @@ def rh_claims(text: str) -> list:
     return found
 
 
-MENTION = re.compile(rf"{_RH}|\bcritical line\b|\bon the line\b|\bRe\s*s\s*=\s*(?:1/2|½)|\breal part\s+(?:1/2|½)")
+MENTION = re.compile(rf"{_RH}|\bcritical line\b|\bon the line\b|\bRe\s*\(?s\)?\s*=\s*(?:1/2|½)|"
+                     r"\breal part\s+(?:1/2|½|one half)")
 
 
 def _strings_at(obj, path=""):
