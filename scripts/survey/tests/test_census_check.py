@@ -33,3 +33,17 @@ def test_uncited_document_fails(record):
     _census(record, [("R1", "F1", "CLOSED-NO")])
     (record / "docs/r1/EXTRA.md").write_text("x\n", encoding="utf-8")
     assert any("EXTRA.md" in e and "not cited" in e for e in census_check.check(record))
+
+
+def test_family_scope_follows_the_records_folders(record):
+    # Documents live under the round's internal folder name, not its census id ("RK-3" -> rk3/). The family run
+    # must still find an uncited document in a folder that the family's records use.
+    src = (record / "survey/approaches/R1.toml").read_text(encoding="utf-8").replace('id = "R1"', 'id = "R-2"')
+    (record / "survey/approaches/R1.toml").unlink()
+    (record / "survey/approaches/R-2.toml").write_text(src, encoding="utf-8")
+    kts = (record / "survey/kts.toml").read_text(encoding="utf-8").replace('round = "R1"', 'round = "R-2"')
+    (record / "survey/kts.toml").write_text(kts, encoding="utf-8")
+    _census(record, [("R-2", "F1", "CLOSED-NO")])
+    assert census_check.check(record, family="F1") == []
+    (record / "docs/r1/EXTRA.md").write_text("x\n", encoding="utf-8")
+    assert any("EXTRA.md" in e and "not cited" in e for e in census_check.check(record, family="F1"))

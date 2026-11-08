@@ -33,7 +33,10 @@ def check(record: Path, family=None) -> list:
             out.append(f"approach {rid}: status {a['status']!r}, census says {status!r}")
     out += [f"approach {i}: not in the census" for i, a in apps.items()
             if i not in census and (family is None or a["family"] == family)]
-    scope = None if family is None else {i.lower() for i in census}
+    # With a family, check only the docs folders that the family's records cite (a round's folder is its internal
+    # directory name, e.g. rk3/ for RK-3, so the documents' own cross-references resolve).
+    scope = None if family is None else {e["path"].split("/")[0] for a in data["approaches"] if a["family"] == family
+                                         for e in a["evidence"] + a["reviews"]}
     cited = set()
     for a in data["approaches"]:
         cited |= {e["path"] for e in a["evidence"] + a["reviews"]}
