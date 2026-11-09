@@ -514,16 +514,7 @@ v1.1.0 did not list the determinant paper either.
 - **I5. The commit's author address** contains "arda". It is the established public identity, the same on every commit on
   main.
 
-### Conditions for the release, restated
-
-1. The user decides R1, route (a) or (b). Under (b), a fix-up commit and a paper rebuild with read-back come first, and bb
-   reviews that delta.
-2. The PR run 39922273770 ends green. If a fix-up commit is pushed, its own pull-request run must end green.
-3. Merge pinned with `--match-head-commit` to the head bb has passed. That is 4844a93 under (a), or the fix-up head
-   under (b).
-4. Re-check the Zenodo webhook before the tag and the GitHub release, so the tag cannot mint another version.
-5. The deferred lows stay recorded as open: CODE-L1 to L3, DOCS-2 to DOCS-6, D13 and L1 to L9. Merging and publishing
-   remain the user's decisions.
+[internal operating detail omitted from this copy]
 
 The pre-addendum review is kept as REVIEW_HCN_STAGING_pre_add3_11cf2fad.md.
 

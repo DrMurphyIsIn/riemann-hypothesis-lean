@@ -151,7 +151,4 @@ included:
 An outside replay, such as a fresh machine and clone running the same pinned command, would close the first two. That
 can wait until the user decides on the public repo.
 
-## Disk and resources
-
-- **Lean:** at most 2 processes, always through leanlock; no lake and no git.
-- **Disk:** the replay output is 429 MB, in bb's own directory. 44 GB are free, above the 40 GB floor.
+[internal operating detail omitted from this copy]

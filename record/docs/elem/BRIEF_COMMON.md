@@ -47,9 +47,4 @@ companion is cited by repository, path and commit only; the handle is not named 
   step before quoting it.
 - **Nothing public.** Nothing is pushed, posted or committed to any public repository. All work stays in elem/.
 
-## Reporting
-Each track writes elem/<TRACK>/progress.md as it goes, and elem/<TRACK>/DONE at the end. DONE lists:
-- the modules, with md5s;
-- the main theorem names, with their exact statements;
-- the axioms output;
-- any deviation from ELEM_SCOPE, with its reason.
+[internal operating detail omitted from this copy]

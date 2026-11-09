@@ -81,7 +81,7 @@ source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md Verdict"
 
 [[evidence]]
 path = "pub_lambda_chi/COMPARATOR_RUN_SPEC.md"
-md5_published = "9bcd64d08761894ab895c73714c60998"
+md5_published = "3c8c42c08d5d6106c45d1e1adc42b543"
 md5_original = "3fc6b5d6b663696e5df9012969ac5115"
 
 [[evidence]]
@@ -247,7 +247,7 @@ md5_original = "0aefdf7b3ef62f45e2a189e78c51e4a1"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md"
-md5_published = "69a9a71d38023ecd18eb2829fd98dc51"
+md5_published = "124a88d19058d3435414fb87d235e7f5"
 md5_original = "311dac6b01661e3ee7076c18ce3339e2"
 
 [[reviews]]
@@ -317,7 +317,7 @@ md5_original = "d19dc356e54a13435082ef5137b33f20"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_STEP6_289f078.md"
-md5_published = "62ff3894569db4c4c6cef1f68d17a38a"
+md5_published = "5a1a87324f105bd781876a4462f4550c"
 md5_original = "47251087fda93b1a12b8c73edc0af1f1"
 
 [[reviews]]

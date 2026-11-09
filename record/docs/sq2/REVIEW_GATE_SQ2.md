@@ -51,9 +51,7 @@
   (ltower O), and codim ≥ 2 has no arithmetic Hodge index (Gillet–Soulé, open); the design does not separate EP5 (ℚ(√−5), End(E))
   from ζ_{ℚ(√−5)} (S4)."
 
-### Governance
-
-- The gate does not assign a KT number or a KT_INDEX row. As for SQ-1, those go to the user with the CORE wording at closure.
+[internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 

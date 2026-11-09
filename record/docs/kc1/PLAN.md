@@ -151,8 +151,4 @@ See schedule/WEDNESDAY_PLAN.md, decision 3.
 - Rough total: 20-30 agent-days, which is substantial. The largest risks are L5 (the outer analysis) and L7 (kernel numerics at
   this precision; the kernel coefficients cancel at about 1e45).
 
-## 6. Decisions for the user (after bb's review)
-
-1. Approve KT-KC1 v1.
-2. Priority against Q78-1, and against a release of q < 548 (v1.4.0): before, after, or in parallel. Recommendation: release
-   v1.4.0 labelled NOT kernel-checked as soon as the paper is ready, with KC-1 following as a later version. KC-1 is weeks of work.
+[internal operating detail omitted from this copy]

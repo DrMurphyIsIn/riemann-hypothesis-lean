@@ -123,13 +123,4 @@ Do this in P0.
   credit.
 - The user decides on any publication and writes all correspondence.
 
-## Resources
-
-- **CPU.** REC-1 asks for 24 cores while the h1000 scan finishes. The machine has 32, and it also runs the user's
-  other services.
-- **Measure CPU for the pilot**, before committing to the 1–2-day sieve estimate, which is an ESTIMATE.
-
-## The pkill note (C)
-
-At the time of the lead's `pkill -f "gp -q"`, bb had no `gp` process running, and none is running now. Nothing of
-bb's was affected. bb agrees with exact-PID kills from now on.
+[internal operating detail omitted from this copy]

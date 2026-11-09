@@ -90,11 +90,7 @@ Concentrate the brick into the smallest possible statement and test the one seri
 - Finish with a one-screen summary at the top of your memo (§0) and stop. Do not open new tracks.
 - Revisions after submission: before each edit, copy the memo to out/<memo>_pre_<edit>.md and report the new md5.
 
-## Held back (the user's call)
-- **P (pointwise sharpness):** the gap between Prop D's floor β/2 and the constructions' 1/(3−β) (PP: 1/4 vs 2/5 at
-  β = 1/2; BDR: α/2 vs 1/(3−α)); is the Perron convexity loss real or an artefact of the method? Bounded, wall-mapping.
-- **Gabcke C0 lever** (track T of WALL-7): formalising Gabcke's remainder constant for the RS5 template; the Riemann
-  researcher's item.
+[internal operating detail omitted from this copy]
 
 ## Closure
 bb reviews each memo; gate at wall9/gates/gate0.md written by the round lead; verdict NO unless a kill test is

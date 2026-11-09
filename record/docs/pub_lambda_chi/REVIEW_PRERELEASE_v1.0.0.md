@@ -47,44 +47,7 @@ That needs a PDF rebuild, so the PDF md5 will change. bb will re-check it.
 - **Hygiene:** Co-Authored-By only, and nothing pushed. The earlier local commits 25da752–bd0fc2d were checked in
   REVIEW_RELEASE_REPO_v4_staging.
 
-## 3. The release plan: change first
-
-**P2 (must fix): step (a) must add the paper files by explicit path, never `git add paper/`.**
-- paper/ holds main.tex, refs.bib, main.pdf **and 38 pre-edit drafts** (main_v*.tex, refs_v*.bib). .gitignore does not exclude
-  them, so `git add paper/` would publish all of them.
-- Use `git add paper/main.tex paper/refs.bib paper/main.pdf`.
-- As a guard, add `paper/main_v*.tex` and `paper/refs_v*.bib` to .gitignore, or move the drafts out of the repo.
-- After tagging, check that `git ls-tree --name-only v1.0.0 paper/` lists exactly the three files.
-
-**P3 (must fix): make the README in step (a) true at publication.** Besides flipping the status to released, remove three
-statements that will be false:
-- "The accompanying paper will be added to `paper/` with the versioned release";
-- "the links resolve once the Zenodo record is published";
-- the layout line "paper/ the paper (added with the versioned release)". Describe paper/'s contents instead (main.tex, refs.bib,
-  main.pdf).
-
-The tagged README is what Zenodo archives.
-
-**R1 (recommended): verify the zip before publishing.**
-- Build it as `git archive --format=zip --prefix=real-dirichlet-dbn-lean-1.0.0/ -o <zip> v1.0.0`.
-- Record its sha256 and md5. Unzip it to a scratch directory and run `scripts/verify_md5.sh` there; expect 55 / 64 / 19 / 8 / 22
-  and rc 0.
-- The PDF uploaded alongside should be paper/main.pdf from the tag (md5 match).
-- Send bb the tag commit, the zip md5 and the PDF md5 **before** pressing Publish. A Zenodo DOI is permanent and its files
-  cannot be replaced after publication.
-
-**R2: the tag.** Make it annotated, on the commit that adds paper/. Push it explicitly (`git push origin v1.0.0`) and confirm
-with `git ls-remote --tags origin`.
-
-**R3 (optional): licences.**
-- The Zenodo record has one licence, Apache-2.0 from .zenodo.json, while the paper is CC-BY-4.0.
-- The record description already states the split, which is acceptable.
-- The user may also state CC-BY-4.0 in the PDF file's description, or choose the record licence deliberately.
-
-**R4 (optional):** set `\hypersetup{pdftitle=…, pdfauthor={Peter W. Murphy}}` so the PDF metadata isn't empty.
-
-**R5:** after publishing, bb can read the public Zenodo record through its API and check its file checksums against the zip and
-PDF md5s.
+[internal operating detail omitted from this copy]
 
 ## Addendum: release commit b0a613a (local; main 6 ahead of origin 098d09b; untagged, unpushed). PASS.
 

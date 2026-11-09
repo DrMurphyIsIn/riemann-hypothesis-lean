@@ -246,20 +246,7 @@ Cost: one agent, literature + one proof attempt; T has nothing to certify. Expec
 
 ---
 
-## 4. Recommended next moves, ranked (each waits for the user's word)
-
-| rank | move | cost | what it settles | kill criterion |
-|---|---|---|---|---|
-| 1 | **KT58 + the D-arith scope fix** (§3.1): bb checks the ζ_K instance; Q-C's "might be provable in general" is re-scoped to strict ℙ-support, with the note that the strict class has no arithmetic instance | hours (bb + D1) | whether D-arith is a Siegel-hard conjecture in its ℕ form (I say yes) | bb finds an error in the x^{1/2} convolution cost or in θ_K ≤ 1/3 |
-| 2 | **"Siegel first" as a standing filter** (§3.2) + one probe: CI's Prop. 10.1 chain run on BZ and on a near-1 BDR-deletion | one track | which step of the only proved exclusion mechanism fails on synthetic objects; calibrates Q3/Q4/T machinery against a theorem | the chain fails at lacunarity on every synthetic object (expected), recorded as a KT |
-| 3 | **Finite-rank Theorem A** (§3.5) | one track, literature + proof attempt | pins (P2) to ℚ-independence of {log p}, or produces a new calibrator | neither a proof nor a construction in one day: record OPEN with the CN route |
-| 4 | **Aramata–Brauer / Heilbronn-character literature track** (§3.3) | one agent, one day | a theorem-shaped reason why D-arith's pole budget cannot be paid by positivity (KT59) | the Beurling analogue exists (then it is a GO for D-arith gap (a) and a big surprise) |
-| 5 | Name the AH obstruction in the next gate (§3.4); CORE.md + KT index (§1.4) | an hour | hygiene; stops repeated rounds on correlation inputs | none |
-| 6 | Formalisation candidates with real value: Lemma R1 and the §1.3 growth bound (both elementary, kernel-checkable in an afternoon, and they are the hinge of "P* ⊆ S"); Lemma G1; Theorem A | days | puts the week's two structural lemmas under the same governance as N9.1 | n/a |
-
-Not recommended: another fakes round against P* (R proved the degree-1 set is empty; degree 2 needs a Siegel zero);
-another Λ tuning round; more small-gap statistics beyond T's deliverable (the asymptotic count is the whole
-question and finite-height proportions cannot speak to it, as T and W both say).
+[internal operating detail omitted from this copy]
 
 ---
 

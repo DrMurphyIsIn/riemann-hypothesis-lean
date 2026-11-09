@@ -76,11 +76,4 @@ The user approved it on 2026-11-06. The user's priority (2026-11-06): RK-2 comes
 NO two-scale exclusion under KT-RK2. A0's quantified gap (Theorem G) and class ceiling (Theorem O / O′) are the record content: the
 window route to Siegel zeros is blocked at an unconditional least-split-prime bound at scale (log|D|)². C is pending.
 
-## 4. For the user's decision (not in force; after A1, C and bb's gate check)
-
-- **CORE "Two scales" sentence:** A0's proposed text, verbatim (A/MEMO.md 8195263e :491–498; bb: FIT).
-- **Closure-rule clause (vi), the minimal pair:** B's proposed text, verbatim (B/MEMO.md fad25f25 §6; bb: FIT).
-- **KT number for KT-RK2.** By the round-order rule (KT_INDEX v.16 :27–30), ORTH-1 = KT83 and ORTH-2 = KT84 if they are numbered,
-  so RK-2 = KT85. The alternative is the next free number, as an exception.
-- **Close RK-2 NO, or hold it open.**
-- **Stop rule:** no automatic next round.
+[internal operating detail omitted from this copy]

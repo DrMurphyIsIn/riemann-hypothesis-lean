@@ -429,36 +429,7 @@ says holds only if h280000 is rebuilt as a rung.
   manifest.
 - **Neither fits today without a sweep, which needs the user's word.**
 
-## 6. What is PUBLIC
-
-As MAP :310-311 says, every merge to Arda main and every registry grant or deprecation is public and needs **the user's
-own word**.
-
-The public steps:
-1. The chunked-evaluator PR (49d10eac2, 59c4367ba), `slabOK_of_parts`, the chunked slab emitter and its tests.
-2. The judge-tooling PR: generic compose parts in judge.py, `telperion.missions.compose` and the heavy workflow.
-3. The certificate PR:
-   - the H280K/* modules (~0.21 GB of source into Arda's git history; ~0.86 GB more for 1e6);
-   - the band, compose and capstone;
-   - the lakefile libs;
-   - the testimony doc.
-4. **Any `workflow_dispatch` of missions-comparator-heavy.** It runs on the shared GitHub runners and its log is visible
-   with the repository. That includes the one pilot part.
-5. `mission comparator-record` and its commit.
-6. **Every registry edit to a node:**
-   - h280000: re-scope the title, change `depends_on` to `["AND_ladder_h11000_kernel"]` (optionally plus
-     AND_rs_remainder_c0_sharp / _seam_sharp, proved), add `[proof]` and `[compose]`, and set `judge_via = "heavy"` and
-     `heavy_certificates = true`;
-   - 1e6: retitle and fix `depends_on`.
-   - The statements are unchanged. **Check:** the statement module's header comments describe T5 (main:
-     Statements/AND_ladder_h280000.lean:2-8). Does regenerating them change `statement_sha256`?
-7. **`mission grant`**, for each node.
-
-Internal: everything local, i.e. builds, dry runs, scratch, read-back drafts and local nanoda.
-
-Also needs the user's word, though it is not public: deleting other trees' `.lake` in the disk sweep. Raising
-`ARDA_LEAN_SLOTS` for the campaign is something to coordinate with the lead, because the slots are machine-wide and
-other sessions use them.
+[internal operating detail omitted from this copy]
 
 ## 7. Risks and go/no-go points
 

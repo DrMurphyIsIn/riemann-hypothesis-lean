@@ -168,8 +168,7 @@ See INVENTORY.md (69fd2394, in this directory). In summary:
 
 ## 8. For the user, the lead and the other streams
 
-- **User (go/no-go):** K2 says GO on kernel cost. The open price is the new-lemma formalization: about 10-16 agent-days on top of L1-L5
-  (INFERRED: EM 2-4, Stirling/ψ 2-4, π/log 0.5-1, verifier soundness 3-5, K(1/9) 1-2; the K-Bessel bound is part of L5).
+- [internal operating detail omitted from this copy]
 - **UNCOND stream:** in-kernel exact θ by trial division is infeasible beyond about 10^4-10^5 (10^5 timed out at 23 GB). X0 = 10^6-10^8
   needs a lane-packed bitset sieve (EHC-1 style), and the primorial or exp comparison at about 1.44 X0 bits meets the Nat.pow exponent
   limit near X0 ~ 10^7 (FROM MEMORY, [an internal note]). Price that separately before any X0 claim.

@@ -286,11 +286,4 @@ The threshold |a| ≥ 1 and the double zero at z = π are unaffected. REVIEW_PLA
 ## 9. For the user's decision
 
 - **Close DQ-1's RH question NO.** bb concurs.
-- **R3 C2 as a separate non-RH mini-round.** bb's view: sound in principle, worth a desk round only if the user wants a Λ_χ follow-up. Scope it as:
-  1. literature first (FGMPS sequels; KKL-type results for L-functions);
-  2. P1 as an analytic estimate, with the competitor C/log m route considered alongside;
-  3. a falsifier covering t ∈ [0, T(m)] and all x;
-  4. P2.
-
-  Its value is asymptotic (m ≳ 10⁷ even on optimistic floors), so it is a "v2 / companion" item, not a headline.
-- **Nothing in this review leaves the team.**
+- [internal operating detail omitted from this copy]

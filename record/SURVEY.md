@@ -494,7 +494,7 @@ What must a Weil/Grothendieck-type geometric construction over ℚ supply, as ma
 
 - [`obstruction/CLAIMS.md`](docs/obstruction/CLAIMS.md) md5 07c67f6a90b53a1ff1c8c947a471ade4 (original e5284b46bf5de75c725db91927def9c2)
 - [`obstruction/V1.2_APPLIED.md`](docs/obstruction/V1.2_APPLIED.md) md5 6e825d914dd7972a04840474516f9354 (original 6c82ed81fc445c692a84f3108d82c4da)
-- [`obstruction/V1.2_CHANGES.md`](docs/obstruction/V1.2_CHANGES.md) md5 c67fe4aa0890cf952d740a9a1acf9976 (original 43417754174480852e6477768de4849d)
+- [`obstruction/V1.2_CHANGES.md`](docs/obstruction/V1.2_CHANGES.md) md5 d34feb7cf441370ba5c55ec5dfac165e (original 43417754174480852e6477768de4849d)
 
 *External records:* doi:10.5281/zenodo.23382261, doi:10.5281/zenodo.23374028, doi:10.5281/zenodo.23369683
 
@@ -685,7 +685,7 @@ A fourth session reviewed WALL-1 to WALL-7: do the walls share one cause, and wh
 
 *Documents:*
 
-- [`tagteam/SYNTHESIS_2026-10-15.md`](docs/tagteam/SYNTHESIS_2026-10-15.md) md5 a2a52c705a1afe04dbe32805de5c314d (original db0fde2245a87e904879fe2f03076eed)
+- [`tagteam/SYNTHESIS_2026-10-15.md`](docs/tagteam/SYNTHESIS_2026-10-15.md) md5 baa8c52097e300f231adba8c561d13ee (original db0fde2245a87e904879fe2f03076eed)
 
 ### WALL-4: The Selberg-class axioms and the weak target
 
@@ -822,7 +822,7 @@ Concentrate the wall into the smallest statement that already needs it (finite-e
 - [`wall9/F/SOURCES.md`](docs/wall9/F/SOURCES.md) md5 6154f48c568b3c58a105a2d8463967cc (original 913f04eb2e8ae4e57b3e7cc2b9b8c139)
 - [`wall9/F/finite_exceptions.md`](docs/wall9/F/finite_exceptions.md) md5 28b616c76fb170714e565e6c60a4e761 (original 6c1bb5d4e3c716ca04850ecc27ffb5b5)
 - [`wall9/P/pointwise.md`](docs/wall9/P/pointwise.md) md5 757683cebf3121a951934b2c35f27007 (original 162f68792b873c10f56e791bf110f242)
-- [`wall9/PLAN.md`](docs/wall9/PLAN.md) md5 a50a35ed08a8a0a387bf6d877d5af898 (original 82e6a48884e45473310a0b2ef356f130)
+- [`wall9/PLAN.md`](docs/wall9/PLAN.md) md5 cd6141e06134fb261ed4feead1b41b86 (original 82e6a48884e45473310a0b2ef356f130)
 - [`wall9/Z/SOURCES.md`](docs/wall9/Z/SOURCES.md) md5 82b6a973931c66238d2de5cecf374084 (original c701ce49fcfce902ec6f466550d44cdb)
 - [`wall9/Z/landau_siegel_audit.md`](docs/wall9/Z/landau_siegel_audit.md) md5 cf528cb52e47bd4d626f44cc3ec4eae7 (original ba3aca9d21e9253b1b72c3996cd2f9af)
 - [`wall9/Z/pass2/Z2a.md`](docs/wall9/Z/pass2/Z2a.md) md5 cdb522ea77e2886a25847e857d229ca8 (original 148442f84e97b864770128d2c2c3daca)
@@ -1278,7 +1278,7 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/P1/memo.md`](docs/dq1/P1/memo.md) md5 94a38bcb2c534eeeb98c4ae93081a2db (original c3fb1a427555cbe5f78b7155fd6066a6)
 - [`dq1/P2/memo.md`](docs/dq1/P2/memo.md) md5 8c86197d4cb56db330bf847663b8caa3 (original 85ac1daa28897ecb66f0194ed2877fdc)
 - [`dq1/P3/memo.md`](docs/dq1/P3/memo.md) md5 e9cb9dee32d32569c8541711dc04100c (original bc247d4c63125256acfde51efc86eba5)
-- [`dq1/P4/memo.md`](docs/dq1/P4/memo.md) md5 a45a48cb15feea72f910c20c68a96505 (original 93035d9ed5fc679ae2c3de06eade5fc7)
+- [`dq1/P4/memo.md`](docs/dq1/P4/memo.md) md5 a9905f8f2d349e2ea546af6f11ecfc7a (original 93035d9ed5fc679ae2c3de06eade5fc7)
 - [`dq1/P5/SUPERSEDED.md`](docs/dq1/P5/SUPERSEDED.md) md5 f723042e02fb4f0bdc124c31ec22dcbc (original f723042e02fb4f0bdc124c31ec22dcbc)
 - [`dq1/P5/memo.md`](docs/dq1/P5/memo.md) md5 a4cfc52771caa8d278e49bd4d0035f67 (original e3676c4cd7e0dd16a68e1d04c8d33511)
 - [`dq1/PLAN.md`](docs/dq1/PLAN.md) md5 1ba7db3ad77c1a7d943fe7bc2e98026a (original a6cb431c9305bb9dec72c970518ddf2a)
@@ -1320,7 +1320,7 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/Z4/memo.md`](docs/dq1/Z4/memo.md) md5 1227506ad10ca152ece2bcbb2253292d (original 1227506ad10ca152ece2bcbb2253292d)
 - [`dq1/Z5/memo.md`](docs/dq1/Z5/memo.md) md5 fa3db752135268c25c286b603ac5494d (original 04c48458652bc71670b3e08406b6dd92)
 - [`dq1/REVIEW_CORE_V15_DELTA.md`](docs/dq1/REVIEW_CORE_V15_DELTA.md) md5 3a8dc7e5337244b8cb11e7400b36bd44 (original 3e7e0693b3b8f5df6d4fd5a4ccfdf36b)
-- [`dq1/REVIEW_DQ1_DIVE.md`](docs/dq1/REVIEW_DQ1_DIVE.md) md5 079d10c56d20b0c84fdec4bde3242388 (original 079d10c56d20b0c84fdec4bde3242388)
+- [`dq1/REVIEW_DQ1_DIVE.md`](docs/dq1/REVIEW_DQ1_DIVE.md) md5 3a74ac17879d1460c1cd6ad344d37d80 (original 079d10c56d20b0c84fdec4bde3242388)
 - [`dq1/REVIEW_KT74_DELTA.md`](docs/dq1/REVIEW_KT74_DELTA.md) md5 ba83f6a16ca93f93dd5fb85efb576322 (original ba83f6a16ca93f93dd5fb85efb576322)
 - [`dq1/REVIEW_KT75_DELTA.md`](docs/dq1/REVIEW_KT75_DELTA.md) md5 faf4ccce12147c2826910229b67275dc (original e51829a5606c6be367c821fcbe1e075a)
 - [`dq1/REVIEW_KT76_DELTA.md`](docs/dq1/REVIEW_KT76_DELTA.md) md5 d33b9b8b5bd9022282f278afcc7740a0 (original d33b9b8b5bd9022282f278afcc7740a0)
@@ -1629,7 +1629,7 @@ Can a pairing on classes D_n be built from commuting Frobenius lifts (λ-structu
 - [`sq2/metric/MEMO.md`](docs/sq2/metric/MEMO.md) md5 45478283007bbeeb6a64e7555dc67ef9 (original 45478283007bbeeb6a64e7555dc67ef9)
 - [`sq2/metric/PREREG.md`](docs/sq2/metric/PREREG.md) md5 3eafbf591f9b5f6c88236a550738360b (original 3eafbf591f9b5f6c88236a550738360b)
 - [`sq2/metric/PREREG_AMEND.md`](docs/sq2/metric/PREREG_AMEND.md) md5 17fb998a1a777770ad63a2e8b7789caa (original 17fb998a1a777770ad63a2e8b7789caa)
-- [`sq2/REVIEW_GATE_SQ2.md`](docs/sq2/REVIEW_GATE_SQ2.md) md5 5c9c04bdc7e706ceef89a67fc44bd323 (original 5c9c04bdc7e706ceef89a67fc44bd323)
+- [`sq2/REVIEW_GATE_SQ2.md`](docs/sq2/REVIEW_GATE_SQ2.md) md5 35b15da78b3fca4f7c1fdb29dd831f5e (original 5c9c04bdc7e706ceef89a67fc44bd323)
 - [`sq2/REVIEW_SQ2_CAL.md`](docs/sq2/REVIEW_SQ2_CAL.md) md5 4f779d54f62be85accc922ff83c6b8fa (original 4f779d54f62be85accc922ff83c6b8fa)
 - [`sq2/REVIEW_SQ2_CLOSURE.md`](docs/sq2/REVIEW_SQ2_CLOSURE.md) md5 6aef78361ce0dd40cebe30eca2b6be1b (original bcb6b0c515669e86ebc9dc4ee5cfb811)
 - [`sq2/REVIEW_SQ2_CM.md`](docs/sq2/REVIEW_SQ2_CM.md) md5 da658e932b33283496fb8554c210c309 (original da658e932b33283496fb8554c210c309)
@@ -1736,7 +1736,7 @@ Is the loss of sign at ζ's pole forced, or can a K1-fixed treatment of the pole
 
 *Documents:*
 
-- [`orth2/GATE_ORTH2.md`](docs/orth2/GATE_ORTH2.md) md5 d444ed0e4c8a34294532f1472508cd27 (original d444ed0e4c8a34294532f1472508cd27)
+- [`orth2/GATE_ORTH2.md`](docs/orth2/GATE_ORTH2.md) md5 9d3218c38ee3cd210b056770771eafec (original d444ed0e4c8a34294532f1472508cd27)
 - [`orth2/PLAN.md`](docs/orth2/PLAN.md) md5 8922611a1d77730be1219cbbf63722a0 (original 8922611a1d77730be1219cbbf63722a0)
 - [`orth2/PREREG_LOG.md`](docs/orth2/PREREG_LOG.md) md5 269ace7090b9caf017f38293ddd4451e (original 269ace7090b9caf017f38293ddd4451e)
 - [`orth2/RULES.md`](docs/orth2/RULES.md) md5 41fa388a2ec640eb3696b3d129cb4fe4 (original f0269b86340346d45a9f9fdd8ed83da2)
@@ -1848,7 +1848,7 @@ What RK-1 has that ζ does not: a second scale. Does the conductor family of R_K
 - [`rk2/C/MEMO.md`](docs/rk2/C/MEMO.md) md5 c486ca8df908cf4d5a2462e249df39db (original c486ca8df908cf4d5a2462e249df39db)
 - [`rk2/C/PREREG.md`](docs/rk2/C/PREREG.md) md5 1aa9d765afd0281823295a3ff780cdc0 (original 0cb64570b2e14578de86406f1c2a4016)
 - [`rk2/C/PREREG_LEAD.md`](docs/rk2/C/PREREG_LEAD.md) md5 13f4649f7528b4546a9a8eb0cf2eda35 (original 7d21197e3ac8d4ab59ef87493997b35c)
-- [`rk2/GATE_RK2.md`](docs/rk2/GATE_RK2.md) md5 67b9adf65de3576d1d9dda792a08ffed (original 67b9adf65de3576d1d9dda792a08ffed)
+- [`rk2/GATE_RK2.md`](docs/rk2/GATE_RK2.md) md5 617b49878f2067d20c7398a9e36099c7 (original 67b9adf65de3576d1d9dda792a08ffed)
 - [`rk2/PLAN.md`](docs/rk2/PLAN.md) md5 7dba0289804274d8ee841ce65298204c (original 7dba0289804274d8ee841ce65298204c)
 - [`rk2/PREREG_LOG.md`](docs/rk2/PREREG_LOG.md) md5 dd9fe3d56e7977b7f5044e83b6a0332a (original dd9fe3d56e7977b7f5044e83b6a0332a)
 - [`rk2/RULES.md`](docs/rk2/RULES.md) md5 e4570936c1c5b3600551881139d57439 (original 76bfa64287a901f4fd9d1478c9b55d92)
@@ -2225,7 +2225,7 @@ How far can the kernel-checked verification of the zeros of ζ go on the RS5 rou
 *Documents:*
 
 - [`am_ladder/G0_G4.md`](docs/am_ladder/G0_G4.md) md5 e21440a5603debafa3d95a049f2bbf0e (original 1a30a8f405c20142fb230cf09258af77)
-- [`am_ladder/PLAN.md`](docs/am_ladder/PLAN.md) md5 61d826c39890a5d188fb9c0cf15299e8 (original 14036918b1bccbc16e1bf061abecc630)
+- [`am_ladder/PLAN.md`](docs/am_ladder/PLAN.md) md5 eb149da1ce20bed8a04f0fe82f433b6c (original 14036918b1bccbc16e1bf061abecc630)
 - [`am_ladder/STAGE45_PLAN.md`](docs/am_ladder/STAGE45_PLAN.md) md5 8587742465a225d9766c8358a7023188 (original 31e7dd4eb5befb8eab12205e1b0ae683)
 - [`anduril/amortised/DESIGN.md`](docs/anduril/amortised/DESIGN.md) md5 150f014f97a4b4bc1d0148945e81ee72 (original 2a0006bc6f9a5f3748ee55897b5e9452)
 - [`anduril/costing/COSTING.md`](docs/anduril/costing/COSTING.md) md5 7dca7b57fdf3c6aabc2dc046c7b10d8f (original f81d763bc589bd651abed4bc1eaa48fd)
@@ -2270,7 +2270,7 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`rec1/R2_HECKE.md`](docs/rec1/R2_HECKE.md) md5 d2665af5c23424364bcfeb379df09eec (original d2665af5c23424364bcfeb379df09eec)
 - [`rec1/RANGE2_MJ16.md`](docs/rec1/RANGE2_MJ16.md) md5 25048c19fa54efbfc7af489bc3ba832c (original 25048c19fa54efbfc7af489bc3ba832c)
 - [`rec1/STATEMENTS.md`](docs/rec1/STATEMENTS.md) md5 bc392a3c8275174f7e9fa2eb40a75a15 (original bc392a3c8275174f7e9fa2eb40a75a15)
-- [`elem/BRIEF_COMMON.md`](docs/elem/BRIEF_COMMON.md) md5 690a5dd28f8a621c55400b2df1e47ef7 (original 27607afaf48cf61b1486577f2b40433b)
+- [`elem/BRIEF_COMMON.md`](docs/elem/BRIEF_COMMON.md) md5 483c6d0aecd941b4ad7cd02548249489 (original 27607afaf48cf61b1486577f2b40433b)
 - [`hcn/BRIEF_COMMON.md`](docs/hcn/BRIEF_COMMON.md) md5 286d986262622dda28eca005396db451 (original 6d38895d150beedde26f904753916b1e)
 - [`ehc1/ADIST_DESIGN.md`](docs/ehc1/ADIST_DESIGN.md) md5 885e8833e5850f83bea3c289d437a4da (original 885e8833e5850f83bea3c289d437a4da)
 - [`ehc1/COUNTED1_RESULT.md`](docs/ehc1/COUNTED1_RESULT.md) md5 fa9e466f13fe41a3081918aa82910e26 (original 673dce2345886564043ce04aeca5a0b1)
@@ -2287,8 +2287,8 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`cmp3/PLAN.md`](docs/cmp3/PLAN.md) md5 0fe2833ad4fa23dbb4bcc4c746065c68 (original 6398713f2fa08ab1de21048c31c8855b)
 - [`cmp3/progress.md`](docs/cmp3/progress.md) md5 3ed8d44b33284fd038fff79529a78176 (original fcdc534bda552c23900bb8b68379c872)
 - [`kc1/INVENTORY.md`](docs/kc1/INVENTORY.md) md5 e23453abae1db50a7c1a7ebb1a18929f (original 69fd2394cd107364ae2138a14d825354)
-- [`kc1/PILOT_K2.md`](docs/kc1/PILOT_K2.md) md5 3e064919fd944de1fb5aea84b59b32cd (original 027c7a6d500e38a1bcfeed5dd06f977f)
-- [`kc1/PLAN.md`](docs/kc1/PLAN.md) md5 ffde71d3ed5119666d3a9f49d128e81d (original a170380852a60627c39063b8a0a81134)
+- [`kc1/PILOT_K2.md`](docs/kc1/PILOT_K2.md) md5 eedc8d25564074b019586deb90fd3675 (original 027c7a6d500e38a1bcfeed5dd06f977f)
+- [`kc1/PLAN.md`](docs/kc1/PLAN.md) md5 df178df147d6cad530e0cb66710ef2eb (original a170380852a60627c39063b8a0a81134)
 - [`chung331/BRIEF.md`](docs/chung331/BRIEF.md) md5 043f4e442dbbf08e033c3188222ea2df (original 6f29236ea838b1e82557fe67258b7ccc)
 - [`q78/G/G_CLOSE.md`](docs/q78/G/G_CLOSE.md) md5 b2b0b2e14882308817b66d8b7980082b (original cd166668b55e2d80e670db3a5cdc00d6)
 - [`q78/G/G_VARIATIONS.md`](docs/q78/G/G_VARIATIONS.md) md5 32f21168b7a417d5812ea61bb1cf0ae6 (original 32f21168b7a417d5812ea61bb1cf0ae6)
@@ -2309,7 +2309,7 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`rec1/REVIEW_REC1_PAPER_DELTA.md`](docs/rec1/REVIEW_REC1_PAPER_DELTA.md) md5 1c42fb2018d88560b7d9171782b8bf45 (original 3e920b9374840f341640aa1e0719890d)
 - [`rec1/REVIEW_REC1_PAPER_DELTA2.md`](docs/rec1/REVIEW_REC1_PAPER_DELTA2.md) md5 0ffb79e39fb64b31f46983cd204dbf59 (original 712baaf8000ce3424d3c662194d68daf)
 - [`rec1/REVIEW_REC1_PAPER_DELTA3.md`](docs/rec1/REVIEW_REC1_PAPER_DELTA3.md) md5 9f7493cf6ce820c19758b4d50a1c04ca (original 9f7493cf6ce820c19758b4d50a1c04ca)
-- [`rec1/REVIEW_REC1_PLAN.md`](docs/rec1/REVIEW_REC1_PLAN.md) md5 8646708825d2c7f428f62bd8b46907e0 (original 480c9a2ba983e18facf036ade66d9fce)
+- [`rec1/REVIEW_REC1_PLAN.md`](docs/rec1/REVIEW_REC1_PLAN.md) md5 18fcb18b5819b266a160b35887b7125a (original 480c9a2ba983e18facf036ade66d9fce)
 - [`rec1/REVIEW_REC1_R1CHECK.md`](docs/rec1/REVIEW_REC1_R1CHECK.md) md5 5f98794c28175b512ec7a0305edefd0e (original a9d68aa7be585ba0be61c298683943ce)
 - [`rec1/REVIEW_REC1_R2.md`](docs/rec1/REVIEW_REC1_R2.md) md5 416bcf8daf48a8dc261d67892e78f913 (original 0899e96031804496be823ca55434d4dd)
 - [`rec1/REVIEW_REC1_STATEMENTS.md`](docs/rec1/REVIEW_REC1_STATEMENTS.md) md5 fb1f7259a385b1da462373c0d1911669 (original 0a695a407265c5d77d108424c3153187)
@@ -2332,11 +2332,11 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`hcn/REVIEW_HCN_H0.md`](docs/hcn/REVIEW_HCN_H0.md) md5 bb0e58b8149e4b8724a9ea68f6e45229 (original 9c4d0772852b2eca954f1d3e3dd92e83)
 - [`hcn/REVIEW_HCN_KT5_REPLAY.md`](docs/hcn/REVIEW_HCN_KT5_REPLAY.md) md5 f60d1199c83b18c0ae033ecf36ac19fc (original e71528592da033293609ed0ad714257b)
 - [`hcn/REVIEW_HCN_PAPER.md`](docs/hcn/REVIEW_HCN_PAPER.md) md5 190108b4bafbf99edb510b8d88c919dc (original 2244098eef0a735585050de2d7ccf3bb)
-- [`hcn/REVIEW_HCN_STAGING.md`](docs/hcn/REVIEW_HCN_STAGING.md) md5 dc4a6be21c3a89635843b97b3782bb4e (original 901b82ae225cbc6d347710ba63260fa1)
-- [`ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md`](docs/ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md) md5 6ffde8f59290ec18009058c26d829e3e (original c2b08fd5e4ab1867bad6bb6dc310ed89)
+- [`hcn/REVIEW_HCN_STAGING.md`](docs/hcn/REVIEW_HCN_STAGING.md) md5 e5d1b0370fb4b14a890227f19bbc2564 (original 901b82ae225cbc6d347710ba63260fa1)
+- [`ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md`](docs/ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md) md5 f8d9c8fba4c4414556ae6739c752e9e3 (original c2b08fd5e4ab1867bad6bb6dc310ed89)
 - [`ehc1/REVIEW_EHC1_PAPER.md`](docs/ehc1/REVIEW_EHC1_PAPER.md) md5 2dd765d8e08eeac71fe9ba95973ac373 (original 90593934fc7101e03ade24b5abac8486)
 - [`ehc1/REVIEW_EHC1_PHASE1.md`](docs/ehc1/REVIEW_EHC1_PHASE1.md) md5 26831e562ca6200c0e0f4a1e53a6ffc8 (original 24e7c8638becb29374ba681ebf61cf05)
-- [`ehc1/REVIEW_EHC1_RELEASE5.md`](docs/ehc1/REVIEW_EHC1_RELEASE5.md) md5 c006e3c4bda68e0bd3d35973f7c8a735 (original 01b7d7406ccbc1fa1405564ae4665a8c)
+- [`ehc1/REVIEW_EHC1_RELEASE5.md`](docs/ehc1/REVIEW_EHC1_RELEASE5.md) md5 0be929cd795b362784bf4cde469fec66 (original 01b7d7406ccbc1fa1405564ae4665a8c)
 - [`ehc1/REVIEW_EHC1_V2.md`](docs/ehc1/REVIEW_EHC1_V2.md) md5 ce88d99e94ff513bc74f92578222a3de (original c8fb3cdee28e64a5d29b7e33830089f9)
 - [`ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md`](docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md) md5 f40626a3721d0fdc3bc58b72efc94142 (original f70db68a212647ed8cd50db0b73b12bc)
 - [`ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md`](docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md) md5 b000634523b538d80e9d13e8b1c7fb64 (original d128084d8f3bc1570bdf9c30856867ca)
@@ -2345,7 +2345,7 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`cmp1/REVIEW_CMP1_PLAN.md`](docs/cmp1/REVIEW_CMP1_PLAN.md) md5 b57c1152f3a4a3334f445441f78bee01 (original c8bcc87e930483047cc4b94c33799fd5)
 - [`cmp1/REVIEW_CMP1_RCS.md`](docs/cmp1/REVIEW_CMP1_RCS.md) md5 de9349391785f8b7ccca55a1bd260f8e (original eebfc197838bb2762b7c449aceb36310)
 - [`cmp1/REVIEW_CMP1_STEP0.md`](docs/cmp1/REVIEW_CMP1_STEP0.md) md5 1a492841a587ed89feac5ba19c81ee8b (original 20563c589736265e1d1be915a4d091b2)
-- [`cmp2/REVIEW_CMP2_PLAN.md`](docs/cmp2/REVIEW_CMP2_PLAN.md) md5 c45f4dc62656cb31e7d8597b875362d8 (original 5ca7bf102cdb2a39248da9c45c7c15db)
+- [`cmp2/REVIEW_CMP2_PLAN.md`](docs/cmp2/REVIEW_CMP2_PLAN.md) md5 dda2ae902bd74552a5446280715ee286 (original 5ca7bf102cdb2a39248da9c45c7c15db)
 - [`cmp2/REVIEW_CMP2_R0_LOG.md`](docs/cmp2/REVIEW_CMP2_R0_LOG.md) md5 c47542a3a6d374756eede1a51f27363f (original bbf111f2de7fa317e21e63b7b62285d0)
 - [`cmp2/REVIEW_CMP2_X1_DESIGN.md`](docs/cmp2/REVIEW_CMP2_X1_DESIGN.md) md5 f36b81a0eac2766c0d64f0d74698a149 (original 744c95ce398318142942942ad8ec9b2b)
 - [`cmp3/REVIEW_CMP3_PLAN.md`](docs/cmp3/REVIEW_CMP3_PLAN.md) md5 1ae8d1b38c41b2e1637a025c87fba021 (original cc60573d563601658410843ff0c6fdb2)
@@ -2388,7 +2388,7 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 
 *Documents:*
 
-- [`pub_lambda_chi/COMPARATOR_RUN_SPEC.md`](docs/pub_lambda_chi/COMPARATOR_RUN_SPEC.md) md5 9bcd64d08761894ab895c73714c60998 (original 3fc6b5d6b663696e5df9012969ac5115)
+- [`pub_lambda_chi/COMPARATOR_RUN_SPEC.md`](docs/pub_lambda_chi/COMPARATOR_RUN_SPEC.md) md5 3c8c42c08d5d6106c45d1e1adc42b543 (original 3fc6b5d6b663696e5df9012969ac5115)
 - [`pub_lambda_chi/NOTE_CONSTAR_PROVENANCE.md`](docs/pub_lambda_chi/NOTE_CONSTAR_PROVENANCE.md) md5 28c0783c3dfa38b5ed82cd37fe28e27c (original 28c0783c3dfa38b5ed82cd37fe28e27c)
 - [`pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md`](docs/pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md) md5 ff11da618592152a1d04aa5cc7f1f031 (original 80e01a75aa044b92212baef811803b76)
 - [`pub_lambda_chi/WRITER_REPORT.md`](docs/pub_lambda_chi/WRITER_REPORT.md) md5 8253721c65fadf17676a1e64ec0f6af6 (original f69753f5be46782c234856e648dba702)
@@ -2421,7 +2421,7 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 - [`pub_lambda_chi/REVIEW_PAPER_v2_28_delta.md`](docs/pub_lambda_chi/REVIEW_PAPER_v2_28_delta.md) md5 a6b1322f3971e98b4e0e027d27980b63 (original a6b1322f3971e98b4e0e027d27980b63)
 - [`pub_lambda_chi/REVIEW_PAPER_v2_delta.md`](docs/pub_lambda_chi/REVIEW_PAPER_v2_delta.md) md5 645fcaa1820c840d9559908e7f5e9c92 (original 645fcaa1820c840d9559908e7f5e9c92)
 - [`pub_lambda_chi/REVIEW_PLAN_FP_CLOSURE.md`](docs/pub_lambda_chi/REVIEW_PLAN_FP_CLOSURE.md) md5 6c8f3de6ee02fe53da95205fcf915853 (original 0aefdf7b3ef62f45e2a189e78c51e4a1)
-- [`pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md) md5 69a9a71d38023ecd18eb2829fd98dc51 (original 311dac6b01661e3ee7076c18ce3339e2)
+- [`pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md) md5 124a88d19058d3435414fb87d235e7f5 (original 311dac6b01661e3ee7076c18ce3339e2)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md) md5 f5f1f10eb46f3d7c9015e97b04b5c31c (original d3a2e9ebb56fe28a8482b8269ceaa810)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0_delta.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0_delta.md) md5 2a0185606d1e26d50d82ffabdc7812d6 (original db828adaa6823f0ae112c7b70a0b119d)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md) md5 4f06eeba4298f785d7656b73ea48dff0 (original 0825acd30d69963345b9c638630f1879)
@@ -2435,7 +2435,7 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md) md5 b1c41dfa72c4ab1821f727355ee6e35f (original 69119d62fcb58c01f6e7f75b42765f52)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v3_delta.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v3_delta.md) md5 bf77530912d2bdc2beb85e1abf3602f9 (original 2b1e8c9b84f05ebcb7f62441843e6d57)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md) md5 48f820dd5f682d28ddd6232b3e9b2942 (original d19dc356e54a13435082ef5137b33f20)
-- [`pub_lambda_chi/REVIEW_STEP6_289f078.md`](docs/pub_lambda_chi/REVIEW_STEP6_289f078.md) md5 62ff3894569db4c4c6cef1f68d17a38a (original 47251087fda93b1a12b8c73edc0af1f1)
+- [`pub_lambda_chi/REVIEW_STEP6_289f078.md`](docs/pub_lambda_chi/REVIEW_STEP6_289f078.md) md5 5a1a87324f105bd781876a4462f4550c (original 47251087fda93b1a12b8c73edc0af1f1)
 - [`pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md`](docs/pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md) md5 6d8c27b18441dc904d0c59e60c37ce43 (original 593ce01595302239caeab1ee14f87d15)
 - [`pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md`](docs/pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md) md5 151fe9a73563427cba4a5965fdc73a4d (original 54a29a4d91a1aad40337684a993e9be5)
 - [`contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md`](docs/contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md) md5 e677cb6b197f17020898ac7bb9940e38 (original e677cb6b197f17020898ac7bb9940e38)

@@ -681,18 +681,7 @@ polynomials at 1-separated points. I do not know it to be in Mathlib (FROM MEMOR
 
 ## 14. Addendum (2026-10-31, after the lead's follow-up): route (B) steps (b) and (c); governance answer
 
-### 14.0 Governance: the expdb clone
-
-- **Where it is.** lv1/L0/ext/expdb: a clone of teorth/expdb at c8eda5e4f1f51024b6cbf70c7bef6c33da74c691. The directory is
-  dated 2026-10-18 08:51.
-- **How it got there.** LV-1's track L0 made it, as recorded in lv1/L0/baseline.md:9 ("Clones: `ext/expdb` (teorth/expdb at
-  c8eda5e…)") and :173. L0 also recorded that *L0* ran expdb's Python in a network-denied sandbox (baseline.md:173–189). That was
-  L0's round, disclosed there. It was not me.
-- **What I did with it.** I only read it, with `ls`, `grep` and `sed -n` on blueprint/src/chapter/*.tex (zeta_moments.tex,
-  zeta_large_values.tex). I also ran the one read-only `git -C <clone> log -1` already disclosed in the header.
-- **What I did not do.** I ran **no** code from it: no python import, no script, no lake or lean, no build. Nothing in it was
-  modified. I read zeta_large_values.tex a second time through the alphaXiv GitHub reader (teorth/expdb HEAD).
-- **Other execution this session.** My own scripts in P4/out/ and the Telperion pure-Python verbs. Nothing else.
+[internal operating detail omitted from this copy]
 
 ### 14.1 Step (b): which term of DFP's (30) sets the floor at a = 27/232 = 0.116379 (COMPUTED, `p4_routeB2.py` → `p4_routeB2.out` b1222068)
 

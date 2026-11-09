@@ -102,11 +102,7 @@ Checked through the GitHub API (compare):
     `skipif(os.geteuid() != 0, reason="chown to another owner needs root")`.
   - So the 289f078 run was not as root, and nothing regressed. The diff touches no test file.
 
-### For the user (no action by the lead)
-
-- **CI.** `kernel-policy check --base origin/main` reports "exception added" for islands/zeta-zeros-v2 until the owner accepts the
-  exception. This is by design (ISLANDS.md :223–225).
-- **The COMPARATOR.md floor sentence**, as above.
+[internal operating detail omitted from this copy]
 
 AI review by bb, NOT an operator read-back. Nothing leaves the team without the owner's word.
 

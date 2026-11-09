@@ -23,17 +23,7 @@ this one was written.
   separate invocation.
 - Record how Comparator was invoked, or keep the as-run version of fresh_final.sh beside the log.
 
-## Not yet done: bb's own fresh-build replay
-
-The lead asked bb to replay from its own copy in a fresh directory with its own packages. That means:
-- `lake` fetching 42 git packages and about 8 900 Mathlib cache files;
-- running the packages' lakefiles and Mathlib's cache tool;
-- elaborating openai/math and its dependencies;
-- spawning lake's parallel lean processes outside leanlock.
-
-That is running external code, which bb's standing instructions allow only when the **user** explicitly asks. A teammate's
-request cannot grant it. The cost: about 23 GB of disk (97 → 74 GB free) and about 75 minutes, based on fresh1. This is put to
-the user.
+[internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 

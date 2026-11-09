@@ -127,13 +127,7 @@ Add a stop rule: "if the K estimate is more than N agent-days, report it before 
 uniform zero-free input, the CS route gives exactly d_M(σ0). Going below 653.99 needs a uniform σ0 < 7/8, which no
 unconditional result supplies (D1). H-78 is killed (D4 points 1–3 and the Add.2 redundancy argument)."
 
-## P7: governance (as written; confirmed)
-
-- KT-CMP2 is NOT in force until the user approves it.
-- Before then: notes and design only (R0 notes, the X1 design note). Agents after 10-28 16:00 ET.
-- Lean only via leanlock, within the cap of 4. No lake on the shared packagesDir.
-- md5s are computed before they are quoted.
-- A certified q < 570 goes to the user first.
+[internal operating detail omitted from this copy]
 
 ---
 

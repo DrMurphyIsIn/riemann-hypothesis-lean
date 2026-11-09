@@ -44,8 +44,4 @@ contrarian/synthesis_1029/bb/. The OAI env is v4.34.1 / Mathlib d13f23b @ openai
 - The bwrap sandbox runs on the contrarian's Linux container, not on this Mac.
 - The CT-based, OAI-free companion (Λ ≤ 225/512, Ingham) has its own Comparator run in progress (P2).
 
-## Publication prep (after this run; nothing public without the user)
-- A clean artifact repo layout (statement files, solution chain, pins, logs, md5 manifest, README).
-- A short write-up crediting arXiv 2610.27343 (Remarks 3.1/3.4) for the conditional statement and OpenAI for 7/8. Our
-  contribution is the end-to-end kernel proof, the generic de Bruijn theorem in Lean, and Gauss's sign theorem.
-- An outside human read of the statements.
+[internal operating detail omitted from this copy]

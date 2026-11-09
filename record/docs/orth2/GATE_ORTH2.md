@@ -57,15 +57,4 @@ not a candidate: its positivity is posited, not derived, so item 2 fails. A proo
 and whether RH implies it is unknown. No derivation route is on record: none is factor-wise (Thm S), and it is false for small θ
 (Lemma S).
 
-## 4. For the user's decision (not in force)
-
-- Close ORTH-2 NO, or hold it open, as was done for ORTH-1.
-- If closed, the KT number (KT_INDEX v.16 :27–30: numbering is by round order; gate-closure order does not renumber):
-  - KT84 now, with KT83 held for ORTH-1, which is held open (the rule);
-  - or KT83 now, as an exception to the rule.
-- CORE note candidates, scoped by bb:
-  - (a) append to (Derived sign lost) (ii): §2 entry 1 as worded above (class P; the cancelling branch for P3(H) only; "before
-    log 2" at θ = 2 only; bb CONFIRMED REVIEW_ORTH2_POLE 66e66604); pole's CORE_DELTA_PROPOSAL bf83f015 item 1 is superseded by
-    this wording;
-  - (b) the Landau line, as §2 entry 2 (pole's Corollary hypotheses; tensor T₀ only).
-- Round stop rule: no automatic next sweep.
+[internal operating detail omitted from this copy]
