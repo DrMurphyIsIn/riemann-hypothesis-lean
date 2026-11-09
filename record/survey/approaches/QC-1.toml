@@ -37,7 +37,7 @@ source = "qc1/gates/gate0.md §What the round established item 3"
 
 [[evidence]]
 path = "qc1/PLAN.md"
-md5_published = "77d7e5e22261e254363dce1275c58bc3"
+md5_published = "3d0d3aa1235e6bb0f846f506cbdf149c"
 md5_original = "ca4d871a393efd6c0bf3741379592c01"
 
 [[evidence]]
@@ -62,6 +62,6 @@ md5_original = "bc450feea603ea0195c7f6b11afa3d1a"
 
 [[evidence]]
 path = "qc1/gates/gate0.md"
-md5_published = "d6e2e89e1085bb1eea30f59244f732e6"
+md5_published = "84140db7ab32b0d24834206eccd45f1d"
 md5_original = "1ec8ba30760dc125c57be97cb1a04030"
 earlier_md5 = ["babd3fd6"]

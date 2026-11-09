@@ -50,7 +50,7 @@ does not look for such a mechanism and does not claim to.
   box B, the smallest argument (n, x) at which an off-line zero could first make the criterion fail. Output: a table, criterion ×
   (equivalence source, computed range on record, our reproduction, horizon), so it is clear which searches are meaningful.
 
-## 3. KT-CE1 v1 (DRAFT, lead; for bb's review, then the user's approval; not in force)
+## 3. KT-CE1 v1 (DRAFT, lead; for bb's review and approval; not in force)
 
 A claim is one of: (C1) an off-line zero; (C2) a violation of an RH-equivalent criterion; (C3) a certified window; (C4) a region
 statement B. It PASSES KT-CE1 iff, in writing, it does items 0–7.
@@ -105,7 +105,7 @@ bb) and cannot message back: its results appear in its own transcript at claude.
 A1/A2/A3 agents were launched. KT-CE1 v1 went over as a DRAFT; bb's review and the user's approval still apply before anything
 from CE-1 is scored or recorded here. Pre-addendum copy: out/PLAN_v1_as_sent.md (8cbabef8).
 
-## Addendum 1 (2026-10-19, lead): KT-CE1 v2 (DRAFT, for bb's delta check, then the user's approval; not in force)
+## Addendum 1 (2026-10-19, lead): KT-CE1 v2 (DRAFT, for bb's delta check and approval; not in force)
 
 Amends §3 and Addendum 0 on bb's review [auditor's tree]/review_ce1/REVIEW_PLAN_CE1.md (md5 4260b119; AI review, NOT an operator
 read-back), items CE-B1 to CE-B4 and notes N1-N5, all accepted. Pre-addendum copy: out/PLAN_pre_add1.md (72bf9964).
@@ -148,13 +148,13 @@ KT-CE1 v2 = §3 as amended by A–F. It enters into force on bb's delta check an
 
 ## Addendum 2 (2026-10-19, lead): KT-CE1 v2 IN FORCE
 
-bb delta-checked Addendum 1 (REVIEW_PLAN_CE1 71732c61). The user approved KT-CE1 v2 as drafted and answered U1: "Allow, labelled"
+bb delta-checked Addendum 1 (REVIEW_PLAN_CE1 71732c61). The user approved KT-CE1 v2 as drafted (2026-10-19) and answered U1: allow, labelled
 (non-refereed inputs may enter B with their provenance label; the main statement of B uses refereed inputs only). In force from
 2026-10-19. Approval relayed by the lead in [session id]. Pre-addendum copy: out/PLAN_pre_approval.md (cf30cf5e).
 
 ## Addendum 3 (2026-10-19, lead): direct relay route (user-approved; for bb's delta check)
 
-The user approved ("Yes directly collaborate") direct collaboration between the lead and the contrarian cloud session. Addendum 1
+The user approved (2026-10-19) direct collaboration between the lead and the contrarian cloud session. Addendum 1
 §A is amended: relayed artefacts may also arrive DIRECTLY, sent by the cloud session to the lead's session as messages (its
 send_message tool; the lead replies with SendMessage). A direct relay is accepted only if: (i) it carries the bundle as base64
 in numbered parts, each part with its own md5, plus the tarball md5 and MANIFEST.md5; (ii) the lead decodes it into

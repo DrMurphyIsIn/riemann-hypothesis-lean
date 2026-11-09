@@ -2,7 +2,7 @@
 
 **Decision: GO for the literal criterion is NOT met.** The one candidate that meets it (C's design (i)) has a
 primitive Gram exactly equal to −Weil, which is Connes's reformulation. The criterion is therefore amended: **T3 must be
-derived, too.** There is one constructive lead with concrete missing pieces, so on the operator's "proceed" it is taken
+derived, too.** There is one constructive lead with concrete missing pieces, so on the operator's approval it is taken
 to a narrow Phase 1. conjecture1_proved = False.
 
 ## Lead re-verification
@@ -54,7 +54,7 @@ to a narrow Phase 1. conjecture1_proved = False.
 A SATURATED sign, i.e. ampleness on an ambient 2-dimensional object, applied to a DERIVED real trace Gram that includes
 the prime side, exact to the archimedean end constant.
 
-## Phase 1 (narrow; operator said "proceed")
+## Phase 1 (narrow; operator approved)
 The Witt/Habiro lead (A §5): find the ambient surface around Borger's ghost graphs.
 - **W1 `tl-witt-ff` (FF calibration, decisive).** Carry out Borger-style Λ-ring / Witt ghost-graph intersections
   over F_q[t] (Carlitz/Drinfeld Λ-structures, relative to F_q). Do they reproduce C×C's graph intersections for

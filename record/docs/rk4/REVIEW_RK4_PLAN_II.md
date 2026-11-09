@@ -5,7 +5,7 @@
 **Objects.**
 - PLAN_II.md **151c8556**. The pre-edit copy PLAN_II_v1_6bb9f74f.md is verified; the diff is only the 6c bullet (bb's wording) ✓.
 - Read with REVIEW_RK4_PHASE_I (51bf1199): M0 rev 1 7d28c576, N rev 1 43576acc.
-- The user's word ("Dig deeper and try variations on this theme") is relayed by the lead. bb treats it as covering internal steps
+- The user's request to dig deeper and try variations is relayed by the lead. bb treats it as covering internal steps
   only.
 
 ## Verdict: FIT after P-1 to P-3. The direction is right: the cluster case is the one obstacle Phase I isolated

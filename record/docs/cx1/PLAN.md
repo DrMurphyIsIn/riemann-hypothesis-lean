@@ -2,10 +2,9 @@
 
 conjecture1_proved = False. Nothing here is progress on RH until a kill test is passed by a mechanism that also passes the
 calibration set. All work is AI work; reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs.
-CORE.md v2026-10-15.11 (md5 263fc7da) read. Opened on the user's word, 2026-10-17: "Then attack the WW-1 inequality directly as the
-single crux ... set a kill test first, as before, then run a narrow search for any multiplicative or integrality inequality that
-beats the radical bound at even one window beyond 2L = 1.07. Failing that, it would prove that no inequality of this type can,
-which would itself be a publishable obstruction." Order: the kill test is fixed (bb review, user approval) before any track
+CORE.md v2026-10-15.11 (md5 263fc7da) read. Opened at the user's request, 2026-10-17: attack the WW-1 inequality directly as the
+single crux, with a kill test set first, then a narrow search for any multiplicative or integrality inequality that
+beats the radical bound at even one window beyond 2L = 1.07; failing that, prove that no inequality of this type can. Order: the kill test is fixed (bb review, user approval) before any track
 runs; tracks launch after the QC-1 gate is recorded.
 
 ## 1. The crux, as WW-1 left it (gate of record ww1/gates/gate0.md rev 3, md5 bf01c550, verdict NO)
@@ -79,7 +78,7 @@ L₁ ∈ (0.535, B(P)): a positivity theorem for a whole class at a window beyon
   Dirichlet L-functions, routed by KT53)" — or, if X2 succeeds, the exact statement of what it proves and for which class.
   Optional: kernel-check the reach lemma and the certified fake witnesses in Lean (certification engineering).
 
-## 4. KT-CX1 v1 (DRAFT, lead, 2026-10-17; for bb's review, then the user's approval; not in force)
+## 4. KT-CX1 v1 (DRAFT, lead, 2026-10-17; for bb's review and approval; not in force)
 
 A candidate is a claimed class theorem CT_P(L₁) (or a bound Q_L^F ≥ m_P(L)‖g‖² for all F ∈ C_P). It PASSES KT-CX1 iff, in
 writing and before any claim about ζ, it does items 0–8. Items 2, 5, 6, 7 adopt KT-WW1 v2 (ww1/PLAN.md Addendum 2,
@@ -130,7 +129,7 @@ with its exact scope.
 Is there a class theorem CT_P(L₁), over a non-collapsing class, with 2L₁ > 1.07, that passes KT-CX1 and the calibration set?
 If not: what is the certified barrier map, and does it prove that every inequality reaching past 2L = 1.07 is about ζ alone?
 
-## Addendum 1 (2026-10-17, lead): KT-CX1 v2, approved by the user
+## Addendum 1 (2026-10-17, lead): KT-CX1 v2, approved by the user (2026-10-17)
 
 Text follows verbatim from out/KTCX1_v2_in_force.md (md5 bef818d5). It supersedes §2–§5 where they differ; §1–§5 stay as written.
 
@@ -140,7 +139,7 @@ Approval record: the user approved v2 as drafted (out/KTCX1_v2_as_approved.md, m
 (scope sentence: accepted; item 0(ii): finite-image point-by-point certification is banking, bb's suggestion). bb's delta check of
 69603108 (REVIEW_KTCX1.md 44f9a672) then gave fixes 1–3 and two wording points: fix 1 (EP5 a(1) = 1 ✓) and fix 2 (D(1) restricted
 to ζ(s + iτ)) are errata, applied; fix 3 (the two-prime window [log 3, log 4) was in no target) was put to the user, who chose
-"Add T1b = [log 3, log 4)"; the TW cell wording and one conductor notation (q, with Q in brackets) are applied.
+to add T1b = [log 3, log 4); the TW cell wording and one conductor notation (q, with Q in brackets) are applied.
 
 Amends PLAN.md §2–§5 (file md5 eb7d9bc7; snapshot out/PLAN_v1_as_sent.md) on bb's review [auditor's tree]/review_cx1/REVIEW_KTCX1.md
 (md5 f96b6cf5; AI review, NOT an operator read-back), items CXK1–CXK8 and the wording points, all accepted. PLAN.md §1–§5 stay as
@@ -275,21 +274,21 @@ via c*, Type (A)/(B) at T1b via the two-prime c*, and Type (A)/(B) at T2. X3 and
 The user approved fixes 1 and 2 of Addendum 1 (EP5 a(1) = 1 ✓; outcome D(1) limited to ζ(s + iτ)), asked after the fact at bb's
 governance note (REVIEW_KTCX1.md 2a329a1a): "Apply fixes 1–2". Addendum 1 stands as recorded (182077a2); nothing in it changes.
 
-## Addendum 3 (2026-10-18, lead): erratum Ec1 to KT-CX1 v2, approved by the user
+## Addendum 3 (2026-10-18, lead): erratum Ec1 to KT-CX1 v2, approved by the user (2026-10-18)
 
 bb found a gap in Addendum 1 §B that it missed when recording KT-CX1 v2 (REVIEW_X1a.md 1e66d7cd, [auditor's tree]/review_cx1/X1a/):
 "the one-prime function c*_L(Γ, Q, r): the largest c(2) ... keeping that form positive semi-definite ... it decides B(P) ∧ (log 3)/2
 exactly for every P" sees only the upper end. The admissible set is an interval, and with a pole its lower end is positive from
 L = 0.38 in ζ's frame (X1a, CERTIFIED), so a class can fail through its lower end (the d = 1 Ramanujan class does: Λ_F(2) = 0 is
-certified indefinite). The user approved on 2026-10-18 ("Apply Ec1"): **read c*_L(Γ, Q, r) as the admissible interval
+certified indefinite). The user approved on 2026-10-18: **read c*_L(Γ, Q, r) as the admissible interval
 I_L = [c_lo, c_hi] of c(2) keeping the form PSD at L (c* = c_hi); a class's one-prime question is decided by both ends; with a pole
 c_lo > 0 for L ≥ 0.38 in ζ's frame.** Addendum 1
 stays as written; this addendum governs where they differ. No result depends on it: X1a computed and certified both ends.
 
-## Addendum 4 (2026-10-18, lead): erratum Ec2 to KT-CX1 v2, approved by the user
+## Addendum 4 (2026-10-18, lead): erratum Ec2 to KT-CX1 v2, approved by the user (2026-10-18)
 
 Proposed by bb (REVIEW_X1b.md ec8c1382, [auditor's tree]/review_cx1/X1b/), at X1b's request to fix the Ramanujan reading; put to the
-user verbatim and approved on 2026-10-18 ("Apply Ec2"). Text, verbatim:
+user verbatim and approved on 2026-10-18. Text, verbatim:
 
 In KT-CX1 v2 Addendum 1 §A, 'Ramanujan' means a(n) ≪ n^ε (CORE :13–18); the Euler-product growth clause is not a lattice property (it follows from Λ ≥ 0 + Ramanujan inside P*; a degree-1 class that adds it collapses to ζ by Soundararajan). Accordingly H's broken axiom is Λ ≥ 0 (c(3) = −log 3), not Ramanujan, and TW's pole-data cell is ✗ (poles at ρ_ζ + ρ₀ − 1), not 'ζ's, by that choice'.
 

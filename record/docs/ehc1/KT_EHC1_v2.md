@@ -3,7 +3,7 @@
 This is the kill test for EHC-1, the explicit two-sided bounds and the class number boundary. Drafted by ehc1-o on
 2026-10-23, as a delta on KT-EHC1 v1 (ce9d6be4) under bb's REVIEW_EHC1_PHASE1.md (24e7c863).
 
-**IN FORCE (2026-10-25).** The user approved the counted run ("Approve the counted run", in answer to the lead's question), after bb's PASS (REVIEW_EHC1_V2 Add.8 1a721c82 and Add.9 c8fb3cde: nothing changed since dry3c). The counted command is exactly `run_kt.sh 7aeb5c3272939560aadb75bc846fb44f specs_ch3 bb696ba486aedf1660286798cf519b2a ehc1/lean 560fbda356eba90d77d10931292ab47a counted1 ehc1/lean/BoundariesOfClassChallenges/BoundaryV2.lean fc55db128ee8596029634ec52e9dea15`, followed by bb's item-6 replay. The previous file is KT_EHC1_v2_pre_inforce.md.
+**IN FORCE (2026-10-25).** The user approved the counted run (2026-10-25, in answer to the lead's question), after bb's PASS (REVIEW_EHC1_V2 Add.8 1a721c82 and Add.9 c8fb3cde: nothing changed since dry3c). The counted command is exactly `run_kt.sh 7aeb5c3272939560aadb75bc846fb44f specs_ch3 bb696ba486aedf1660286798cf519b2a ehc1/lean 560fbda356eba90d77d10931292ab47a counted1 ehc1/lean/BoundariesOfClassChallenges/BoundaryV2.lean fc55db128ee8596029634ec52e9dea15`, followed by bb's item-6 replay. The previous file is KT_EHC1_v2_pre_inforce.md.
 
 **Status (revision 5, harness v3.3, 2026-10-25).** Phase 2b (the challenge-named solution) is built, and the lake-free Comparator of 5(e) is integrated. dry3c, in counted-mode configuration, passed end to end under manifest 7aeb5c3272939560aadb75bc846fb44f, with Comparator under both kernels. The previous file is KT_EHC1_v2_pre_rev5r8.md. Not in force: bb's delta review, then the user's separate approval for counted runs.
 
@@ -1227,7 +1227,7 @@ this block's generated table.
 **Harness version 3.3 and Phase 2b (lead, 2026-10-24).** These add the challenge-named solution and the lake-free
 Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
 
-- **Phase 2b, built by the lead with the user's word** ("Lead starts now", 2026-10-24).
+- **Phase 2b, built by the lead on the user's approval (2026-10-24).**
   - BoundariesOfClass/Main.lean, the solution's main module, declares the 18 challenge theorems that no solution
     module had declared under their challenge names:
     - the 2 lower bounds;
@@ -1253,8 +1253,7 @@ Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
   - **3(a) was frozen from dry3a:** the same 33 CN1/HCN modules as dry1, so the bridge added none. The
     identical-duplicate counts were frozen from dry3a too, giving specs_ch3.
   - **dry3** (frozen, counted-mode configuration) passed end to end: 28/28 roots and INSTANCES, KT AUDIT PASS.
-- **The lake-free Comparator (5(e); bb REVIEW_COMPARATOR_LAKEFREE.md and Add.1, the user's word "Yes, after bb
-  passes").**
+- **The lake-free Comparator (5(e); bb REVIEW_COMPARATOR_LAKEFREE.md and Add.1; approved by the user once bb passed it).**
   - [local path] is a plain-cp root-owned copy of v4.34.0 with its own .lake/packages. It has ONE
     patched hunk, in safeLakeBuild: it refuses unless the prebuilt olean exists.
   - `git diff v4.34.0` = that hunk plus the toolchain bump.

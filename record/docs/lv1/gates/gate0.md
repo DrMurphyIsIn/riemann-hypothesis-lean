@@ -78,8 +78,8 @@ beating the mean-value theorem just below σ = 9/13, the only route below 39/17;
 
 ## Statuses
 
-- Kill test of record: KT-LV1 v2 = LV-1 PLAN.md (file 6fa6d28b) Addendum 1 (md5 51dea875), user-approved with §B "Allow, labelled" and
-  §C "Approve the restriction", recorded by bb (REVIEW_PLAN_LV1 78090fce). For V0 the items that apply are 0, 2, 5, 6, 7 (§D(vii)).
+- Kill test of record: KT-LV1 v2 = LV-1 PLAN.md (file 6fa6d28b) Addendum 1 (md5 51dea875), user-approved with §B option (i), allowed with the label, and
+  §C, the restriction approved, recorded by bb (REVIEW_PLAN_LV1 78090fce). For V0 the items that apply are 0, 2, 5, 6, 7 (§D(vii)).
 - Calibration (KT-LV1 v2 §C): V0 verifies an external artefact and proposes no mechanism of ours, so item 4 does not apply.
 - V0 against the items that apply (§D(vii)):
   - 0 (statement and record): MET. Stated exactly in the blind challenge (multiplicity and distinct forms, ℝ≥0∞-valued); against TTY

@@ -1,7 +1,7 @@
 # RK-2: the second scale. Conductor families of R_K certificates (round plan, v1.1 DRAFT, 2026-11-06; §0/§4 after bb REVIEW_RK2_KT aca381b7 Q1, K-1..K-3; v1 kept as PLAN_v1_ca9eb861.md)
 
-The lead's plan, on the user's word ("Lets plan an RK-2 track that pursues 'What RK-1 has that ζ doesn't: a second scale' …
-items 1–4 in ranked order"). The kill test KT-RK2 (§4) is IN FORCE: bb FIT after edits (REVIEW_RK2_KT aca381b7), approved by the user 2026-11-06 (bb's
+The lead's plan, on the user's request for an RK-2 track on the second scale that RK-1 has and ζ lacks,
+with items 1–4 in ranked order. The kill test KT-RK2 (§4) is IN FORCE: bb FIT after edits (REVIEW_RK2_KT aca381b7), approved by the user 2026-11-06 (bb's
 delta check of v1.1 pending). By the user's priority (2026-11-06), RK-2 comes before the #19 rerun and the Weil island; A0 runs
 now, while B and C wait for RK-1's report. conjecture1_proved = False.
 Nothing here is progress on RH.

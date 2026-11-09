@@ -1,4 +1,4 @@
-# SEARCH-2: new mechanisms (operator: "Keep searching", 2026-10-14)
+# SEARCH-2: new mechanisms (on the user's request to continue the search, 2026-10-14)
 
 conjecture1_proved = False. Ambition in the attempt, honesty in the report. A reformulation of RH is never progress.
 

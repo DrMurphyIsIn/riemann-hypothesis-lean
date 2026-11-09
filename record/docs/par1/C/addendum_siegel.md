@@ -183,7 +183,7 @@ trivial Galois group, hence no rank-two grid with a nontrivial Frobenius image t
   MR; FROM MEMORY)" can add: "and, CITED-READ, by the Frobenius-congruence polynomial method in the Siegel-zero regime (Banks
   2610.15483 Lemma 6.1; Green hexagon 2610.00311 Lemma 5.1; Tao 2026-10-19 :30)". It supplies no sign source for ζ (§5, §6).
 
-## 5. Re-scoring the sign-source face under KT-PAR1 v3 §3 (PROPOSED, for bb and then the user)
+## 5. Re-scoring the sign-source face under KT-PAR1 v3 §3 (PROPOSED, for bb)
 
 Face: "Sign source over Z" (CORE :66–68). Recorded obstruction: Bombieri–Stepanov positivity transfers to Spec Z, nothing on
 record orients it; the three missing pieces are a literature-survey result; the absolute point is absent (twoleg gate1 :35).
@@ -212,7 +212,7 @@ record orients it; the three missing pieces are a literature-survey result; the 
   scale outside PLAN's asymptotic 𝒮_θ; and the whole argument is in the Siegel regime (real zeros near 1), not on the critical
   line. None of these affects the formal verdict, which is UNDECIDED either way.
 
-## 6. What this means for CORE's "Sign source over Z" line (:66–68) (PROPOSED; the user's decision; no edit made)
+## 6. What this means for CORE's "Sign source over Z" line (:66–68) (PROPOSED; no edit made)
 
 CORE :66–68, verbatim: "(Sign source over Z) (FF-1 gate fba0a8b6; QC-1 gate babd3fd6): Bombieri–Stepanov positivity transfers to
 Spec Z but nothing on record orients it; the three missing pieces (a scale Riemann–Roch, a relative Frobenius with a ψ-type

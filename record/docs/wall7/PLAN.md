@@ -1,4 +1,4 @@
-# WALL-7: attack on the uncalibrated core P* (lead, session e4, opened 2026-10-15 on the user's word "Launch another attack at the newly defined wall")
+# WALL-7: attack on the uncalibrated core P* (lead, session e4, opened 2026-10-15 at the user's request for another attack at the newly defined wall)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH unless a gate says otherwise, and no gate will.
 

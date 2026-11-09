@@ -1,6 +1,6 @@
 # SYN-1 record (lead, 2026-10-19): CLOSED
 
-SYN-1 is CLOSED on the user's decision ("Close all of these"; "Adopt after bb's review"), after bb's review passed both documents
+SYN-1 is CLOSED on the user's decision (close all of these items; adopt after bb's review), after bb's review passed both documents
 (REVIEW_SYN1.md 236c23f1; AI review, NOT an operator read-back).
 
 Versions of record:

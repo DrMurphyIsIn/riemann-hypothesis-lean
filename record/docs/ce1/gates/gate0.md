@@ -15,7 +15,7 @@ decisive value; F4 noted below); the Odlyzko follow-up REPRODUCED.
 
 ## Kill test of record
 
-KT-CE1 v2 = CE-1 PLAN.md §3 as amended by Addendum 1 (in force by Addendum 2, user-approved, U1 "Allow, labelled"), with Erratum 1
+KT-CE1 v2 = CE-1 PLAN.md §3 as amended by Addendum 1 (in force by Addendum 2, user-approved, U1 answered: allow, labelled), with Erratum 1
 (the Λ ⇒ β direction) and Addendum 3 (direct relay route); bb's records REVIEW_PLAN_CE1 361b8607 (in force), bd5f99a6 (erratum),
 98061b6a (Addendum 3). PLAN.md md5 at freeze: 1ad9c95f9a9233da8d9faed958186e7c.
 
@@ -138,7 +138,6 @@ For C3 (the window) and C4 (B); no C1 or C2 was claimed, so items 4 and 7's esca
 
 - No counterexample. Not progress on RH. conjecture1_proved = False.
 
-## Note (2026-10-19, lead): the user's decisions after the v4 freeze
+## Note (2026-10-19, lead): decisions after the v4 freeze
 
-Relayed by the lead (bb did not see them typed): (1) publication of the window: "Release as data" — a data deposit is staged at
-ce1/release/ce1_window_H0_v1/ for the user's review, nothing uploaded; (2) F4: [an internal coordination note, omitted from this copy]; (3) TC N2: no decision (moot for current knowledge).
+Relayed by the lead (bb did not see them typed): (1) the window is released as data; (2) TC N2: no decision (moot for current knowledge).

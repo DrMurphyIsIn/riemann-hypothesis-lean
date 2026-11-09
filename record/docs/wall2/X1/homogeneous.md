@@ -367,7 +367,7 @@ checked for non-CM z.
   - any certified t-interval for the Deuring certificate (only grid values were computed here).
 - Second-hand items are marked. The Zagier and Sarnak 1981 originals, Deuring 1933, Duke 1988 and ELMV were not read.
 
-## 6. Proposed kill test KT17: the tempered / unitary-axis ceiling (for v1.2, the user's call)
+## 6. Proposed kill test KT17: the tempered / unitary-axis ceiling (proposed for v1.2)
 
 > A homogeneous-dynamics candidate must say what it extracts **beyond the tempered (unitary-axis) spectrum**.
 > (a) Rates for a fixed closed horocycle obtained from spectral theory, mixing or effective unipotent rigidity reach

@@ -401,7 +401,7 @@ gate is met. Merging, the tag and the Zenodo deposit are the user's decisions.
     ran the old script.
     - Before the Zenodo deposit, cite the new head's green runs (39827301611 and 39827310062, which run the strict check and
       the self-test), and say "every entry is one of these three", since a subset passes.
-    - **The user agreed to this edit in this session ("Agreed", 2026-10-22).**
+    - **The user agreed to this edit (2026-10-22).**
   - **DOCS-6.** Paper §7.6 and paper/README.md:73 still say the fresh copy's Mathlib files are "re-checked through the
     Comparator export".
   - **DOCS-8.** paper.tex:156 still says "will live".

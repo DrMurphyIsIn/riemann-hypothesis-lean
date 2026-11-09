@@ -1,8 +1,8 @@
 # DQ-1 wave 5: reassorted combinations and new avenues (brief, lead, 2026-11-01)
 
-**The user's decision (2026-11-01):** "Lets do another round of Dyson-quasicrystal research based off of our last round, with
-reassortment of combinations of routes and new avenues to consider, under the same framework of keeping a positive mindset,
-attempt a workaround for every obstruction, use Telperion, combine routes."
+**The user's decision (2026-11-01):** another round of Dyson-quasicrystal research built on the last round, reassorting
+combinations of routes and adding new avenues, under the same framework (a positive mindset, a workaround for every
+obstruction, Telperion, combined routes).
 
 conjecture1_proved = False is a status, not a prediction. Nothing below is progress on RH until a gate says so.
 

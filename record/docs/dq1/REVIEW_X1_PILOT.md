@@ -10,7 +10,7 @@ with output to the scratch directory. No X1 file was written. BLAS was pinned to
   scripts/x1_geom.py cdec1e14.
 - Schur code: scripts/x1_schur_iter.py 6a720adf, x1_schur_exact.py 333aed95, x1_popnorm.py ea66c118.
 
-## Verdict: **PASS** (the gate condition is met; L = 1.15 may proceed on the user's approval)
+## Verdict: **PASS** (the gate condition for the L = 1.15 run is met)
 
 | check | result |
 |---|---|

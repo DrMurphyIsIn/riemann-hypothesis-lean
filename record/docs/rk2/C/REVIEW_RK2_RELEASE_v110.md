@@ -1,6 +1,6 @@
 # REVIEW_RK2_RELEASE_v110: bb's pre-push review of riemann-hypothesis-lean release/v1.1.0 (73e1d72; 4 commits on origin/main 3e04e44)
 
-2026-11-08. **AI review by bb, NOT an operator read-back.** Publishing is the user's word, which the lead reports as given.
+2026-11-08. **AI review by bb, NOT an operator read-back.** The lead reports the user's approval to publish.
 
 **Method.**
 - bb's workflow [workflow run] ran 2 lenses: content integrity, and public hygiene with metadata.

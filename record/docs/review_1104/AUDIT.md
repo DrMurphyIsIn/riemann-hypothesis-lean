@@ -348,8 +348,7 @@ to the public record if the user wishes.
 
 - **REC-1: COMPLETE and PUBLISHED.** Range (3) at N = 3500 CONFIRMED by bb (rec1/REVIEW_REC1_P35.md:6, re-run byte-identical);
   paper finalised (Add.1); boundaries-of-class v2.0.0 entry 6, Zenodo 10.5281/zenodo.23924566 (RELEASE_2026-11-03.md:18), v2.0.1
-  23932214 (references only); public record PASS twice. **Corrected survey outcome: Positive result; PUBLISHED** (was Parked). Record
-  the user's framing rule (Tao's challenge "not a race"; blog comment = user).
+  23932214 (references only); public record PASS twice. **Corrected survey outcome: Positive result; PUBLISHED** (was Parked).
 - **DHZ-1: COMPLETE on the build side.** 22/22 F0 theorems proved with standard axioms (dhz1/progress.md:54), closure-walk audit
   PASS, nine negative controls PASS (:55), lake-free Comparator ACCEPT by the Lean kernel and nanoda 37cb87b7 with ctl_skip / ctl_sorry /
   ctl_tamper REJECTED (:56–57; X4/REPLAY_X4.md:49–51); not sandboxed on macOS (recorded). **Owed:** bb's close review (KT-DHZ1 v2 item 6),

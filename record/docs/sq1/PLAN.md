@@ -1,6 +1,6 @@
 # SQ-1: building the arithmetic square's missing pieces (round plan, v2.1, 2026-11-05; KT-SQ1 v2.1 after bb K1–K5, D1–D2)
 
-Lead's plan. Started on the user's word ("Start the next round to build a construction to supply these components").
+Lead's plan. Started at the user's request (2026-11-05), to build a construction supplying these components.
 The kill test KT-SQ1 v2.1 below is IN FORCE: bb PASS (REVIEW_KT_SQ1 b5103e7e) and the user's approval, 2026-11-05. A KT number
 is assigned only at round closure. conjecture1_proved = False. Nothing here is progress on RH.
 

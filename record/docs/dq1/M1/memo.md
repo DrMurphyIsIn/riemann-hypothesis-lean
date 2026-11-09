@@ -1,6 +1,6 @@
 # M1: a sign source over ℤ (lead, 2026-11-01). Same-session, unreviewed. conjecture1_proved = False.
 
-**Context.** The user: "Prove positivity at every L", then "proceed with M1 yourself". Positivity at every L is Weil's
+**Context.** The user asked for positivity at every L to be proved, and then for the lead to proceed with M1 directly. Positivity at every L is Weil's
 criterion, i.e. RH. M1 is the located missing ingredient (Z5 Theorem M, bb PASS). Labels: PROVED / CITED-READ / FROM MEMORY.
 Nothing FROM MEMORY is load-bearing.
 

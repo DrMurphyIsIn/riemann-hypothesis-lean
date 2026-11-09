@@ -156,7 +156,7 @@ counterexample at κ = 7499/10000: ell = 2500/52491), `band_closure`, `band_clos
 (from `CombinedPaper.algebraic_family_bound`), `count_reduces_to_liu`, `tstar_reduces_to_liu`,
 `Rstar_reduces_to_liu` (at c = 4/9 the generic algebra is Liu's `RHCount`/`RHV2.R`), `c_strict`.
 
-### 2.3 Phase 4 STRUCK; `ArdaMoriConditional.lean` DELETED (owner scope "stop after arithmetic")
+### 2.3 Phase 4 STRUCK; `ArdaMoriConditional.lean` DELETED (the owner's scope decision: stop after the arithmetic phase)
 The draft module stated `Mori.ProbeEstimates` (Liu's probe Prop at θ*) and would have derived ζ zero-free
 beyond θ* from it. bb showed `ProbeEstimates ↔ beta ≤ θ*` (forward: the continuation criterion; backward:
 ex falso), i.e. the hypothesis IS Mori's Theorem A for the family; the abstract equivalence is proved in
@@ -217,7 +217,7 @@ by the band reserve (1/6 − 1/(3q)) > 0, i.e. κ > 1/2, far below the premise c
 so the κ chase on this route is bounded by the bootstrap fixed point θ = B(2θ−1), ~6e−11 below θ*, and
 "freeing κ buys the 8th digit" stands.
 
-## 5. Registry plan (status draft, no grant; grants are the user's)
+## 5. Registry plan (status draft, no grant)
 
 Namespace `RH.*`, artifacts in `liu_dbn_bridge/lean/`, statements via the mission CLI (verbatim
 extracts; vocabulary added to `Statements/RHDefs.lean` by `build_rhdefs.py` from line ranges of
@@ -235,7 +235,7 @@ Not registrable in RHDefs vocabulary (they mention OpenAI's `HeckeZeroSupremum.b
 `probes_iff_beta_le`, `zeta_zero_free_of_hecke_beta_le`; they stay in the island and the docs. The Liu
 nodes are not touched. The former Phase-4 node `RH.mori_zeta_zero_free_of_probes` is struck.
 
-## 5a. Scope decision (owner, 2026-10-15): STOP AFTER ARITHMETIC
+## 5a. Scope decision (owner, 2026-10-15): STOP AFTER THE ARITHMETIC PHASE
 
 Only Phase 2 (the kernel-checked rational core and premise lemmas) is finished. `ArdaMoriConditional.lean`
 was removed from the island (its finding, the probe-interface vacuity, is recorded in §2.3 and in NOTE.md);

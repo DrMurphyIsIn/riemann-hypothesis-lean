@@ -3,7 +3,7 @@
 2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH. conjecture1_proved = False.
 **Object.** sq1/GATE_SQ1.md **0220910b** (44 lines, read to EOF).
 
-## Verdict: the gate's NO under KT-SQ1 v2.1 is CORRECT, and early stop (a) is correctly NOT triggered. The gate is FIT for the user once the wording edits G1–G6 are applied; none of them changes the verdict
+## Verdict: the gate's NO under KT-SQ1 v2.1 is CORRECT, and early stop (a) is correctly NOT triggered. The gate is FIT once the wording edits G1–G6 are applied; none of them changes the verdict
 
 ### G1 (required): the rr row must carry REVIEW_SQ1_RR's corrections
 
@@ -68,7 +68,7 @@
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
-## Delta (2026-11-05): GATE_SQ1.md revision 2 (e6e7d399), read in full; PASS, FIT for the user
+## Delta (2026-11-05): GATE_SQ1.md revision 2 (e6e7d399), read in full; PASS, FIT
 
 - **G1 ✓.** The rr row carries R1–R5; rr is repinned to d91281d9.
 - **G2 ✓.** The tower scope is added (N squarefree, label scalings K1), and the scattering sentence is labelled as the track's

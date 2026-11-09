@@ -1,4 +1,4 @@
-# KC-1: a kernel-checked proof of the analytic cutoff q < 548, conditional on stated explicit prime bounds (v1.3; **KT-KC1 v1.1 IN FORCE**: the user approved v1 ("Kill test approved") and the v1.1 amendments ("Approve v1.1"), 2026-10-26, after bb's review c9d23e3f; the user chose to PROVE Mertens' E in Lean, so there is no P7 hypothesis)
+# KC-1: a kernel-checked proof of the analytic cutoff q < 548, conditional on stated explicit prime bounds (v1.3; **KT-KC1 v1.1 IN FORCE**: the user approved v1 and the v1.1 amendments (2026-10-26), after bb's review c9d23e3f; the user chose to PROVE Mertens' E in Lean, so there is no P7 hypothesis)
 
 Author: the lead, 2026-10-26. Status: a PROPOSAL. Nothing is built until bb has reviewed this plan and the user has approved
 KT-KC1. Agents are available after Wed 2026-10-28 16:00 ET. Lean only through `ARDA_LEAN_SLOTS=1 leanlock`, with
@@ -6,8 +6,7 @@ KT-KC1. Agents are available after Wed 2026-10-28 16:00 ET. Lean only through `A
 
 ## 0. Target and honest frame
 
-**The user's decision (2026-10-26).** Asked "Which kernel-checked statement should we aim for?", the user answered "Conditional on
-prime bounds (Recommended)":
+**The user's decision (2026-10-26).** The user chose a statement conditional on the prime bounds:
 - kernel-check the whole determinant argument and every band;
 - take the published explicit prime bounds as explicit, named hypotheses IN the Lean statement;
 - audit the closure to show that no finite classification above 548 is used.

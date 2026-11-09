@@ -1,6 +1,6 @@
 # REC-1 range (1) verification (KT_REC1_v2 §5, §5b; IN FORCE 2026-11-01): brief (lead)
 
-**Context.** The user approved "beating the record at N=3500 with the kill test". Range (3) is running at N = 3500 (lead; p3/p35_*;
+**Context.** The user approved the attempt on the record at N = 3500 under the kill test (2026-11-01). Range (3) is running at N = 3500 (lead; p3/p35_*;
 do not touch). Your job is range (1), 3 ≤ n < 19,800,000,000: the §5 and §5b checks of rec1/KT_REC1_v2.md (md5
 6eaae52f). Read the KT in full first, and STATEMENTS.md, PLAN.md and REVIEW_KT_REC1_v1.md (with its Add.2 and Add.3).
 

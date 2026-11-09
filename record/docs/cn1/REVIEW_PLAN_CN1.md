@@ -138,7 +138,7 @@ approving it is the user's decision.
 
 AI review by bb, NOT an operator read-back.
 
-## Addendum 1 (2026-10-21): PLAN v2 (ea2b90a8) delta-checked. All items are applied. KT-CN1 v2 is READY for the user's decision
+## Addendum 1 (2026-10-21): PLAN v2 (ea2b90a8) delta-checked. All items are applied. KT-CN1 v2 is READY
 
 - **The diff.** PLAN.md ea2b90a853225def2ba05e523007c53e. The pre-edit copy PLAN_pre_v2_bdeb8002.md is byte-identical to bb's v1b copy.
   The diff was read in full.
@@ -170,7 +170,7 @@ AI review by bb, NOT an operator read-back.
 
 ## Addendum 2 (2026-10-21): KT-CN1 v2 IN FORCE (relayed). The PLAN change is checked
 
-- **The approval.** The user approved KT-CN1 v2 at 14:04 on 2026-10-21, in the lead's session. That is relayed; bb did not see it typed.
+- **The approval.** The user approved KT-CN1 v2 (2026-10-21). That is relayed; bb did not see it typed.
 - **The file.** PLAN.md 8476c7938f637363813939916f514109. The pre-approval copy PLAN_pre_inforce_ea2b90a8.md is byte-identical to bb's
   v2 copy. The diff is one hunk, the §3 heading recording the approval and citing REVIEW_PLAN_CN1 ec8e9c3e. Nothing else changed.
 - **Next.** F0, the Lean statement, comes to bb before any proof work relies on it (KT item 0). bb will check:
@@ -181,7 +181,7 @@ AI review by bb, NOT an operator read-back.
 
 AI review by bb, NOT an operator read-back.
 
-## Addendum 3 (2026-10-21): the KT-CN1 item (3) / K1 amendment (PLAN ace53af8) delta-checked. SOUND; one wording gap (W1) for the user
+## Addendum 3 (2026-10-21): the KT-CN1 item (3) / K1 amendment (PLAN ace53af8) delta-checked. SOUND; one wording gap (W1)
 
 - **The decision.** The amendment is the user's decision, relayed by the lead; bb did not see it typed. This is an AI delta check
   of the text and the evidence. It is not the user's read-back.
@@ -244,15 +244,14 @@ AI review by bb, NOT an operator read-back.
   bb's ace53af8 copy. The diff is one hunk, and it is W1 and W2 in bb's wording: the commits pinned by adc7f124 (PNT+ c39a7511,
   rellich-kondrachov 70f85d4c), and "Lean core (Init, Std, Lean) and Mathlib's dependencies (Batteries, Aesop) count with Mathlib".
   It is accurate. K1 now reads as literally satisfiable by the closure bb audited.
-- **Governance.** bb proposed W1 and W2 for the user's decision. The lead applied them first and is informing the user, with a veto.
-  KT text is the user's, so bb records this edit as **pending the user's confirmation** (relayed). Until the user confirms, the
-  ace53af8 text is the version the user decided.
+- **Status.** bb proposed W1 and W2. The lead applied them before the user saw them, so bb records this edit as
+  **pending the user's confirmation** (relayed). Until then, the ace53af8 text is the version the user approved.
 - **The erratum.** The dated erratum was appended to [local path] (now 0b13ba37), with :10 untouched. It is
   accurate.
 - AI review by bb, NOT an operator read-back.
 
 **Addendum 3, follow-up 2 (2026-10-21).**
-- The user CONFIRMED W1 and W2 ("Confirm both"). That is relayed by the lead; bb did not see it typed.
+- The user CONFIRMED W1 and W2 (2026-10-21). That is relayed by the lead; bb did not see it typed.
 - PLAN.md is now 48e4e7d973cfeda7d2c3f11a88bbdda8. The pre-edit copy PLAN_pre_K1conf_949f7980.md is byte-identical to bb's 949f7980
   copy.
 - The diff is the amendment annotation only. It records that W1 and W2 were applied before the user saw them, and then confirmed.

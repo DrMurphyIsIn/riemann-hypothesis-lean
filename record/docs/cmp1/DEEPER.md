@@ -1,7 +1,7 @@
 # CMP-1 deeper: where each family stops, and what CMP-2 would need (lead, 2026-10-25; for bb)
 
-KT-CMP1 v1 is IN FORCE (the user's approval, 2026-10-25). The CMP-2 target is confirmed by the user: "the best unconditional,
-Heegner-free bound, kernel-checked". This memo works out where the current methods stop.
+KT-CMP1 v1 is IN FORCE (the user's approval, 2026-10-25). The user confirmed the CMP-2 target (2026-10-25): the strongest unconditional
+Heegner-free bound with a kernel check. This memo works out where the current methods stop.
 
 ## 1. The sigma0 family is one curve, with a hard floor (CERTIFIED; rcs_curve.py 62502740, rcs_grh.py bfcf5805)
 

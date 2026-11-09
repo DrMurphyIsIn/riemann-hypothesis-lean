@@ -1,6 +1,6 @@
 # G-variations: nuanced forms of the 199 programme (v1, lead, 2026-10-27; applies bb REVIEW_G_VARIATIONS 24af2728; planning/EXPLORATORY)
 
-The user asked for "a targeted research dive into nuanced variations of the 199 programme". Nothing here is a result. The numbers
+The user asked for a targeted look at nuanced variations of the 199 programme. Nothing here is a result. The numbers
 are EXPLORATORY (float bisection on Arb M - B: g_window_curve.py, md5 0b14c970, output c6eab0f8, using the pinned rcs_grh bfcf5805).
 
 ## V0. What the reduction actually needs (the key observation)
@@ -95,7 +95,7 @@ are EXPLORATORY (float bisection on Arb M - B: g_window_curve.py, md5 0b14c970, 
 - Going below 199 needs information beyond real-axis signs (complex points, or several forms). This is out of scope; recorded for
   completeness.
 
-## G-track changes (bb-agreed; for the user's approval with KT-G0)
+## G-track changes (bb-agreed; proposed with KT-G0)
 
 - **G4 (YES), first item:** a certificate that d_M is increasing on (1/2, 1), with an analytic expansion near 1/2. It also closes H4.
   Then the certified sigma*(q) for the fundamental q in [200, 652], and c_req to 1e8, with the CLOSED-window convention.

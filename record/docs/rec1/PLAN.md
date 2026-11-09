@@ -2,7 +2,7 @@
 
 ## Goal and footing
 
-The user's goal (2026-10-25) is to beat Kimura's record. The user chose the target "h ≤ 3500 under (K)".
+The round's aim, set by the user (2026-10-25), is to extend the record; the user chose the target h ≤ 3500 under (K).
 
 The current public frontier, read at source (ehc1/best/refs):
 

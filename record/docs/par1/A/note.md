@@ -105,7 +105,7 @@ L < 0.5493 the tolerance only falls to about 3.1e-6 upward and 8.2e-5 downward, 
 the verdict needs only one parity-breaking input that fails, and both witnesses (A1, A2) qualify. (iv)'s L = 0.46 reflects the printed precision of 1.03883: with seven digits the room shrinks to 2.5e-7 and the failure moves
 past 0.549.
 
-## 4. Proposed answers for the gate (for the user, then the gate; negatives to the user first)
+## 4. Proposed answers for the gate
 
 - **Precision: NOT parity at window scale (L < 0.5493, one coefficient), by PLAN v3.1 §3's second REFUTED branch.** The obstruction
   persists for a parity-breaking input: complete pointwise lower bounds on primes (§3, A1), and 0.3 % lower bounds (§3, A2). It is not

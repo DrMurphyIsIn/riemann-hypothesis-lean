@@ -122,7 +122,7 @@ No face is SUPPORTED.
   in any verdict above.
 - The window combs of track A (Λ − log2·δ₂; c(2) = s·log 2) are CERTIFIED as window-form failures, not as parity twins.
 
-## What the round leaves (proposed, for the user)
+## What the round leaves (proposed)
 
 - **For CORE (the user's decision; not proposed as a CORE edit here).** "Parity is not the one wall": REFUTED on precision, and not
   parity-shaped on phase (formally UNDECIDED). The two faces with findings point at ζ's own analytic data instead:
@@ -140,7 +140,7 @@ No face is SUPPORTED.
 ## Owed before this gate is FINAL
 
 1. Done: bb's review of rev 2 and delta of rev 3 (REVIEW_GATE0 6cc19f18, ACCURATE).
-2a. **The user held PAR-1 open on 2026-10-20** ("Hold open"), to run B2 and/or certify the twin with the subagents after
+2a. **The user held PAR-1 open on 2026-10-20**, to run B2 and/or certify the twin with the subagents after
     2026-10-21 16:00 ET before closing. The PLAN wording fix the user approved is applied (PLAN 9fabf7ae).
-2. The user's word on the verdict (negatives to the user first).
+2. The user's approval of the verdict.
 3. Not blocking: MT24 (TTY's Lemma 40 source), unread and not load-bearing; Ingham at source; Rosser–Schoenfeld 1962 and Montgomery–Vaughan at primary source.

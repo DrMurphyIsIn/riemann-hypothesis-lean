@@ -340,7 +340,7 @@ In the table, theta - (11/12 - ell/4) and M + ell - 1 are checked exactly with r
 
 ---
 
-## 5. A4: dated correction text for Q78_SCOPE §2.3 (wording only; the user's decision; nothing edited)
+## 5. A4: dated correction text for Q78_SCOPE §2.3 (wording only; nothing edited)
 
 **The target sentences**, in telperion/docs/SEXTIC_BOTTLENECK_2026-10-11.md at af4fde89, md5 df5783ac
 (CITED-READ):
@@ -405,7 +405,7 @@ The explorer and artifact wording is FROM MEMORY (scope §2.3); I did not locate
 
 ---
 
-## 7. For bb (review) and for the user (decisions)
+## 7. For bb (review), and conclusions
 
 **For bb:**
 - (a) Check e_ref_lp.py's reading of the lemma's variable ranges (paper.tex:8214-8245). That reading is INFERRED; the

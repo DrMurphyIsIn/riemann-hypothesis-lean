@@ -295,7 +295,7 @@ its own beside the vendored closure (`[local path]` at 7d10420, counted today). 
     extract ... haven't seen a detailed analysis"). **That text is NOT in the raw HTML** of pages 1 or 2. Treat it as
     unverified and do not quote it. This is the WebFetch footgun in reverse.
 
-### 2.3 Consequence for our own public record (the lead's and the user's call)
+### 2.3 Consequence for our own public record
 
 SEXTIC_BOTTLENECK §8 on main says: "within k = 6 ... the optimum is Liu's 0.874957, a two-sided vertex ... nothing in it
 reaches 0.87". The explorer and the artifact carry the related "optimum of OpenAI's method" wording, scoped on 10-15 only to
@@ -389,9 +389,8 @@ kernel-checked record is `B_L` (Liu). Each route below names the constraint it r
 
 ## 5. Tracks, effort, risks
 
-**Execution gate (user decision, relayed by the lead on 2026-10-23).** This round is planning only. Nothing below is
-executed before **Wed 2026-10-28, 16:00 ET**, when usage limits reset, and then only after bb's review and the user's
-approval. Until then: no Lean or lake probes and no long numerical jobs; a few short mpmath estimates are allowed.
+**Execution gate (the user's decision, relayed by the lead on 2026-10-23).** This round is planning only. Nothing below is
+executed before bb's review and the user's approval. Until then: no Lean or lake probes and no long numerical jobs; a few short mpmath estimates are allowed.
 
 The model scripts in `scripts/` were short grid runs of a few minutes each, made before this decision. They are not re-run.
 

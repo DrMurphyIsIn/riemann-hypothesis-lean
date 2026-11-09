@@ -1,6 +1,6 @@
 # DQ-1 research dive 2: orthogonal directions that escape the three-way reason (brief, 2026-10-31)
 
-**Decision (the user, 2026-10-31):** "Do another round of orthogonal research directions for RH under the Dyson quasicrystal route."
+**Decision (the user, 2026-10-31):** another round of orthogonal research directions for RH under the Dyson quasicrystal route.
 Dive 1 (SYNTHESIS.md) closed all four of its directions. This brief is literature-first and generates ideas.
 conjecture1_proved = False. Nothing here is progress on RH unless a gate says so.
 
@@ -82,7 +82,7 @@ Plus "instant de-crystallisation": for t > 0, H_t is in no Gonçalves pair.
 - **Honesty:** never call anything progress on RH. Say plainly if a direction is dead.
 
 ## Amendment (the user, 2026-10-31): constructive stance
-"Do not fall prey to the limiting belief that RH cannot be proven just because this is a notoriously hard problem to solve."
+The difficulty of the problem is not taken as a reason to believe RH cannot be proven.
 - Replaces the "honest probability" and "say plainly if dead" framing.
 - Every obstruction gets a **Repair**: the concrete construction, structure or strengthened hypothesis that would get past it,
   and why the zoo fakes would fail it.
@@ -90,8 +90,8 @@ Plus "instant de-crystallisation": for t > 0, H_t is in no Gonçalves pair.
 - Unchanged: the labels, calibration, F1–F12 scoring, compute limits and bb gates. A direction with a plausible repair is OPEN.
 
 ## Amendment 2 (the user, 2026-10-31): attempt the way around; use Telperion
-"if you find obstructions then the next step should always be to attempt a creative way around the obstruction. Also we should
-utilize Telperion as much as possible where appropriate"
+For every obstruction found, the next step is to attempt a creative way around it, using Telperion as much as is
+appropriate.
 - **Obstruction → attempt, not just name.** For each obstruction:
   - write the workaround, then actually TRY it within budget: a derivation, a small computation, or a Telperion certificate;
   - record what happened. If the attempt itself hits a new obstruction, attempt a way around that one too, at least two levels

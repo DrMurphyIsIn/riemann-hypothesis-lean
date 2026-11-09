@@ -75,7 +75,7 @@ P7. Harness labels: NULL = "blind: passes both" on every pair (failing control: 
     prime-side predicate on every pair": (vi) PASS, recorded as showing that (vi) is NECESSARY, NOT SUFFICIENT (EULER ignores the
     FE, so it fails CORE (i) on TW).
 
-## 3. Proposed clause (vi) (text to be written in the memo for the user's word; the test it defines is fixed now)
+## 3. Proposed clause (vi) (text to be written in the memo; the test it defines is fixed now)
 
 (vi) [minimal pair] run on every pair of rk2/B/pairs.json — ζ_K and the Epstein zeta E_Q of the principal form of the same D, with
 the same Γ, conductor, pole and normalisation, E_Q with a CERTIFIED off-line zero — on blinded data, it PASSES ζ_K and FAILS E_Q, and

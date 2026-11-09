@@ -34,17 +34,17 @@ source = "synthesis/SYNTHESIS.md §7"
 
 [[evidence]]
 path = "synthesis/ATLAS.md"
-md5_published = "587f802dbcc6847a7c3b48aa254e7a69"
+md5_published = "50b397c1d4de39adc2a6e7f41c1fd7b7"
 md5_original = "ef00b6525ed343bbf9ce48da563fd424"
 
 [[evidence]]
 path = "synthesis/SYN1_RECORD.md"
-md5_published = "d12d71ff1477106db20b2ef6b0f6d06d"
+md5_published = "f42d54eeb1449d3356cffdba605c94c4"
 md5_original = "d12d71ff1477106db20b2ef6b0f6d06d"
 
 [[evidence]]
 path = "synthesis/SYNTHESIS.md"
-md5_published = "3e552900f83b2d77493f8920b55139d5"
+md5_published = "34b2818c59e6aaf483da2bb2497199c1"
 md5_original = "77d6840902dcc3704e5d958741334c4c"
 
 [[evidence]]
@@ -54,7 +54,7 @@ md5_original = "066f9c3515661afeaa01fa21e4cff396"
 
 [[evidence]]
 path = "core/KT_INDEX.md"
-md5_published = "6968110c8fa7b27c5d6eb1d489fc4df5"
+md5_published = "5dfea0fe493ccc4e4ba98ccc1eb891ac"
 md5_original = "a3a0b9801fcbe0714cc4fce174fd9f8e"
 earlier_md5 = ["9859ad51ebbdf6e4de1e83660fb9f566"]
 

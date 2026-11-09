@@ -1,6 +1,6 @@
 # CX-1 / X5: the admissible comb body S_L near zeta's comb, and rigidity (2026-10-18)
 
-Agent `cx1-X5` (Fable 5.1), round CX-1, brief: the lead's launch message of 2026-10-18 ("Launch X5 too", the user's word).
+Agent `cx1-X5`, round CX-1, brief: the lead's launch message of 2026-10-18 (on the user's approval).
 Read fully this session: `cx1/notes/rigidity.md` (the lead's design note; R1-R3 below are its questions),
 `cx1/PLAN.md` (md5 5fa1e2ae at the end of this session: Addendum 1 = KT-CX1 v2 in force, Addendum 2 errata,
 Addendum 3 erratum Ec1), `cx1/X3/ledger.md` (X3's certified tolerances and Lemma P; its scripts `ledger_atoms.py`,

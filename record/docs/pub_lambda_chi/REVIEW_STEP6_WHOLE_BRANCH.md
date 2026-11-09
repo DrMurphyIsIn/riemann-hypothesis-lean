@@ -96,7 +96,7 @@ AI review by bb, NOT an operator read-back. My PASS, when given, is technical; m
 AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-08): S-2(c) and S-3
-- **S-2(c).** The user chose "Keep all islands/ Apache-2.0" (relayed by the lead), so it is settled. (a) ISLANDS.md:45 and (b) the
+- **S-2(c).** The user chose to keep all of islands/ under Apache-2.0 (relayed by the lead), so it is settled. (a) ISLANDS.md:45 and (b) the
   NOTICE's "statements and their docstrings" are being fixed; bb will check the commit.
 - **S-3: ACCEPTED as an environment difference, not a merge regression.**
   - In one environment (TELPERION_LEAN_ENV unset), ae05dd1 and 9aef4f8 both give 4649 passed / 317 skipped. Their -rs skip reasons

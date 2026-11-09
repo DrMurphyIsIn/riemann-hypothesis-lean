@@ -19,7 +19,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
   | B3 | rev 2 4bb76d14 | REVIEW_B3 a5996f0b, with Addendum 1 for rev 2 |
   | C | 6e167acf | REVIEW_C a68f3421 |
 
-## Verdict: the gate draft is ACCURATE and ready for the user after three small binding text fixes (G1–G3). The proposed verdict (NO, with face verdicts as drafted) is supported by the record.
+## Verdict: the gate draft is ACCURATE after three small binding text fixes (G1–G3). The proposed verdict (NO, with face verdicts as drafted) is supported by the record.
 
 ## Checked
 
@@ -46,7 +46,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
 - **KT74.** KT_INDEX v.8.2 runs KT1–KT73, so KT-PAR1 v3 would be KT74 if recorded, by the dated-version procedure. That is the user's
   decision.
 
-## Binding (before the gate goes to the user)
+## Binding
 
 - **G1. Label 39/17 where the gate first uses it.**
   - Question (b), quoted verbatim, says "the chain behind 39/17". The answer's last bullet says "a sufficient input to move 39/17".
@@ -92,7 +92,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
 
 AI review by bb, NOT an operator read-back.
 
-## Addendum 1 (2026-10-20): gate DRAFT rev 3 (2bf8bedb) delta-checked. G1–G3 and N1–N4 are applied. ACCURATE; ready for the user's word
+## Addendum 1 (2026-10-20): gate DRAFT rev 3 (2bf8bedb) delta-checked. G1–G3 and N1–N4 are applied. ACCURATE
 
 - gates/gate0.md 2bf8bedbf94d0bef996cb90c41d75a9c. The pre-edit copy gates/out/gate0_pre_rev3_940c743b.md is byte-identical to bb's rev 2
   copy. The diff was read in full. It has eleven hunks, none in the verbatim-quoted blocks, which are therefore unchanged and still
@@ -127,8 +127,8 @@ AI review by bb, NOT an operator read-back.
   - B3's version of record, d01250b3 (REVIEW_B3 625bf89a);
   - the owed list: the review done, item 2a for the hold, and the B3 item removed.
 - **The verdict text is unchanged.** The verbatim quotes are still VERIFIED against PLAN 9fabf7ae, by a mechanical re-check.
-- **The hold.** The user held PAR-1 open on 2026-10-20 ("Hold open"), as relayed by the lead; bb did not see it typed. The gate is
-  DRAFT, not FINAL, until the user's word after B2 and/or the twin's certification.
+- **The hold.** The user held PAR-1 open on 2026-10-20, as relayed by the lead; bb did not see it typed. The gate is
+  DRAFT, not FINAL, until B2 and/or the twin's certification are done and the user approves.
 - **Note 1.** The naming note paraphrases the new text as "LV-1's external claim (the V0 artefact)". The PLAN now reads "the (R) of
   LV-1's external 39/17 claim (the V0 artefact)". Quote it exactly.
 - **Note 2.** "PLAN.md md5 at drafting: 98048aba" should now add "current PLAN 9fabf7ae (wording fix only; KT content unchanged;

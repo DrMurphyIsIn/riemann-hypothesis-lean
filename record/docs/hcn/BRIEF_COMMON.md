@@ -1,6 +1,6 @@
 # HCN: the imaginary quadratic fields of class number at most 2, kernel-checked (Target A)
 
-Common brief, written by the lead on 2026-10-22. The user approved building under KT-HCN v1 ("Full build now") on 2026-10-22.
+Common brief, written by the lead on 2026-10-22. The user approved the full build under KT-HCN v1 (2026-10-22).
 
 **Plan of record.** cn1/next/HCN_SCOPE.md (md5 fa36b0be).
 - §6 is KT-HCN v1 (IN FORCE), the definition of done, including its KILL conditions.

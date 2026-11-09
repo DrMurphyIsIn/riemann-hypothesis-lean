@@ -2,7 +2,7 @@
 
 *AI review by bb, NOT an operator read-back.* 2026-10-31. Read-only: bb ran nothing on the runner's machine.
 - **Pre-audit:** PREAUDIT_ISLAND_ZZ2.md (80e01a75).
-- **The run:** user-approved in bb's session and relayed as #17.
+- **The run:** user-approved and relayed as #17.
 
 ## Status: INSPECTED. PASS.
 

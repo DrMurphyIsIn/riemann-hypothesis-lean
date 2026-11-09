@@ -21,7 +21,7 @@ bb PASS: REVIEW_ORTH2_KT 9e8a1daf. The user approved it on 2026-11-05. The PRERE
 
 Nit recorded (no re-check): qab MEMO §3(c) says "four" imprimitive complex instances, the output has three (§9 correct).
 
-## 2. What the round established (proposed record entries; bb, then the user for CORE)
+## 2. What the round established (proposed record entries)
 
 1. **The pole is where the sign goes (class P).** For every θ > 0, Suzuki's g_θ changes sign somewhere on (0, ∞), through
    exp(−2θ/(s−1)) (Thm W), and K_θ itself is signed for every θ > 0 (Thm C with D = s − 1, registered), while the Γ-part Γ_θ is a positive measure (Prop 1); "negative before log 2" is CERTIFIED at θ = 2

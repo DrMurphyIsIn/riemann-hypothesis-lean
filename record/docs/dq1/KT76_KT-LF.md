@@ -3,7 +3,7 @@
 **Provenance.**
 - Source: Y4's candidate (dq1/Y4/memo.md 9d9dbd1b, the "KT candidate" block after the §7 table), with bb's four edits from
   REVIEW_Y4.md bd73844d §6 applied.
-- Numbered KT76 on the user's approval, 2026-11-01 ("the rest of your list also is approved").
+- Numbered KT76 on the user's approval, 2026-11-01.
 - Source theorems: Theorem NG (a)–(c), Lemma K and Theorem HI (Y4 §§2–4), all bb PASS.
 
 > A construction offered as a Hilbert–Pólya-type sign source must state the domain on which its proof is valid, for each of

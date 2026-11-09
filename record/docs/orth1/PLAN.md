@@ -1,6 +1,6 @@
 # ORTH-1: an orthogonal assault on the sign source (round plan, v2, 2026-11-05; §3 after bb REVIEW_ORTH1_KT 4e3f9466 O1–O5)
 
-Lead's plan, on the user's word ("Launch another creative orthogonal assault at the wall"), re-scoped after the user's arc
+Lead's plan, at the user's request (2026-11-05) for another creative orthogonal assault at the wall, re-scoped after the user's arc
 reassessment (2026-11-05: decisive tests first, full effort on the track aimed at the mirror, no automatic next sweep). v1 is kept
 as PLAN_v1_653a920c.md. The kill test KT-ORTH1 v2 (§3) is IN FORCE: bb PASS (REVIEW_ORTH1_KT.md 10c73308, Delta), approved by the user
 2026-11-05. conjecture1_proved = False. Nothing here is progress on RH.

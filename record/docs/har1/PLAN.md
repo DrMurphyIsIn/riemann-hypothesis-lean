@@ -1,6 +1,6 @@
 # HAR-1: Haran's arithmetic surface, the first decidable test of the surviving escape (1)
 
-2026-11-03. Lead: Riemann researcher. The user said: "Take the next step to close RH". This round is NOT RH progress unless
+2026-11-03. Lead: Riemann researcher. This round is NOT RH progress unless
 it passes KT-HAR1, and the user decides on anything public.
 
 ## Why this, why now

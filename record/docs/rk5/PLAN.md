@@ -1,6 +1,6 @@
-# RK-5: joint plan from the three blind proposal lists (round plan, v1.1, IN FORCE 2026-11-07: bb FIT ad5fdbb2 + user "Approve RK-5"; after bb REVIEW_RK5_PLAN 6c44db7c R-1..R-9 + nits, and the contrarian's objections CONTRARIAN_OBJECTIONS_W_D2.md 2ef4577d; v0 kept as PLAN_v0_27cfd7b4.md, v1 as PLAN_v1_9ec4b7d5.md)
+# RK-5: joint plan from the three blind proposal lists (round plan, v1.1, IN FORCE 2026-11-07: bb FIT ad5fdbb2 + the user's approval; after bb REVIEW_RK5_PLAN 6c44db7c R-1..R-9 + nits, and the contrarian's objections CONTRARIAN_OBJECTIONS_W_D2.md 2ef4577d; v0 kept as PLAN_v0_27cfd7b4.md, v1 as PLAN_v1_9ec4b7d5.md)
 
-The user's word: "Collaborate with our parallel sessions on RK-5". The plan merges three hash-committed lists:
+The user asked for a joint plan with the parallel sessions (2026-11-07). The plan merges three hash-committed lists:
 - LEAD_PROPOSALS.md eccaaa82 (committed first);
 - CONTRARIAN_PROPOSALS.md a5994561 (its request named the lead's top direction; disclosed);
 - BB_PROPOSALS.md fdccfba1 (bb's breach was re-run blind; exposures disclosed in its §0).
@@ -169,7 +169,7 @@ That is a STOP carrying no new information, unless the class is trimmed.
 6. U′ comes after W's PREREG, if it runs at all.
 7. The gate. RK-5 is HELD with RK-2..4 unless the user closes them. Phase 2 needs W's memo bb-PASSed and the user's word.
 
-## 3. Deciding tests and kill test KT-RK5 (DRAFT; in force on bb's FIT and the user's word)
+## 3. Deciding tests and kill test KT-RK5 (DRAFT; in force on bb's FIT and the user's approval)
 
 **DT-W (bb R-1, verbatim).** The quantifier is ∃∀ (0b, 0c). For each T in the stated range and each ε on the 0e grid, take a target
 that ALONE fires some d in the class (CERTIFIED). Then:

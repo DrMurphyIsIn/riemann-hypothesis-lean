@@ -1,6 +1,6 @@
 # RK-4: multi-height window laws: can the one prime-derived positivity beat the phase ceiling? (round plan, v1.1, KT IN FORCE, 2026-11-07; after bb REVIEW_RK4_PLAN_KT 666d1cf2 K-1..K-6; v1 kept as PLAN_v1_c50e61cf.md)
 
-The lead's plan, on the user's word ("Take another honest stab at RH"). It follows RK-3, which was held open and closed NO
+The lead's plan, on the user's request for another honest attempt on RH. It follows RK-3, which was held open and closed NO
 (rk3/GATE_RK3.md e530b3ab). KT-RK4 (§4) is IN FORCE (bb REVIEW_RK4_PLAN_KT 666d1cf2 → 6e3d3c5e PASS, nits n1/n2 applied; put in force 2026-11-07 under the
 user's standing approval of 2026-11-06, an internal step). conjecture1_proved = False. Nothing here is progress on RH.
 

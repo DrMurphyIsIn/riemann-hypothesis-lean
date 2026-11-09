@@ -79,7 +79,7 @@ So over F_q[T], **parity is the sign of a Frobenius permutation**, and it is bro
 - **No collapse and no new candidate.** H-C presupposes the object TWOLEG and FF-1 found absent, so it is not a candidate under
   KT-PAR1 items 0–4. It names an already-recorded gap from a new side.
 
-## 4. Proposed answers for the gate (for bb, then the user)
+## 4. Proposed answers for the gate (for bb)
 
 - **Gate question (c).** The function-field parity-breaker does not need q → ∞: Sawin–Shusterman break parity at fixed q, so v1's
   two-scales identification fails (falsifier C fires). Qualifications: the fixed-q route needs characteristic p and q ≫ p, with

@@ -1,7 +1,7 @@
 # DQ-1 wave 4: recursive combination (brief, 2026-11-01)
 
-**Decision (the user, 2026-11-01).** "keep going. these patterns of thought are yielding abundantly. we must refine and expand
-these approaches for better recursive exploration."
+**Decision (the user, 2026-11-01).** Continue, refining and expanding these approaches for a more recursive
+exploration.
 
 conjecture1_proved = False is a status, not a prediction. Nothing below is progress on RH until a gate says so.
 

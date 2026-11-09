@@ -2,7 +2,7 @@
 
 Session e4, Arda branch `rh/mori-kappa-extension` (local, not pushed), island `telperion/examples/liu_dbn_bridge/`,
 modules `ArdaMoriRational.lean`, `ArdaMoriPremise.lean`, `AxiomGuardMori.lean`. Owner's scope decision:
-**stop after arithmetic**. Reviewed by bb (plan review) and a contrarian session (scale, gate).
+**stop after the arithmetic phase**. Reviewed by bb (plan review) and a contrarian session (scale, gate).
 `conjecture1_proved = False`: everything here concerns a zero-free HALF-PLANE Re s > θ* ≈ 0.874957; RH is
 Re s > 1/2, and nothing here is progress on it.
 

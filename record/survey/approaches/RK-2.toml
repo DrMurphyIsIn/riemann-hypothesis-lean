@@ -129,12 +129,12 @@ md5_original = "eaa36e70e3c02b8d14fa071b1879b51f"
 
 [[evidence]]
 path = "rk2/B/MEMO.md"
-md5_published = "fad25f2560eb8fffa69c56106495bb62"
+md5_published = "95bde50c4e855987197f40b08f6b91a3"
 md5_original = "fad25f2560eb8fffa69c56106495bb62"
 
 [[evidence]]
 path = "rk2/B/PREREG.md"
-md5_published = "62a6aadda45c6307257c37a20357427a"
+md5_published = "94e4a032cf0d480320e549bb693d281a"
 md5_original = "62a6aadda45c6307257c37a20357427a"
 
 [[evidence]]
@@ -184,12 +184,12 @@ md5_original = "7d21197e3ac8d4ab59ef87493997b35c"
 
 [[evidence]]
 path = "rk2/GATE_RK2.md"
-md5_published = "617b49878f2067d20c7398a9e36099c7"
+md5_published = "c8389e44069320ae98102e30fd8ffb42"
 md5_original = "67b9adf65de3576d1d9dda792a08ffed"
 
 [[evidence]]
 path = "rk2/PLAN.md"
-md5_published = "7dba0289804274d8ee841ce65298204c"
+md5_published = "79624851952d90fa03caa120769afabf"
 md5_original = "7dba0289804274d8ee841ce65298204c"
 
 [[evidence]]
@@ -199,7 +199,7 @@ md5_original = "dd9fe3d56e7977b7f5044e83b6a0332a"
 
 [[evidence]]
 path = "rk2/RULES.md"
-md5_published = "e4570936c1c5b3600551881139d57439"
+md5_published = "e9f6583db41068cbd1a64a4c3c5c5f26"
 md5_original = "76bfa64287a901f4fd9d1478c9b55d92"
 
 [[reviews]]
@@ -229,7 +229,7 @@ md5_original = "ba507fd67276ccc9b22cef4cf9f7763f"
 
 [[reviews]]
 path = "rk2/C/REVIEW_RK2_RELEASE_v110.md"
-md5_published = "651b77a71317c0df138e5f8eb9dbfcde"
+md5_published = "34ff285d8d301b1c284356f4c5e01e7c"
 md5_original = "7b6b0feb56c088c2fcd143377e7c2f79"
 
 [[reviews]]

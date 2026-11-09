@@ -2,8 +2,8 @@
 
 conjecture1_proved = False. Nothing in this round is progress on RH: a zero-density bound N(σ, T) ≪ T^{A(σ)(1−σ)+o(1)}, however
 sharp, never gives N = 0 (the record's standing obstruction (W), CORE). All work is AI work; reviews are AI reviews by bb (the Riemann
-Auditor), NOT operator read-backs. Opened on the user's word, 2026-10-18: "take a new approach from a fresh orthogonal angle", then,
-of four options offered, "Large values / zero density". CX-1's gate continues in parallel. Order: L0 (literature and baseline; scores
+Auditor), NOT operator read-backs. Opened at the user's request (2026-10-18). Aim: test a line of attack independent of the earlier rounds; of
+four candidate options, the user chose large values and zero density. CX-1's gate continues in parallel. Order: L0 (literature and baseline; scores
 nothing) starts now; V0, L1, L2 and L3 start after KT-LV1 is reviewed by bb and approved by the user.
 
 ## 1. Where the field stands (from the record; to be re-read by L0)
@@ -49,7 +49,7 @@ input (a large-value estimate, an energy bound, or a zero-detection device), and
 - **L3, certification.** Any claimed improvement's exponent arithmetic and crossovers in exact rationals, kernel-checked in Lean
   (decide / norm_num) where feasible.
 
-## 3. KT-LV1 v1 (DRAFT, lead, 2026-10-18; for bb's review, then the user's approval; not in force)
+## 3. KT-LV1 v1 (DRAFT, lead, 2026-10-18; for bb's review; not in force)
 
 A candidate is a claimed bound A(σ) ≤ A*(σ) on a stated range [σ₁, σ₂] (or a claimed large-value / energy estimate with its claimed
 consequence for A). It PASSES KT-LV1 iff, in writing, it does items 0–7.
@@ -102,7 +102,7 @@ Text follows verbatim from out/KTLV1_v2_in_force.md (md5 43e17f75). It supersede
 # KT-LV1 v2 (IN FORCE from 2026-10-18, user-approved; appended to PLAN.md as Addendum 1)
 
 Approval record: bb delta-checked the proposal (REVIEW_PLAN_LV1.md 7c1e2e5a). The user approved v2 as drafted (text as approved:
-out/KTLV1_v2_as_approved.md) and made the two choices: §B "Allow, labelled" (option (i)); §C "Approve the restriction". Only the
+out/KTLV1_v2_as_approved.md) and made the two choices: §B option (i), allowed with the label; §C, the restriction approved. Only the
 status marks (this header and the two USER labels) differ from the approved text.
 
 Amends PLAN.md §1–§4 (file md5 5273b565; snapshot out/PLAN_v1_as_sent.md) on bb's review [auditor's tree]/review_lv1/REVIEW_PLAN_LV1.md
@@ -122,7 +122,7 @@ choice for the user (marked USER). PLAN.md §1–§4 stay as written; where this
 
 Item 2 is amended to say how QRH(7/8) / QRH(0.874957) count. **Option (i), bb's recommendation:** they are allowed, labelled "rests on
 QRH(θ), kernel-checked, unrefereed", and the label is carried into any verdict that uses them. **Option (ii):** they are excluded, and
-item 2 forbids them like any conditional input. [USER'S CHOICE, 2026-10-18: option (i), "Allow, labelled"]
+item 2 forbids them like any conditional input. [USER'S CHOICE, 2026-10-18: option (i), allowed with the label]
 
 ## C. Calibration (LV-B3) — USER
 
@@ -140,8 +140,8 @@ density fakes WITH an Euler product, membership PROVED (X1b, RECORDED):
 The ζ-input a density proof needs is the local-root bound |α_p| ≤ 1, which keeps the mollifier's coefficients ≪ n^ε; inside E + N + R
 it is derived (X2, RECORDED), so R = a(n) ≪ n^ε alone is not enough (CX-1's lesson). **Item 4 (replaced):** the candidate names its
 ζ-step and shows that step false on each density fake at that fake's defect: DH/EP at the Euler product; H and F_z at the local-root
-bound (N); Gdiv at R. **This restricts CORE's closure rule (i) to the density fakes and their defects: a modification for the user's
-approval [USER'S CHOICE, 2026-10-18: "Approve the restriction"]; clause (ii) (quadratic ζ_K consistent with the verified zeros) stands.**
+bound (N); Gdiv at R. **This restricts CORE's closure rule (i) to the density fakes and their defects: a modification, which the
+user approved [USER'S CHOICE, 2026-10-18]; clause (ii) (quadratic ζ_K consistent with the verified zeros) stands.**
 
 ## D. V0's protocol (LV-B4)
 

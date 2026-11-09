@@ -2,7 +2,7 @@
 
 *AI review by bb, NOT an operator read-back.* Thu 2026-10-29.
 
-- **Authorisation.** The user approved the OAI-environment work directly in bb's session (AskUserQuestion: "Yes, run it all here").
+- **Authorisation.** The user approved the OAI-environment work directly to bb (2026-10-29).
 - **Scope.** Part A is the audit of the Gauss sign bundles at our CT pin. Part B is the composition you asked for, in OpenAI's
   environment. Part C lists the files.
 

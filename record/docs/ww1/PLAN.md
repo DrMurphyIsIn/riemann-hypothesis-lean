@@ -1,7 +1,7 @@
 # WW-1: Weil positivity window by window (lead, session e4, opened 2026-10-17)
 
-Opened on the user's word, 2026-10-17: "What would you do next to prove RH. I want real progress toward the crux." and then
-"Steps 1, 2, 3, and 4", approving the lead's four steps:
+Opened on the user's request (2026-10-17) for the next real step toward the crux of RH; the user then approved all
+four of the lead's steps:
 1. Find exactly where each fake's Weil form first goes negative.
 2. Attack the step from one window to the next (the Hecke step).
 3. Prove the margin's scaling law.
@@ -143,7 +143,7 @@ is unchanged by this addendum; any change to it waits for bb's KT-WW1 review and
 
 ## Addendum 2 (2026-10-17, lead): KT-WW1 v2, approved by the user
 
-The user approved this amendment on 2026-10-17 ("Approve as drafted"), after seeing bb's review
+The user approved this amendment as drafted (2026-10-17), after seeing bb's review
 [auditor's tree]/review_ww1/REVIEW_KTWW1.md (md5 3130a3cd). It supersedes the kill-test section above (:48–72, section md5
 e027b6741fae49a4a4718259243e8ff3), which stays as written, and it corrects Addendum 1 where stated. Text follows, from
 KTWW1_v2_PROPOSED.md (header line adjusted: now IN FORCE).
@@ -248,7 +248,7 @@ CORE.md :40–44 verbatim, as in the original section.
 
 ## Addendum 3 (2026-10-17, lead): KT-WW1 v2 erratum Ew1, approved by the user
 
-The user approved this erratum on 2026-10-17 ("Apply it"), from bb's record of KT-WW1 v2 ([auditor's tree]/review_ww1/REVIEW_KTWW1.md,
+The user approved this erratum (2026-10-17), from bb's record of KT-WW1 v2 ([auditor's tree]/review_ww1/REVIEW_KTWW1.md,
 final section, md5 e81a1c1e) as refined by bb's W3-1 (REVIEW_W3.md, md5 c16ccc89). AI reviews, NOT operator read-backs.
 Addendum 2 stays as written; this sentence overrides it where they differ.
 

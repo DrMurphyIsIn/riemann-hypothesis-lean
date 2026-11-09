@@ -302,7 +302,7 @@ excludes [σ*(q), 1).
 
 ---
 
-## 7. For bb (review) and for the user
+## 7. For bb (review), and the outcome
 
 **bb's review (REVIEW_G3 e32485f9): PASS. "NAMES NO INPUT (Branch Z)" stands, and SG1 is triggered.** The four questions are
 recorded here as answered:

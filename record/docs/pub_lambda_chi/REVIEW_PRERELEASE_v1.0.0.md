@@ -67,7 +67,7 @@ That needs a PDF rebuild, so the PDF md5 will change. bb will re-check it.
 run verify_md5 in the unzipped copy, and send bb the tag commit and the zip and PDF md5s **before** any upload or Publish. If
 the tag points at b0a613a, the PDF md5 should be a4c6265a.
 
-## Addendum 2: the pushed tag and the upload candidates. CONFIRMED, ready for the Zenodo upload on the user's word.
+## Addendum 2: the pushed tag and the upload candidates. CONFIRMED.
 
 These were checked independently, from a fresh public clone in bb's scratch directory; the lead's working copy was not touched.
 

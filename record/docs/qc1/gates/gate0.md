@@ -59,8 +59,8 @@ passed by a mechanism that also passes the calibration set.
 KT-QC1 v2: qc1/PLAN.md (file md5 ca4d871a) Addendum 1 (heading "## Addendum 1 (2026-10-17, lead): KT-QC1" to the line before
 Addendum 2, md5 d1e74373; to EOF of the earlier file 28c7bbf1 it was 0c05da6a), user-approved 2026-10-17, recorded by bb
 (REVIEW_KTQC1.md 8cbfaca3), as corrected by Addendum 3 (erratum Eq2: QC-c's matched-zero error with zeros matched in order, the
-parenthetical deleted; heading to EOF, md5 03541ed4; the user's "Apply Eq2", 2026-10-18; bb's own error, REVIEW_KTQC1 a92f84e7), which
-supersedes Addendum 2 (erratum Eq1, heading to the line before Addendum 3, md5 efc6ccf5; the user's "Replace it", 2026-10-17). The original section :47–76 (md5 19be03d0) stands above them as written.
+parenthetical deleted; heading to EOF, md5 03541ed4; the user's approval, 2026-10-18; bb's own error, REVIEW_KTQC1 a92f84e7), which
+supersedes Addendum 2 (erratum Eq1, heading to the line before Addendum 3, md5 efc6ccf5; the user's approval, 2026-10-17). The original section :47–76 (md5 19be03d0) stands above them as written.
 Provisional label KT-QC1; to be numbered at the next KT index cut.
 
 ## Memos of record

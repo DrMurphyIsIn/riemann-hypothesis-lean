@@ -1,4 +1,4 @@
-# WALL-5: digging deeper (the user: "very intriguing and beautiful; dig deeper")
+# WALL-5: digging deeper (at the user's request to dig deeper)
 
 2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False.
 - Inputs:

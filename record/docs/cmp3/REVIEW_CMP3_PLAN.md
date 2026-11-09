@@ -183,8 +183,8 @@ to the end, verified its 51 file md5s, and ran a short EXPLORATORY check of its 
   - R6: about 270 bits, with the K_nu alternative.
   - R7: d = 1/5 is labelled.
 - **rev 3** adds the P0 summary. Two notes on it follow (N1, N3).
-- **rev 4** records the user's decisions verbatim, as relayed: "agree with accepting the modern prime bounds at the larger scale.
-  Yes, the release threshold. Priorty granted." It also records the three decisions and the source chain.
+- **rev 4** records the user's decisions, as relayed: acceptance of the modern prime bounds at the larger scale,
+  of the release threshold and of the priority. It also records the three decisions and the source chain.
 - None of the notes below is a KT defect. Fold them into rev 5.
 
 ### P0 checks

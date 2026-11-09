@@ -30,7 +30,7 @@ surviving core P* is {ζ} in degree 1 by Kaczorowski–Perelli, that its degree-
 winding, #741 arb_fakes, #744 fakes_library with 12 certified fakes, #747 non-finite enclosures), riemann-hypothesis-lean
 v1.0.2 and obstruction paper v1.2 were released, the DH census was extended (1,268 ARB pairs to 20000, 30 found by T
 today), the Liu "eight digits" wording was corrected end to end (#750), and the Mori rational core was kernel-checked
-locally and then closed on the user's "stop after arithmetic".
+locally and then closed on the user's decision to stop after the arithmetic phase.
 
 That is a very large amount of correct work in one day, and I want to say that plainly before the critique: the
 gates read like a referee report on the whole subject, every number I spot-checked reproduced, and the team's own

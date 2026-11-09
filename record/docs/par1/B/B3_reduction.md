@@ -38,7 +38,7 @@ LV_ζ ≤ LV and raising to powers (Lemma 33). That transfers the needed estimat
 {dyadic pieces of Z_N^k, Z_N = Σ_{n∼N} n^{−s}}. It is not needed for arbitrary 1-bounded polynomials, and not for Möbius or
 sieve-weighted ones.
 
-## 2. What this says about the phase face (PROPOSED, for bb, then the gate and the user)
+## 2. What this says about the phase face (PROPOSED, for bb, then the gate)
 
 - **What is new here, and what is not (E2).** The reduction is folklore in substance: Lemma 39 ("well known", Iwaniec–Kowalski
   Ch. 10), the Theorem 46 argument, Lemma 40 / MT24, and Lindelöf ⇒ density hypothesis (Ingham; Halász–Turán). This draft's

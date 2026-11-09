@@ -1,6 +1,6 @@
 # KT-REC1 v2: the kill test for "imaginary quadratic fields with class number at most 3500" (lead DRAFT v2, 2026-10-25, after bb
 # REVIEW_KT_REC1_v1 8a484b06, K1-K6 and Q1; bb delta Add.2 9810b464 + Add.3 eedc6e86)
-# **IN FORCE 2026-11-01: approved by the user ("Go ahead with beating the record at N=3500 with the kill test").**
+# **IN FORCE 2026-11-01: approved by the user (2026-11-01), for the attempt at N = 3500 under this kill test.**
 
 ## 0. The claim
 

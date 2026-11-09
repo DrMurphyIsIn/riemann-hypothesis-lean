@@ -1,4 +1,4 @@
-# WALL-6: the quasicrystal lens (the user's suggestion: "the refraction of the quasicrystal")
+# WALL-6: the quasicrystal lens (the user's suggestion: look at the quasicrystal's refraction)
 
 2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False.
 The rules are those of wall3/PLAN.md §Rules: labels, primary sources, no self-audit, machine limits, no Lean

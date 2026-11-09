@@ -2,7 +2,7 @@
 
 2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH. conjecture1_proved = False.
 
-## Verdict: the gate's NO under KT81 + S1–S4 is CORRECT, and no early stop is involved ✓. FIT for the user once the cm row is final (cm fixes M1–M4 + bb delta) and the wording edits G1–G3 are applied. None of them changes the verdict
+## Verdict: the gate's NO under KT81 + S1–S4 is CORRECT, and no early stop is involved ✓. FIT once the cm row is final (cm fixes M1–M4 + bb delta) and the wording edits G1–G3 are applied. None of them changes the verdict
 
 ### Checked ✓
 
@@ -87,7 +87,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 - **Verdict:** FIT for the user once that parenthetical is corrected. The NO is unchanged, and KT82 and the CORE wording are the
   user's.
 
-## Delta 3 (2026-11-05): GATE_SQ2.md cca31e4a (diffed against GATE_SQ2_pre_d2.md = 6dbb90f6): PASS, FIT for the user
+## Delta 3 (2026-11-05): GATE_SQ2.md cca31e4a (diffed against GATE_SQ2_pre_d2.md = 6dbb90f6): PASS, FIT
 
 - Only the §2 item 2 parenthetical changed, and it now reads bb's text verbatim ✓.
 - The gate's NO under KT81 + S1–S4 is CONFIRMED.
@@ -109,7 +109,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 - **Recommended.** In §3's item-4 list, add "kun Thm K, metric Thms M/T".
 - **Verdict:** FIT for the user once (a)–(c) are in. The NO is unchanged. KT82 and the CORE wording are the user's.
 
-## Delta 5 (2026-11-05): GATE_SQ2.md 383be244 (diffed against GATE_SQ2_pre_d4.md = 3c6a4de6); PASS, FIT for the user
+## Delta 5 (2026-11-05): GATE_SQ2.md 383be244 (diffed against GATE_SQ2_pre_d4.md = 3c6a4de6); PASS, FIT
 
 - **(a) ✓.** The header says "all six memos (four + kun, metric)".
 - **(b) ✓.** The metric row says the telp witness gives a "vacuous pass under W2's reading and FAILS under the PLAN sign".

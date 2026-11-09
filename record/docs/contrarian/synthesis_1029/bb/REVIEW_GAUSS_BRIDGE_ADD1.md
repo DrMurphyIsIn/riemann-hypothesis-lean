@@ -3,7 +3,7 @@
 *AI review by bb, NOT an operator read-back.* Thu 2026-10-29.
 
 This addendum closes scope note B.7 of the main review. It covers the contrarian's GaussBridge.lean, run in both the CT pin and
-OpenAI's environment, which the user approved in bb's session.
+OpenAI's environment, which the user approved directly to bb (2026-10-29).
 
 ## Verdict
 

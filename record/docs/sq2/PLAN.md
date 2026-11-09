@@ -1,6 +1,6 @@
 # SQ-2: building the pairing (round plan, v2.1, 2026-11-05; §3 after bb REVIEW_SQ2_KT fdd2aa2d T1–T3 and ac95ef38)
 
-Lead's plan, on the user's word ("Build the target that SQ-1 made precise"). KT81 (KT-SQ1 v2.1) applies by reference; the SQ-2
+Lead's plan, at the user's request (2026-11-05) to build the target SQ-1 made precise. KT81 (KT-SQ1 v2.1) applies by reference; the SQ-2
 items in §3 are IN FORCE: bb PASS (REVIEW_SQ2_KT 8417b88f) and the user's approval, 2026-11-05. A KT number is assigned only at
 round closure. conjecture1_proved = False. Nothing here is progress on RH.
 
@@ -77,7 +77,7 @@ Gate default: NO.
 Theory-first; cm and ltower may compute (Arb, at most 4 workers each, PARI/GP for CM data). Budget about 30 CPU-h in total.
 bb reviews §3 now and each memo when it lands.
 
-## 5. Extension (2026-11-05, the user's "Hold open"): two tracks on GATE_SQ2's open items (gate cca31e4a, bb PASS 95e05ce8)
+## 5. Extension (2026-11-05, the user's decision to hold SQ-2 open): two tracks on GATE_SQ2's open items (gate cca31e4a, bb PASS 95e05ce8)
 
 The kill test of §3 (IN FORCE) applies unchanged. Each track pre-registers before computing, including its S4 (ℚ(√−5)) treatment.
 - **kun** (codim ≥ 2 Hodge index): ltower's codim-k graph towers have growing rank and failed only S2 (no arithmetic Hodge index

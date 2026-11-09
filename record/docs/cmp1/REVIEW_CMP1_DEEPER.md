@@ -128,7 +128,7 @@ s > 1 against s < 1, with no positivity-preserving bridge across the pole.
   - plus the finite sieve below 570.
 - **It removes v5 (q ≥ 2000) and the bands [700, 1050] and [1050, 2000] from the formalisation entirely.**
 - **The category** is "with QRH". It is still unconditional and Heegner-free, which fits the user's CMP-2 target as
-  relayed: "the best unconditional, Heegner-free bound, kernel-checked".
+  relayed (the strongest unconditional Heegner-free bound with a kernel check).
 - **A light-only kernel-checked version** would additionally need v5 and the upper bands. It can come later, if wanted.
 - **Order of work:** H' first (verify v6.1), then K-570 on [570, 652] reusing CN-1. bb ranks it above both H-78 and P-v6.
 

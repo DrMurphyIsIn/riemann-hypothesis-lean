@@ -210,7 +210,7 @@ Reading:
 - D = −235 is Euler-clean on its window (n ≤ 61) but not the Siegel pattern (59, 61 split-like); D = −232's window already contains the
   violation c(58) (n = 2·29).
 
-## 6. Proposed clause (vi) (for the user's word; not in CORE)
+## 6. Proposed clause (vi) (not in CORE)
 
 > (vi) [minimal pair] run on every pair of rk2/B/pairs.json — ζ_K and the Epstein zeta E_Q of the principal form of the same
 > fundamental D < 0 (h(D) ≥ 2), with the same Γ_ℂ, conductor |D|, simple pole, root number and normalisation a(1) = 1, E_Q with an

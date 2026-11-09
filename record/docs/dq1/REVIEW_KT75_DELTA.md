@@ -8,7 +8,7 @@
 
 **Method.** I ran `diff KT_INDEX_pre_v10.md KT_INDEX.md` and read every hunk. There are exactly 5 hunks, as the lead stated:
 
-1. **:3, version line.** v.10, KT75 numbered on the user's approval 2026-10-31 ("Add KT75"). Defining text: REVIEW_S4 (03103ace) §1.3
+1. **:3, version line.** v.10, KT75 numbered on the user's approval 2026-10-31. Defining text: REVIEW_S4 (03103ace) §1.3
    "Suggested test form". Source: S4 Lemma E (bed7b9c5 §2; Lemma E is at S4/memo.md:67, §2 ✓). The pre-edit md5 and line count are
    right ✓.
 2. **:122.** "KT1–KT75 are numbered (… KT75: DQ-1 S4, v.10)" ✓.

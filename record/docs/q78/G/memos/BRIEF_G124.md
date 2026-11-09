@@ -1,6 +1,6 @@
 # Brief: G programme memos G1, G2 and G4 (lead, 2026-10-28)
 
-The user said "proceed" / "go on". The plan of record is G_PROGRAMME v1.6 (`q78/G_PROGRAMME.md`, md5
+The user approved proceeding (2026-10-28). The plan of record is G_PROGRAMME v1.6 (`q78/G_PROGRAMME.md`, md5
 562e8f95acc5f05f39f1d21b617e5e06).
 - KT-G0 v1.4 is APPROVED and IN FORCE.
 - The budget stop SG2 is 3.5 agent-days for G1-G4 combined.

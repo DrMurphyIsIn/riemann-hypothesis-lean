@@ -92,12 +92,12 @@ md5_original = "066f9c3515661afeaa01fa21e4cff396"
 
 [[evidence]]
 path = "telperion_rest/STATUS.md"
-md5_published = "1b63d97fa50d6a174e3c6cab62bda9a5"
+md5_published = "21c338fa95b987644237751f424b1dfc"
 md5_original = "21bf057556da688e73ef060f530b8f5a"
 
 [[evidence]]
 path = "external/SURVEY_zenodo_rh_blur_2026-10-15.md"
-md5_published = "f1d28aaf74c18c2d50847f5180806f29"
+md5_published = "a54d88964fbc5ea425e3d065863b7cb9"
 md5_original = "3f67115531e1a1b84a497b191e912615"
 
 [[evidence]]

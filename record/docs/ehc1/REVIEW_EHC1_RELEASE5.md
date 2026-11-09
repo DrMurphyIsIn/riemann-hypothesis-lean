@@ -29,7 +29,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 
 ## Add.1 (2026-11-03): bb's own fresh-build replay. PASS
 
-**Authorisation.** The user's explicit go in bb's own session ("Yes, full fresh replay"); the lead also relayed the same word.
+**Authorisation.** The user approved a full fresh replay (2026-11-03); the lead relayed the same approval.
 
 **Setup.**
 - **Run as:** the user, `sudo -u [owner] -H env ARDA_LEAN_SLOTS=1 leanlock`. It queued behind the lead's

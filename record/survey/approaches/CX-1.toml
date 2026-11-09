@@ -35,7 +35,7 @@ source = "cx1/gates/gate0.md Verdict"
 
 [[evidence]]
 path = "cx1/PLAN.md"
-md5_published = "28ca99b6687f5f3382fe14f95f530a1a"
+md5_published = "e90d378a276e52ce3e908386963366ac"
 md5_original = "e45cf3fa333dbfd3e0536e8cacf640ac"
 
 [[evidence]]
@@ -60,12 +60,12 @@ md5_original = "69be69f969028bbc390996549a2ca64b"
 
 [[evidence]]
 path = "cx1/X4/obstruction.md"
-md5_published = "d07a004a6969450771e148b256c8e1a6"
+md5_published = "467e7939fbf4eb61b7c00a25b82a1908"
 md5_original = "97f38c8d1122335ce2052c691b1cf33e"
 
 [[evidence]]
 path = "cx1/X5/rigidity.md"
-md5_published = "a65f23d541f1c57826b46f5a414ad62d"
+md5_published = "e6e3c36a2710078cbae20980dcff76cb"
 md5_original = "b579e2c97173733d9b7ae6e7f2f31c2d"
 
 [[evidence]]
@@ -75,5 +75,5 @@ md5_original = "9c270b4bc2998bd68cd38277b0e9671e"
 
 [[evidence]]
 path = "cx1/notes/rigidity.md"
-md5_published = "b8a3b17a362b9768a257bd7072da4d17"
+md5_published = "3b314ac73df1a5e092c91c2d702faa15"
 md5_original = "b8a3b17a362b9768a257bd7072da4d17"

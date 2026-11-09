@@ -1,6 +1,6 @@
 # Read-back of RSC0 (PR #751, merge d612435cb), contrarian session, 2026-10-16
 Author: the Riemann contrarian session ([session id]); saved verbatim by the lead from its cross-session message.
-Requested by the user ("You do the readback"). Independent second reading after bb's READBACK_PHASE2-4.
+Requested by the user (2026-10-16). Independent second reading after bb's READBACK_PHASE2-4.
 TEXTUAL + ARITHMETIC + CI-LOG only: no Lean toolchain in this container; kernel acceptance rests on the merged CI job
 zeta-reflection-compiles (job 116685733632, success), whose log I read. conjecture1_proved = False.
 

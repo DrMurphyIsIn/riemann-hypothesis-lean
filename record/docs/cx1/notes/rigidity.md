@@ -1,6 +1,6 @@
 # CX-1 lead note: the admissible comb body and rigidity (lead, 2026-10-18; design note, not a memo of record; scores nothing)
 
-conjecture1_proved = False. Prompted by X3 (ledger.md 35088d8b, unreviewed) and the user's "use this to our advantage".
+conjecture1_proved = False. Prompted by X3 (ledger.md 35088d8b, unreviewed) and the user's suggestion to turn this to advantage.
 
 ## Objects (PROVED, elementary)
 

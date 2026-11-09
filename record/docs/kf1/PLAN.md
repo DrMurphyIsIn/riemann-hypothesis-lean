@@ -2,8 +2,8 @@
 
 conjecture1_proved = False. Nothing here is progress on RH until a kill test is passed by a mechanism that also passes the
 calibration set. All work is AI work; reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs.
-CORE.md v2026-10-15.11 (md5 263fc7da) read. Opened on the user's word, 2026-10-18: "take a new approach from a fresh orthogonal
-angle", then, of the three angles offered, "Krein layer flow". CX-1 continues in parallel. Order: K1 (literature and derivation;
+CORE.md v2026-10-15.11 (md5 263fc7da) read. Opened at the user's request (2026-10-18). Aim: test a line of attack independent of the earlier
+rounds; of three candidate angles, the user chose the Krein layer flow. CX-1 continues in parallel. Order: K1 (literature and derivation;
 scores nothing) starts now; K0 (measurement) and K2 (candidates) start only after KT-KF1 is reviewed by bb and approved by the user.
 
 ## 1. Why this angle (lead's reading; to be checked)
@@ -60,7 +60,7 @@ not, this round writes the crux in new coordinates and says so.
 - **K2, candidate invariants (after K0 and K1).** Propose explicit regions R from K1's list or from K0's data, and score each
   against KT-KF1 before any claim.
 
-## 3. KT-KF1 v1 (DRAFT, lead, 2026-10-18; for bb's review, then the user's approval; not in force)
+## 3. KT-KF1 v1 (DRAFT, lead, 2026-10-18; for bb's review; not in force)
 
 A candidate is (S, R, ℓ₀): a state space S of the flow (fixed convention: K1), an explicit region R ⊂ S, and a base window ℓ₀
 (2L₀). It PASSES KT-KF1 iff, in writing and before any claim about ζ, it does items 0–8. Items 2, 6, 8 adopt KT-WW1 v2
@@ -118,7 +118,7 @@ Text follows verbatim from out/KTKF1_v2_in_force.md (md5 2c06229f). It supersede
 # KT-KF1 v2 (IN FORCE from 2026-10-18, user-approved; appended to PLAN.md as Addendum 1)
 
 Approval record: bb delta-checked the proposal (REVIEW_KTKF1.md 4d281a1f; KF-B8 applied after it). The user approved v2 as drafted
-(text as approved: out/KTKF1_v2_as_approved.md) and ruled on the optional stop clause: "Include (d)". Only the two status marks
+(text as approved: out/KTKF1_v2_as_approved.md) and ruled to include the optional stop clause (d). Only the two status marks
 (this header and the clause (d) label) differ from the approved text.
 
 Amends PLAN.md §1–§4 (file md5 f9bda9f2; snapshot out/PLAN_v1_as_sent.md) on bb's review [auditor's tree]/review_kf1/REVIEW_KTKF1.md

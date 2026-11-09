@@ -1,6 +1,6 @@
 # GATE_RK2 (lead, DRAFT, 2026-11-06): round RK-2 against KT-RK2 (rk2/PLAN.md §4, IN FORCE)
 
-DRAFT. USER DECISION 2026-11-06: RK-2 is HELD OPEN ("I still think this is a very promising track and would like to hold RK open"); an RK-3
+DRAFT. USER DECISION 2026-11-06: RK-2 is HELD OPEN (the user judged it a promising track); an RK-3
 extension is being planned. Row C is pending its report and bb's review. After bb checks the whole gate, the user decides the verdict, any
 CORE text, clause (vi) and any KT number. Nothing here is progress on RH. conjecture1_proved = False. Gate default: NO.
 

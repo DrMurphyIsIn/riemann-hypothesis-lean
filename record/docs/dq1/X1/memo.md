@@ -913,7 +913,7 @@ What follows from this:
 
 ## 14. The approved PILOT at L = 1.0: full-class certificate, measured cost, H control, extrapolation
 
-**Approval and limits** (lead, relaying the user, 2026-10-31): "pilot first, then decide". At most 8 workers, BLAS pinned to 1,
+**Approval** (lead, relaying the user, 2026-10-31): the pilot first, then a decision. At most 8 workers, BLAS pinned to 1,
 at most 4 CPU-hours, background run with a DONE file and foreground polling. The full L = 1.15 run is NOT approved and has NOT been run.
 
 ### 14.1 What is certified

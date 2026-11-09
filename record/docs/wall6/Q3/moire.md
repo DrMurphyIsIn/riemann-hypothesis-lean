@@ -12,7 +12,7 @@ FROM MEMORY, CONJECTURED, SPECULATIVE. Second-hand citations name whose text was
 
 ## 0. Verdict: NO, plus one small OPEN item
 
-The user's picture was "the moiré patterns of the quasicrystal", and the expectation going in was that correlation
+The user's picture was of moiré patterns in the quasicrystal, and the expectation going in was that correlation
 statistics are averages and so are blind to density-zero defects (KT19's territory). That expectation survives, and it
 can now be stated more sharply. It splits into three statements, each checked on the four objects in the harness
 (ζ, DH, EP5, EPQ2) up to height 2000.

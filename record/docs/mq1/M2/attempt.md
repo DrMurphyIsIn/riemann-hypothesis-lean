@@ -9,7 +9,7 @@ of v1 (fad5e540; pre-edit copy out/attempt_pre_v2.md): M2-B1 ("max" -> "min", 1.
 D-agnostic bounds of the |R|-functional; the D-dependent case added to section 6), P1 (3.3 and summary item 5: |W| >= T^{2/3}, i.e.
 B^3 <= T, is also used), P2 (1.3: infimum, not minimum). Wording and scope only; no mathematics or computation changed.
 
-**Up front.** The user chose "Redirect M2 to the Farey case" knowing the odds. What is attempted below is Guth-Maynard's own stuck
+**Up front.** The user chose to redirect M2 to the Farey case, knowing the odds. What is attempted below is Guth-Maynard's own stuck
 case (GM l.3204-3219: "any further improvement would have to come from the S3 term ... essentially tight if the R function is
 taking ... values ... highly concentrated on rationals"), transposed from their (7/10, 6/5) to M1's window (sigma2(delta), 9/13] x
 (tau_fail, tau0*]. It is NOT expected to pass KT-MQ1 v2, and it does not: no candidate is produced. The exit is the stop rule's

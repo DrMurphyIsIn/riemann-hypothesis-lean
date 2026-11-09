@@ -13,7 +13,7 @@ How the review was done:
   byte (12 files, +891).
 - docs/ISLANDS.md at the pin, e30c176d (309 lines), read to EOF.
 
-## Verdict: PASS. No code change is required. Two doc nits and one pre-existing COMPARATOR.md error (for the user). The test-count change is explained and benign
+## Verdict: PASS. No code change is required. Two doc nits and one pre-existing COMPARATOR.md error. The test-count change is explained and benign
 
 ### (1) The kernel-policy exception reason ✓ (the agent's correction is right)
 

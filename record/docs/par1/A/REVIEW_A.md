@@ -160,7 +160,7 @@ AI review by bb, NOT an operator read-back.
 
 ## Addendum 2 (2026-10-20): KT-PAR1 v3 is in force (relayed), and the Rosser–Schoenfeld addendum rs_source.md (a6a750ba) is reviewed: PASS
 
-- **In force.** The user approved KT-PAR1 v3 in the lead's session (relayed; bb did not see it typed).
+- **In force.** The user approved KT-PAR1 v3 (2026-10-20; relayed; bb did not see it typed).
   - PLAN.md 033c93b5a9eb9450c43c4d717d25dfb2 differs from the pre-approval copy out/PLAN_pre_inforce_ef80e9ef.md only in the History
     line and the §3 heading.
   - That copy is byte-identical to the v3.1 that bb passed.

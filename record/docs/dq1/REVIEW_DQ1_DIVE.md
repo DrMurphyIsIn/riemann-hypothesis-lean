@@ -283,7 +283,7 @@ The threshold |a| ≥ 1 and the double zero at z = π are unaffected. REVIEW_PLA
 - R3 C1 (the cone) and R4 K1–K5 (not requested);
 - the Ono/Suzuki readings.
 
-## 9. For the user's decision
+## 9. Recommendation
 
 - **Close DQ-1's RH question NO.** bb concurs.
 - [internal operating detail omitted from this copy]

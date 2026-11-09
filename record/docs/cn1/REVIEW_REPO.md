@@ -1,7 +1,7 @@
 # REVIEW_REPO: bb's review of the public CN-1 repository github.com/DrMurphyIsIn/tenth-discriminant (initial commit 88d64cf), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-The user's instruction to make the repository public ("Public now") is relayed by the lead; bb did not see it typed. The repository is
+The user's instruction to make the repository public (2026-10-21) is relayed by the lead; bb did not see it typed. The repository is
 PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits, on the user's standing go for this repository.
 
 **What bb read.** The local clone [local path] at HEAD 88d64cf7a650680a9530ff1b91c4d652752388a0, git status clean.

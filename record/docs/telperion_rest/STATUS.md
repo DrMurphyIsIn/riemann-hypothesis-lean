@@ -1,8 +1,7 @@
 # telperion_rest -- status of the remaining unbuilt Telperion emitters and tools
 
-Agent telperion2-o (an AI; AI work, not an operator read-back). Started 2026-10-23 on the user's word
-"build all unbuilt emitters too". Nothing pushed, no PR, nothing merged; opening a PR needs the user's
-explicit word. conjecture1_proved = False throughout; none of this is RH progress, the RH-flavoured
+Agent telperion2-o (an AI; AI work, not an operator read-back). Started 2026-10-23 at the user's request
+to build all unbuilt emitters. conjecture1_proved = False throughout; none of this is RH progress, the RH-flavoured
 emitters included.
 
 - Worktree: [Arda checkout], branch `telperion/unbuilt-emitters` from origin/main af4fde897.

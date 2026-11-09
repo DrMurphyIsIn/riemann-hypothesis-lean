@@ -1,6 +1,6 @@
 # Rules for every rk2 track (read first; they bind)
 
-Context: round RK-2 (2026-11-06), started on the user's word ("Lets plan an RK-2 track ... a second scale"; "Prioritize RK-2"). Read
+Context: round RK-2 (2026-11-06), started on the user's request for an RK-2 track on a second scale, given priority. Read
 rk2/PLAN.md first. CORE.md v18.4 (closure rule (i)–(v); the (Sign source over Z) line with its SQ-1 and SQ-2 sentences)
 and KT_INDEX.md v.16 govern. The record's closed obstructions you must check against before proposing anything: NIP-1 Theorem N1
 (state/covariance sign sources = window positivity), the canonical-height mirror (SQ-2: product formula cancels the prime side),

@@ -1,6 +1,6 @@
 # Survey of two Zenodo communities (lead, session e4, 2026-10-15)
 
-**Published copy, reworded for publication (2026-11-08; the auditor's ruling on the user's "Yes" of 2026-11-08 19:29:36Z for the external-claims audits):** statements that
+**Published copy, reworded for publication (2026-11-08; the auditor's ruling, after the user approved the external-claims audits (2026-11-08)):** statements that
 characterised named people or their output are restated about the records and record sets. Bibliographic record ids and
 titles are kept. The mathematical readings are unchanged.
 

@@ -1,4 +1,4 @@
 - 2026-10-26 (lead, pre-gate, own work): S2 reader-1 transcription dd23ebcc51ccea2ba1f623251f237f04; C9 to 1e9 found 2 source errata (Büthe 1.6 on [1423,1427); BKLNW T13 D4[1e8,1e9)); modern profile; reach with real profile ~548 (gap at Q0 only).
-- 2026-10-27: USER read-back of v1.4.0 paper: 'yes' (taken as approval + keep misprint paragraph). Repo branch v140-modern-bounds created locally; comparison/ synced; nothing committed.
-- 2026-10-27: ADDENDUM (the user's decision 2): the 547 sieve probe (half a day, lead) + reading twinheterodox's inert-mass note; see schedule/WEDNESDAY_PLAN.md.
-- 2026-10-27: USER concurs: add the loss-decomposition probe at [520,525] + the explicit goal 'beat the 543 ceiling' (WEDNESDAY_PLAN v4).
+- 2026-10-27: the user read back the v1.4.0 paper and approved it, keeping the misprint paragraph.
+- 2026-10-27: ADDENDUM (the user's decision 2): the 547 sieve probe and a reading of twinheterodox's inert-mass note.
+- 2026-10-27: the user agreed to add the loss-decomposition probe at [520,525].

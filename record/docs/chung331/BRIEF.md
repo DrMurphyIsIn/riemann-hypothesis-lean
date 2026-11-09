@@ -1,6 +1,6 @@
 # CH-331: read Chung's D <= 331 proof for inspiration (brief for bb, 2026-10-28)
 
-The user's request was: "yes review the 331 proof for inspiration". This is an AI review, NOT an operator read-back.
+The user asked for this review of the 331 proof, for inspiration (2026-10-28). This is an AI review, NOT an operator read-back.
 
 ## What it is
 Stephen Chung (DualverseAI/rStation), comment 698892 on Tao's tenth-discriminant thread, 28 Oct 2026. The claim: if

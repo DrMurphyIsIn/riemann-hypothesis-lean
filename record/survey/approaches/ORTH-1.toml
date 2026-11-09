@@ -110,17 +110,17 @@ source = "orth1/GATE_ORTH1.md §4"
 
 [[evidence]]
 path = "orth1/GATE_ORTH1.md"
-md5_published = "a54decbd926b9d8f3da90304ae26b3c8"
+md5_published = "745b2885b7555576f7927e1388e4a765"
 md5_original = "a54decbd926b9d8f3da90304ae26b3c8"
 
 [[evidence]]
 path = "orth1/PLAN.md"
-md5_published = "3952943d6038b9d490441bd54f867e11"
+md5_published = "b240f00d7cefd73cc359a876810db85b"
 md5_original = "3952943d6038b9d490441bd54f867e11"
 
 [[evidence]]
 path = "orth1/RULES.md"
-md5_published = "59109a9e6ca22d5f1a7b4f642cc57c6c"
+md5_published = "f6434330c1fb7f50c46568d1cf4631bd"
 md5_original = "21e04f367114cf2533b2c5484498bf34"
 
 [[evidence]]
@@ -225,5 +225,5 @@ md5_original = "627036ef3d1a64f5b5788ce36a9d1899"
 
 [[reviews]]
 path = "orth1/REVIEW_ORTH1_KT.md"
-md5_published = "f59ad2b50c28574a3f0188934b1465bb"
+md5_published = "96f3611ba4f348ba008e170a268c8d34"
 md5_original = "f59ad2b50c28574a3f0188934b1465bb"

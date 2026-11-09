@@ -6,7 +6,7 @@
 - sq2/PLAN.md **221ed602** (66 lines, read to EOF).
 - sq2/RULES.md **eac63f88** (33 lines, read to EOF).
 
-## Verdict: S1 and S2 are SOUND. S3 is the wrong BINDING guard: it cannot falsify anything, and as written it collides with R_K. The guard that can actually kill is a within-family counterfeit that the record already holds: EP5 is the h(K) = 2 case of the cm construction (T1). "R read as R_K" is ACCEPTABLE under item 4 with four conditions (T3). Fit for the user once T1–T3 are in
+## Verdict: S1 and S2 are SOUND. S3 is the wrong BINDING guard: it cannot falsify anything, and as written it collides with R_K. The guard that can actually kill is a within-family counterfeit that the record already holds: EP5 is the h(K) = 2 case of the cm construction (T1). "R read as R_K" is ACCEPTABLE under item 4 with four conditions (T3). Fit once T1–T3 are in
 
 ### T1 (required): add S4, the EP5 counterfeit (CORE closure rule (iv), within-family)
 
@@ -118,7 +118,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   windows; RH by the global transfer (§3 T3)".
 - **Verdict:** PASS once the S4 sentence and §0 :14 are fixed.
 
-## Delta 2 (2026-11-05): PLAN v2.1 09e68d48 (diffed against PLAN_pre_v2_1.md = 54176c14); PASS, FIT for the user
+## Delta 2 (2026-11-05): PLAN v2.1 09e68d48 (diffed against PLAN_pre_v2_1.md = 54176c14); PASS, FIT
 
 - **S4 ✓.** It is now conditional, in bb's wording: FAIL at a named step on the EP5 target (End(E) / principal form only); MAY pass
   with the CM isogeny-class sum (ζ_{ℚ(√−5)}). A pass on End(E) alone, or not naming the target, FAILS item 6.

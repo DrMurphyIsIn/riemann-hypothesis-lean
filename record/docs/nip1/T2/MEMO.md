@@ -1,6 +1,6 @@
 # NIP-1 T2: Arb certification of the Conrey–Li witness. CERTIFIED. Not RH progress.
 
-2026-11-03, nip1-scope, on the user's word ("Run T2"). Script t2_conrey_li_arb.py (md5 8e0fef94835b01d4c6aa4f4745e82dd7) → t2_conrey_li_arb.out (md5 920c7612c838946859c6cf08d72719dd);
+2026-11-03, nip1-scope, on the user's approval. Script t2_conrey_li_arb.py (md5 8e0fef94835b01d4c6aa4f4745e82dd7) → t2_conrey_li_arb.out (md5 920c7612c838946859c6cf08d72719dd);
 python-flint 0.6.0 (Arb ball arithmetic), 450 bits, wall time 0.06 s, BLAS pinned to 1 (irrelevant to flint, set anyway).
 
 ## What is certified (all balls, comparisons certain in Arb's sense)

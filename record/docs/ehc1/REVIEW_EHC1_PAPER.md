@@ -105,7 +105,7 @@ bb's own script is scratch directory ehc1p/bb_zl.py. No team file other than thi
     half-plane. The abstract's "under the 7/8 input" must then change, and (i) is still owed in the body.
 - **Optional.** Mention zeta-lab's h ≤ 1500 list (8 October; Jaswal :138) in "A bound is not a classification".
 - **Verify at source before release** (the repo and commit 5c82e891 as cited by Jaswal). bb has read the citation only.
-- **The author's read-back** recorded as of 2 November (relayed: "readback approved") predates this change to the
+- **The author's read-back** recorded as of 2 November (relayed approval) predates this change to the
   abstract. The user should re-approve the final text.
 
 ### R2 (required wording): the date scope does not match

@@ -1,8 +1,7 @@
 # GATE_RK3 (lead, DRAFT, 2026-11-06): round RK-3 against KT-RK3 (rk3/PLAN.md c3709403 §4, IN FORCE)
 
 rev. 3, FINAL: bb PASS (REVIEW_GATE_RK3 38bac195 → 1374ab7d; G-1..G-5 and both nits applied as worded; pre-edit copies GATE_RK3_ca047c50.md, GATE_RK3_35fb4c99.md). Once bb has
-checked the gate as a whole, the record decisions go forward under the user's standing approval of 2026-11-06 ("I give you full reign
-and permission and approval for proceeding"). Anything public still gets flagged. The user is holding RK-2 open, and this gate does
+checked the gate as a whole, the record decisions go forward under the user's standing approval of 2026-11-06. Anything public still gets flagged. The user is holding RK-2 open, and this gate does
 not change that. Nothing here is progress on RH. conjecture1_proved = False. Gate default: NO.
 
 **The kill test.**
@@ -85,7 +84,7 @@ not change that. Nothing here is progress on RH. conjecture1_proved = False. Gat
 
 NO under KT-RK3. No height-scale exclusion, no candidate, no STOP triggered. All four tracks are bb-CONFIRMED, F after R-1.
 
-## 4. Decisions (to be taken under the user's standing approval; the public ones are flagged)
+## 4. Decisions (the public ones are flagged)
 
 - **Hold or close.** RK is HELD OPEN (the user, for RK-2). The lead proposes holding RK-3 open too, consistent with that.
 - **CORE.** No CORE edit while RK is held open. The candidate "Two scales" extension is drafted in §2.1 for when the user closes RK.

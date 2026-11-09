@@ -58,7 +58,7 @@ Nothing from the bundle was run, and the library was not built locally.
   CALLBACKS, which hold most of Telperion's Lean code (the serializer, the declaration closure, the `Meta.isProp` re-check), **have
   still never been compiled on rc2**. Fixing :268 may expose further gaps.
 
-### For the lead (the route is yours; any Telperion change is the owner's)
+### For the lead
 
 - **`sameConst` is soundness-relevant.** It decides whether a re-added constant equals the expected one. A portable replacement must be
   **at least as strict** as v4.35.0's derived `BEq ConstantInfo`: every field of every constructor, compared structurally. Comparing

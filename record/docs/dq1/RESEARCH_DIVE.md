@@ -3,7 +3,7 @@
 **Decision (the user, 2026-10-31).** bb's plan review (REVIEW_PLAN_DQ1.md, md5 1edd7c26) proved a Kronecker–Hurwitz lemma: Λ(f_N)
 is invariant under every prime twist, so it carries no RH information. That is LY-1's obstruction again.
 
-The user chose: keep DQ-1 open, and "conduct a deep research dive into creative orthogonal approaches". This dive is
+The user chose to keep DQ-1 open and to conduct a deep research dive into creative orthogonal approaches. This dive is
 literature-first and idea-generation. Every idea must pass the FILTER below on paper before anything is computed.
 conjecture1_proved = False. This is not progress on RH unless a gate says so.
 

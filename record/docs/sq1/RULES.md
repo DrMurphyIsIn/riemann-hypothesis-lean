@@ -1,6 +1,6 @@
 # Rules for every sq1 track (read first; they bind)
 
-Context: round SQ-1 (2026-11-05), started on the user's word: build a construction supplying what CORE v18.1's (Sign source over Z)
+Context: round SQ-1 (2026-11-05), started at the user's request (2026-11-05): build a construction supplying what CORE v18.1's (Sign source over Z)
 line says would still escape, plus the preconditions of next1104/he Theorem T. Read sq1/PLAN.md first (it holds the
 targets (α)(β)(γ), (W1)–(W4) and the draft kill test KT-SQ1 v1). CORE.md (v18.1; closure rule now incl. (iii) Weng control, (iv)
 within-family counterfeits, (v) lift blindness) and KT_INDEX.md govern. Nothing is progress on RH unless a kill test is passed;

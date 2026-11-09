@@ -8,9 +8,9 @@ and the hand-off** (pre-close copy out/memo_pre_close_2ec32e24.md). The QC-1 V1 
 claim withdrawn), N1, N2, N3, the gate anchor and bb's B1-is-not-a-KS-pair note, all applied. Pre-edit copy
 out/memo_pre_reviewP3_0e30c2b6.md.
 
-The user's framework, verbatim: "Let's have a positive mindset. Do not fall prey to the limiting belief that RH cannot be proven just
-because this is a notoriously hard problem to solve." and "if you find obstructions then the next step should always be to attempt a
-creative way around the obstruction. Also we should utilize Telperion as much as possible where appropriate."
+The user's framework: a positive mindset, in which the difficulty of the problem is not taken as a reason to believe RH
+cannot be proven; for every obstruction found, an attempt at a creative way around it; and Telperion as much as is
+appropriate.
 
 Labels: PROVED (argument written here) / CERTIFIED (Arb ball arithmetic: Telperion `arb_winding` segment-enclosure winding, or
 python-flint balls) / COMPUTED (float64, scipy/numpy, not rigorous) / CITED-READ (read at source this session, page or section given)

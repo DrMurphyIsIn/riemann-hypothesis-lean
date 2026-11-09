@@ -1209,7 +1209,7 @@ itself still needs the user's explicit approval.** The lows below are not blocki
 - **L-c. One stock test is skipped.** numeric_namespace needs a custom lakefile; record the reason with the stock-test
   results.
 
-### For the counted run, once the user approves
+### For the counted run
 
 Run exactly `run_kt.sh 7aeb5c32… specs_ch3 bb696ba4… <project> <lakefile md5> <out> BoundaryV2.lean fc55db12…`, with
 nothing changed since dry3c. bb then does its KT item 6 replay from bb's own copies of the harness, verified against

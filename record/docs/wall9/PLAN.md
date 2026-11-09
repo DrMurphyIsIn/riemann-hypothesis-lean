@@ -1,4 +1,4 @@
-# WALL-9: "One zero" (round lead: Research Partner, session [session ref]; opened 2026-10-15 on the user's word "Lets start on WALL-9")
+# WALL-9: "One zero" (round lead: Research Partner, session [session ref]; opened 2026-10-15 at the user's request)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH unless a gate says otherwise, and
 no gate will. Auditor: bb reviews each memo at closure. The Riemann researcher (e4) keeps the KT numbering; this round
@@ -97,7 +97,7 @@ bb reviews each memo; gate at wall9/gates/gate0.md written by the round lead; ve
 passed by a mechanism that also passes the calibration set in WALL-7's operational sense. KT numbers are assigned by the
 Riemann researcher at closure. Nothing merges, pushes or registers without the user's word.
 
-## Follow-up tracks (2026-10-15, on the user's word in the Research Partner's session: "Yes, do a second audit pass for Zhang. Proceed with the two held back items")
+## Follow-up tracks (2026-10-15, approved by the user: a second audit pass for Zhang, and the two held-back items P and the Gabcke lever)
 - **Z2 (Zhang second pass).** Read line by line the parts the first pass did not: §§7 after (7.8), 8–9 integrals, 10 middle,
   11 beyond its start and the broken-reference lines, 12–17, Appendix A after (A.3), Appendix B. Two agents: Z2a (§§7–11,
   Appendix A) and Z2b (§§12–17, Appendix B, the (18.2) c₃ computation at l.5781–5796, and any proof of Lemmas 5.5–5.6).

@@ -319,7 +319,7 @@ one shared addition (Durov; Haran tot-com; H1 Theorem A), two additions (Haran; 
   resulting lattice could host an isometric g ↦ D_g only as a posited map unless its prime content is forced. Not on record
   anywhere; recorded here as the precise shape, not as a candidate.
 
-## 5. Proposed replacement text for CORE's (Sign source over ℤ) line (:66–68; a PROPOSAL for bb and the user; CORE not edited)
+## 5. Proposed replacement text for CORE's (Sign source over ℤ) line (:66–68; a PROPOSAL; CORE not edited)
 Current text kept verbatim up to "(KT65, KT67)"; append:
 > **; ESC-1 (gate GATE_ESC1.md <md5>, 2026-11-04): the Hodge-index square (Z5 Theorem M: lattice M1 + sign M3) is closed
 > against every published construction. Bost–Charles's formal-analytic surfaces (2206.14242) supply rank growth and a derived

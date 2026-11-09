@@ -151,7 +151,7 @@ The template of FORMAT §2 is what gen_blocks writes (checked on A_00000 and B1_
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
-## Delta (2026-11-05): C1–C3 applied ✓, ready for the user's publish word
+## Delta (2026-11-05): C1–C3 applied ✓, ready for publication
 
 - **The manifest.** MD5SUMS.txt is now **e42bd3db** and all 59 entries were re-verified. Against the pre-edit manifest
   4564cec8, only README.md (→ 6c7c73a8) and FORMAT.md (→ 2d95042a) changed. bb diffed both against the lead's pre-edit

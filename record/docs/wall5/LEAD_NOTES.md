@@ -309,7 +309,7 @@ general conjecture and what a proof would need beyond N9.1(c) (KERNEL) + the Pla
 - So "support rigidity" is NOT the operative notion for polynomially spaced systems; integer multiplicity costs by itself.
   The discrete conjecture does not bifurcate there. N10's premise is corrected.
 
-## QUEUED NEXT ROUND (user agreed 2026-10-15): formalise Mori's κ-extension on the Liu replay
+## QUEUED NEXT ROUND (on the user's approval, 2026-10-15): formalise Mori's κ-extension on the Liu replay
 - Premise: Liu Thm 21.1 = our kernel-checked `liu_zeta_zero_free`. Target: Mori's Props 3.1 (κ-extension, κ* =
   37495707/50000000) and 4.1 (row count), and the terminal inequality E < −1/(5·10⁹), giving θ = 43747851/50000000.
 - Outcome either way: a kernel-checked improvement to the best QRH constant, or a located error in Mori.
@@ -328,7 +328,7 @@ general conjecture and what a proof would need beyond N9.1(c) (KERNEL) + the Pla
   integer multiplicity costs by itself, and the discrete conjecture stays a single OPEN statement.
 - Side finding: the naive first-order tuning has a branched near-double pole at 2ρ0 − 1 (visible as x^{0.70}); higher
   orders matter. Next for D1: Hilberdink's spacing-free mean-value trick for (H1).
-- **Scope decided by the user (2026-10-15, by name, in bb's session): "Stop after arithmetic."** Phase 2 (kernel-checked rational
+- **Scope decided by the user (2026-10-15, directly to bb): stop after the arithmetic.** Phase 2 (kernel-checked rational
   core, incl. the certified lower bound 11/27550000000 on the premise margin) + a one-page note (analytic steps unverified; a
   κ-extension of the OpenAI Lean = 42-file fork), then CLOSE. Phase 4 (conditional theorem) STRUCK: on the probe interface the
   hypothesis is equivalent to the conclusion (bb's referee). Phase 2b (κ-sweep) NOT chosen. Fork NOT authorised. Contrarian

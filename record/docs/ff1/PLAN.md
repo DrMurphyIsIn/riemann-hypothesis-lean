@@ -1,10 +1,10 @@
 # FF-1: the function-field route, Bombieri–Stepanov over Spec Z (lead, session e4, opened 2026-10-17)
 
-Opened on the user's word, 2026-10-17: "Make one focused bet, the function-field route. Take the Bombieri–Stepanov proof
-of RH for curves and pin down exactly which step needs positivity. Then try to build its analogue for the integers. Our Q2
-memo says the missing piece there is a Riemann–Roch theorem that works scale by scale." and "Fix the kill test before
-starting. The candidate must reproduce Weil's theorem for curves. It must also fail on the Davenport–Heilbronn fake at a
-named step, which is our calibration rule. If it can't do both, we stop early and write up why."
+Opened at the user's request, 2026-10-17. The round's aim: test the function-field route as its single focus, by locating
+the positivity step in the Bombieri–Stepanov proof of RH for curves and seeking an analogue over the integers (the Q2
+memo names a scale-by-scale Riemann–Roch theorem as the missing piece). The kill test is fixed before starting: the
+candidate must reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn fake at a named step (the calibration
+rule); if it cannot do both, the round stops early and writes up why.
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH unless the gate says so, and the
 default verdict is NO (CORE.md closure rule).
@@ -57,7 +57,7 @@ claim about ζ:
 PASS = all five. Each item is checked by the track that owns it (A: item 1's positivity step; C: items 1 and 2
 numerically; B: items 3–5 on paper; D: item 5 against RR-square). A mechanism that fails any item is recorded with the
 failing item named. **Stop rule:** if, at the first gate, no candidate mechanism passes items 4 and 5 on paper, the round
-stops and writes up why (the user's "If it can't do both, we stop early and write up why").
+stops and writes up why (as the user required).
 
 Changes to this section after 2026-10-17 are made only by a dated addendum below it, never by editing it; the md5 of this
 file at opening is recorded in the lead's notes.
@@ -116,8 +116,8 @@ item failed for which candidate, and why, in a form fit for the obstruction pape
 
 ## Addendum 1 (2026-10-17, lead): the geometry session's work is ours
 
-The user, 2026-10-17: "the geometry session that did the October 12 genus and RR-square work is not running anymore and
-has been closed you may take over it's work". So the 2026-10-12 agreement to message that session before steps on
+The user decided on 2026-10-17 that the closed geometry session's work (the October 12 genus and RR-square work) passes to
+this round. So the 2026-10-12 agreement to message that session before steps on
 RR-square ground lapses, and FF-1 owns the g5 / g6 / RR-square threads (gate5/, gate6/,
 ASSESSMENT_RH_2026-10-12.md §10, and the RR-square island [auditor's tree]/rr_square/, which the e9 session
 built on that session's design). Working rule: those files are kept as the historical record. Agents still write new work
@@ -139,7 +139,7 @@ The kill-test section is unchanged by this addendum.
 
 ## Addendum 3 (2026-10-17, lead): the e9 session's work is ours too
 
-The user, 2026-10-17: "the e9 session is also closed. Take over its work". So [local path] auditor's tree is now inherited under
+The user decided on 2026-10-17 that the closed e9 session's work passes to this round too. So [local path] auditor's tree is now inherited under
 Addendum 1's working rule, like [Arda checkout]: kept as the historical record; agents still write new work under
 ff1/<X>/; changes to an inherited file only by the lead or on the lead's instruction, by a dated addendum with a
 pre-edit copy. This covers rr_square/ (memo + Lean island), lemma_s/ (Lemma S steps 0–1, which e9 had been assigned),
@@ -150,7 +150,7 @@ after bb's review. The kill-test section is unchanged by this addendum.
 
 ## Addendum 4 (2026-10-17, lead): track E, Lemma Z over Z
 
-Opened on the user's "Take the next step", after track A (anatomy.md b7e1a84e) named the single positivity step of BS as
+Opened on the user's approval of the next step, after track A (anatomy.md b7e1a84e) named the single positivity step of BS as
 Lemma Z (S8: ψ ∈ L(D), D effective, vanishing orders n_P on Z ⇒ Σ n_P ≤ deg D) and track B (ingredients.md 7c3e9748)
 located the failure over Z at Frobenius, not at positivity. The lead's conjecture to test, labelled CONJECTURED until E
 reports: over Spec Z-bar, Lemma Z is the Arakelov size inequality "a non-zero integer (or integer polynomial value, or
@@ -167,9 +167,9 @@ one-variable method at ψ(x) ≥ c x with c ≤ 0.86441 (theorem), with the many
   BDR-deletion and PT2 (GS fails there because it uses the full integer support, CORE/KT55) and on DH. Deliverable
   E/lemma_z.md. The kill-test section is unchanged by this addendum.
 
-## Addendum 5 (2026-10-17, lead): KT-FF1 v2, approved by the user
+## Addendum 5 (2026-10-17, lead): KT-FF1 v2, approved by the user (2026-10-17)
 
-The user approved this amendment on 2026-10-17 ("Approve as drafted"), after seeing bb's review
+The user approved this amendment as drafted on 2026-10-17, after seeing bb's review
 [auditor's tree]/review_ff1/REVIEW_KTFF1.md (md5 62f2ee00). It supersedes the kill-test section above (:32–63, section md5
 52b37c0d2407d00ec0c4184a935a409e), which stays as written. Pin this addendum by its own section md5, recorded in the lead's
 notes. Text follows, from KTFF1_v2_PROPOSED.md (header line adjusted: now IN FORCE).
@@ -271,9 +271,9 @@ CORE.md :40–44, verbatim (v2026-10-15.11, md5 263fc7da):
 Memos reviewed against the original text are re-read against the amended items: B's verdicts on items 3 and 5, D's on items
 2 and 5, and track E's brief, which must cover all three positivity uses (already sent to E).
 
-## Addendum 6 (2026-10-17, lead): KT-FF1 v2 errata E1, E2, approved by the user
+## Addendum 6 (2026-10-17, lead): KT-FF1 v2 errata E1, E2, approved by the user (2026-10-17)
 
-The user approved both errata on 2026-10-17 ("Apply both"), from bb's record of KT-FF1 v2
+The user approved both errata on 2026-10-17, from bb's record of KT-FF1 v2
 ([auditor's tree]/review_ff1/REVIEW_KTFF1.md, final section, file md5 acb8249a; AI review, NOT an operator read-back). Addendum 5
 stays as written; these two corrections override it where they differ.
 

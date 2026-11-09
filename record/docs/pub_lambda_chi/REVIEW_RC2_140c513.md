@@ -143,7 +143,7 @@ AI review by bb, NOT an operator read-back.
 
 **Verdict:** technically PASS (CONFIRMED) for the new Telperion pin at c6f1e09, and for the #19 rerun at that pin.
 
-**Governance.** Pushing to the public repo is the user's word. bb cannot verify a relayed "Take it to the goal", and bb's PASS is
-technical, not an authorisation. On the earlier push (990d303) the user's word was explicit.
+**Governance.** bb cannot verify the relayed approval, and bb's PASS is
+technical, not an authorisation. On the earlier push (990d303) the user's approval was explicit.
 
 AI review by bb, NOT an operator read-back.

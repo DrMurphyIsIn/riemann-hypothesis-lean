@@ -64,17 +64,17 @@ source = "sq1/GATE_SQ1.md §4"
 
 [[evidence]]
 path = "sq1/GATE_SQ1.md"
-md5_published = "f8b35849cf370fd9913f10b02e62ca61"
+md5_published = "bc4511d2ebdd9935119cbe8b3e1843df"
 md5_original = "f8b35849cf370fd9913f10b02e62ca61"
 
 [[evidence]]
 path = "sq1/PLAN.md"
-md5_published = "8b256d84a9932547dee6d67c1e7f243c"
+md5_published = "5dc1104ba28da03796b87eb4955dd4a2"
 md5_original = "29e839d7e782d35753904c0b636671df"
 
 [[evidence]]
 path = "sq1/RULES.md"
-md5_published = "a6cfdb875e27b14a5879db4422756fe6"
+md5_published = "a790bc0ea057873ab7c057415581ec58"
 md5_original = "22f8466938d6b6913401839fbebe5113"
 
 [[evidence]]
@@ -139,7 +139,7 @@ md5_original = "927d50d45d0bb03b14cd20b94be24046"
 
 [[reviews]]
 path = "sq1/REVIEW_GATE_SQ1.md"
-md5_published = "dab118bdfd10b38a801239d5bcc3bad0"
+md5_published = "48b6857a073e95a70be69f099eba55c3"
 md5_original = "dab118bdfd10b38a801239d5bcc3bad0"
 
 [[reviews]]

@@ -1,6 +1,6 @@
 # Rules for every rk4 track (read first; they bind)
 
-Context: round RK-4 (2026-11-07), started on the user's word ("Take another honest stab at RH"). Read
+Context: round RK-4 (2026-11-07), started on the user's request for another honest attempt on RH. Read
 rk4/PLAN.md first. CORE.md v18.4 (closure rule (i)–(v); the (Sign source over Z) line with its SQ-1 and SQ-2 sentences)
 and KT_INDEX.md v.16 govern. The record's closed obstructions you must check against before proposing anything: NIP-1 Theorem N1
 (state/covariance sign sources = window positivity), the canonical-height mirror (SQ-2: product formula cancels the prime side),

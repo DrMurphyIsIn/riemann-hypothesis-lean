@@ -1,7 +1,7 @@
 # EHC-1 counted run 1: RESULT (lead, 2026-10-25)
 
 **KT AUDIT PASS.** This is the counted run under KT-EHC1 v2 rev 5. The KT was put IN FORCE by the user's approval
-("Approve the counted run", 2026-10-25), after bb's PASS (REVIEW_EHC1_V2 Add.8 1a721c82 and Add.9 c8fb3cde).
+(2026-10-25), after bb's PASS (REVIEW_EHC1_V2 Add.8 1a721c82 and Add.9 c8fb3cde).
 
 - **Command, exactly as pinned:** `run_kt.sh 7aeb5c3272939560aadb75bc846fb44f specs_ch3 bb696ba486aedf1660286798cf519b2a
   ehc1/lean 560fbda356eba90d77d10931292ab47a counted1 ehc1/lean/BoundariesOfClassChallenges/BoundaryV2.lean

@@ -16,7 +16,7 @@ conjecture1_proved = False. All the work is AI work. Nothing here is progress on
 
 ## Verdict: the quasicrystal lens is faithful but gives no leverage. NO on all four tracks
 
-**The user's question.** "In it I see the refraction of the quasicrystal": is there a quasicrystal or moiré property that
+**The user's question**, prompted by seeing a refraction of the quasicrystal in it: is there a quasicrystal or moiré property that
 ζ has (under RH) and every calibration fake lacks, and that is not RH restated?
 
 **What WALL-6 found.**

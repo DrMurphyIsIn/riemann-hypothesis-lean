@@ -27,8 +27,8 @@ Within k = 6 the parameter space is swept on both sides (sextic note s.7): kappa
 only free parameters left and together they are worth 4.3e-5. The only lever that moves the constant by more
 than hairs is the symbol order k. So the kill test for any future QRH-route proposal: "does it change k, or
 escape the low-side law sigma0 = 11/12 - ell/4 + (5 ell - 1)_+/8 and the high-side witness-count bin?" If not,
-it is a hair, and the standing rule "no numerical chase of Lambda" applies. The operator's "Stop after
-arithmetic" on Mori is consistent with this test.
+it is a hair, and the standing rule against a numerical chase of Lambda applies. The operator's decision to stop Mori after
+the arithmetic phase is consistent with this test.
 
 ## 2. Is the k-lever really blocked? (checked what I could)
 

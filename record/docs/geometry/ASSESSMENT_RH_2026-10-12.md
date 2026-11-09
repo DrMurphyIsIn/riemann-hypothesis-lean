@@ -764,7 +764,7 @@ non-integral Haar degree), Hecke-stable, whose existence is proved without refer
 filter, and its degree must be separable from the scale. Nothing in reductive groups, their covers, Eisenstein series,
 Rankin-Selberg periods, complementary series, de Branges spaces or Lax-Phillips systems has these properties.
 
-## 11. Gate 6: transporting Weil's proof (owner: "dive deeper", 2026-10-12)
+## 11. Gate 6: transporting Weil's proof (at the owner's request to go deeper, 2026-10-12)
 
 Every gate converged on one fact: over F_q the sign comes from the Frobenius-graph form (Hodge index on C×C), and the
 de Branges family conjecturally degenerates into it as d → 0; the number-field counterpart lacks only a positivity source.
@@ -963,7 +963,7 @@ is its line).
 * e9 agrees on the lift correction (the formulation has content only with local blocks; the non-decaying zero-measure coupling
   is why local blocks fail on the plain line). Its reading of the agent's candidate: a complex with the scaling line as
   vertices and the prime shifts, i.e. the Frobenius correspondences Ψ(p), as edges is a combinatorial shadow of CC's
-  arithmetic-site square, with infinite valence at every vertex (one edge per prime). **Next check (started 2026-10-13 on the owner's "Proceed"; agent g7-edges, memo `gate7/g7_prime_edge_complex.md`):**
+  arithmetic-site square, with infinite valence at every vertex (one edge per prime). **Next check (started 2026-10-13 on the owner's approval; agent g7-edges, memo `gate7/g7_prime_edge_complex.md`):**
   does the star form at u (the local terms touching u, truncated to the window) have exactly one positive direction, and do
   the star contributions sum to W with no residual coupling? If the per-star count fails, the per-place symbol computation
   suggests it fails through the periodic prime symbols.
@@ -1058,7 +1058,7 @@ complex, and signed-graph frustration. Local exact lifts exist cheaply and the d
   (principal divisors with Σφ = 1 and a product-formula relation), failing for DH; the perturbation test shows the relation
   count is the only place it can fail.
 
-## 13. Gate 8: the construction (owner "proceed", 2026-10-13)
+## 13. Gate 8: the construction (on the owner's approval, 2026-10-13)
 
 With "RR-□ on every window ⇒ RH" kernel-checked on main (#711, #712) and `collapse` showing that existence alone is free, the
 open content is a construction. The one existing candidate object is Connes-Consani's square of the arithmetic/scaling site.
@@ -1173,7 +1173,7 @@ not reviewed).**
 
 ## 14. Gate 9: constructing a geometry meeting the three-way obstruction (owner, 2026-10-13)
 
-Owner: "Can you build a new geometry that meets all three requirements?" (SCALE-1: connected scaling family with multiplier e^t;
+The owner asked for a new geometry meeting all three requirements (SCALE-1: connected scaling family with multiplier e^t;
 geometrically preserved nef cone; non-toric H¹). Framing: meeting the three is NECESSARY, not sufficient; a construction that
 meets them but inserts Weil's form by definition is worthless by `collapse`. Shared brief `gate9/BRIEF.md` with guards G1 collapse /
 Lemma B, G2 positions filter, G3 DH, G4 archimedean band, G5 twist invariance on the Bohr torus (Riemann's LY-1 obstruction:
@@ -1494,7 +1494,7 @@ Report corrected (v26): Theorem Q scope and case count; weight lemma restated (p
 Lemma C restated (Hodge-metric conformality; discreteness; per-prime phases allowed); gate-10 end term scoped to Haar / flow
 regularisation. conjecture1_proved = False.
 
-## 18. Gate 11: "try harder" (owner, 2026-10-13)
+## 18. Gate 11: a harder attempt, at the owner's request (2026-10-13)
 
 Three attacks opened by the review corrections and TWOLEG (`gate11/BRIEF.md`): (A) derive Δ², the one missing derived Gram entry,
 geometrically (CC's tangential Id_ε, zeta/heat-regularised self-intersection on the adele class space, Arakelov/admissible
@@ -1540,7 +1540,7 @@ Riemann session (cross-session AI, not human) independently confirmed two (A) nu
 −5.3721834 and Lévy−character scheme gap = π/2 + 2 log 2 = 2.9570907. Theorem N independent review: Riemann referee running at the
 user's request (report → referee/thmN/report.md); verdict pending.
 
-## 19. Gate 12: canonical extension across u = 1 (owner "execute", 2026-10-13)
+## 19. Gate 12: canonical extension across u = 1 (on the owner's approval, 2026-10-13)
 Two agents (`gate12/BRIEF.md`): (12.1) extension theory: is the δ-ambiguity intrinsic (scaling degree / Epstein-Glaser), can
 Fourier self-duality, the functional equation, RG covariance, Hecke equivariance or positivity pin the δ coefficient with a sign,
 and how load-bearing is it for λ_min on windows; (12.2) the Connes-Moscovici prolate wave operator as a canonical archimedean
@@ -1617,7 +1617,7 @@ constructions (an analytic proof need not supply Δ²). Review labels: two co-au
 (review_obstruction/coauthor_check*.md) + e9 independent cross-session AI review; NO human review. pdf + tex only; CLAIMS.md
 unpublished (local paths); G:/R:/E: paths cited as unpublished working notes. conjecture1_proved = False.
 
-## 22. BRIDGE (Riemann, user-requested "bridge past" the obstruction; same-session AI, unreviewed unless noted)
+## 22. BRIDGE (Riemann, requested by the user, to get past the obstruction; same-session AI, unreviewed unless noted)
 B1 theta-square (bridge/B1/theta_square.md): NO. FF calibration fails for every honest rank-2 lift (vdG-S rank-2 bundles:
 χ affine in n, B ≡ 0, 0/20 curves; graded Sym^n = C × P¹: world-independent Gram, G2/G3/G5 fail); only pr₁_* O(nD) calibrates (20/20,
 fakes fail) and that IS C × C (Leray), needing the second leg as a curve over the first leg's function field, impossible over Q
@@ -1642,7 +1642,7 @@ simple zeros + Σ|L′(ρ)|⁻² = O(T); Suzuki Thm 1, FRS Prop 6.3 for ζ) are 
 quantisation) does the H² pole collide with H⁰ at ½, giving the double central pole that carries the sign. Sign = H⁰/H² pole data
 (cf. gate 4); RH content is in the zero sum, which the sign does not control.
 
-## 23. SEARCH-2 (Riemann, user "keep searching"; same-session AI, unreviewed unless noted)
+## 23. SEARCH-2 (Riemann, on the user's request to keep searching; same-session AI, unreviewed unless noted)
 M1 multiplicative positivity (search2/M1/mult_positivity.md): NO. Infinite divisibility (product-closed) holds only for
 σ > 1, where it ⇔ log-coefficients ≥ 0 (positive Euler product): EP5 fails (b(36) = −2) but FK1/4/5 pass ⇒ FF-calibration kill.
 In the strip ID fails for ζ itself (continuation past s = 1 subtracts the li density; Lévy measure signed, negative on

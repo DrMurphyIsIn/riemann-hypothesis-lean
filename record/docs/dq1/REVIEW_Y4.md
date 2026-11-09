@@ -183,7 +183,7 @@ y4_onset_refine.py (M = 480 part) and y4_finite_lemmas.py in bb's scratch direct
 - **The §3 table** was spot-checked against REVIEW_S4, S2 and S1 (DELTA) and REVIEW_P2. It is not re-derived. No row contradicts a bb verdict.
 - **Process.** Y0/matrix_v2.md is now **da0c2481**. My REVIEW_Y0 reviewed 0b6d5a01, so Y0 changed after review. Flag it for a delta if the change touches §3 Q1 or §4.
 
-## 6. KT-LF (numbering is the user's call): SOUND as a review guard after four edits
+## 6. KT-LF: SOUND as a review guard after four edits
 
 1. State the NG (d) clause conditionally: "if 𝒦 is operator-norm continuous along backward heat or Blaschke moves, it cannot be coercive at ζ". Do not say "positivity must be exact".
 2. Drop the Pólya homotopy from the (d) clause, since accumulation at t = 1 is unproved. Keep it as an NG (c) domain fake.

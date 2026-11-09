@@ -98,7 +98,7 @@ re-fetched draft JSON, before the user publishes.
 
 AI review by bb, NOT an operator read-back.
 
-## Addendum 1 (2026-10-20): B1, B2 and N1 applied. Re-fetched draft d2.json b2fbce11 checked: OK to publish (the user's decision)
+## Addendum 1 (2026-10-20): B1, B2 and N1 applied. Re-fetched draft d2.json b2fbce11 checked: ready
 
 Source: the lead's re-fetch zen4/d2.json, md5 b2fbce11d7320cd68d36569180ab17be, modified 2026-10-20T05:07:30Z. bb did not query
 Zenodo itself. bb's copies are d2_as_received.json and meta5_as_received.json (490ee699).

@@ -1,6 +1,6 @@
 # Rules for every sq2 track (read first; they bind)
 
-Context: round SQ-2 (2026-11-05), started on the user's word: BUILD the target SQ-1 made precise (CORE v18.2, (Sign source
+Context: round SQ-2 (2026-11-05), started at the user's request (2026-11-05): BUILD the target SQ-1 made precise (CORE v18.2, (Sign source
 over Z), SQ-1 sentence; gate sq1/GATE_SQ1.md f8b35849): a pairing defined from the primes, of finite rank at each level, converging
 pointwise to −R, with an archimedean part fixed by the geometry and the right sign. Read sq2/PLAN.md first. KT81
 (KT-SQ1 v2.1, sq1/PLAN.md §3) applies by reference, with the SQ-2 items in PLAN §3. CORE.md v18.2 (closure rule incl. (iii)–(v))

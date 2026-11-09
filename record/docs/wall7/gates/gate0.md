@@ -1,7 +1,7 @@
 # WALL-7 Gate 0 (lead, session e4), 2026-10-15. Tracks W, R, I, T reviewed by bb (all PASS); gate wording per bb's notes; CLOSED on bb's record of the final md5
 
-conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened on the user's word
-"Launch another attack at the newly defined wall"; plan wall7/PLAN.md.
+conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened at the user's request
+for another attack at the newly defined wall; plan wall7/PLAN.md.
 
 - **Tracks (final md5s; bb-reviewed versions and pre-edit copies in each track's out/).** R (degree rigidity)
   wall7/R/rigidity.md, md5 0a9734ecde9ddd823f25c0c8a2c6b780 (815 lines), bb PASS twice; I (integrality)

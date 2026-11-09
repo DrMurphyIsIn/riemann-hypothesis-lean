@@ -4,7 +4,7 @@ Revision v5 re-pins the atlas to v2 (ef00b652) and tightens the region-B height 
 02bc5289); pre-edit copy out/SYNTHESIS_pre_v5.md (3f101988). Revision v4 fixed §2's counterexample-region sentence (bb's binding item, REVIEW_SYN1 fadda8ca: region B lies OUTSIDE the
 zero-free regions; the lead's error since v1) and the §6 pointers; pre-edit copy out/SYNTHESIS_pre_v4.md (e0404977). Revision v3 applied bb's v2 delta residuals R1–R3 and three minor points (REVIEW_SYN1 d6ea7b36; pre-edit copy out/SYNTHESIS_pre_v3.md,
 9d8eb46a). Revision v2 applied bb's REVIEW_SYN1 ([auditor's tree]/review_syn1/REVIEW_SYN1.md, md5 dcf5f0b6; AI review, NOT an operator read-back)
-binding items S1–S10 and minor items M1–M8, on the user's instruction ("Apply all"). The user also decided that the "one wall"
+binding items S1–S10 and minor items M1–M8, on the user's instruction. The user also decided that the "one wall"
 observation stays in this synthesis and does NOT enter CORE's standing-obstruction list. Pre-edit copy: out/SYNTHESIS_pre_v2.md
 (e6b481db). §4 cites only joins bb graded SUPPORTED, now labelled in atlas v2.
 

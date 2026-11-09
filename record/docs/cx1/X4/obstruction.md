@@ -142,11 +142,11 @@ two-prime needle, X5's 226 outer bounds, the remaining X1b witnesses. Where only
 
 ## 1. The question, and why only the class form has content
 
-The round opened on the user's word (PLAN.md e45cf3fa :5–8, the plan of record; unchanged since 92ffcd4d; quoted):
+The round opened at the user's request (PLAN.md e45cf3fa :5–8, the plan of record; unchanged since 92ffcd4d; in paraphrase):
 
-> "Then attack the WW-1 inequality directly as the single crux ... set a kill test first, as before, then run a narrow search for any
-> multiplicative or integrality inequality that beats the radical bound at even one window beyond 2L = 1.07. Failing that, it would
-> prove that no inequality of this type can, which would itself be a publishable obstruction."
+> attack the WW-1 inequality directly as the single crux, with a kill test first, then a narrow search for any
+> multiplicative or integrality inequality that beats the radical bound at even one window beyond 2L = 1.07; failing that,
+> prove that no inequality of this type can.
 
 The crux it refers to is WW-1's (gate0.md bf01c550 :126–129, "What would change the verdict", quoted):
 
@@ -159,7 +159,7 @@ The first thing the lead did, and the thing this memo stands on, was to notice t
 beyond 2L = 1.07" has a trivial reading and a contentful one. The trivial reading is "certifies that ζ's window form is positive at some
 2L > 1.07". That is exactly what W4's staged pipeline does, window by window (KWin3's 2L ≤ 1.05 and 1.07 are local, same-session,
 unreviewed, ungranted; PLAN :17–18), and KT-WW1 v2 item 6 names it banking: by the recorded 2026-10-11 decision a per-window certificate
-of ζ's own form carries no information about the zeros. So the user's "no inequality of this type can" cannot be about certificates; it
+of ζ's own form carries no information about the zeros. So the user's requested obstruction (no inequality of this type can succeed) cannot be about certificates; it
 has to be about *arguments*, and an argument that works for ζ because of which properties ζ has is, by definition, a theorem about every
 object with those properties. That is PLAN §2's reframing (PLAN :25–29):
 
@@ -184,7 +184,7 @@ must be read with (PLAN :206–209, the scope sentence, approved by the user 202
 > "no inequality whose premises are properties shared by a certified fake in C_P reaches past B(P)", and it can NOT deliver the
 > unqualified "no multiplicative or integrality inequality can". The gate will not report the class form as the unqualified one.
 
-So the user's sentence "no inequality of this type can" is, on the record, deliverable only as: *no inequality whose premises are shared
+So the user's requested obstruction is, on the record, deliverable only as: *no inequality whose premises are shared
 by a certified fake in C_P reaches past B(P)*. The reason is not caution for its own sake. An argument that uses the fact that ζ's
 coefficients are all 1 — that the prime side is *the* comb Λ — is not refuted by any fake, because no fake has that comb. Such an argument
 is Type (B); it is tested by KT-WW1 v2's items (non-circularity, non-banking, the d = 1 step named), not by barriers. What barriers decide
@@ -332,7 +332,7 @@ diverging from X1b's own membership table and from the in-force table (PLAN :160
 memo follows the table and the in-force text, as bb's X4-B2 directs. Under X1b's wording Gdiv and family (b) would fail Γ, {S, R} would
 have no fake on record, and {S} and {I, S} would collapse in degree 1 by Soundararajan — 8 undetermined nodes instead of 9. No erratum is
 needed: KT-CX1 v2 already reads Γ as CORE does.) **"Ramanujan" is fixed by erratum
-Ec2** (PLAN.md e45cf3fa Addendum 4, :289–296; proposed by bb in REVIEW_X1b, put to the user verbatim, approved 2026-10-18 "Apply Ec2",
+Ec2** (PLAN.md e45cf3fa Addendum 4, :289–296; proposed by bb in REVIEW_X1b, put to the user verbatim, approved 2026-10-18,
 RECORDED by bb in REVIEW_KTCX1.md), quoted:
 
 > In KT-CX1 v2 Addendum 1 §A, 'Ramanujan' means a(n) ≪ n^ε (CORE :13–18); the Euler-product growth clause is not a lattice property (it
@@ -608,7 +608,7 @@ CERTIFIED combs, not L-functions: **this bars inequalities, not objects**, and t
 ## 4. The positive content: rigidity (X5 RECORDED b579e2c9; REVIEW_X5 248662d2; the lead's note b8a3b17a)
 
 The ledger's "ζ's comb is pinned to 1e−7 … 1e−30" can be read as a defeat or as a structure. The lead's design note read it as a structure
-("use this to our advantage", the user's words, as relayed), and X5 made it precise. bb checked Lemma A, Lemma B and the Theorem step by
+(at the user's relayed suggestion to turn it to advantage), and X5 made it precise. bb checked Lemma A, Lemma B and the Theorem step by
 step, re-evaluated one of the 226 certificates with independent code (L = 0.45, odd block, −e₂: 10 digits), raised one binding item (X5-B1,
 below) and supplied the density proof; revision 1 (b579e2c9) applies them and is of record. No number changed between the versions.
 

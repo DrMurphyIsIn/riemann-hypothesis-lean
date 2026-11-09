@@ -1,8 +1,8 @@
 # MQ-1: Meyer-set (quasicrystal) structure in large-value sets (lead: Riemann researcher, [session id], 2026-10-18)
 
 conjecture1_proved = False. Nothing in this round is progress on RH: a zero-density bound never gives N(σ, T) = 0 (CORE's (W)). All
-work is AI work; reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs. Opened on the user's word, 2026-10-18:
-"How can we improve it even further? Can we use quasicrystals?", then "Set it up". Order: the kill test is fixed (bb review, user
+work is AI work; reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs. Opened on the user's request, 2026-10-18, to try
+quasicrystal methods for a further improvement. Order: the kill test is fixed (bb review, user
 approval) before any track runs. LV-1's V0c (from-source Mathlib) and V0d (mathematical read) are still running; MQ-1 builds on the
 external 39/17 result only as a target to beat, never as an input it relies on, until those land.
 

@@ -47,7 +47,7 @@ zero to empty.
     counted at σ0 = 0.6. Every count quoted uses these exact cutoffs. Moving σ0 across a knife edge changes that count by
     exactly one: EP5 at 0.8 → 0.7995 goes 15 → 16 (t ≤ 200); DH at 0.6 → 0.6001 drops that zero.
 
-## Paper v1.1 consequences (v1.2 candidates; release is the user's call)
+## Paper v1.1 consequences (v1.2 candidates)
 - **B12 and kill test 13.** Replace them with bb's review_wall1_A §5 text: specificity reaches the line only in
   measure, and kill test 13 needs "pointwise, not only in measure".
 - **B1. Proposed v1.2 text:** "35 off-line zeros with 0.5001 < σ ≤ 1.2, 0 < t ≤ 200 (float argument principle,
@@ -65,7 +65,7 @@ zero to empty.
 (The obstruction paper does NOT use arb_dh winding. Its DH zero 0.8085+85.70i is a findroot value, and its
 l.102 "arb-bracketed" refers to FF Toeplitz floors.)
 
-## Other released artifacts needing correction (the user's decision)
+## Other released artifacts needing correction
 - **Newman v1.0.0 and v1.1.0, and QRH-Liu v1.1.0.**
   - They state "4 off-line DH zeros to height 300"; the true count is 5. The missing zero is
     ρ = 0.8695305796 + 240.4046723514i.

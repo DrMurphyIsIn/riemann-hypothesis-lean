@@ -6,7 +6,7 @@
 - **The primary run** (built-in `lake comparator --paranoid`) is **INSPECTED**. bb received the byte-exact bundle
   bb_bundle_rj.tar.xz: b64 034d2aba, xz e604b73d (13,912 B), 16 files, all matching its MD5SUMS and the reported md5s. bb read every
   file in full, including the four scripts (§6).
-- **The Telperion-spec standalone run** (relayed with the user's approval in bb's session) is COMPLETE and **INSPECTED** (§7).
+- **The Telperion-spec standalone run** (relayed, with the user's approval) is COMPLETE and **INSPECTED** (§7).
   bb received the byte-exact bundle bb_bundle_rjspec.tar.xz: b64 393196b7, xz a298764f (6,368 B), 6 files, all matching, all read.
 
 ## 1. Source and setup

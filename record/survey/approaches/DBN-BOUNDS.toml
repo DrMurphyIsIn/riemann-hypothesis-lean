@@ -122,12 +122,12 @@ earlier_md5 = ["5376b1815d60cbeea289fd08a150d576"]
 
 [[evidence]]
 path = "geometry/ASSESSMENT_RH_2026-10-12.md"
-md5_published = "47c01216b82c0b1da8b2fb25b6f72ceb"
+md5_published = "f450708c0be74b450aa3ca5bb34a9f1a"
 md5_original = "0a7b8d93302dd2d2583a588d17543c60"
 
 [[evidence]]
 path = "synthesis/SYNTHESIS.md"
-md5_published = "3e552900f83b2d77493f8920b55139d5"
+md5_published = "34b2818c59e6aaf483da2bb2497199c1"
 md5_original = "77d6840902dcc3704e5d958741334c4c"
 
 [[reviews]]

@@ -98,7 +98,7 @@ for EVERY fake that lacks one of them.
     test of where ζ-specificity shows in Li.
   - Document the API in H/README.md.
 
-### Telperion (added at the user's request: "use Telperion to its full extent")
+### Telperion (added at the user's request for full use of Telperion)
 - **T. Telperion certification** (T/; branch wall2/telperion-fakes in [Arda checkout], unpushed).
   - Arb-certified zero zoo: extend arb_dh to EP5/EPQ2, certify the named off-line zeros, and certify the EP5 off-line
     counts at t ≤ 200. This upgrades paper claim B1.

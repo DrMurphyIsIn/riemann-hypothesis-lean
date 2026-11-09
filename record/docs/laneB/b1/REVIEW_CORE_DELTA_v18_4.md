@@ -60,7 +60,7 @@ The version line is a template, to be dated only on the user's approval.
 - Stale working files are to be amended with dated notes: SCOUT T1a, AUDIT's HAR-1 line, DYSON's ≈30 → 44 and its coefficient-family
   law, and tower :220.
 
-## Required before it goes to the user
+## Required before it is applied
 1. **P-1:** keep the SYNTHESIS / not-a-theorem label on the universal claim and state its range.
 2. **P-2:** scope (iii)'s fake-failure sentence to the five-object zoo, with PASS-below on the grid only, and C.11 as ζ's theorem.
 3. **Nit:** the (i) "no weight" qualifier.

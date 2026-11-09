@@ -1,4 +1,4 @@
-# WALL-8: "Siegel first" (lead for this round: Research Partner, session [session ref]; opened 2026-10-15 on the user's word "Start the new assault")
+# WALL-8: "Siegel first" (lead for this round: Research Partner, session [session ref]; opened 2026-10-15 at the user's request for a new assault)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH unless a gate says otherwise, and
 no gate will. Auditor: bb (bb) reviews each memo at closure, as for WALL-1..7. The Riemann
@@ -74,7 +74,7 @@ relative divisor). Three tracks, one agent each, memos under wall8/<X>/.
   energy inequality (wall5/D1/frontier.md §D.1): both are quadratic positivity statements; is either a special case
   of the other? Deliverable: B/divisor_positivity.md.
 
-## Track T (added 2026-10-15 on the user's "Proceed", after B closed)
+## Track T (added 2026-10-15 on the user's approval, after B closed)
 - **T (PP(γ₁) computed check).** Build B §5.3's PP(γ₁) and sieve to 10^9 (≥ 2 seeds) in the wall5/D1 pipeline:
   N-error slope vs the predicted θ_ms ≤ 1/4 / θ_pw ≤ 2/5, M-slope vs the predicted 1/2 from the poles, random-phase
   and unselected controls, and a float pole check of F_m near ρ₁. COMPUTED only; it says nothing about condition C1

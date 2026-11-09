@@ -6,7 +6,7 @@
 - orth1/PLAN.md **653a920c** (63 lines, read to EOF).
 - orth1/RULES.md **21e04f36** (34 lines, read to EOF).
 
-## Verdict: the direction (§0) is right and the draft is close. Item 4 is NOT tight enough as written ("with the reason stated" admits a heuristic). The early stop needs scope, a proof label and bb's check. Item 2 lacks the K1 clause that SQ-1/SQ-2 found decisive. FIT for the user once O1–O5 are in
+## Verdict: the direction (§0) is right and the draft is close. Item 4 is NOT tight enough as written ("with the reason stated" admits a heuristic). The early stop needs scope, a proof label and bb's check. Item 2 lacks the K1 clause that SQ-1/SQ-2 found decisive. FIT once O1–O5 are in
 
 ### O1 (required): item 4 must be by PROOF, with the mirror in Theorem M's scope and SQ-2's other theorems named
 
@@ -91,7 +91,7 @@
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
-## Delta (2026-11-05): PLAN v2 b6185698 (diffed against PLAN_v1_653a920c.md) and the lead class files; PASS, FIT for the user
+## Delta (2026-11-05): PLAN v2 b6185698 (diffed against PLAN_v1_653a920c.md) and the lead class files; PASS, FIT
 
 - **O1 ✓.** Item 4 is BY PROOF. The mirror is in its proved scope: metric Theorem M plus cm B / kun K / lam F. A non-admissible or
   fitted escape counts as KT1. (Precision), (Phase), (Reach), AH and KT73 are named.

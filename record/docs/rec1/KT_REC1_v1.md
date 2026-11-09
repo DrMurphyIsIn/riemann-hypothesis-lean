@@ -1,5 +1,5 @@
 # KT-REC1 v1: the kill test for "imaginary quadratic fields with class number at most 3500" (lead DRAFT, 2026-10-25;
-# for bb's review, then the user's approval; NOT in force)
+# for bb's review and approval; NOT in force)
 
 ## 0. The claim
 

@@ -24,7 +24,7 @@
 - No lake of any kind, no git, and `df -g /` was checked before each build (68 → 61 GB free).
 - No team file other than this one was written.
 
-## Verdict: PASS. KT-DHZ1 item (6) is complete and items (1)–(5) and (7) are met. The round is ready for the user's read-back (item (8)) and a KT number
+## Verdict: PASS. KT-DHZ1 item (6) is complete and items (1)–(5) and (7) are met. The round is ready for the closing read-back (item (8)) and a KT number
 
 There are no blocking findings. Four precision notes follow (F1–F4); none affects a theorem or a verdict.
 

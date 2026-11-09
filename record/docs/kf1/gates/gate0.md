@@ -7,7 +7,7 @@ Auditor), NOT operator read-backs, scoped as each record states.
 
 **NO.** No candidate passes KT-KF1 v2. K1's fourteen natural invariant regions each fail a named item on paper (item 8 below),
 and K1(f) shows that any kick-step invariant needs the data at the precision of S_K's tolerance law (item 5). The round stops on K1, by the user's ruling of 2026-10-18
-(option (A), "Stop now on K1", on bb's recommendation, REVIEW_K1.md 7f255cbe): stop clause (b) fires for the natural invariants
+(option (A), stop now on K1, on bb's recommendation, REVIEW_K1.md 7f255cbe): stop clause (b) fires for the natural invariants
 that fail item 3 (relabellings), and clause (d), included by the user, is reached in substance — K1(f) shows the flow's relative
 conditioning with respect to the data is 1/λ_min (PROVED, F2), so a kick step needs the atoms at the relative precision of S_K's
 tolerance law, W2 §3's wall. Clause (a) did NOT fire: the kick is localised, exactly at the touched entries (K1 K3). No K0 was run

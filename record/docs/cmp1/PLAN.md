@@ -1,6 +1,6 @@
-# CMP-1: tenth-discriminant bounds, approach by approach (v3.1; KT-CMP1 v1 (§4) IN FORCE: the user's approval, 2026-10-25)
+# CMP-1: tenth-discriminant bounds, approach by approach (v3.1; KT-CMP1 v1 (§4) IN FORCE on the user's approval (2026-10-25))
 
-Follow-on (the user, 2026-10-25): CMP-2, with the target "the best unconditional, Heegner-free bound, kernel-checked".
+Follow-on (the user's decision, 2026-10-25): CMP-2, aiming at the strongest unconditional Heegner-free bound with a kernel check.
 
 v3.1 applies bb's REVIEW_CMP1_STEP0 Add.1 (20563c58): S1 Silberman moved to E; L1 Larsson marked "Banks + LZZ".
 v3 restructures after step 0 (STEP0_INVENTORY.md 7f43391e; bb REVIEW_CMP1_STEP0 e615b306). Most approaches already have
@@ -10,7 +10,7 @@ v2 applies bb's REVIEW_CMP1_PLAN (c8bcc87e): F1 (normal-form column, one optimis
 all nine fields plus h > 1 controls, degradation test, per-row targets), F3 (row I additions; D0 is always an UPPER bound), and
 the smaller points. Pre-edit copy: PLAN_v1_14d459f5.md.
 
-## 0. Why, and what the user asked
+## 0. Why, and the user's decision
 
 Tao's challenge post (refs: cn1/refs/tao_post_2026-10-25.html, md5 cc631586) gives five purposes. The second is the
 centre of it: "By performing this exercise on each of the different writeups, we obtain a way to compare the 'strength' of each
@@ -19,7 +19,7 @@ the bounds obtained from a given method end up being rather large are still scie
 worth reporting". His 10-20 comment (698471) says the QRH routes are "using much more powerful machinery. I would definitely be
 interested in seeing what other approaches give".
 
-The user's decision, 2026-10-25: make this the next real project. For each approach, extract the tenth-discriminant bound under
+On the user's approval (2026-10-25), this became the next project. For each approach, extract the tenth-discriminant bound under
 our usual checks, and report negative results too. Agents start after the Wed 2026-10-28 16:00 ET reset; until then the lead
 plans and does step 0.
 
@@ -144,7 +144,7 @@ D0 is small enough to finish (purpose 1).
 1. **Now, lead only:**
    - step 0: the thread inventory at source (raw HTML, alt-text formulas), pinned source md5s, the R-CS/R-inert module;
    - this PLAN and KT to bb, then the user;
-   - REC-1 stays PAUSED (the user's word, 2026-10-25), with its PIDs SIGSTOPped.
+   - REC-1 stays PAUSED (the user's decision, 2026-10-25), with its PIDs SIGSTOPped.
 2. **After 2026-10-28 16:00 ET**, one agent per group, within the < 10 guideline:
    - cmp-C: Banks, 4 sub-rows;
    - cmp-D: Kerr;

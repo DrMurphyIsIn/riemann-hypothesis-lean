@@ -1,4 +1,4 @@
-# Proposed record entries from ORTH-2 pole (for the lead, bb and the user's word; NOT applied anywhere)
+# Proposed record entries from ORTH-2 pole (NOT applied anywhere)
 
 Source: pole/MEMO.md (this directory), revision 2 after bb REVIEW_ORTH2_POLE 680ac511 (P-1..P-3 and nits). AI work. Pre-edit copy:
 CORE_DELTA_PROPOSAL_e931bb8e.md. Proposed for the user's word only after the memo fixes (now applied).

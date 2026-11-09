@@ -3,8 +3,8 @@
 ERRATA (record corrections only, no verdict change): 2026-11-07, two stale V4 status cells updated to bb's V4(a2) PASS (row :38, and §3); pre-edit copies GATE_RK4_9c989bce.md and GATE_RK4_166abfb4.md.
 
 KT-RK4 is PLAN.md §4 (ac2dc7ae), IN FORCE, with the Phase II additions in PLAN_II.md §3 and §5 (72579e68; bb PASS). It was put in
-force under the user's standing approval of 2026-11-06, as an internal step. Phase II was opened on the user's words "Dig deeper and
-try variations on this theme" and "Good work deeper". The PREREG log is PREREG_LOG.md.
+force under the user's standing approval of 2026-11-06, as an internal step. Phase II was opened at the user's request to dig deeper and
+try variations, and V4 on the user's further approval. The PREREG log is PREREG_LOG.md.
 
 Nothing here is progress on RH. conjecture1_proved = False. Gate default: NO. This draft goes to bb before anything enters the record.
 

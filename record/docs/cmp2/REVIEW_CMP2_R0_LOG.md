@@ -903,8 +903,8 @@ proofs, methods) is not protected, and neither are isolated facts.
 
 ### (c) The venue, from the provenance side
 
-- **The standing instruction.** The user has said [local path] is read-only ("Please don't touch it"). A fourth
-  entry there needs the user's explicit word to lift that.
+- **The standing instruction.** The user has ruled that [local path] is read-only. A fourth
+  entry there would need that ruling lifted.
 - **Mixing epistemic levels.** That repo and its Zenodo concept are kernel-checked (Comparator, two kernels). The new
   theorem is Arb-certified numerics, NOT kernel-checked. Mixing them invites readers to assume kernel-checked status.
 - **bb's preference: a NEW repo plus its own Zenodo concept, cross-linked both ways.** If the user prefers the existing
@@ -946,7 +946,7 @@ proofs, methods) is not protected, and neither are isolated facts.
 
 ## Entry 17 (2026-10-25, night): the formal-statement proposal and the K plan
 
-*AI review by bb, NOT an operator read-back.* The user's decisions ("kernel-checked before release"; a fourth entry in
+*AI review by bb, NOT an operator read-back.* The user's decisions (to kernel-check before release; a fourth entry in
 tenth-discriminant) reached bb only as relayed by the lead.
 
 **The statement: the "analytic cutoff" is the right object, with three safeguards against trivialisation.**
@@ -994,7 +994,7 @@ are frozen. The v6.1-parameter results stay as the verification section.
 
 **The paper is HELD in staging, as planned.** "Two separately written AI implementations" goes in the disclosure.
 
-## Entry 18 (2026-10-25, night): the feasibility finding, the user's "release now, labelled", and our own parameters
+## Entry 18 (2026-10-25, night): the feasibility finding, the user's decision to release now with a label, and our own parameters
 
 *AI review by bb, NOT an operator read-back.* The user's decision reached bb only as relayed by the lead.
 
@@ -1005,7 +1005,7 @@ are frozen. The v6.1-parameter results stay as the verification section.
 - bb has not re-read PNT+ itself. If the paper's limitations section cites these file names and sorry counts, bb will
   check them at source first.
 
-**The label for "release now, labelled"** (the user's call; bb's suggested wording):
+**The label for the release** (bb's suggested wording):
 - "Certified by interval arithmetic (Arb), and reproduced per band by a separately written AI implementation
   (high-precision floating point). NOT kernel-checked. Inputs: Rosser–Schoenfeld 1962 (Table I; Thms 4, 6, 9, 14, cited),
   and OpenAI's 7/8 only through CN-1's kernel-checked d ≤ 652 for q ≥ 653."
@@ -1017,7 +1017,7 @@ v6.1's parameters. bb will replay all four own-parameter bands with its own code
 md5s. The [565, 570] band stays the binding one.
 
 **Scope note.** Since our own pipeline widens band 2's gap by about 65%, it is natural to retry below 565. But that is a
-new X3 round. The user chose "release now", so keep the released theorem at 565 unless the user asks for more.
+new X3 round. The user chose to release now, so the released theorem stays at 565.
 
 ## Entry 19 (2026-10-25, night): bb's INDEPENDENT REPLAY of the OWN-parameter bands (freeze v8). REPRODUCED
 

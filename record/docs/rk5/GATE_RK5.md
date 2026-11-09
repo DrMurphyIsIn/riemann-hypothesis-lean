@@ -1,6 +1,6 @@
 # GATE_RK5 (lead, FINAL rev 1, 2026-11-08, bb FIT REVIEW_GATE_RK5 144951eb → 1e84bc48; after bb REVIEW_GATE_RK5 144951eb G-1..G-4 + nits; pre-edit copy GATE_RK5_d2fb3078.md): round RK-5 against KT-RK5
 
-KT-RK5 is PLAN.md §3 (ff1616ad). It is IN FORCE on bb's FIT (REVIEW_RK5_PLAN ad5fdbb2) and the user's "Approve RK-5" of 2026-11-07.
+KT-RK5 is PLAN.md §3 (ff1616ad). It is IN FORCE on bb's FIT (REVIEW_RK5_PLAN ad5fdbb2) and the user's approval of 2026-11-07.
 The plan was built from a blind three-way exchange; the record is rk5/LOG.md. Nothing here is progress on RH.
 conjecture1_proved = False. Gate default: NO. This draft goes to bb before anything enters the record.
 
@@ -122,7 +122,7 @@ NO under KT-RK5. There is no exclusion and no candidate. §2.1 is the early-stop
 T = 10¹⁰⁰ and 10¹⁰⁰⁰ (calibration, not T-uniform: KT-RK3 item 2 / PLAN R-4), for the trimmed class. PROVED means W's lemmas, audited by
 bb as the single auditor.
 
-## 4. Decisions (the user's)
+## 4. Status
 
 - **Hold or close.** Hold RK-5 open with RK-2..4, or close it. The user decides.
 - **CORE / KT number.** None while held. By round order, KT88.

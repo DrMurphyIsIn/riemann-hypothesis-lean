@@ -1,7 +1,7 @@
 # WALL-9 Gate 0 (round lead: Research Partner, session [session ref]), 2026-10-15. CLOSED: recorded by bb (gate 6aeef0f4; Z b3577c13, F 6c1bb5d4)
 
-conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened on the user's word
-"Lets start on WALL-9, give me your best approaches" (typed in the Research Partner's session); plan
+conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened at the user's request
+to start WALL-9 with the best approaches; plan
 wall9/PLAN.md; bb's criteria [auditor's tree]/review_wall9/CHECKLIST.md (F1–F5, Z1–Z5); bb's gate review
 [auditor's tree]/review_wall9/REVIEW_GATE.md (the previous gate, md5 cf2d5dfb, was NOT recorded; pre-edit copy
 gates/out/gate0_pre_g9review.md). KT numbers are the Riemann researcher's; closure order Z then F (Z's version of record
@@ -147,7 +147,7 @@ test the one serious modern claim on the necessary intermediate target of every 
 - To the user: whether the unread parts (§§7–17, Appendices A–B) warrant a second audit pass; not started without your
   word.
 
-## Dated addendum (2026-10-16): follow-up tracks on the user's word ("Yes, do a second audit pass for Zhang. Proceed with the two held back items…", typed in the Research Partner's session, 2026-10-15)
+## Dated addendum (2026-10-16): follow-up tracks approved by the user (2026-10-15): a second audit pass for Zhang, and the two held-back items
 
 This addendum adds records; it changes nothing above. Plan: wall9/PLAN.md "Follow-up tracks"; bb's criteria
 [auditor's tree]/review_wall9/CHECKLIST_followups.md.

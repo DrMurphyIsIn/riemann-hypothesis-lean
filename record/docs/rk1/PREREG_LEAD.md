@@ -1,5 +1,5 @@
-# RK-1: the lead's pre-registered goal (2026-11-05, on the user's word "Prove a way to certify positivity of infinite-dimensional
-# imaginary quadratic forms"). Do not edit; your PREREG.md adds predictions. Not an RH round: a certification result. conjecture1_proved = False.
+# RK-1: the lead's pre-registered goal (2026-11-05, on the user's request for a way to certify positivity of infinite-dimensional
+# imaginary quadratic forms). Do not edit; your PREREG.md adds predictions. Not an RH round: a certification result. conjecture1_proved = False.
 
 Object. For K imaginary quadratic (discriminant D < 0, w_K roots of unity), Weil's explicit-formula Hermitian form R_K on the
 window class V_L = {g ∈ L²(−L, L)}, all of it, infinite-dimensional (smooth/compactly supported test functions, closed), with

@@ -28,7 +28,7 @@ source = "par1/gates/gate0.md §What the round leaves (proposed, for the user)"
 
 [[evidence]]
 path = "par1/A/note.md"
-md5_published = "541ea0d55891fd81d9e7cae16848dbb1"
+md5_published = "7003286302d6067ce7ea01780fcc7841"
 md5_original = "f55b1060f4740c1d335e2284706d5bef"
 
 [[evidence]]
@@ -63,7 +63,7 @@ md5_original = "731a4a4dd2d7205ce029790b90595a27"
 
 [[evidence]]
 path = "par1/B/B3_reduction.md"
-md5_published = "d01250b30e027509479f7580bd6a6114"
+md5_published = "afb1d92b5bfa98b2b03fe6e2650fc540"
 md5_original = "d01250b30e027509479f7580bd6a6114"
 
 [[evidence]]
@@ -78,27 +78,27 @@ md5_original = "945958ff3b730acbe53a1a7b069b1c4d"
 
 [[evidence]]
 path = "par1/C/addendum_siegel.md"
-md5_published = "b952700dee3e66708cd325b4bcc21010"
+md5_published = "82b0934ab900538a2f659f74ea42c352"
 md5_original = "fc58dcb8a0c21a061b5fb7ba7e264830"
 
 [[evidence]]
 path = "par1/C/memo.md"
-md5_published = "da1135a000435ef3fbe2be340a96c75a"
+md5_published = "0656d78da45f3cb57efbbd063b126f93"
 md5_original = "da1135a000435ef3fbe2be340a96c75a"
 
 [[evidence]]
 path = "par1/PLAN.md"
-md5_published = "0ee156c449de8ddd90d0e05ffdc07ffd"
+md5_published = "6c55e41eb742dff84c78f6c059ddf94c"
 md5_original = "9fabf7aee62b6f99834dd6a73f799021"
 
 [[evidence]]
 path = "par1/gates/gate0.md"
-md5_published = "0dd08dbd0c45a103eeef4c9623b2d8a7"
+md5_published = "a243fce4ae8fcb547b3e601bafa2be16"
 md5_original = "d483fa4a15d5967f744001ad4721ab29"
 
 [[reviews]]
 path = "par1/A/REVIEW_A.md"
-md5_published = "424d7013e7e0634afe78e9fb3530ae7d"
+md5_published = "be98fc4a8ba9c21122e893fb2ab63d42"
 md5_original = "578a22d28487e18999e99de639f2cf14"
 
 [[reviews]]
@@ -143,5 +143,5 @@ md5_original = "e8e64d3248861ef7a3bd9fb185c7994d"
 
 [[reviews]]
 path = "par1/gates/REVIEW_GATE0.md"
-md5_published = "6a97a898e12ecf593c3a4351d194b41a"
+md5_published = "a9a6b1cf90ab7e223c8d454a25b9ad10"
 md5_original = "6a97a898e12ecf593c3a4351d194b41a"

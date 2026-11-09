@@ -60,7 +60,7 @@ md5_original = "cb4d6a98ef2785b8ad0b0eef75dcef05"
 
 [[evidence]]
 path = "lv1/PLAN.md"
-md5_published = "cadfdece85c74257cca77fb2a9360ec6"
+md5_published = "04f35da5bf458e1d6947c6357ab235ae"
 md5_original = "6fa6d28be09b48ac4726db8fa33c3594"
 
 [[evidence]]
@@ -90,5 +90,5 @@ md5_original = "c4eb78e5cf110e7e2f958ef592498a3e"
 
 [[evidence]]
 path = "lv1/gates/gate0.md"
-md5_published = "b90e2ddd1cf594473f5182e0e853e70f"
+md5_published = "f61493eda1ebb9c92879a4e7f92a7a3c"
 md5_original = "24b6058f4d488568cc0c13addfc5b6ba"

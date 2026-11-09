@@ -136,7 +136,7 @@ A track that mixes the frames must say where each inequality comes from.
 - RULES is unchanged apart from the round renames.
 - The tracks are on Fable, at most 3 concurrent. The disk floor of 40 GB is respected with 44 GB free, and there is no Lean.
 - The stop rule: no automatic next round.
-- **Governance.** The user's word ("another honest stab") is relayed by the lead. bb treats it as covering internal steps only.
+- **Governance.** The user's request for another honest attempt is relayed by the lead. bb treats it as covering internal steps only.
 
 **bb's prediction** (from the record; stated openly, not blind). In frame (A), early stop (a) is a theorem:
 - L_ceil^P = L_ceil + O(1/log T);

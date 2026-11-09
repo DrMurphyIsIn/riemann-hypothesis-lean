@@ -44,7 +44,7 @@ X1's patched code in the scratch directory (x1up/), one core each, 666 and 768 C
   value is 3.75583e−35. Write 3.7558e−35. Every other occurrence was fixed (grep for 4.2170, 4.217e, 7.0795, 1.0593, 7.08e, 7.521e and
   4.812e finds none).
 
-## What this leaves, for the user's release decision
+## What this leaves
 
 The X1 statements of record are internally consistent and reproduced by bb:
 - **Full class, all complex g ∈ C_c^∞(−L, L)**:

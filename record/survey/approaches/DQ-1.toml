@@ -98,12 +98,12 @@ source = "dq1/M1/memo.md §30"
 
 [[evidence]]
 path = "dq1/COMBINATION_WAVE.md"
-md5_published = "f4f6cc6b3b36eae40d69d1b967220a2b"
+md5_published = "b2a85edaf704a699667b7776e445f1e2"
 md5_original = "1d8aeb859a1e34130f5633bbe2fdd631"
 
 [[evidence]]
 path = "dq1/KT76_KT-LF.md"
-md5_published = "f88ef9574aadc8936ca093d1da26f165"
+md5_published = "abf5dce08d8ab09bd3f9dfb9a122e731"
 md5_original = "f88ef9574aadc8936ca093d1da26f165"
 
 [[evidence]]
@@ -113,7 +113,7 @@ md5_original = "ff28f1184367a1b170f5c9a94be4a449"
 
 [[evidence]]
 path = "dq1/M1/memo.md"
-md5_published = "e5e98dbbaccca1290f03930686157976"
+md5_published = "ca4c0d760abda5c9ece836bca7d990f8"
 md5_original = "44fbc805d0e48a4c02b46945e44746ff"
 
 [[evidence]]
@@ -128,7 +128,7 @@ md5_original = "85ac1daa28897ecb66f0194ed2877fdc"
 
 [[evidence]]
 path = "dq1/P3/memo.md"
-md5_published = "e9cb9dee32d32569c8541711dc04100c"
+md5_published = "c45bc5903b5307805d39173e1a13d5f1"
 md5_original = "bc247d4c63125256acfde51efc86eba5"
 
 [[evidence]]
@@ -173,17 +173,17 @@ md5_original = "ee94b4abd44c6af6e1fc6bd8caef4e8e"
 
 [[evidence]]
 path = "dq1/REPAIR_WAVE.md"
-md5_published = "cc4a0f7ed13ef5e3ddeccc195172be7f"
+md5_published = "e0952bda233d8028b067e49d438120b4"
 md5_original = "80372801cc2a0fe6f4f4da5dc986f142"
 
 [[evidence]]
 path = "dq1/RESEARCH_DIVE.md"
-md5_published = "e756fa1300904fc3c290850f226f1b2d"
+md5_published = "626c496d0e34473f9c23db392b24e5c0"
 md5_original = "9febf88ed0ff1a05c0b51fa905d6d838"
 
 [[evidence]]
 path = "dq1/RESEARCH_DIVE_2.md"
-md5_published = "1226c2e4534050fc6aaccbd93b16d18d"
+md5_published = "02280aeb2cf1a51b673ac024e003ed01"
 md5_original = "5e06c5ba9e70332401bb0099f5b7dac7"
 
 [[evidence]]
@@ -213,7 +213,7 @@ md5_original = "c0c3ad097930e432739d95028cd38fe2"
 
 [[evidence]]
 path = "dq1/SYNTHESIS_WAVES.md"
-md5_published = "0f820ad8e6da0baf332ea5fe025fa035"
+md5_published = "dcec4e6d8cc382294b280ed4e9828786"
 md5_original = "22757f67ff714449fa76bdc56ebff6fc"
 
 [[evidence]]
@@ -228,17 +228,17 @@ md5_original = "97d0a3ce0f5db77b85dcbbdfb7a32faa"
 
 [[evidence]]
 path = "dq1/WAVE4.md"
-md5_published = "e1054634ef6187b94292ac8de000553f"
+md5_published = "70d82968f2b4345eb4b719791d5c8a68"
 md5_original = "1a847b4fc37057bc6c3072c97fff6e0c"
 
 [[evidence]]
 path = "dq1/WAVE5.md"
-md5_published = "79c64457428de862399dbb5fab5adc34"
+md5_published = "568873cbb38c9f36572fbe438cc213da"
 md5_original = "2ad590b48a2ecf58d26527952f4da759"
 
 [[evidence]]
 path = "dq1/WAVE6.md"
-md5_published = "d3c524e04639091fb2c8de66eadb4882"
+md5_published = "3b12409d5ba9d4213c7d5321f14555f1"
 md5_original = "7e1757237f8ada7a5f75c870784fc5f1"
 
 [[evidence]]
@@ -248,7 +248,7 @@ md5_original = "114581a5f0b54035a53c2d6bdc4bbe4b"
 
 [[evidence]]
 path = "dq1/X1/memo.md"
-md5_published = "72a93512a092310e8c986a9557f3c22f"
+md5_published = "8d9f3191f5876a94c911c00b7eedbd97"
 md5_original = "1a36b1d3b157bf18443a8c24c7aeeb10"
 
 [[evidence]]
@@ -343,7 +343,7 @@ md5_original = "3e7e0693b3b8f5df6d4fd5a4ccfdf36b"
 
 [[reviews]]
 path = "dq1/REVIEW_DQ1_DIVE.md"
-md5_published = "3a74ac17879d1460c1cd6ad344d37d80"
+md5_published = "a6773aa8562a9420854e4de0f65d221f"
 md5_original = "079d10c56d20b0c84fdec4bde3242388"
 
 [[reviews]]
@@ -353,7 +353,7 @@ md5_original = "ba83f6a16ca93f93dd5fb85efb576322"
 
 [[reviews]]
 path = "dq1/REVIEW_KT75_DELTA.md"
-md5_published = "faf4ccce12147c2826910229b67275dc"
+md5_published = "ecad874b9240a79eec908183434e002e"
 md5_original = "e51829a5606c6be367c821fcbe1e075a"
 
 [[reviews]]
@@ -503,7 +503,7 @@ md5_original = "9ae4f16c0ad5e14730e683a4b7948e4f"
 
 [[reviews]]
 path = "dq1/REVIEW_PLAN_DQ1.md"
-md5_published = "66d9047401a60c3acfc9704e73e5f0b6"
+md5_published = "4e084d69085d188681bb8c146cfc27be"
 md5_original = "1edd7c26feee885e2f76746589176d22"
 
 [[reviews]]
@@ -583,12 +583,12 @@ md5_original = "f739878ad23feed84cd85e09c4b01e00"
 
 [[reviews]]
 path = "dq1/REVIEW_X1_FINAL.md"
-md5_published = "b43766b7f61775d497bd1dae2ff50963"
+md5_published = "eace1dadadceac2ff95367387f658751"
 md5_original = "abf22096b9b7a04a504c66bb5c27a365"
 
 [[reviews]]
 path = "dq1/REVIEW_X1_PILOT.md"
-md5_published = "c1b9168620557c20b3bfdb97a083953f"
+md5_published = "87575595d3b114b3bc83f774241dbc00"
 md5_original = "b7f4c8e0fd0dcc192f579b77eb02dd3d"
 
 [[reviews]]
@@ -693,7 +693,7 @@ md5_original = "4b4d8aabe932c3e4d2ab675c9e65b8cd"
 
 [[reviews]]
 path = "dq1/REVIEW_Y4.md"
-md5_published = "638109869f48d1e961948f9848dfb22b"
+md5_published = "ede72f01137ee9ed97b54ca12d35ecd2"
 md5_original = "bd73844d4c8aea3bbe1c5f3ceaa07d55"
 
 [[reviews]]

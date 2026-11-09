@@ -1,7 +1,7 @@
 # Combination wave: one route's blocker, another route's solution (brief, 2026-10-31)
 
-**Decision (the user, 2026-10-31):** "Let's also try combinations of all the prior rounds in creative ways, maybe one routes blocker
-shows another a solution."
+**Decision (the user, 2026-10-31):** try combinations of all the prior rounds, in case one route's blocker shows another
+a solution.
 
 The framework is the same as the repair wave (REPAIR_WAVE.md):
 - a positive mindset;

@@ -1,7 +1,7 @@
 # RK-1 PREREG_AMEND2: the Telperion phase (track agent, 2026-11-06; written before any Lean/Telperion run)
 
 conjecture1_proved = False. PREREG_LEAD (31ff233c), PREREG (c475c357) and AMEND1 (03376363) stay binding. This file registers the
-Telperion phase that the user asked for ("make sure RK-1 is capitalizing on Telperion fully"). Trust-class precedent:
+Telperion phase that the user asked for (full use of Telperion in RK-1). Trust-class precedent:
 dq1/X1/memo.md :7–19 (KERNEL / ARB / FLINT / TPSD labels) and :98 (a mixed-class chain is labelled step by step).
 
 ## 0. What was read, and what fits

@@ -1,7 +1,6 @@
 # DQ-1 wave 6 (brief, lead, 2026-11-01)
 
-**The user's decision (2026-11-01):** "approved and I'd like you to start on W1 now". The plan was laid out in chat
-(DIVE_LOG 11-01). conjecture1_proved = False.
+**The user's decision (2026-11-01):** the wave is approved, starting with W1. conjecture1_proved = False.
 
 **Framework and rules: as in WAVE5.md §1, §2 and §4**, including Amendment 1:
 - a positive mindset; a workaround for every obstruction; Telperion; combine routes;

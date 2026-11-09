@@ -3,7 +3,7 @@
 
 rev 2 applies bb's REVIEW_CMP3_PLAN.md (d6d9c4c1): R1-R7. Pre-edit copy PLAN_v1_rev1_d5b14853.md.
 
-Author: the lead, 2026-10-26, at the user's request ("yes, write the CMP-3 plan"). Status: a PROPOSAL. Nothing here is executed
+Author: the lead, 2026-10-26, at the user's request (2026-10-26). Status: a PROPOSAL. Nothing here is executed
 until bb has reviewed it and the user has approved it. Agents are available after Wed 2026-10-28 16:00 ET. Before then only short
 lead estimates are allowed (minutes, scratch directory, labelled EXPLORATORY).
 
@@ -183,10 +183,10 @@ KT-CMP2 v1 items 0-7 apply unchanged unless amended here. A claimed cutoff Q* < 
 - **Total:** about 5-6 agent-days. Q78-1 Tracks A and B start at the same time; the user sets the priority if capacity is short.
 - **Resources:** Arb via python-flint; at most 8 workers, with BLAS threads pinned to 1. No Lean.
 
-## 5. Decisions for the user (before approval)
+## 5. Decisions (2026-10-26)
 
-**THE USER'S DECISIONS (2026-10-26):** "agree with accepting the modern prime bounds at the larger scale. Yes, the release threshold.
-Priorty granted."
+**THE USER'S DECISIONS (2026-10-26):** the user accepted the modern prime bounds at the larger scale, the release threshold,
+and the priority.
 1. **Modern prime inputs at the larger scale: ACCEPTED.** They are labelled in any release with the full chain of sources: "RS
    1962, which uses Lehmer 1956's 25,000 zeros"; BKLNW 2021 (computation only); Büthe 2018 (zeros to height 1e11).
 2. **Size rule KT-CMP3 (8): ACCEPTED.** A release needs Q* <= 560.

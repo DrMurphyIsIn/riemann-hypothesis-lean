@@ -238,7 +238,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    Weil-Gram reconstruction (1e-14) and C's calibration tables. These are cross-checked between agents of this session only."
 2. **Verdict.** ":3-6 **Decision: GO for the literal criterion is NOT met.** The one candidate that meets it (C's design (i)) has a
    primitive Gram exactly equal to −Weil, which is Connes's reformulation. The criterion is therefore amended: **T3 must be derived,
-   too.** There is one constructive lead with concrete missing pieces, so on the operator's "proceed" it is taken to a narrow Phase
+   too.** There is one constructive lead with concrete missing pieces, so on the operator's approval it is taken to a narrow Phase
    1." [atlas] The verdict is two-part (literal GO not met; narrow Phase 1 opened); both halves are reported, neither collapsed.
 3. **Question and answer.** [paraphrase] Is there a two-leg object over Q (an analogue of C×C) with a derived, saturated sign? Answer:
    the only candidate meeting the literal criterion has Gram equal to −Weil; one constructive lead (Borger's Witt ghost graphs) has a
@@ -254,7 +254,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    B's FK5 ... CONFIRMED by hand."
 6. **Kill tests.** [atlas] NONE defined. Absorbed: KT1 "Killed: ... the partial-scaling Lefschetz square" (KT_INDEX.md:127); KT7 "Killed:
    Witt/Habiro" (:133).
-7. **What would change the verdict.** [atlas] No section. Implicit, from "## Phase 1 (narrow; operator said "proceed")": ":70-71 Gate 1:
+7. **What would change the verdict.** [atlas] No section. Implicit, from "## Phase 1 (narrow; operator approved)": ":70-71 Gate 1:
    GO only if W1 matches C×C AND W2 produces a derived Δ² or end term matching ψ(1/4) − log π (or the FF 2 − 2g) without inserting zeros."
 
 ## 7. TWOLEG gate 1 (twoleg/gates/gate1.md)
@@ -487,7 +487,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    WALL-6 CLOSED" (:1); md5 ba4dd3b1. Reviewer record: ":10 **Reviews.** [auditor's tree]/review_wall6_{Q1,Q2,Q3}/; Q4 reviewed in-session
    by bb." Telperion: ":14-15 ... all ARB via arb_fakes on origin/main 36f821b5 (bb-reviewed)."
 2. **Verdict.** ":17 ## Verdict: the quasicrystal lens is faithful but gives no leverage. NO on all four tracks"
-3. **Question and answer.** ":19-20 **The user's question.** "In it I see the refraction of the quasicrystal": is there a quasicrystal or
+3. **Question and answer.** ":19-20 **The user's question**, prompted by the image of the quasicrystal's refraction: is there a quasicrystal or
    moiré property that ζ has (under RH) and every calibration fake lacks, and that is not RH restated?" Answer: ":23 1. **ζ is not a
    quasicrystal in any strict sense, even under RH**"; ":29 2. **Every applicable framework is either a restatement of RH or blind to
    the fakes**".
@@ -674,9 +674,9 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    current file. KT_INDEX.md:191 (KT65): "gate ff1/gates/gate0.md fba0a8b6 (recorded by bb)". In-file records: the kill test
    "[auditor's tree]/review_ff1/REVIEW_KTFF1.md (md5 98bb4cfe)" (:62); memo records REVIEW_A.md 6b85eecc, REVIEW_B.md 79343ee0, REVIEW_C.md
    8d0bae71, REVIEW_D.md a4095ec3, REVIEW_E.md 9ece4c8a (:69-73).
-2. **Verdict.** ":9 **NO.** No candidate mechanism passes KT-FF1 v2. Both stop rules fire:" ":10-11 - **The user's condition** ("The
-   candidate must reproduce Weil's theorem for curves. It must also fail on the Davenport–Heilbronn fake at a named step ... If it can't
-   do both, we stop early and write up why"): no candidate passes items 1 and 2." ":12-14 - **The lead's screen** (items 4 and 5): no
+2. **Verdict.** ":9 **NO.** No candidate mechanism passes KT-FF1 v2. Both stop rules fire:" ":10-11 - **The user's condition** (the
+   candidate must reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn fake at a named step, or the
+   round stops early with a write-up): no candidate passes items 1 and 2." ":12-14 - **The lead's screen** (items 4 and 5): no
    candidate passes item 5, because none has 5b (a genus unbounded and e^{o(log x)} along the scales, proved without the zeros)."
 3. **Question and answer.** [paraphrase] Does Bombieri–Stepanov's positivity step, transcribed to Spec Z, bound ψ from below and fail on
    DH at a named step? Answer: the step transfers but points the wrong way, and the transcribed bound fails on DH without naming a step.
@@ -788,11 +788,11 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    is kf1/gates/gate0_DRAFT.md on disk, which differs from gate0.md only at line 1 (the status mark); bb: "content 4b2c9313 recorded; copy
    ee846613 byte-checked, status mark only (review_kf1/gate/REVIEW_GATE0_KF1.md 1e243db5 :67–95) ... as designed, not stale"
    (REVIEW_SYN1.md:274). KT_INDEX.md:195 (KT69): "gate kf1/gates/gate0.md recorded 4b2c9313 (status-mark copy ee846613)". Memo record:
-   REVIEW_K1.md c60ea740 (:68); kill test REVIEW_KTKF1.md 78130fde (:61); the user's ruling cited at ":10 (option (A), "Stop now on K1", on
+   REVIEW_K1.md c60ea740 (:68); kill test REVIEW_KTKF1.md 78130fde (:61); the user's ruling cited at ":10 (option (A), stop now on K1, on
    bb's recommendation, REVIEW_K1.md 7f255cbe)".
 2. **Verdict.** ":8-15 **NO.** No candidate passes KT-KF1 v2. K1's fourteen natural invariant regions each fail a named item on paper
    (item 8 below), and K1(f) shows that any kick-step invariant needs the data at the precision of S_K's tolerance law (item 5). The round
-   stops on K1, by the user's ruling of 2026-10-18 (option (A), "Stop now on K1", on bb's recommendation, REVIEW_K1.md 7f255cbe): stop
+   stops on K1, by the user's ruling of 2026-10-18 (option (A), stop now on K1, on bb's recommendation, REVIEW_K1.md 7f255cbe): stop
    clause (b) fires for the natural invariants that fail item 3 (relabellings), and clause (d), included by the user, is reached in
    substance — K1(f) shows the flow's relative conditioning with respect to the data is 1/λ_min (PROVED, F2), so a kick step needs the
    atoms at the relative precision of S_K's tolerance law, W2 §3's wall. Clause (a) did NOT fire: the kick is localised, exactly at the
@@ -930,8 +930,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    (REVIEW_LR L2)." CERTIFIED arithmetic: ":51 At H0, 0.0062617 < β < 0.9937383, i.e. |β − 1/2| < 0.4937383 (CERTIFIED arithmetic,
    reproduced by bb ...)". [atlas] The "(PROVED, logic)" at :75-76 belongs to the horizons table (c), "the contrarian's, not reviewed by
    bb" (:74), and is not listed here as a reviewed positive result.
-6. **Kill tests.** KT-CE1 v2 (:18-20): "CE-1 PLAN.md §3 as amended by Addendum 1 (in force by Addendum 2, user-approved, U1 "Allow,
-   labelled"), with Erratum 1 (the Λ ⇒ β direction) and Addendum 3 (direct relay route)". Now KT72 (KT_INDEX.md:198). Stop rule verbatim
+6. **Kill tests.** KT-CE1 v2 (:18-20): "CE-1 PLAN.md §3 as amended by Addendum 1 (in force by Addendum 2, user-approved, U1 allowed with a label), with Erratum 1 (the Λ ⇒ β direction) and Addendum 3 (direct relay route)". Now KT72 (KT_INDEX.md:198). Stop rule verbatim
    (:22-25); ":27 **Clause that fired:** the first: A1 stated B, A2 certified its production window (reproduced by bb, item 5), A3
    filled its table. No C1/C2."
 7. **What would change the verdict.** [atlas] No section. Implicit: the stop rule's second clause, ":25 or earlier, at a claimed C1/C2,
@@ -1209,7 +1208,7 @@ quoted in each Part 1 entry.
 12. **KT numbering**: KT65–KT73 assigned in KT_INDEX v.8 by round order (PLAN creation time; REVIEW_SYN1.md:231-249 PASS), v.8.1 current;
     ":230 **KT74 and above**: none assigned; no provisional label is outstanding (KT65–KT73 assigned in v.8)." The gate files still carry
     their provisional labels ("to be numbered at the next KT index cut"); this atlas gives both.
-13. **TWOLEG gate 0**'s verdict is two-part (literal GO not met; narrow Phase 1 opened on the operator's "proceed"); reported as written.
+13. **TWOLEG gate 0**'s verdict is two-part (literal GO not met; narrow Phase 1 opened on the operator's approval); reported as written.
 14. **LV-1**'s gate (a) verdict is "VERIFIED ... kernel-checked, not refereed" about an external artefact, not a NO/GO about a mechanism.
 15. **WALL-4** :5 "CLOSED (md5 4d236dd9…)": no file on disk carries that md5 (bb's verifier gates_08-16.md:15, :23); the gate attaches it to
     the S memo line. FLAG only.

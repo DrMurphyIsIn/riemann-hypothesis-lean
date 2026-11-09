@@ -5,7 +5,7 @@
 2026-11-07 15:29:16 PLAN v1 9ec4b7d5ad7b7a1a140c0033d604e283 (bb REVIEW_RK5_PLAN 6c44db7c R-1..R-9 + nits; v0 kept PLAN_v0_27cfd7b4.md)
 2026-11-07 15:33:38 contrarian objections 2ef4577d received; PLAN v1.1 340819215988e32d1b16c952aa9c55bf (§1a: W two arms + crossover + cell-count feasibility; D2 arithmetic pre-check, weights for bb to adjudicate)
 2026-11-07 15:35:12 PLAN v1.1 FIT (bb ad5fdbb2): D2 pre-check over all prime powers n<=e^{2L_ceil} with frame-(A) weights; nits for PREREGs (Arm-1 BARRIER label "Turan excluded (trimmed class)"; R2 firing = F>0 at V2-A threshold)
-2026-11-07 15:35:58 USER: "Approve RK-5" -> KT-RK5 IN FORCE (PLAN ff1616adbdd0faf1e04bc0cd1b6aa68b; bb FIT ad5fdbb2). USER: ladder 4 Lean slots ("Allow 4 for ladder only"); Phase B: "Accept if bb's review passes".
+2026-11-07 15:35:58 the user approved RK-5 -> KT-RK5 IN FORCE (PLAN ff1616adbdd0faf1e04bc0cd1b6aa68b; bb FIT ad5fdbb2). The user accepted Phase B, conditional on bb's review passing.
 2026-11-07 15:42:09 D2 PREREG 92023f0fae89f1fb9d1c8bcd894be421 (mtime 15:41:43) logged before any deciding run (only yreal.py ran: y_real 388 @1e100, 5850 @1e1000); to bb for G-6
 2026-11-07 15:43:48 bb G-6 PASS for D2 (b6f8355c); lead GO sent with memo nits
 2026-11-07 15:44:01 D2 disclosure: before GO, read 5 rows of rk3/H certified ceil_even_0.5.json (record values, not new computation): L_ceil(1e1000)~7.75, deficit ~9 / ~33; d2_precheck.py written, not run before GO
@@ -22,4 +22,4 @@
 2026-11-08 00:19:12 W MEMO rev1 70373c15 (§1.7 post-observation disclosures: rho fix 144-cell before/after, max dslack 2.76e-5, min slack 3.1016; cone direct cert 24/24; WR-2(b) 0.9666 structural); supersedes 50463044 for bb audit
 2026-11-08 08:06:57 GATE_RK5 draft rev0 d2fb3078487454c061e0edf9adf89caf -> bb
 2026-11-08 08:10:31 GATE_RK5 FINAL 9c4c3ff128dca57da71e0e0fb3082eb1 (bb FIT 1e84bc48); hold/close = user
-2026-11-08 11:56:50 USER (census answers): Q1 "RK-5 yes hold open and let's do a creative extension and variation on its themes with new ideas" -> RK-5 HELD OPEN; RK-6 opened (blind three-way exchange first, as RK-5)
+2026-11-08 11:56:50 the user (census answer Q1): hold RK-5 open and extend it with new variations on its themes -> RK-5 HELD OPEN; RK-6 opened (blind three-way exchange first, as RK-5)

@@ -1,7 +1,7 @@
 # QC-1: the toric smooth-number model, a union of the Dyson quasicrystal route and FF-1's missing pieces (lead, session e4, opened 2026-10-17)
 
-Opened on the user's word, 2026-10-17: "can you devise a union between our Dyson quasicrystal approaches and the [three missing
-pieces]", the lead's design in reply, and then "proceed with all of this, i love it".
+Opened on the user's request, 2026-10-17, for a union of the Dyson quasicrystal approaches and the three missing pieces;
+the lead's design in reply was then approved by the user.
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH unless the gate says so, and the default
 verdict is NO (CORE.md closure rule). The design is a bet, not a result; several of its inputs are FROM MEMORY until a track reads
@@ -127,7 +127,7 @@ mechanism passes KT-QC1 and the calibration set. If the stop rule fires, the gat
 
 ## Addendum 1 (2026-10-17, lead): KT-QC1 v2, approved by the user
 
-The user approved this amendment on 2026-10-17 ("Approve as drafted"), after seeing bb's review
+The user approved this amendment on 2026-10-17, after seeing bb's review
 [auditor's tree]/review_qc1/REVIEW_KTQC1.md (md5 289bf114). It supersedes the kill-test section above (:47–76, section md5 19be03d0,
 range including its trailing blank line), which stays as written, and corrects the design table where stated. Text follows, from
 KTQC1_v2_PROPOSED.md (header line adjusted: now IN FORCE).
@@ -226,7 +226,7 @@ edge; "on-axis" is certifiable only through sign changes of a real normalisation
 bb found its own error in QK2 (REVIEW_Q1.md 7d3a75c3, [auditor's tree]/review_qc1/): QC-c's parenthetical "(equivalently, the pointwise
 count discrepancy stays below 1/2)" (Addendum 1, :172) is false. A matched-zero error below half the spacing gives N − N_M = ±1
 between each matched pair, i.e. |N − N_M| ≤ 1, and "below 1/2 everywhere" is failed by anything that is not exactly ζ's zeros,
-including the Riemann–Siegel main sum. The user approved the replacement on 2026-10-17 ("Replace it"): in QC-c, read the
+including the Riemann–Siegel main sum. The user approved the replacement on 2026-10-17: in QC-c, read the
 parenthetical as **"(equivalently, with zeros matched in order, |N − N_M| ≤ 1 on the window)"**. Addendum 1 stays as written; this
 sentence governs where they differ. No verdict depends on the parenthetical.
 
@@ -235,7 +235,7 @@ sentence governs where they differ. No verdict depends on the parenthetical.
 bb found that Eq1's reading (Addendum 2) is also wrong, again its own error (REVIEW_KTQC1.md a92f84e7, REVIEW_Q1.md b5685c2b,
 [auditor's tree]/review_qc1/): with zeros matched in order, |N − N_M| ≤ 1 holds exactly when γ_{n−1} ≤ μ_n ≤ γ_{n+1} (interleaving within
 one local gap), which is weaker than a displacement below half the mean spacing; the Gram control meets it in 6 of 7 windows while
-failing QC-c's main form in all 7 (in-order max 0.655–1.034). The user approved on 2026-10-18 ("Apply Eq2"): in QC-c, **"matched-zero
+failing QC-c's main form in all 7 (in-order max 0.655–1.034). The user approved on 2026-10-18: in QC-c, **"matched-zero
 error" means the error with zeros matched in order: the n-th model zero to the n-th ζ zero, with the best fixed integer offset,
 partners allowed up to a stated margin outside the window; the parenthetical is deleted; |N − N_M| is reported as a diagnostic
 only.** Eq1 (Addendum 2) is superseded and stays on the record as written. Addendum 1 stays as written; this addendum governs where

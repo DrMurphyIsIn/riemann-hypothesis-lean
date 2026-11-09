@@ -1,7 +1,7 @@
 # WALL-8 Gate 0 (round lead: Research Partner, session [session ref]), 2026-10-15. CLOSED: content approved by bb (gate acdc17ce; B f5b966e5, S 8ad49221, A f5b9ddab, T 90fc728b)
 
-conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened on the user's word
-"Start the new assault" (typed in the Research Partner's session); plan wall8/PLAN.md; bb's criteria
+conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Round opened at the user's request
+for a new assault; plan wall8/PLAN.md; bb's criteria
 [auditor's tree]/review_wall8/CHECKLIST.md; bb's gate review [auditor's tree]/review_wall8/REVIEW_GATE.md (the previous gate,
 md5 c95d7042, was NOT recorded; pre-edit copy gates/out/gate0_pre_g8review.md). KT58 is FINAL (the lead's decision of
 2026-10-15); the lead assigned KT-B1, KT-S1, KT-A1 the numbers KT59, KT60, KT61 (round order, then closure order B, S,

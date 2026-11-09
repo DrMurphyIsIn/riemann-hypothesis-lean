@@ -127,7 +127,7 @@ and the 8-worker H0 does not run.
    - The Lean work is extending the DecayKernel / Hadamard (order < 2) layer to finite point masses, which have order 1.
    - It is reusable, modest and independent of H0/H1. Run it only if the user wants the infrastructure.
 
-## 4. Recommended record (if the user agrees)
+## 4. Recommended record
 
 **DQ-1 Gate 0: CLOSED NO on RH-relevance before compute.**
 - **Reason:** §1, with KT40 and LY-1 items 3–4. Heat-flowed finite exponential-polynomial models of ζ have a twist-invariant Λ.

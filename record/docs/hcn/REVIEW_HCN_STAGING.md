@@ -323,9 +323,9 @@ against R (checked), logs/equiv_result.txt `bf4a1b49496ab776041298598877279a`:
 - test_checks: ALL 61 CASES OK. Scrub clean.
 
 **The required items:**
-- **F1, resolved.** HCN_SCOPE.md (`16c9c788`; bb read the addenda) records three read-backs: paper rev 12 approved ("Read
-  back approved", about 20:55); rev 13 accepted as covered, since its only change is §7.10 ("thats fine", about 02:40); and
-  the final VERIFICATION.md at 30c56fa approved ("looks right", about 02:45). The author's-check sentence now holds as
+- **F1, resolved.** HCN_SCOPE.md (`16c9c788`; bb read the addenda) records three read-backs: paper rev 12 approved
+  (2026-10-22); rev 13 accepted as covered, since its only change is §7.10 (2026-10-23); and
+  the final VERIFICATION.md at 30c56fa approved (2026-10-23). The author's-check sentence now holds as
   written.
 - **F2-F5, fixed everywhere reported** (docs lane). That covers the paper's l.697 text, the history wording in six places, the
   re-ran wording in five places, and the sign. A grep of the tree finds none of the old phrases left in hcn/.

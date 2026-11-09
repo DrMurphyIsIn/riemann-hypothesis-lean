@@ -1,10 +1,10 @@
-# CMP-2: the best unconditional, Heegner-free tenth-discriminant bound, kernel-checked (v2; KT-CMP2 v1 (§3) IN FORCE: the user's approval, 2026-10-25, "make it so")
+# CMP-2: the best unconditional, Heegner-free tenth-discriminant bound, kernel-checked (v2; KT-CMP2 v1 (§3) IN FORCE: the user approved, 2026-10-25)
 
 v2 applies bb's REVIEW_CMP2_PLAN (f72ab14f): P1-P7. Pre-edit copy: PLAN_v1_f99d7589.md.
 
 ## 0. Target and honest frame
 
-- **The target** (the user's words, 2026-10-25): "the best unconditional, Heegner-free bound, kernel-checked".
+- **The target** (set by the user, 2026-10-25): the best unconditional, Heegner-free bound, kernel-checked.
 - **The bar today:**
   - q < 570, twinheterodox v6.1 (commit 44c7d6fc). It uses light machinery and its independent audit is still pending (CMP-1
     H').

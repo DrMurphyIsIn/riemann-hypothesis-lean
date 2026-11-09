@@ -133,7 +133,7 @@ unconditional result supplies (D1). H-78 is killed (D4 points 1–3 and the Add.
 
 ## Addendum 1: delta check of PLAN v2 (61b05b3d) and the in-force header (PLAN.md f370817a), 2026-10-25, night
 
-*AI review by bb, NOT an operator read-back.* The user's approval ("make it so") reached bb only as relayed by the lead.
+*AI review by bb, NOT an operator read-back.* The user's approval (2026-10-25) reached bb only as relayed by the lead.
 
 **Verdict: P1–P7 are APPLIED.**
 

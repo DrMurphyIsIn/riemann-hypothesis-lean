@@ -31,12 +31,12 @@ source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answer
 
 [[evidence]]
 path = "ce1/PLAN.md"
-md5_published = "f710e3aa61711eabc5c83cf875f75965"
+md5_published = "89775a60e7c2c8ebd28fcd7ddb21f4b1"
 md5_original = "1ad9c95f9a9233da8d9faed958186e7c"
 
 [[evidence]]
 path = "ce1/gates/gate0.md"
-md5_published = "534f90699ebbcf2a2780044600abbe2a"
+md5_published = "1f9ffc789b07ee12eb8c242c4bc6f5d9"
 md5_original = "7d48a44173d4e793d88830ed92b87fab"
 
 [[evidence]]
@@ -66,5 +66,5 @@ md5_original = "f3e0921ce0fc22e79617342c1cc1b187"
 
 [[reviews]]
 path = "ce1/paper/REVIEW_v3_deposit.md"
-md5_published = "4c7e8fc293390d1fcd6eaba4e5f5092c"
+md5_published = "862ddfac29d5d5cf44924aefe73ca548"
 md5_original = "49b354f9114d822482a75ea1ef063510"

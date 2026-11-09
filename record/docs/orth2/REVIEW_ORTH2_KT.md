@@ -75,7 +75,7 @@
 - **Recommended:** add a disk guard. Free disk is **41 GB** now, just above bb's 40 GB stop. ORTH-1/next1104 Lean emissions reached
   128 MB per file. Suggest: "stop and report if free disk < 45 GB; no Lean emission over 50 MB without the lead's word".
 
-## Required before the user is asked
+## Required before approval
 
 1. **O-1:** reword item 6′ as (a) no false closure plus (b) a named failing control.
 2. **O-2:** BDR-deletion, and with it the full closure-rule zoo, in pole's calibration, and recommended for tensor.

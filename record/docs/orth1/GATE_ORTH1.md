@@ -21,7 +21,7 @@ automatic next sweep.
 | heightpos | MEMO 0ee6b65a; VERDICT_V2 0e3ec593; PREREG 2afce905; AMEND 01963a4a | REVIEW_ORTH1_HEIGHTPOS 627036ef (NO CONFIRMED; H-1 delta PASS) | NO (items 3, 4, 5) | (a) H-N only: ℤ-label division points S_m = [m]^{−1}(P) of an integral non-torsion P on a CM curve with h_K = 1, good primes. Thm HP: the finite part lives on P's elliptic-divisibility primes, v_p(Res) = v_p(B_{n−m}) + v_p(B_{n+m}) (coprime; d²-scaled for gcd d, bb 9/9); Lemma W closes the Néron–Tate form mnĥ(P) (rank 1); item 3 closes the finite remainder (archimedean and bad local heights only). Kronecker/Lehmer, Mahler, Zhang/Bilu rows: literature reading only (hypotheses written after; close nothing). | ideal labels over O_K; h_K > 1 (incl. the ℚ(√−5) S4 check); bad primes; the archimedean part; non-integral P |
 | stab | NOTE_STAB a8c9480e; MEMO 326a66cf, PREREG c7c15ab6 (both headed UNREGISTERED) | not reviewed (UNREGISTERED) | DEFERRED; closes nothing | none (PREREG written after the reasoning; item 6) | not assessed (unregistered); the direction remains open on the record |
 
-## 2. What the round established (proposed record entries; bb, then the user for CORE)
+## 2. What the round established (proposed record entries, for bb's review)
 
 1. In the closed classes the product formula's defect gives no sign source: it is linear (Thm L: a homomorphism K^× → ℝ), so forms built from it
    alone, cases (i)–(ii), close (D-lin); the geometry-fixed examples CM 3.2.1–3.2.6, BYDHS (4) and their algebraic coverings are proper by the identity
@@ -45,7 +45,7 @@ automatic next sweep.
 NO under KT-ORTH1 v2. No construction passes items 2, 3 and 4 together (heightpos passes item 2); every closure is scoped to its
 pre-registered class; the open classes in §1 have no candidate on record (stab was not assessed: unregistered).
 
-## 4. Proposed for the user's decision (not in force)
+## 4. Proposed record entries (not in force)
 
 - KT83 = KT-ORTH1 v2 (orth1/PLAN.md §3), numbered by round order after KT82.
 - CORE note (one sentence appended to (Sign source over Z), new version v18.4, pre-edit copy kept): "ORTH-1 (gate

@@ -6,7 +6,7 @@
 - [local tools]/islands/ASSIGNMENT_19b_zz2_rerun.md **bd51e1db**. The draft 41c59863 is kept beside it. The diff between them is
   only the P_B reuse wording and the "Telperion on rc2" paragraph.
 - The push, read-only `git ls-remote`: origin step6-islands = **c6f1e09d** (was 990d303), and main = 49f930b, untouched.
-  - The lead relays the user's "Proceed" for the push. That is consistent with bb's technical PASS (REVIEW_RC2_140c513 cb037705).
+  - The lead relays the user's approval of the push. That is consistent with bb's technical PASS (REVIEW_RC2_140c513 cb037705).
   - The lead reports the leak scan as 0 and the trailers as Co-Authored-By only. bb verified the trailers itself before the push.
 
 ## Verdict: the assignment is FIT, with no change needed

@@ -7,8 +7,8 @@ as stated in each record.
 ## Verdict
 
 **NO.** No candidate mechanism passes KT-FF1 v2. Both stop rules fire:
-- **The user's condition** ("The candidate must reproduce Weil's theorem for curves. It must also fail on the Davenport–Heilbronn
-  fake at a named step ... If it can't do both, we stop early and write up why"): no candidate passes items 1 and 2.
+- **The user's condition** (the candidate must reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn
+  fake at a named step, or the round stops early and writes up why): no candidate passes items 1 and 2.
 - **The lead's screen** (items 4 and 5): no candidate passes item 5, because none has 5b (a genus unbounded and e^{o(log x)}
   along the scales, proved without the zeros). E's Frobenius-free residue has 5a (E rev 3 :211–213); RR-square has the 5a shape
   but is not a candidate.

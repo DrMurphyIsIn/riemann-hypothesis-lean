@@ -1,6 +1,6 @@
 # RK-4 Phase II: variations aimed at the one obstacle RK-4 isolated (round plan, v1.1, 2026-11-07; after bb REVIEW_RK4_PLAN_II 1b8223cb P-1..P-3; pre-edit copies PLAN_II_v1_6bb9f74f.md, PLAN_II_v1b_151c8556.md)
 
-The lead's plan, on the user's word ("Dig deeper and try variations on this theme", 2026-11-07). It continues RK-4, which is held
+The lead's plan, on the user's request (2026-11-07) to dig deeper and try variations on this theme. It continues RK-4, which is held
 open and not yet gated. KT-RK4 (PLAN.md §4, IN FORCE) applies verbatim, with the additions in §3 (bb FIT after P-1..P-3, applied as worded;
 IN FORCE under the user's standing approval, an internal step). conjecture1_proved = False. Nothing here is progress on RH.
 
@@ -104,7 +104,7 @@ claims nothing, and waits for bb.
 - **Disk:** floor 40 GB; no Lean.
 - **Stop rule:** no automatic next phase. The lead reports at the gate.
 
-## 5. V4 (addendum, bb FIT after W-1..W-4 applied, REVIEW_RK4_PLAN_II 87943a75; 2026-11-07, on the user's "Good work deeper"): ONE configuration against the UNION of detector classes
+## 5. V4 (addendum, bb FIT after W-1..W-4 applied, REVIEW_RK4_PLAN_II 87943a75; 2026-11-07, on the user's approval to go deeper): ONE configuration against the UNION of detector classes
 
 **Why.** V1 and V2 each test a barrier against ONE detector class:
 - V1: the multi-height two-bump class 𝒟, with a Dirichlet-aligned cluster of k ≈ log log T / log 4 companions;

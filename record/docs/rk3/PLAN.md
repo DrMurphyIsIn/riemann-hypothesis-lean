@@ -1,6 +1,6 @@
 # RK-3: height as the second scale for ζ (round plan, v1.1 DRAFT, 2026-11-06; after bb REVIEW_RK3_PLAN_SYN a3a419fb P-1..P-3; v1 kept as PLAN_v1_550c0047.md)
 
-The lead's plan, on the user's word ("Make it so", 2026-11-06), following the user's decision to hold RK-2 open and pursue an RK-3
+The lead's plan, on the user's approval (2026-11-06), following the user's decision to hold RK-2 open and pursue an RK-3
 extension. It is built around combination 1 of the lead's synthesis (rk3/SYNTHESIS_RK.md), with 2 and 4 as partners and 3 as the
 positive control.
 

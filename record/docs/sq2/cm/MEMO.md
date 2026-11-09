@@ -396,7 +396,7 @@ superseded), out/cm_data2.txt, out/cm_gram.txt, out/cm_gram_signatures.json, out
 out/cm_neron_arb.txt. md5s in out/MD5SUMS.txt. Added cost for §0a: PARI ~25 min over three runs, Arb ~1 min; total still
 under 1 CPU-h.
 
-## 10. Proposed record entry (for the lead; CORE/KT_INDEX edits are the user's)
+## 10. Proposed record entry (for the lead)
 
 "SQ-2 cm: on E x E (E CM by O_K) with the forced canonical metrics, the endomorphism-graph pairing is N(α−β)·λ(Ĥ) for every
 auxiliary class (YZ Ex. 1.4(3)); its kernel is the Lefschetz kernel |r|+|r|^{−1}−2cos arg r, four characters of K^x (the two

@@ -181,7 +181,7 @@ Over a function field, Weil positivity is the Hodge index on C × C. What geomet
 
 *Documents:*
 
-- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 47c01216b82c0b1da8b2fb25b6f72ceb (original 0a7b8d93302dd2d2583a588d17543c60)
+- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 f450708c0be74b450aa3ca5bb34a9f1a (original 0a7b8d93302dd2d2583a588d17543c60)
 - [`geometry/gate1/exp1_function_field.md`](docs/geometry/gate1/exp1_function_field.md) md5 da3bea5fe55edc164584af4c954c9fbe (original 0748d444c8c2ed2d132dad3bd2650a7e)
 - [`geometry/gate1/exp2_cone_geometry.md`](docs/geometry/gate1/exp2_cone_geometry.md) md5 d5e4efa2f0ccb15c8ed21a2d3b1850bb (original dc7ffc9b3dc31012048a1edb211210a3)
 - [`geometry/gate1/exp3_interpolation.md`](docs/geometry/gate1/exp3_interpolation.md) md5 adc4b6bf01ebbaefc3d31737b8bf3d66 (original 58406de1ca829671af28ce59455ca77b)
@@ -295,9 +295,9 @@ Does the discrete polarized-dynamics bridge of gate-2 question Q2 (the toy G_m w
 
 *Documents:*
 
-- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 47c01216b82c0b1da8b2fb25b6f72ceb (original 0a7b8d93302dd2d2583a588d17543c60)
+- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 f450708c0be74b450aa3ca5bb34a9f1a (original 0a7b8d93302dd2d2583a588d17543c60)
 - [`hodge1/gates/gate0.md`](docs/hodge1/gates/gate0.md) md5 941c81574d6f566388ef56f00b6aaf60 (original 26b2d21388598f0fdf4c52b625f1871c)
-- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 6968110c8fa7b27c5d6eb1d489fc4df5 (original a3a0b9801fcbe0714cc4fce174fd9f8e)
+- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 5dfea0fe493ccc4e4ba98ccc1eb891ac (original a3a0b9801fcbe0714cc4fce174fd9f8e)
 
 ### RR-SQUARE: The Riemann–Roch-square criterion (RR-□), kernel-checked
 
@@ -437,7 +437,7 @@ Can the two-leg object over ℚ be found or designed: the analogue of a curve ti
 - [`twoleg/PLAN.md`](docs/twoleg/PLAN.md) md5 008867572f4072d22e3099f44b953c3b (original 6cdb7a75ecd5049e78c650bd24d17b82)
 - [`twoleg/W1/witt_ff.md`](docs/twoleg/W1/witt_ff.md) md5 c3ed945ed1f1381dac190cfadbf445e2 (original bf968ad8c6fdf6ca9c2fb7b0d98fc55e)
 - [`twoleg/W2/witt_surface.md`](docs/twoleg/W2/witt_surface.md) md5 e7e595d5757a27b2bcbc1c1db86a3b5c (original 53157e304d5a5057d2f42c1a18b40765)
-- [`twoleg/gates/gate0.md`](docs/twoleg/gates/gate0.md) md5 927135bcbc3cf6e60b3ad8cad50d250e (original 927135bcbc3cf6e60b3ad8cad50d250e)
+- [`twoleg/gates/gate0.md`](docs/twoleg/gates/gate0.md) md5 46d42a69a323ea05398baea5cf50ab85 (original 927135bcbc3cf6e60b3ad8cad50d250e)
 - [`twoleg/gates/gate1.md`](docs/twoleg/gates/gate1.md) md5 7d890e698bcbef16669284be6e9a80b8 (original 7d890e698bcbef16669284be6e9a80b8)
 
 ### BRIDGE: BRIDGE: a construction past the obstruction (theta-square, Fesenko–Suzuki)
@@ -494,7 +494,7 @@ What must a Weil/Grothendieck-type geometric construction over ℚ supply, as ma
 
 - [`obstruction/CLAIMS.md`](docs/obstruction/CLAIMS.md) md5 07c67f6a90b53a1ff1c8c947a471ade4 (original e5284b46bf5de75c725db91927def9c2)
 - [`obstruction/V1.2_APPLIED.md`](docs/obstruction/V1.2_APPLIED.md) md5 6e825d914dd7972a04840474516f9354 (original 6c82ed81fc445c692a84f3108d82c4da)
-- [`obstruction/V1.2_CHANGES.md`](docs/obstruction/V1.2_CHANGES.md) md5 d34feb7cf441370ba5c55ec5dfac165e (original 43417754174480852e6477768de4849d)
+- [`obstruction/V1.2_CHANGES.md`](docs/obstruction/V1.2_CHANGES.md) md5 64f275de6174a21324154102d4775fa6 (original 43417754174480852e6477768de4849d)
 
 *External records:* doi:10.5281/zenodo.23382261, doi:10.5281/zenodo.23374028, doi:10.5281/zenodo.23369683
 
@@ -522,7 +522,7 @@ Is there a new sign mechanism that holds for ζ without going through Weil posit
 
 - [`search2/M1/mult_positivity.md`](docs/search2/M1/mult_positivity.md) md5 be06b15c34b7c117c4a61363f2fbcc5e (original be06b15c34b7c117c4a61363f2fbcc5e)
 - [`search2/M2/approximants.md`](docs/search2/M2/approximants.md) md5 0328d71adf6104845d7d1701f000eb2b (original 211a660bda4395ddfda33e437798b1b9)
-- [`search2/PLAN.md`](docs/search2/PLAN.md) md5 e4ef3555105f2a964a03762e13c14fd0 (original 2545fc015beccde04ec04203a2a75a0f)
+- [`search2/PLAN.md`](docs/search2/PLAN.md) md5 c04e0666889081bace6bb58bef39e823 (original 2545fc015beccde04ec04203a2a75a0f)
 - [`search2/gates/gate0.md`](docs/search2/gates/gate0.md) md5 88460510f777be455bf2f8d4a02bc348 (original 88460510f777be455bf2f8d4a02bc348)
 
 ### SEMILOCAL: Semilocal and semibounded Weil forms, HODGE-2, and the sphere spectrum as absolute point
@@ -585,7 +585,7 @@ Where exactly does RH resist: does it split into a provable part and a single ha
 - [`wall1/B/amplification.md`](docs/wall1/B/amplification.md) md5 90346764e630aac3f7fd057f64998311 (original 0ebbfb774354b055edffb461f692802e)
 - [`wall1/C/counts.md`](docs/wall1/C/counts.md) md5 19c87d6a869d6b879f491e175a694097 (original 5de7ffc3a93bfa3d00591dac805f068d)
 - [`wall1/PLAN.md`](docs/wall1/PLAN.md) md5 11e5f21332002ace9f9a8b9474004769 (original b4fa02626ec0571454fce1cf4f4d4565)
-- [`wall1/gates/gate0.md`](docs/wall1/gates/gate0.md) md5 d43221cd5ffbec689d98161064fa2b14 (original 61fbbf3883e4e9a7b9b44af59d91eab0)
+- [`wall1/gates/gate0.md`](docs/wall1/gates/gate0.md) md5 f8813b6a2010291ba50dc957610e2451 (original 61fbbf3883e4e9a7b9b44af59d91eab0)
 
 ### WALL-2: The wall mapped: the missing lower bound
 
@@ -608,9 +608,9 @@ Attack the located wall frontally and from the flanks: does any mechanism supply
 
 - [`wall2/F1/effective.md`](docs/wall2/F1/effective.md) md5 499a321e7066789c3bae022fa28773d1 (original 91473d24b10ac3d6e195e716e4d14931)
 - [`wall2/F2/ladder.md`](docs/wall2/F2/ladder.md) md5 0e28cb9bd2863802492eeb65616daaed (original 70eb9be15ee46f217ee2bb367f2acb07)
-- [`wall2/PLAN.md`](docs/wall2/PLAN.md) md5 cdfd1c59afff291d76138540735d8c2a (original 9bb02e0931dbbe908ea871fd19c0676b)
+- [`wall2/PLAN.md`](docs/wall2/PLAN.md) md5 7d6a1e6ed66a8abc33236b5012990fd0 (original 9bb02e0931dbbe908ea871fd19c0676b)
 - [`wall2/T/report.md`](docs/wall2/T/report.md) md5 a35b6a42166acd003d9a929997b37092 (original f1d905e11a384aed53771929b454e9e7)
-- [`wall2/X1/homogeneous.md`](docs/wall2/X1/homogeneous.md) md5 b32301832e2e3683c7961479e4bc2962 (original 292c46f92fe643f2e7cafd2bbc172380)
+- [`wall2/X1/homogeneous.md`](docs/wall2/X1/homogeneous.md) md5 14c6e59c32e0be345fa6f334e327b672 (original 292c46f92fe643f2e7cafd2bbc172380)
 - [`wall2/X2/polydisc.md`](docs/wall2/X2/polydisc.md) md5 662aeb413ae2a6790c5061d3f47dc798 (original c4b9b67f25c0526b32bf533119d44257)
 - [`wall2/X3/ominimal.md`](docs/wall2/X3/ominimal.md) md5 72d9bf0decaa3573d64b5e28f16d752b (original e67938f0e1ed7bd83f3e20d040559239)
 - [`wall2/gates/gate0.md`](docs/wall2/gates/gate0.md) md5 d1fd7939bc873c3e724c7879d740b73f (original 7d931427727dccd426a3c09f0a7eca82)
@@ -666,8 +666,8 @@ Where does the wall sit once Beurling systems are allowed: what do integer multi
 - [`wall5/D1/frontier.md`](docs/wall5/D1/frontier.md) md5 4a6182611891020b07c9d9bb43ef41f3 (original 81e8787cf7638974c3d8e6810fd7d0e2)
 - [`wall5/D1/position_twist.md`](docs/wall5/D1/position_twist.md) md5 f015673cae64a507469b5a2ddaa00f88 (original 2a3fcd69e61087620494b92f9a874e0a)
 - [`wall5/D2/archimedean.md`](docs/wall5/D2/archimedean.md) md5 f6fbb904d5e61f144411199a6eecbb1f (original 303730db741e5956b71b5153d3b1dd46)
-- [`wall5/LEAD_NOTES.md`](docs/wall5/LEAD_NOTES.md) md5 4107dca63b35a75323d995f1c6ab0210 (original ddfc1b3d8d7eb381e3b8d8a9b89f16b9)
-- [`wall5/PLAN.md`](docs/wall5/PLAN.md) md5 450f65bcf79a7d0b3eac19ddbc174bf5 (original 3cff74d857be6e248ec11c0bf1edac4f)
+- [`wall5/LEAD_NOTES.md`](docs/wall5/LEAD_NOTES.md) md5 ea72ec670d10fc2dc23a74b14eee9057 (original ddfc1b3d8d7eb381e3b8d8a9b89f16b9)
+- [`wall5/PLAN.md`](docs/wall5/PLAN.md) md5 fed818e6dfb341baf0ccaf961417afcf (original 3cff74d857be6e248ec11c0bf1edac4f)
 - [`wall5/T/N9_KERNEL.md`](docs/wall5/T/N9_KERNEL.md) md5 cf9c0770c6f4163b25301d74c217c616 (original e93582e408f4dc6c305724f8de71973e)
 - [`wall5/gates/gate0.md`](docs/wall5/gates/gate0.md) md5 c3593ba81f56755dd8f0a8b3f15d2e1c (original 150306e4c5e1ddd8fa42be7b77b672de)
 
@@ -685,7 +685,7 @@ A fourth session reviewed WALL-1 to WALL-7: do the walls share one cause, and wh
 
 *Documents:*
 
-- [`tagteam/SYNTHESIS_2026-10-15.md`](docs/tagteam/SYNTHESIS_2026-10-15.md) md5 baa8c52097e300f231adba8c561d13ee (original db0fde2245a87e904879fe2f03076eed)
+- [`tagteam/SYNTHESIS_2026-10-15.md`](docs/tagteam/SYNTHESIS_2026-10-15.md) md5 a62c9705b08e24c4dc281bd4528b5e58 (original db0fde2245a87e904879fe2f03076eed)
 
 ### WALL-4: The Selberg-class axioms and the weak target
 
@@ -732,13 +732,13 @@ Is there a quasicrystal or moiré property that ζ has (under RH) and every cali
 
 *Documents:*
 
-- [`wall6/PLAN.md`](docs/wall6/PLAN.md) md5 ebce8c45da3cd53188085aa9dce63d12 (original ae36c857a386d1356bf19f62b654501a)
+- [`wall6/PLAN.md`](docs/wall6/PLAN.md) md5 c1e0619e55f3738eeb03737522b748ea (original ae36c857a386d1356bf19f62b654501a)
 - [`wall6/Q1/T_REQUEST.md`](docs/wall6/Q1/T_REQUEST.md) md5 08acad59dd23be6790ad8f24ef97bcd8 (original 1b884209ae7099f3696da2a341fca9cc)
 - [`wall6/Q1/dictionary.md`](docs/wall6/Q1/dictionary.md) md5 8de5ef99c01c45521bb8408ecf6bd69b (original 0c588e328db72b76a1966184e4193f21)
 - [`wall6/Q2/literature.md`](docs/wall6/Q2/literature.md) md5 84e5a2ef0460ae43f1bb5dbe5ec6bcff (original ae04f45dc0d84f54d53012daa824c7db)
-- [`wall6/Q3/moire.md`](docs/wall6/Q3/moire.md) md5 9ae958f5a3cde3d32878b600600f96b5 (original 964c98dbb12a01d35cf47893d4b3271a)
+- [`wall6/Q3/moire.md`](docs/wall6/Q3/moire.md) md5 e4d914e0a34a3695fb4a53e4b5fa4ce5 (original 964c98dbb12a01d35cf47893d4b3271a)
 - [`wall6/Q4/turing_moire.md`](docs/wall6/Q4/turing_moire.md) md5 c0e216317430c2367459bdcc8dfdea88 (original 60e281d0a54872fc8226d823b45e087b)
-- [`wall6/gates/gate0.md`](docs/wall6/gates/gate0.md) md5 a69d939a83d4bcae61fd56be3b0c8758 (original ba4dd3b1f36fcb207b76c29cf06ba5c7)
+- [`wall6/gates/gate0.md`](docs/wall6/gates/gate0.md) md5 ea6854d51285475513391cb858d49786 (original ba4dd3b1f36fcb207b76c29cf06ba5c7)
 
 ### WALL-7: What P* is, and what the integers alone can give
 
@@ -762,13 +762,13 @@ P* is an Euler product over the actual primes with non-negative integer local da
 
 - [`wall7/I/SOURCES.md`](docs/wall7/I/SOURCES.md) md5 94fd7e07346dbf589d19ee69a023729b (original de823de7246bd220638c02f230081f65)
 - [`wall7/I/integrality.md`](docs/wall7/I/integrality.md) md5 76c86fc92130c963021a24d6ad9782da (original 76c86fc92130c963021a24d6ad9782da)
-- [`wall7/PLAN.md`](docs/wall7/PLAN.md) md5 d8d06efa2915b034aa08d34e806533a8 (original d0a555580816d7fc3decb98e6de0bf0e)
+- [`wall7/PLAN.md`](docs/wall7/PLAN.md) md5 f3a491cb61841a99efc233c15ed696aa (original d0a555580816d7fc3decb98e6de0bf0e)
 - [`wall7/R/SOURCES.md`](docs/wall7/R/SOURCES.md) md5 4c8dee7835c04e27561aa669d1fde8d2 (original 6e1d51668ba66f31ae2adbc119e87ef0)
 - [`wall7/R/rigidity.md`](docs/wall7/R/rigidity.md) md5 e067c960bb70faf834cf4c8f63a13f33 (original 0a9734ecde9ddd823f25c0c8a2c6b780)
 - [`wall7/T/gaps.md`](docs/wall7/T/gaps.md) md5 03ad1c10089256e6fc5c6e3ff5f2a3a0 (original 97d7ed2665b572ad2ea619d2acd5e6a1)
 - [`wall7/W/SOURCES.md`](docs/wall7/W/SOURCES.md) md5 802aa9ed2ce29e2ae976046fc46e4d76 (original 2bb9087f8a96305a765d1beb3b668a5e)
 - [`wall7/W/coincidence.md`](docs/wall7/W/coincidence.md) md5 471f9d106b0b376f65cbba2fef6b7b48 (original 471f9d106b0b376f65cbba2fef6b7b48)
-- [`wall7/gates/gate0.md`](docs/wall7/gates/gate0.md) md5 fd53d9f3e9fba814835c3ecc8c8a23f4 (original 4e33fb9e1b9aaa03b75e8a128b07b5b9)
+- [`wall7/gates/gate0.md`](docs/wall7/gates/gate0.md) md5 33cf323a83fd37d58878431747ae2c77 (original 4e33fb9e1b9aaa03b75e8a128b07b5b9)
 
 ### WALL-8: Siegel first, finite-rank Theorem A, and the pole budget
 
@@ -795,10 +795,10 @@ Make 'Siegel first' operational, and settle or state exactly the two theorem-sha
 
 - [`wall8/A/finite_rank.md`](docs/wall8/A/finite_rank.md) md5 92df9a32aafd8b1d30962d1307819cfb (original f5b9ddab00ed7a07527b8d1ecbe0d351)
 - [`wall8/B/divisor_positivity.md`](docs/wall8/B/divisor_positivity.md) md5 29d69b2d585a9d935f1376a03b8f5638 (original f5b966e55adca450e425804a71fec204)
-- [`wall8/PLAN.md`](docs/wall8/PLAN.md) md5 9f7b0e8f1d4b2661c913e29d2139399f (original c88569423c6bae570cb85cfd388533a8)
+- [`wall8/PLAN.md`](docs/wall8/PLAN.md) md5 3e483d754bf4aaa63a7a7e30c0f3df66 (original c88569423c6bae570cb85cfd388533a8)
 - [`wall8/S/siegel_first.md`](docs/wall8/S/siegel_first.md) md5 7095ef539452c877f97cedb51708ea5e (original 8ad49221315dcf1f9a7bafa51247b740)
 - [`wall8/T/pp_check.md`](docs/wall8/T/pp_check.md) md5 30530fca604fc7f9e03bf803df1bb1cb (original 90fc728b0e991fd3b10b806fb3eab0ef)
-- [`wall8/gates/gate0.md`](docs/wall8/gates/gate0.md) md5 e65e58fda72778639834249311ffe2c7 (original c4d54427a229b343c4e7f3ea82ea1b96)
+- [`wall8/gates/gate0.md`](docs/wall8/gates/gate0.md) md5 b87710c6938fe375b8051393664ed93a (original c4d54427a229b343c4e7f3ea82ea1b96)
 
 ### WALL-9: Finite-exception RH, and the Landau–Siegel claim
 
@@ -822,12 +822,12 @@ Concentrate the wall into the smallest statement that already needs it (finite-e
 - [`wall9/F/SOURCES.md`](docs/wall9/F/SOURCES.md) md5 6154f48c568b3c58a105a2d8463967cc (original 913f04eb2e8ae4e57b3e7cc2b9b8c139)
 - [`wall9/F/finite_exceptions.md`](docs/wall9/F/finite_exceptions.md) md5 28b616c76fb170714e565e6c60a4e761 (original 6c1bb5d4e3c716ca04850ecc27ffb5b5)
 - [`wall9/P/pointwise.md`](docs/wall9/P/pointwise.md) md5 757683cebf3121a951934b2c35f27007 (original 162f68792b873c10f56e791bf110f242)
-- [`wall9/PLAN.md`](docs/wall9/PLAN.md) md5 cd6141e06134fb261ed4feead1b41b86 (original 82e6a48884e45473310a0b2ef356f130)
+- [`wall9/PLAN.md`](docs/wall9/PLAN.md) md5 2e35f9b8fac3179537f2519cad45e4d6 (original 82e6a48884e45473310a0b2ef356f130)
 - [`wall9/Z/SOURCES.md`](docs/wall9/Z/SOURCES.md) md5 82b6a973931c66238d2de5cecf374084 (original c701ce49fcfce902ec6f466550d44cdb)
 - [`wall9/Z/landau_siegel_audit.md`](docs/wall9/Z/landau_siegel_audit.md) md5 cf528cb52e47bd4d626f44cc3ec4eae7 (original ba3aca9d21e9253b1b72c3996cd2f9af)
 - [`wall9/Z/pass2/Z2a.md`](docs/wall9/Z/pass2/Z2a.md) md5 cdb522ea77e2886a25847e857d229ca8 (original 148442f84e97b864770128d2c2c3daca)
 - [`wall9/Z/pass2/Z2b.md`](docs/wall9/Z/pass2/Z2b.md) md5 ec8b53baa66c389d72f0e85c715abbd1 (original eed86a6ed311f3846cc3d16f00359e21)
-- [`wall9/gates/gate0.md`](docs/wall9/gates/gate0.md) md5 f7d815bf838ed4d22f763da29a851046 (original 08ed3b02b2a000661fad5a214a10d832)
+- [`wall9/gates/gate0.md`](docs/wall9/gates/gate0.md) md5 1c26f610304bd3d74697f3a510da04a7 (original 08ed3b02b2a000661fad5a214a10d832)
 
 ## Transfers and windows (FF-1, WW-1, QC-1, CX-1, KF-1)
 
@@ -855,15 +855,15 @@ Is there a class theorem over a non-collapsing class, or a uniform ζ-only inequ
 
 *Documents:*
 
-- [`cx1/PLAN.md`](docs/cx1/PLAN.md) md5 28ca99b6687f5f3382fe14f95f530a1a (original e45cf3fa333dbfd3e0536e8cacf640ac)
+- [`cx1/PLAN.md`](docs/cx1/PLAN.md) md5 e90d378a276e52ce3e908386963366ac (original e45cf3fa333dbfd3e0536e8cacf640ac)
 - [`cx1/X1a/cstar.md`](docs/cx1/X1a/cstar.md) md5 bd5b05343c2750231520ffb9eb3191bf (original 4cd6221f7c4e1514c2eb01e6d558b05a)
 - [`cx1/X1b/lattice.md`](docs/cx1/X1b/lattice.md) md5 ec2fb302e02faba2bd494d75d54211f2 (original 04279fc6d7d50c63c30eae2cd98a8579)
 - [`cx1/X2/scoring.md`](docs/cx1/X2/scoring.md) md5 f552f68ebb4bdf4b1aea75f36534c9a3 (original 73bd2984eceeb24ae65a4501504742a8)
 - [`cx1/X3/ledger.md`](docs/cx1/X3/ledger.md) md5 344a1eb20b22bb29b8933a96176de199 (original 69be69f969028bbc390996549a2ca64b)
-- [`cx1/X4/obstruction.md`](docs/cx1/X4/obstruction.md) md5 d07a004a6969450771e148b256c8e1a6 (original 97f38c8d1122335ce2052c691b1cf33e)
-- [`cx1/X5/rigidity.md`](docs/cx1/X5/rigidity.md) md5 a65f23d541f1c57826b46f5a414ad62d (original b579e2c97173733d9b7ae6e7f2f31c2d)
+- [`cx1/X4/obstruction.md`](docs/cx1/X4/obstruction.md) md5 467e7939fbf4eb61b7c00a25b82a1908 (original 97f38c8d1122335ce2052c691b1cf33e)
+- [`cx1/X5/rigidity.md`](docs/cx1/X5/rigidity.md) md5 e6e3c36a2710078cbae20980dcff76cb (original b579e2c97173733d9b7ae6e7f2f31c2d)
 - [`cx1/gates/gate0.md`](docs/cx1/gates/gate0.md) md5 e3121ba3c868a92e733006f9a6d4ad94 (original 9c270b4bc2998bd68cd38277b0e9671e)
-- [`cx1/notes/rigidity.md`](docs/cx1/notes/rigidity.md) md5 b8a3b17a362b9768a257bd7072da4d17 (original b8a3b17a362b9768a257bd7072da4d17)
+- [`cx1/notes/rigidity.md`](docs/cx1/notes/rigidity.md) md5 3b314ac73df1a5e092c91c2d702faa15 (original b8a3b17a362b9768a257bd7072da4d17)
 
 ### FF-1: The function-field route: Bombieri–Stepanov over Spec ℤ
 
@@ -891,8 +891,8 @@ Does Bombieri–Stepanov's proof of Weil's theorem for curves transfer to Spec �
 - [`ff1/D/compare.md`](docs/ff1/D/compare.md) md5 f8c07e73a71310bffe23a7192e06cf7f (original ba6b653ef6efc222a1120e5b4db9e0e9)
 - [`ff1/D/lemma_s_step2.md`](docs/ff1/D/lemma_s_step2.md) md5 396fd5db80d9aa0c17299f01b9bef4f6 (original 1ef30aef446e20ae27fa0512a9bffe27)
 - [`ff1/E/lemma_z.md`](docs/ff1/E/lemma_z.md) md5 ef1239cc4ee785c1247b116f73a292c8 (original 526ecad6b290b277b79b9070be3d5c2b)
-- [`ff1/PLAN.md`](docs/ff1/PLAN.md) md5 a48ed31cb1058cceaf1733afc3b3f787 (original 5dfdcdbca360d7705115e439185d2ff6)
-- [`ff1/gates/gate0.md`](docs/ff1/gates/gate0.md) md5 12d47e68b96db76b394a3a631223ba36 (original fba0a8b6035b9fddd94a17237bc14978)
+- [`ff1/PLAN.md`](docs/ff1/PLAN.md) md5 2228d26512cd23ed1302cc87d95dd895 (original 5dfdcdbca360d7705115e439185d2ff6)
+- [`ff1/gates/gate0.md`](docs/ff1/gates/gate0.md) md5 e4c9d50aa3c26e569f8aca4c89025012 (original fba0a8b6035b9fddd94a17237bc14978)
 
 ### QC-1: The toric smooth-number model
 
@@ -911,12 +911,12 @@ Can a toric (smooth-number) quasicrystal model combine a Riemann–Roch / genus 
 
 *Documents:*
 
-- [`qc1/PLAN.md`](docs/qc1/PLAN.md) md5 77d7e5e22261e254363dce1275c58bc3 (original ca4d871a393efd6c0bf3741379592c01)
+- [`qc1/PLAN.md`](docs/qc1/PLAN.md) md5 3d0d3aa1235e6bb0f846f506cbdf149c (original ca4d871a393efd6c0bf3741379592c01)
 - [`qc1/Q1/screen.md`](docs/qc1/Q1/screen.md) md5 f409959f9f1cdda09ebe0138604ec337 (original a8472dede5452a409229111859b02a83)
 - [`qc1/Q2/toric.md`](docs/qc1/Q2/toric.md) md5 400960062ef23bebe028e60ce375da14 (original 607bf54f57d8b5a414ec5209f04af4be)
 - [`qc1/Q3/theory.md`](docs/qc1/Q3/theory.md) md5 a9fcce70210cb7b7b0b148a09e977e30 (original 7298591046bc38d8157fc000c203dea0)
 - [`qc1/Q4/density_product.md`](docs/qc1/Q4/density_product.md) md5 d51f0e4366b69dd86f2a69d49f7e6e44 (original bc450feea603ea0195c7f6b11afa3d1a)
-- [`qc1/gates/gate0.md`](docs/qc1/gates/gate0.md) md5 d6e2e89e1085bb1eea30f59244f732e6 (original 1ec8ba30760dc125c57be97cb1a04030)
+- [`qc1/gates/gate0.md`](docs/qc1/gates/gate0.md) md5 84140db7ab32b0d24834206eccd45f1d (original 1ec8ba30760dc125c57be97cb1a04030)
 
 ### WW-1: Weil positivity window by window
 
@@ -940,7 +940,7 @@ Is there an inductive step that carries Weil positivity from one window to the n
 
 *Documents:*
 
-- [`ww1/PLAN.md`](docs/ww1/PLAN.md) md5 13a766b21ac557c240e9d308f8b4191d (original 3ccd8fee501c28bfe4e220b6d816e5b2)
+- [`ww1/PLAN.md`](docs/ww1/PLAN.md) md5 227226be1b42abbc74bc741769d23604 (original 3ccd8fee501c28bfe4e220b6d816e5b2)
 - [`ww1/W1/crossings.md`](docs/ww1/W1/crossings.md) md5 a70740a790893b7edfce5c988579cb6f (original dbdd71d9334a29ff4bda75734a715a4c)
 - [`ww1/W2/hecke_step.md`](docs/ww1/W2/hecke_step.md) md5 863947e7f7d666ffc16a859cb37a14b8 (original 5902abd89f8d3aa37fe119a35f51914c)
 - [`ww1/W3/margin.md`](docs/ww1/W3/margin.md) md5 1f0c1d25142d6a23eb227708f513c4b5 (original 57e5a0df0351359152ecbaea6053e598)
@@ -964,8 +964,8 @@ Does the Levinson–Krein recursion, with the primes entering as kicks at log m,
 *Documents:*
 
 - [`kf1/K1/theory.md`](docs/kf1/K1/theory.md) md5 96daabf3f7fc9dd95ee547fd1509b96f (original 3173ddec1fc67f924e3a6bec8191ed5e)
-- [`kf1/PLAN.md`](docs/kf1/PLAN.md) md5 a20887e2e6b6494ca7d090409eefa521 (original 7241041ad5ca1eb15306d9795810eb2d)
-- [`kf1/gates/gate0.md`](docs/kf1/gates/gate0.md) md5 0c685ef3181fbd10becaecd2e7ae25ea (original ee8466137b0bd047b289775049d91f9f)
+- [`kf1/PLAN.md`](docs/kf1/PLAN.md) md5 f1aebfb0a1c484a3fccf6763200c9624 (original 7241041ad5ca1eb15306d9795810eb2d)
+- [`kf1/gates/gate0.md`](docs/kf1/gates/gate0.md) md5 919f30767fc9db141c7d684715f09af1 (original ee8466137b0bd047b289775049d91f9f)
 
 ## Zero density, large values, parity and the counterexample side (LV-1, MQ-1, CE-1, PAR-1)
 
@@ -998,13 +998,13 @@ Is the public Lean artefact claiming N(σ, T) ≪ T^{(39/17)(1−σ)+ε} (pinned
 
 - [`lv1/L0/baseline.md`](docs/lv1/L0/baseline.md) md5 107bf937e3e9c4889a22566ba577d799 (original dd260879c50f6d09ffd57c478c4aae8e)
 - [`lv1/L1/largevalues.md`](docs/lv1/L1/largevalues.md) md5 bca00245a10c1b79ea6f21893940d6df (original cb4d6a98ef2785b8ad0b0eef75dcef05)
-- [`lv1/PLAN.md`](docs/lv1/PLAN.md) md5 cadfdece85c74257cca77fb2a9360ec6 (original 6fa6d28be09b48ac4726db8fa33c3594)
+- [`lv1/PLAN.md`](docs/lv1/PLAN.md) md5 04f35da5bf458e1d6947c6357ab235ae (original 6fa6d28be09b48ac4726db8fa33c3594)
 - [`lv1/T1/telperion.md`](docs/lv1/T1/telperion.md) md5 41acf1c4131c8d0a0c9b6fdbc19ad298 (original 2c6c934b9f9882f309ddf8e9dde20bfa)
 - [`lv1/V0/build/verify.md`](docs/lv1/V0/build/verify.md) md5 f20002c4e6cd3b13d491eab1c3dd7fdf (original f0d9554986227e6398b2e832cad811a5)
 - [`lv1/V0/l2test/l2test.md`](docs/lv1/V0/l2test/l2test.md) md5 3204ce9a568ce850bfbad1d3dafeb6e6 (original 6614cee3792918d9595e4d5d589b27d5)
 - [`lv1/V0/mathread/mathread.md`](docs/lv1/V0/mathread/mathread.md) md5 15dca901480e3c98fbb87e400a846917 (original b32f3a49c5a4beba9680f6d5870de48e)
 - [`lv1/V0/srcbuild/srcbuild.md`](docs/lv1/V0/srcbuild/srcbuild.md) md5 8aa4c2e09bee5ff64c471a4c551b25f0 (original c4eb78e5cf110e7e2f958ef592498a3e)
-- [`lv1/gates/gate0.md`](docs/lv1/gates/gate0.md) md5 b90e2ddd1cf594473f5182e0e853e70f (original 24b6058f4d488568cc0c13addfc5b6ba)
+- [`lv1/gates/gate0.md`](docs/lv1/gates/gate0.md) md5 f61493eda1ebb9c92879a4e7f92a7a3c (original 24b6058f4d488568cc0c13addfc5b6ba)
 
 ### MQ-1: Structured large values below 9/13
 
@@ -1029,8 +1029,8 @@ Is there a coefficient-agnostic large-value estimate beating the mean-value theo
 - [`mq1/M0/calibration.md`](docs/mq1/M0/calibration.md) md5 cff6301ea849a829952af2046ee76d3a (original 82600a4a463f4829edd4386ed2ad2b33)
 - [`mq1/M0b/evolve.md`](docs/mq1/M0b/evolve.md) md5 1f005fca17fe5cb33734e2bd3be68cb4 (original 558756fea2ed93b928a95a9eea5e8c47)
 - [`mq1/M1/target.md`](docs/mq1/M1/target.md) md5 801baa0897ae89e4299307c5240ef87d (original d587523bbef4d3cc97ea2c52e8e098d6)
-- [`mq1/M2/attempt.md`](docs/mq1/M2/attempt.md) md5 1769dad9d15d33a902574b89e2f4a89d (original 5dfa3034455bcd19c504ce26e8adb0ac)
-- [`mq1/PLAN.md`](docs/mq1/PLAN.md) md5 81ebc2781ca627db571ed88b43abf1a2 (original d91dc6b59856d6e8a5d6ffda1db0c659)
+- [`mq1/M2/attempt.md`](docs/mq1/M2/attempt.md) md5 c07355c74fff706df0bbe83e397d4011 (original 5dfa3034455bcd19c504ce26e8adb0ac)
+- [`mq1/PLAN.md`](docs/mq1/PLAN.md) md5 2e54efa5d3abc63f4349dcce21fd782e (original d91dc6b59856d6e8a5d6ffda1db0c659)
 - [`mq1/gates/gate0.md`](docs/mq1/gates/gate0.md) md5 a263d399010c1dde0643b04497a39c74 (original a50e33448526be284834609617e2694b)
 
 ### CE-1: The counterexample side
@@ -1049,14 +1049,14 @@ Where must any counterexample to RH lie, is every zero in a fresh window just ab
 
 *Documents:*
 
-- [`ce1/PLAN.md`](docs/ce1/PLAN.md) md5 f710e3aa61711eabc5c83cf875f75965 (original 1ad9c95f9a9233da8d9faed958186e7c)
-- [`ce1/gates/gate0.md`](docs/ce1/gates/gate0.md) md5 534f90699ebbcf2a2780044600abbe2a (original 7d48a44173d4e793d88830ed92b87fab)
+- [`ce1/PLAN.md`](docs/ce1/PLAN.md) md5 89775a60e7c2c8ebd28fcd7ddb21f4b1 (original 1ad9c95f9a9233da8d9faed958186e7c)
+- [`ce1/gates/gate0.md`](docs/ce1/gates/gate0.md) md5 1f9ffc789b07ee12eb8c242c4bc6f5d9 (original 7d48a44173d4e793d88830ed92b87fab)
 - [`ce1/incoming/2026-10-19/CE1_MEMO.md`](docs/ce1/incoming/2026-10-19/CE1_MEMO.md) md5 89bdeebeaf25037be46bd846be616f1f (original 2479f4973ccc96ae07bafcc145fc6c2a)
 - [`ce1/lean_rerun/report.md`](docs/ce1/lean_rerun/report.md) md5 f67b641a136bffa0f181869e5c04545c (original 8c0041e02cbe7c2dd27ef9da715fe27f)
 - [`ce1/turing_constant/memo.md`](docs/ce1/turing_constant/memo.md) md5 8f3684235f5c62e7ff1d6f88c79c462d (original c85377f58a4bee129cc93ac8e0c8a7dc)
 - [`ce1/paper/REVIEW_v3.md`](docs/ce1/paper/REVIEW_v3.md) md5 b5fae17657ed81451c2e85e7ea8c396c (original 37c61977dc58c3846c4064fb12d635ae)
 - [`ce1/paper/REVIEW_v3_delta.md`](docs/ce1/paper/REVIEW_v3_delta.md) md5 4b9958577a0d139f56eae8ceba88cc55 (original f3e0921ce0fc22e79617342c1cc1b187)
-- [`ce1/paper/REVIEW_v3_deposit.md`](docs/ce1/paper/REVIEW_v3_deposit.md) md5 4c7e8fc293390d1fcd6eaba4e5f5092c (original 49b354f9114d822482a75ea1ef063510)
+- [`ce1/paper/REVIEW_v3_deposit.md`](docs/ce1/paper/REVIEW_v3_deposit.md) md5 862ddfac29d5d5cf44924aefe73ca548 (original 49b354f9114d822482a75ea1ef063510)
 
 *External records:* doi:10.5281/zenodo.23486196
 
@@ -1079,21 +1079,21 @@ Are the four faces of SYN-1's one wall (precision, phase, sign source, direction
 
 *Documents:*
 
-- [`par1/A/note.md`](docs/par1/A/note.md) md5 541ea0d55891fd81d9e7cae16848dbb1 (original f55b1060f4740c1d335e2284706d5bef)
+- [`par1/A/note.md`](docs/par1/A/note.md) md5 7003286302d6067ce7ea01780fcc7841 (original f55b1060f4740c1d335e2284706d5bef)
 - [`par1/A/rs_source.md`](docs/par1/A/rs_source.md) md5 a6a750ba2a8215dd1cacc249073bb0ff (original a6a750ba2a8215dd1cacc249073bb0ff)
 - [`par1/B/B1a_sieve.md`](docs/par1/B/B1a_sieve.md) md5 74312ac8f2823cc720f78fae6c01bf02 (original 74312ac8f2823cc720f78fae6c01bf02)
 - [`par1/B/B1b_map.md`](docs/par1/B/B1b_map.md) md5 8552c99b0e492c5c7e49c60a5cc06dac (original 8552c99b0e492c5c7e49c60a5cc06dac)
 - [`par1/B/B1c_MP24.md`](docs/par1/B/B1c_MP24.md) md5 d09224247a824c487f164582e264a156 (original d09224247a824c487f164582e264a156)
 - [`par1/B/B1d_twin_level.md`](docs/par1/B/B1d_twin_level.md) md5 a837a0e9321f9b0a29ad8b5c93beea9e (original a837a0e9321f9b0a29ad8b5c93beea9e)
 - [`par1/B/B2_frontier.md`](docs/par1/B/B2_frontier.md) md5 731a4a4dd2d7205ce029790b90595a27 (original 731a4a4dd2d7205ce029790b90595a27)
-- [`par1/B/B3_reduction.md`](docs/par1/B/B3_reduction.md) md5 d01250b30e027509479f7580bd6a6114 (original d01250b30e027509479f7580bd6a6114)
+- [`par1/B/B3_reduction.md`](docs/par1/B/B3_reduction.md) md5 afb1d92b5bfa98b2b03fe6e2650fc540 (original d01250b30e027509479f7580bd6a6114)
 - [`par1/B/BRIEF.md`](docs/par1/B/BRIEF.md) md5 d489cea7ec90ceec573868feb86ca54f (original b717e5f6d408149299a1a50af09b2fbe)
 - [`par1/B/BRIEF_TWIN.md`](docs/par1/B/BRIEF_TWIN.md) md5 eb413a674c11eb32a97c323b2037f193 (original 945958ff3b730acbe53a1a7b069b1c4d)
-- [`par1/C/addendum_siegel.md`](docs/par1/C/addendum_siegel.md) md5 b952700dee3e66708cd325b4bcc21010 (original fc58dcb8a0c21a061b5fb7ba7e264830)
-- [`par1/C/memo.md`](docs/par1/C/memo.md) md5 da1135a000435ef3fbe2be340a96c75a (original da1135a000435ef3fbe2be340a96c75a)
-- [`par1/PLAN.md`](docs/par1/PLAN.md) md5 0ee156c449de8ddd90d0e05ffdc07ffd (original 9fabf7aee62b6f99834dd6a73f799021)
-- [`par1/gates/gate0.md`](docs/par1/gates/gate0.md) md5 0dd08dbd0c45a103eeef4c9623b2d8a7 (original d483fa4a15d5967f744001ad4721ab29)
-- [`par1/A/REVIEW_A.md`](docs/par1/A/REVIEW_A.md) md5 424d7013e7e0634afe78e9fb3530ae7d (original 578a22d28487e18999e99de639f2cf14)
+- [`par1/C/addendum_siegel.md`](docs/par1/C/addendum_siegel.md) md5 82b0934ab900538a2f659f74ea42c352 (original fc58dcb8a0c21a061b5fb7ba7e264830)
+- [`par1/C/memo.md`](docs/par1/C/memo.md) md5 0656d78da45f3cb57efbbd063b126f93 (original da1135a000435ef3fbe2be340a96c75a)
+- [`par1/PLAN.md`](docs/par1/PLAN.md) md5 6c55e41eb742dff84c78f6c059ddf94c (original 9fabf7aee62b6f99834dd6a73f799021)
+- [`par1/gates/gate0.md`](docs/par1/gates/gate0.md) md5 a243fce4ae8fcb547b3e601bafa2be16 (original d483fa4a15d5967f744001ad4721ab29)
+- [`par1/A/REVIEW_A.md`](docs/par1/A/REVIEW_A.md) md5 be98fc4a8ba9c21122e893fb2ab63d42 (original 578a22d28487e18999e99de639f2cf14)
 - [`par1/B/REVIEW_B1a.md`](docs/par1/B/REVIEW_B1a.md) md5 73367269cfec22dc1fef8932c768cc55 (original 73367269cfec22dc1fef8932c768cc55)
 - [`par1/B/REVIEW_B1b.md`](docs/par1/B/REVIEW_B1b.md) md5 c7e707412e8a2f88c15d818fdbeb8eb3 (original c7e707412e8a2f88c15d818fdbeb8eb3)
 - [`par1/B/REVIEW_B1c.md`](docs/par1/B/REVIEW_B1c.md) md5 3f60d21c02fec6295ae63f2b903ffe36 (original 3f60d21c02fec6295ae63f2b903ffe36)
@@ -1102,7 +1102,7 @@ Are the four faces of SYN-1's one wall (precision, phase, sign source, direction
 - [`par1/B/REVIEW_B3.md`](docs/par1/B/REVIEW_B3.md) md5 625bf89ad7157470f06f13fea058b1e1 (original 625bf89ad7157470f06f13fea058b1e1)
 - [`par1/C/REVIEW_C.md`](docs/par1/C/REVIEW_C.md) md5 a68f342110a447525ab60e8beaed0cb5 (original a68f342110a447525ab60e8beaed0cb5)
 - [`par1/C/REVIEW_C_siegel.md`](docs/par1/C/REVIEW_C_siegel.md) md5 e8e64d3248861ef7a3bd9fb185c7994d (original e8e64d3248861ef7a3bd9fb185c7994d)
-- [`par1/gates/REVIEW_GATE0.md`](docs/par1/gates/REVIEW_GATE0.md) md5 6a97a898e12ecf593c3a4351d194b41a (original 6a97a898e12ecf593c3a4351d194b41a)
+- [`par1/gates/REVIEW_GATE0.md`](docs/par1/gates/REVIEW_GATE0.md) md5 a9a6b1cf90ab7e223c8d454a25b9ad10 (original 6a97a898e12ecf593c3a4351d194b41a)
 
 ## Synthesis and consolidation (SYN-1, the 11-04 audit, the barrier map)
 
@@ -1130,11 +1130,11 @@ After WALL-1 to CE-1, what has the programme established, how do the walls group
 
 *Documents:*
 
-- [`synthesis/ATLAS.md`](docs/synthesis/ATLAS.md) md5 587f802dbcc6847a7c3b48aa254e7a69 (original ef00b6525ed343bbf9ce48da563fd424)
-- [`synthesis/SYN1_RECORD.md`](docs/synthesis/SYN1_RECORD.md) md5 d12d71ff1477106db20b2ef6b0f6d06d (original d12d71ff1477106db20b2ef6b0f6d06d)
-- [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 3e552900f83b2d77493f8920b55139d5 (original 77d6840902dcc3704e5d958741334c4c)
+- [`synthesis/ATLAS.md`](docs/synthesis/ATLAS.md) md5 50b397c1d4de39adc2a6e7f41c1fd7b7 (original ef00b6525ed343bbf9ce48da563fd424)
+- [`synthesis/SYN1_RECORD.md`](docs/synthesis/SYN1_RECORD.md) md5 f42d54eeb1449d3356cffdba605c94c4 (original d12d71ff1477106db20b2ef6b0f6d06d)
+- [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 34b2818c59e6aaf483da2bb2497199c1 (original 77d6840902dcc3704e5d958741334c4c)
 - [`core/CORE.md`](docs/core/CORE.md) md5 93f889a822ca5e781efdde94160a9848 (original 066f9c3515661afeaa01fa21e4cff396)
-- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 6968110c8fa7b27c5d6eb1d489fc4df5 (original a3a0b9801fcbe0714cc4fce174fd9f8e)
+- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 5dfea0fe493ccc4e4ba98ccc1eb891ac (original a3a0b9801fcbe0714cc4fce174fd9f8e)
 - [`synthesis/REVIEW_SYN2_WITNESSES.md`](docs/synthesis/REVIEW_SYN2_WITNESSES.md) md5 bd212843deb844580610a6124aeeb7b5 (original a35bc2de7bf328e5e71f55eb6b2b944c)
 
 ### AUDIT-1104: The 11-04 audit and scouting reads
@@ -1158,7 +1158,7 @@ Measured against the record, what did the 2 November RH-approaches survey omit o
 
 *Documents:*
 
-- [`review_1104/AUDIT.md`](docs/review_1104/AUDIT.md) md5 603685b3d9c55de9d4baaf97d34f57bc (original ebc2d5c092565560339090207e1b432f)
+- [`review_1104/AUDIT.md`](docs/review_1104/AUDIT.md) md5 a8bdb82b3a88e6bfaf2b6771a71bc674 (original ebc2d5c092565560339090207e1b432f)
 - [`review_1104/DYSON.md`](docs/review_1104/DYSON.md) md5 1ab741d6f6a0f3bc2a74d0b963e2c7bb (original 20e72504e4f50c6bb0db557584891e89)
 - [`review_1104/EXOTIC.md`](docs/review_1104/EXOTIC.md) md5 b567c6ea2fc3e43e2e6d170d4645d39b (original d225b29993472413e603c890b2ade162)
 - [`review_1104/SCOUT.md`](docs/review_1104/SCOUT.md) md5 b22643ad33fff97992ce15a54517fd95 (original aaac8530efffa0eedc2f6fa62630816e)
@@ -1187,7 +1187,7 @@ Why does every construction tried so far fail to supply a sign for Weil's form R
 - [`laneB/b1/MEMO.md`](docs/laneB/b1/MEMO.md) md5 ae530897c0b21c8676a2d06609ad52d9 (original 494a75a12ce7dc892b2a436d4c9b2ada)
 - [`laneB/b1/PREREG.md`](docs/laneB/b1/PREREG.md) md5 cad89b0a4afdb9cc161362c651eaaca8 (original 89e1fbedec8941ef756092502b61674d)
 - [`core/laneB/b2/BARRIER_MAP.md`](docs/core/laneB/b2/BARRIER_MAP.md) md5 44584071fa3c13b2ae2fe425bd4a8a17 (original d73ef91e4450cff6211530e5cff8334e)
-- [`laneB/b1/REVIEW_CORE_DELTA_v18_4.md`](docs/laneB/b1/REVIEW_CORE_DELTA_v18_4.md) md5 28553ba36d647975ca2843ab98e30917 (original 28553ba36d647975ca2843ab98e30917)
+- [`laneB/b1/REVIEW_CORE_DELTA_v18_4.md`](docs/laneB/b1/REVIEW_CORE_DELTA_v18_4.md) md5 be77b755b5aa4234576ef0afe8bd5e8e (original 28553ba36d647975ca2843ab98e30917)
 - [`laneB/b2/REVIEW_BARRIER_MAP.md`](docs/laneB/b2/REVIEW_BARRIER_MAP.md) md5 f0042ff8dac762853cc1429557ed4316 (original f0042ff8dac762853cc1429557ed4316)
 
 ## The heat-flowed quasicrystal and the kernel-checked fake (DQ-1, DHZ-1)
@@ -1225,12 +1225,12 @@ Can a zoo fake of CORE's closure rule be given a kernel-checked off-line zero, s
 - [`dhz1/P0_F0_REPORT.md`](docs/dhz1/P0_F0_REPORT.md) md5 f9cab0ac17a014a3c8682ddf7e0c497b (original 102fede56f4398e62d33613991dcf36c)
 - [`dhz1/X4/REPLAY_X4.md`](docs/dhz1/X4/REPLAY_X4.md) md5 e90c9853758043b6a8f8858bc7b1e5d8 (original a995477d8ee657117838c065807acd33)
 - [`dhz1/progress.md`](docs/dhz1/progress.md) md5 f3fe7db721af1afbfc6d58d3107cfbf2 (original 98ed03245d871ad8d7d8051727fcbb01)
-- [`q78/A/WHY_7_8.md`](docs/q78/A/WHY_7_8.md) md5 dde0f11fa93a50769449c0c0eaf59a2a (original f2f5f7f72f89364ef9a4e301aaee6e79)
+- [`q78/A/WHY_7_8.md`](docs/q78/A/WHY_7_8.md) md5 b94191ff49bc108458cc9b42a4c96b6b (original f2f5f7f72f89364ef9a4e301aaee6e79)
 - [`q78/B/B1_FREEZE.md`](docs/q78/B/B1_FREEZE.md) md5 c699fbe64f6465d7e27d5e6d942a8486 (original c699fbe64f6465d7e27d5e6d942a8486)
 - [`q78/B/DUAL_WALL.md`](docs/q78/B/DUAL_WALL.md) md5 e69285d089e72a11715fe6fdc76d7063 (original e69285d089e72a11715fe6fdc76d7063)
 - [`q78/B/E_B_PROTOCOL.md`](docs/q78/B/E_B_PROTOCOL.md) md5 13877d3a19939674625b614b6d2af91e (original 13877d3a19939674625b614b6d2af91e)
-- [`q78/Q78_SCOPE.md`](docs/q78/Q78_SCOPE.md) md5 b5c92fb83576eabf2880420a56799476 (original 2e14ac645c9136fe545ff7b8a4753e31)
-- [`dhz1/REVIEW_DHZ1_CLOSE.md`](docs/dhz1/REVIEW_DHZ1_CLOSE.md) md5 e27daef1a88be30e5dbec05c8403ba01 (original d2a210a01c6b439e2f155cd1fb66fd3f)
+- [`q78/Q78_SCOPE.md`](docs/q78/Q78_SCOPE.md) md5 79052a451f419ec76148357063600534 (original 2e14ac645c9136fe545ff7b8a4753e31)
+- [`dhz1/REVIEW_DHZ1_CLOSE.md`](docs/dhz1/REVIEW_DHZ1_CLOSE.md) md5 93b08572a91c6bd1da71e022f16a2ad8 (original d2a210a01c6b439e2f155cd1fb66fd3f)
 - [`dhz1/REVIEW_DHZ1_F0.md`](docs/dhz1/REVIEW_DHZ1_F0.md) md5 f9f81d3de23f1e65472a0c4131a07d3c (original 9838c5d5e367a5b4decf83c2861156eb)
 - [`dhz1/REVIEW_DHZ1_SCOPE.md`](docs/dhz1/REVIEW_DHZ1_SCOPE.md) md5 f4c1040c3b571543f884410f10ccd6f4 (original 078ded9ce0aa30d292c5c24754ebf0bd)
 - [`dhz1/REVIEW_KT77_DELTA.md`](docs/dhz1/REVIEW_KT77_DELTA.md) md5 dbb8cebb9a335d181dfa5f42ce500eb4 (original dbb8cebb9a335d181dfa5f42ce500eb4)
@@ -1271,13 +1271,13 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 
 *Documents:*
 
-- [`dq1/COMBINATION_WAVE.md`](docs/dq1/COMBINATION_WAVE.md) md5 f4f6cc6b3b36eae40d69d1b967220a2b (original 1d8aeb859a1e34130f5633bbe2fdd631)
-- [`dq1/KT76_KT-LF.md`](docs/dq1/KT76_KT-LF.md) md5 f88ef9574aadc8936ca093d1da26f165 (original f88ef9574aadc8936ca093d1da26f165)
+- [`dq1/COMBINATION_WAVE.md`](docs/dq1/COMBINATION_WAVE.md) md5 b2a85edaf704a699667b7776e445f1e2 (original 1d8aeb859a1e34130f5633bbe2fdd631)
+- [`dq1/KT76_KT-LF.md`](docs/dq1/KT76_KT-LF.md) md5 abf5dce08d8ab09bd3f9dfb9a122e731 (original f88ef9574aadc8936ca093d1da26f165)
 - [`dq1/LEAN/REPORT.md`](docs/dq1/LEAN/REPORT.md) md5 c17ff08d82e1f8ef785ce31c1d2a32a2 (original ff28f1184367a1b170f5c9a94be4a449)
-- [`dq1/M1/memo.md`](docs/dq1/M1/memo.md) md5 e5e98dbbaccca1290f03930686157976 (original 44fbc805d0e48a4c02b46945e44746ff)
+- [`dq1/M1/memo.md`](docs/dq1/M1/memo.md) md5 ca4c0d760abda5c9ece836bca7d990f8 (original 44fbc805d0e48a4c02b46945e44746ff)
 - [`dq1/P1/memo.md`](docs/dq1/P1/memo.md) md5 94a38bcb2c534eeeb98c4ae93081a2db (original c3fb1a427555cbe5f78b7155fd6066a6)
 - [`dq1/P2/memo.md`](docs/dq1/P2/memo.md) md5 8c86197d4cb56db330bf847663b8caa3 (original 85ac1daa28897ecb66f0194ed2877fdc)
-- [`dq1/P3/memo.md`](docs/dq1/P3/memo.md) md5 e9cb9dee32d32569c8541711dc04100c (original bc247d4c63125256acfde51efc86eba5)
+- [`dq1/P3/memo.md`](docs/dq1/P3/memo.md) md5 c45bc5903b5307805d39173e1a13d5f1 (original bc247d4c63125256acfde51efc86eba5)
 - [`dq1/P4/memo.md`](docs/dq1/P4/memo.md) md5 a9905f8f2d349e2ea546af6f11ecfc7a (original 93035d9ed5fc679ae2c3de06eade5fc7)
 - [`dq1/P5/SUPERSEDED.md`](docs/dq1/P5/SUPERSEDED.md) md5 f723042e02fb4f0bdc124c31ec22dcbc (original f723042e02fb4f0bdc124c31ec22dcbc)
 - [`dq1/P5/memo.md`](docs/dq1/P5/memo.md) md5 a4cfc52771caa8d278e49bd4d0035f67 (original e3676c4cd7e0dd16a68e1d04c8d33511)
@@ -1286,22 +1286,22 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/R2/memo.md`](docs/dq1/R2/memo.md) md5 48a0c53c6c60fb5768237362623397ee (original 7db5a160d12c37213b24c7e85c1e64a7)
 - [`dq1/R3/memo.md`](docs/dq1/R3/memo.md) md5 c3ae86ae506d19591bc714eae1dc9556 (original 8953356b345b3d0cc01750e6ce7bb4da)
 - [`dq1/R4/memo.md`](docs/dq1/R4/memo.md) md5 ad2b27ecaa2ef27197b04fc98e01a81d (original ee94b4abd44c6af6e1fc6bd8caef4e8e)
-- [`dq1/REPAIR_WAVE.md`](docs/dq1/REPAIR_WAVE.md) md5 cc4a0f7ed13ef5e3ddeccc195172be7f (original 80372801cc2a0fe6f4f4da5dc986f142)
-- [`dq1/RESEARCH_DIVE.md`](docs/dq1/RESEARCH_DIVE.md) md5 e756fa1300904fc3c290850f226f1b2d (original 9febf88ed0ff1a05c0b51fa905d6d838)
-- [`dq1/RESEARCH_DIVE_2.md`](docs/dq1/RESEARCH_DIVE_2.md) md5 1226c2e4534050fc6aaccbd93b16d18d (original 5e06c5ba9e70332401bb0099f5b7dac7)
+- [`dq1/REPAIR_WAVE.md`](docs/dq1/REPAIR_WAVE.md) md5 e0952bda233d8028b067e49d438120b4 (original 80372801cc2a0fe6f4f4da5dc986f142)
+- [`dq1/RESEARCH_DIVE.md`](docs/dq1/RESEARCH_DIVE.md) md5 626c496d0e34473f9c23db392b24e5c0 (original 9febf88ed0ff1a05c0b51fa905d6d838)
+- [`dq1/RESEARCH_DIVE_2.md`](docs/dq1/RESEARCH_DIVE_2.md) md5 02280aeb2cf1a51b673ac024e003ed01 (original 5e06c5ba9e70332401bb0099f5b7dac7)
 - [`dq1/S1/memo.md`](docs/dq1/S1/memo.md) md5 156733a8266b3288e4228d48e348f1ac (original 117d576a6878239d02674f275a63fb7f)
 - [`dq1/S2/memo.md`](docs/dq1/S2/memo.md) md5 3b336beca37eb72b0539110d38bedd77 (original 7802741e79d0be4db483e384b59627e6)
 - [`dq1/S3/memo.md`](docs/dq1/S3/memo.md) md5 5352ff31a4e056fa3dfaf45d8e6666cd (original f60377f125724e1f7f407fe19be8b0c4)
 - [`dq1/S4/memo.md`](docs/dq1/S4/memo.md) md5 d47a850c0a1ad1e3c3ccd31d62fb748c (original bed7b9c58008bf37014a41e95dbdb2bc)
 - [`dq1/SYNTHESIS.md`](docs/dq1/SYNTHESIS.md) md5 c0c3ad097930e432739d95028cd38fe2 (original c0c3ad097930e432739d95028cd38fe2)
-- [`dq1/SYNTHESIS_WAVES.md`](docs/dq1/SYNTHESIS_WAVES.md) md5 0f820ad8e6da0baf332ea5fe025fa035 (original 22757f67ff714449fa76bdc56ebff6fc)
+- [`dq1/SYNTHESIS_WAVES.md`](docs/dq1/SYNTHESIS_WAVES.md) md5 dcec4e6d8cc382294b280ed4e9828786 (original 22757f67ff714449fa76bdc56ebff6fc)
 - [`dq1/W1/W1C_memo.md`](docs/dq1/W1/W1C_memo.md) md5 c810a8ca272cb37747636befe882c011 (original c810a8ca272cb37747636befe882c011)
 - [`dq1/W1/memo.md`](docs/dq1/W1/memo.md) md5 97d0a3ce0f5db77b85dcbbdfb7a32faa (original 97d0a3ce0f5db77b85dcbbdfb7a32faa)
-- [`dq1/WAVE4.md`](docs/dq1/WAVE4.md) md5 e1054634ef6187b94292ac8de000553f (original 1a847b4fc37057bc6c3072c97fff6e0c)
-- [`dq1/WAVE5.md`](docs/dq1/WAVE5.md) md5 79c64457428de862399dbb5fab5adc34 (original 2ad590b48a2ecf58d26527952f4da759)
-- [`dq1/WAVE6.md`](docs/dq1/WAVE6.md) md5 d3c524e04639091fb2c8de66eadb4882 (original 7e1757237f8ada7a5f75c870784fc5f1)
+- [`dq1/WAVE4.md`](docs/dq1/WAVE4.md) md5 70d82968f2b4345eb4b719791d5c8a68 (original 1a847b4fc37057bc6c3072c97fff6e0c)
+- [`dq1/WAVE5.md`](docs/dq1/WAVE5.md) md5 568873cbb38c9f36572fbe438cc213da (original 2ad590b48a2ecf58d26527952f4da759)
+- [`dq1/WAVE6.md`](docs/dq1/WAVE6.md) md5 3b12409d5ba9d4213c7d5321f14555f1 (original 7e1757237f8ada7a5f75c870784fc5f1)
 - [`dq1/X0/matrix.md`](docs/dq1/X0/matrix.md) md5 445f852952fffb549c5104d7d88ecdbb (original 114581a5f0b54035a53c2d6bdc4bbe4b)
-- [`dq1/X1/memo.md`](docs/dq1/X1/memo.md) md5 72a93512a092310e8c986a9557f3c22f (original 1a36b1d3b157bf18443a8c24c7aeeb10)
+- [`dq1/X1/memo.md`](docs/dq1/X1/memo.md) md5 8d9f3191f5876a94c911c00b7eedbd97 (original 1a36b1d3b157bf18443a8c24c7aeeb10)
 - [`dq1/X2/memo.md`](docs/dq1/X2/memo.md) md5 5fe363a162e3c8d89b9d075184cb0843 (original 194b3384d9c9e7aebe119def5075a70c)
 - [`dq1/X3/memo.md`](docs/dq1/X3/memo.md) md5 4368c6dacc81c5228f11a6f13b1e9de1 (original c75f22571284cdf9a70099fea2efb00d)
 - [`dq1/X4/memo.md`](docs/dq1/X4/memo.md) md5 37d77f1aaffd58ec6b0b020125ecdd39 (original c9cfae36a7b9bfe683fbe67d9184b9f9)
@@ -1320,9 +1320,9 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/Z4/memo.md`](docs/dq1/Z4/memo.md) md5 1227506ad10ca152ece2bcbb2253292d (original 1227506ad10ca152ece2bcbb2253292d)
 - [`dq1/Z5/memo.md`](docs/dq1/Z5/memo.md) md5 fa3db752135268c25c286b603ac5494d (original 04c48458652bc71670b3e08406b6dd92)
 - [`dq1/REVIEW_CORE_V15_DELTA.md`](docs/dq1/REVIEW_CORE_V15_DELTA.md) md5 3a8dc7e5337244b8cb11e7400b36bd44 (original 3e7e0693b3b8f5df6d4fd5a4ccfdf36b)
-- [`dq1/REVIEW_DQ1_DIVE.md`](docs/dq1/REVIEW_DQ1_DIVE.md) md5 3a74ac17879d1460c1cd6ad344d37d80 (original 079d10c56d20b0c84fdec4bde3242388)
+- [`dq1/REVIEW_DQ1_DIVE.md`](docs/dq1/REVIEW_DQ1_DIVE.md) md5 a6773aa8562a9420854e4de0f65d221f (original 079d10c56d20b0c84fdec4bde3242388)
 - [`dq1/REVIEW_KT74_DELTA.md`](docs/dq1/REVIEW_KT74_DELTA.md) md5 ba83f6a16ca93f93dd5fb85efb576322 (original ba83f6a16ca93f93dd5fb85efb576322)
-- [`dq1/REVIEW_KT75_DELTA.md`](docs/dq1/REVIEW_KT75_DELTA.md) md5 faf4ccce12147c2826910229b67275dc (original e51829a5606c6be367c821fcbe1e075a)
+- [`dq1/REVIEW_KT75_DELTA.md`](docs/dq1/REVIEW_KT75_DELTA.md) md5 ecad874b9240a79eec908183434e002e (original e51829a5606c6be367c821fcbe1e075a)
 - [`dq1/REVIEW_KT76_DELTA.md`](docs/dq1/REVIEW_KT76_DELTA.md) md5 d33b9b8b5bd9022282f278afcc7740a0 (original d33b9b8b5bd9022282f278afcc7740a0)
 - [`dq1/REVIEW_L186.md`](docs/dq1/REVIEW_L186.md) md5 29def0ed7af22393d3b7d97130f787c6 (original 29def0ed7af22393d3b7d97130f787c6)
 - [`dq1/REVIEW_LEAN_DQ1.md`](docs/dq1/REVIEW_LEAN_DQ1.md) md5 df0a5b85008425a7794d10ef8d5326a5 (original e4e1487784cc2590708d0604a9de83d6)
@@ -1352,7 +1352,7 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/REVIEW_P5_A12.md`](docs/dq1/REVIEW_P5_A12.md) md5 0970638705dfc635330f67dfe12c6b47 (original f6cade5446ee9202b103447e8d5367e4)
 - [`dq1/REVIEW_P5_DELTA.md`](docs/dq1/REVIEW_P5_DELTA.md) md5 40e6be41999e56ec75fe6cf7b83f3f0d (original 206b88e76dfe510c9e22b325f5de009a)
 - [`dq1/REVIEW_P5_FINAL.md`](docs/dq1/REVIEW_P5_FINAL.md) md5 9ae4f16c0ad5e14730e683a4b7948e4f (original 9ae4f16c0ad5e14730e683a4b7948e4f)
-- [`dq1/REVIEW_PLAN_DQ1.md`](docs/dq1/REVIEW_PLAN_DQ1.md) md5 66d9047401a60c3acfc9704e73e5f0b6 (original 1edd7c26feee885e2f76746589176d22)
+- [`dq1/REVIEW_PLAN_DQ1.md`](docs/dq1/REVIEW_PLAN_DQ1.md) md5 4e084d69085d188681bb8c146cfc27be (original 1edd7c26feee885e2f76746589176d22)
 - [`dq1/REVIEW_S1.md`](docs/dq1/REVIEW_S1.md) md5 7063e8a03001dfb2249678c9c1313a16 (original 79c367550dc2ff86a42c320c4246f172)
 - [`dq1/REVIEW_S1_DELTA.md`](docs/dq1/REVIEW_S1_DELTA.md) md5 0f63d08e46fdaf70303559c53d47c0b1 (original 0f63d08e46fdaf70303559c53d47c0b1)
 - [`dq1/REVIEW_S2.md`](docs/dq1/REVIEW_S2.md) md5 d601138cf34a3997594bd9f4362b8a85 (original ac702e36f51a74acceb9c499c365cbe6)
@@ -1368,8 +1368,8 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/REVIEW_WAVE5_BRIEF.md`](docs/dq1/REVIEW_WAVE5_BRIEF.md) md5 2aa321120f93e964b475cb61a2d65dce (original 2aa321120f93e964b475cb61a2d65dce)
 - [`dq1/REVIEW_X1.md`](docs/dq1/REVIEW_X1.md) md5 49accb66b1cfc5c07f4c458f24ce19d0 (original 84b1b1aa6e25c1615dba9ab49b002735)
 - [`dq1/REVIEW_X1_D13.md`](docs/dq1/REVIEW_X1_D13.md) md5 74ec41d15f6f007a2b98192bd311b413 (original f739878ad23feed84cd85e09c4b01e00)
-- [`dq1/REVIEW_X1_FINAL.md`](docs/dq1/REVIEW_X1_FINAL.md) md5 b43766b7f61775d497bd1dae2ff50963 (original abf22096b9b7a04a504c66bb5c27a365)
-- [`dq1/REVIEW_X1_PILOT.md`](docs/dq1/REVIEW_X1_PILOT.md) md5 c1b9168620557c20b3bfdb97a083953f (original b7f4c8e0fd0dcc192f579b77eb02dd3d)
+- [`dq1/REVIEW_X1_FINAL.md`](docs/dq1/REVIEW_X1_FINAL.md) md5 eace1dadadceac2ff95367387f658751 (original abf22096b9b7a04a504c66bb5c27a365)
+- [`dq1/REVIEW_X1_PILOT.md`](docs/dq1/REVIEW_X1_PILOT.md) md5 87575595d3b114b3bc83f774241dbc00 (original b7f4c8e0fd0dcc192f579b77eb02dd3d)
 - [`dq1/REVIEW_X1_S1517.md`](docs/dq1/REVIEW_X1_S1517.md) md5 518a8101df31450fcb6a1bb11384bdba (original 427b1cdc51d4a2cd494d612762cfe0c1)
 - [`dq1/REVIEW_X2.md`](docs/dq1/REVIEW_X2.md) md5 6c2dde14339e0cdcd4df6a96e9ede630 (original 0445278efc5c7ee09804165dabc891d1)
 - [`dq1/REVIEW_X2_D13.md`](docs/dq1/REVIEW_X2_D13.md) md5 354c0fb86ecfed596f1ffa2d67c41354 (original 1ea31cf47ac3ed0ecaabb462bb81f5cd)
@@ -1390,7 +1390,7 @@ For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the 
 - [`dq1/REVIEW_Y2_FLINT_DELTA.md`](docs/dq1/REVIEW_Y2_FLINT_DELTA.md) md5 1c4096e127786ab556f008b9a4e23a31 (original 1c4096e127786ab556f008b9a4e23a31)
 - [`dq1/REVIEW_Y3.md`](docs/dq1/REVIEW_Y3.md) md5 c99a6e81325e2b39aa0bf4d2be6823b9 (original 799a8fa88bc437435d3aa4eb574d9bcf)
 - [`dq1/REVIEW_Y3_G1.md`](docs/dq1/REVIEW_Y3_G1.md) md5 52825bc6ea286184a7738f8c4d722445 (original 4b4d8aabe932c3e4d2ab675c9e65b8cd)
-- [`dq1/REVIEW_Y4.md`](docs/dq1/REVIEW_Y4.md) md5 638109869f48d1e961948f9848dfb22b (original bd73844d4c8aea3bbe1c5f3ceaa07d55)
+- [`dq1/REVIEW_Y4.md`](docs/dq1/REVIEW_Y4.md) md5 ede72f01137ee9ed97b54ca12d35ecd2 (original bd73844d4c8aea3bbe1c5f3ceaa07d55)
 - [`dq1/REVIEW_Z0.md`](docs/dq1/REVIEW_Z0.md) md5 52ab86467423c692f4866a7f616e78b0 (original 888493ecda5cc397f10382b53018aa60)
 - [`dq1/REVIEW_Z0_DELTA.md`](docs/dq1/REVIEW_Z0_DELTA.md) md5 b016b60a54fc1a780cdf3e16a7ef3010 (original b016b60a54fc1a780cdf3e16a7ef3010)
 - [`dq1/REVIEW_Z0_DELTA2.md`](docs/dq1/REVIEW_Z0_DELTA2.md) md5 6f7fd501974cbb9040174c00a2c50ef3 (original 6f7fd501974cbb9040174c00a2c50ef3)
@@ -1436,7 +1436,7 @@ Is Haran's ℤ ⊗_F ℤ (Non Additive Geometry, 2402.04456), a categorical sum 
 - [`har1/H1/H1_memo.md`](docs/har1/H1/H1_memo.md) md5 8d4ef2a92aedcd4c1b4c05d4f2d899c8 (original 8d4ef2a92aedcd4c1b4c05d4f2d899c8)
 - [`har1/H1/notes_T1.md`](docs/har1/H1/notes_T1.md) md5 d62208a7d6c614640ed519f45357fe55 (original d62208a7d6c614640ed519f45357fe55)
 - [`har1/H1/notes_T3_base.md`](docs/har1/H1/notes_T3_base.md) md5 042b985e25d85d124ff54f6e1d07a211 (original 042b985e25d85d124ff54f6e1d07a211)
-- [`har1/PLAN.md`](docs/har1/PLAN.md) md5 95869b8b41ce3fd73b42c8dd1b2920a1 (original 95869b8b41ce3fd73b42c8dd1b2920a1)
+- [`har1/PLAN.md`](docs/har1/PLAN.md) md5 1fa8cad104371147af90815ccd7cc37b (original 95869b8b41ce3fd73b42c8dd1b2920a1)
 - [`har1/REVIEW_HAR1_H1.md`](docs/har1/REVIEW_HAR1_H1.md) md5 1aacce9ef199445b2e7a3a80e7af0d05 (original 1aacce9ef199445b2e7a3a80e7af0d05)
 - [`har1/REVIEW_KT_HAR1.md`](docs/har1/REVIEW_KT_HAR1.md) md5 4675432b44bdb886f676469f26149616 (original 4675432b44bdb886f676469f26149616)
 
@@ -1463,8 +1463,8 @@ M1 §29 lists '(2) non-invariant positivity' as a surviving escape with no decid
 *Documents:*
 
 - [`nip1/SCOPE.md`](docs/nip1/SCOPE.md) md5 ec8fc7adfd131c83fe2fec4a56fb9d5f (original 85fdb5e375393e8a4f5a3b02525d9416)
-- [`nip1/T2/MEMO.md`](docs/nip1/T2/MEMO.md) md5 af890db620c9c187e1a0a39c24655994 (original af890db620c9c187e1a0a39c24655994)
-- [`nip1/T3/MEMO.md`](docs/nip1/T3/MEMO.md) md5 cced1c781e297b0a05a84fe87554466a (original cced1c781e297b0a05a84fe87554466a)
+- [`nip1/T2/MEMO.md`](docs/nip1/T2/MEMO.md) md5 e0abbfd403f6f7c04e2aef75eafcd3bf (original af890db620c9c187e1a0a39c24655994)
+- [`nip1/T3/MEMO.md`](docs/nip1/T3/MEMO.md) md5 c54df1cbd8c090e954d0001248583158 (original cced1c781e297b0a05a84fe87554466a)
 - [`nip1/REVIEW_NIP1_N1.md`](docs/nip1/REVIEW_NIP1_N1.md) md5 ac87d68f4d982d948a4679fc03e265a3 (original ac87d68f4d982d948a4679fc03e265a3)
 - [`nip1/REVIEW_NIP1_T2.md`](docs/nip1/REVIEW_NIP1_T2.md) md5 3b80a935998e73d6ffd2ec30b1ce3966 (original ed0bf836274fb1c25c6715f84777ac73)
 - [`nip1/REVIEW_NIP1_T3.md`](docs/nip1/REVIEW_NIP1_T3.md) md5 819814f4112915b3679ba5fe6c990f3c (original 48831a2616964f0a5d6f12aefc952bc0)
@@ -1494,7 +1494,7 @@ M1 §30 left one geometric escape: a non-toric arithmetic surface Spec ℤ ×_{F
 *Documents:*
 
 - [`next1104/RULES.md`](docs/next1104/RULES.md) md5 3b69b926951f020ac327d8e27a5152e6 (original e5d145983a3f0d0d63f426db7455c56b)
-- [`next1104/esc1/GATE_ESC1.md`](docs/next1104/esc1/GATE_ESC1.md) md5 e3f02b6798ef27339ae3f53ab54dc6b4 (original 17d43f9fb4643b312a97d71f102c4b46)
+- [`next1104/esc1/GATE_ESC1.md`](docs/next1104/esc1/GATE_ESC1.md) md5 4176e5ae632e985187d2266f4176931b (original 17d43f9fb4643b312a97d71f102c4b46)
 - [`next1104/esc1/PREREG.md`](docs/next1104/esc1/PREREG.md) md5 6aad2c6d66d29ebf014930b563be1320 (original 6aad2c6d66d29ebf014930b563be1320)
 - [`next1104/esc1/PREREG_AMEND.md`](docs/next1104/esc1/PREREG_AMEND.md) md5 e2bd26e65f161621177d69a30232ee6e (original e2bd26e65f161621177d69a30232ee6e)
 - [`next1104/REVIEW_NEXT1104_BATCH.md`](docs/next1104/REVIEW_NEXT1104_BATCH.md) md5 579f125fb5f5e0874cd58ab1207fd9ea (original 88090114dc591defe442772d387982ec)
@@ -1553,9 +1553,9 @@ Can a construction supply ESC-1's remaining target, (α) horizontal components m
 
 *Documents:*
 
-- [`sq1/GATE_SQ1.md`](docs/sq1/GATE_SQ1.md) md5 f8b35849cf370fd9913f10b02e62ca61 (original f8b35849cf370fd9913f10b02e62ca61)
-- [`sq1/PLAN.md`](docs/sq1/PLAN.md) md5 8b256d84a9932547dee6d67c1e7f243c (original 29e839d7e782d35753904c0b636671df)
-- [`sq1/RULES.md`](docs/sq1/RULES.md) md5 a6cfdb875e27b14a5879db4422756fe6 (original 22f8466938d6b6913401839fbebe5113)
+- [`sq1/GATE_SQ1.md`](docs/sq1/GATE_SQ1.md) md5 bc4511d2ebdd9935119cbe8b3e1843df (original f8b35849cf370fd9913f10b02e62ca61)
+- [`sq1/PLAN.md`](docs/sq1/PLAN.md) md5 5dc1104ba28da03796b87eb4955dd4a2 (original 29e839d7e782d35753904c0b636671df)
+- [`sq1/RULES.md`](docs/sq1/RULES.md) md5 a790bc0ea057873ab7c057415581ec58 (original 22f8466938d6b6913401839fbebe5113)
 - [`sq1/growth/MEMO.md`](docs/sq1/growth/MEMO.md) md5 b9593bd7032d025b81a2f3e70daef5b1 (original 406500182afd14c7619e60138ab0ca71)
 - [`sq1/growth/PREREG.md`](docs/sq1/growth/PREREG.md) md5 379f9b0c3d1fac7e997ac41639374bd7 (original 06a0446640a2fa39d0504b810ce3d4a4)
 - [`sq1/habiro/MEMO.md`](docs/sq1/habiro/MEMO.md) md5 e6cd15f945e9e3fc473915faca0bfb5c (original ace0e620047f951673bde566b618500c)
@@ -1568,7 +1568,7 @@ Can a construction supply ESC-1's remaining target, (α) horizontal components m
 - [`sq1/tower/MEMO.md`](docs/sq1/tower/MEMO.md) md5 ee38ff15f2af5423d75ead662ddb4888 (original a88c7eb9d5b8ed4c16be285f86f5443f)
 - [`sq1/tower/PREREG.md`](docs/sq1/tower/PREREG.md) md5 d01cb2b8718c3b9baf1af6921d3a4193 (original d01cb2b8718c3b9baf1af6921d3a4193)
 - [`sq1/tower/PREREG_AMEND.md`](docs/sq1/tower/PREREG_AMEND.md) md5 927d50d45d0bb03b14cd20b94be24046 (original 927d50d45d0bb03b14cd20b94be24046)
-- [`sq1/REVIEW_GATE_SQ1.md`](docs/sq1/REVIEW_GATE_SQ1.md) md5 dab118bdfd10b38a801239d5bcc3bad0 (original dab118bdfd10b38a801239d5bcc3bad0)
+- [`sq1/REVIEW_GATE_SQ1.md`](docs/sq1/REVIEW_GATE_SQ1.md) md5 48b6857a073e95a70be69f099eba55c3 (original dab118bdfd10b38a801239d5bcc3bad0)
 - [`sq1/REVIEW_KT_SQ1.md`](docs/sq1/REVIEW_KT_SQ1.md) md5 d9061fa4724a9c1cf42875f25289f399 (original b5103e7ec6344166f3b8c96c7ab262da)
 - [`sq1/REVIEW_SQ1_CLOSURE.md`](docs/sq1/REVIEW_SQ1_CLOSURE.md) md5 4ccfa04796828a079ae86426d91c2791 (original 9caf069bfd634fdfb1190e6c937a40ad)
 - [`sq1/REVIEW_SQ1_GROWTH.md`](docs/sq1/REVIEW_SQ1_GROWTH.md) md5 83e5544de0e3cf2ebc2a5ca0b7052190 (original 83e5544de0e3cf2ebc2a5ca0b7052190)
@@ -1606,13 +1606,13 @@ Can a pairing on classes D_n be built from commuting Frobenius lifts (λ-structu
 
 *Documents:*
 
-- [`sq2/GATE_SQ2.md`](docs/sq2/GATE_SQ2.md) md5 383be2447336807fd151d0b6cfd31366 (original 383be2447336807fd151d0b6cfd31366)
-- [`sq2/PLAN.md`](docs/sq2/PLAN.md) md5 28d27d8d10b3d54ce588d9b7baba3ac9 (original 28d27d8d10b3d54ce588d9b7baba3ac9)
-- [`sq2/RULES.md`](docs/sq2/RULES.md) md5 fd3bb2c297f903627ee86575aced4424 (original eac63f881aa71e396b0578230514683e)
+- [`sq2/GATE_SQ2.md`](docs/sq2/GATE_SQ2.md) md5 3451332427f0707b104d224c418638ca (original 383be2447336807fd151d0b6cfd31366)
+- [`sq2/PLAN.md`](docs/sq2/PLAN.md) md5 e0af33f127c6f08c4295e9566250fb24 (original 28d27d8d10b3d54ce588d9b7baba3ac9)
+- [`sq2/RULES.md`](docs/sq2/RULES.md) md5 6da786502a2353a8581506a016f58d5f (original eac63f881aa71e396b0578230514683e)
 - [`sq2/cal/MEMO.md`](docs/sq2/cal/MEMO.md) md5 6752f36e5661f22d7070579e5412dbf1 (original 5b522c2e44a091b1836071ba2a1475aa)
 - [`sq2/cal/PREREG.md`](docs/sq2/cal/PREREG.md) md5 f79addfb49b7a466d894e2c8f4c10a02 (original f79addfb49b7a466d894e2c8f4c10a02)
 - [`sq2/cal/PREREG_AMEND.md`](docs/sq2/cal/PREREG_AMEND.md) md5 50df77274d8f45dc23865c2fe35885b5 (original 50df77274d8f45dc23865c2fe35885b5)
-- [`sq2/cm/MEMO.md`](docs/sq2/cm/MEMO.md) md5 32a06700ba6ad3ea0ef287ed08da7c83 (original 13e597742f92825614d34014d238ba51)
+- [`sq2/cm/MEMO.md`](docs/sq2/cm/MEMO.md) md5 c3dd946071f48a75c1ea32c0b4ee9c1a (original 13e597742f92825614d34014d238ba51)
 - [`sq2/cm/PREREG.md`](docs/sq2/cm/PREREG.md) md5 7966359844db6d5035b667e114754ada (original 7966359844db6d5035b667e114754ada)
 - [`sq2/cm/PREREG_AMEND.md`](docs/sq2/cm/PREREG_AMEND.md) md5 9c65ec375f31d6419bf31bf326c08d42 (original 9c65ec375f31d6419bf31bf326c08d42)
 - [`sq2/cm/PREREG_AMEND2.md`](docs/sq2/cm/PREREG_AMEND2.md) md5 532f679156a99ea967237b06f30da31b (original 532f679156a99ea967237b06f30da31b)
@@ -1629,11 +1629,11 @@ Can a pairing on classes D_n be built from commuting Frobenius lifts (λ-structu
 - [`sq2/metric/MEMO.md`](docs/sq2/metric/MEMO.md) md5 45478283007bbeeb6a64e7555dc67ef9 (original 45478283007bbeeb6a64e7555dc67ef9)
 - [`sq2/metric/PREREG.md`](docs/sq2/metric/PREREG.md) md5 3eafbf591f9b5f6c88236a550738360b (original 3eafbf591f9b5f6c88236a550738360b)
 - [`sq2/metric/PREREG_AMEND.md`](docs/sq2/metric/PREREG_AMEND.md) md5 17fb998a1a777770ad63a2e8b7789caa (original 17fb998a1a777770ad63a2e8b7789caa)
-- [`sq2/REVIEW_GATE_SQ2.md`](docs/sq2/REVIEW_GATE_SQ2.md) md5 35b15da78b3fca4f7c1fdb29dd831f5e (original 5c9c04bdc7e706ceef89a67fc44bd323)
+- [`sq2/REVIEW_GATE_SQ2.md`](docs/sq2/REVIEW_GATE_SQ2.md) md5 57a46b969c75f68d38e608e467966d6e (original 5c9c04bdc7e706ceef89a67fc44bd323)
 - [`sq2/REVIEW_SQ2_CAL.md`](docs/sq2/REVIEW_SQ2_CAL.md) md5 4f779d54f62be85accc922ff83c6b8fa (original 4f779d54f62be85accc922ff83c6b8fa)
 - [`sq2/REVIEW_SQ2_CLOSURE.md`](docs/sq2/REVIEW_SQ2_CLOSURE.md) md5 6aef78361ce0dd40cebe30eca2b6be1b (original bcb6b0c515669e86ebc9dc4ee5cfb811)
 - [`sq2/REVIEW_SQ2_CM.md`](docs/sq2/REVIEW_SQ2_CM.md) md5 da658e932b33283496fb8554c210c309 (original da658e932b33283496fb8554c210c309)
-- [`sq2/REVIEW_SQ2_KT.md`](docs/sq2/REVIEW_SQ2_KT.md) md5 33ccea91673b5a5d06e2f0965f64ddcb (original 8417b88f81bd73619c7470de3acb8857)
+- [`sq2/REVIEW_SQ2_KT.md`](docs/sq2/REVIEW_SQ2_KT.md) md5 9c3cededc2b08e898a844096e5233053 (original 8417b88f81bd73619c7470de3acb8857)
 - [`sq2/REVIEW_SQ2_KUN.md`](docs/sq2/REVIEW_SQ2_KUN.md) md5 1c99c02602347ef78bb543f333ff3411 (original 1c99c02602347ef78bb543f333ff3411)
 - [`sq2/REVIEW_SQ2_LAM.md`](docs/sq2/REVIEW_SQ2_LAM.md) md5 66c026a0eec7219f31ef110aea2259c4 (original ec54577107c029f4c531ad5e2c47815c)
 - [`sq2/REVIEW_SQ2_LTOWER.md`](docs/sq2/REVIEW_SQ2_LTOWER.md) md5 7479b7dedbbd26d679710af7b2c9b831 (original 7479b7dedbbd26d679710af7b2c9b831)
@@ -1679,9 +1679,9 @@ Can a sign source for Weil's form R come from a canonical defect of the product 
 
 *Documents:*
 
-- [`orth1/GATE_ORTH1.md`](docs/orth1/GATE_ORTH1.md) md5 a54decbd926b9d8f3da90304ae26b3c8 (original a54decbd926b9d8f3da90304ae26b3c8)
-- [`orth1/PLAN.md`](docs/orth1/PLAN.md) md5 3952943d6038b9d490441bd54f867e11 (original 3952943d6038b9d490441bd54f867e11)
-- [`orth1/RULES.md`](docs/orth1/RULES.md) md5 59109a9e6ca22d5f1a7b4f642cc57c6c (original 21e04f367114cf2533b2c5484498bf34)
+- [`orth1/GATE_ORTH1.md`](docs/orth1/GATE_ORTH1.md) md5 745b2885b7555576f7927e1388e4a765 (original a54decbd926b9d8f3da90304ae26b3c8)
+- [`orth1/PLAN.md`](docs/orth1/PLAN.md) md5 b240f00d7cefd73cc359a876810db85b (original 3952943d6038b9d490441bd54f867e11)
+- [`orth1/RULES.md`](docs/orth1/RULES.md) md5 f6434330c1fb7f50c46568d1cf4631bd (original 21e04f367114cf2533b2c5484498bf34)
 - [`orth1/convex/MEMO.md`](docs/orth1/convex/MEMO.md) md5 16cdf44c58f28bcaad7e95c7526e67f6 (original d41f780989de0e0fdaeee1a171ac6a77)
 - [`orth1/convex/MEMO_ADDENDUM.md`](docs/orth1/convex/MEMO_ADDENDUM.md) md5 5e5d909cbc8418ed47a9695b710cada3 (original 4080c047c545bb2eba9d76be2e90ff08)
 - [`orth1/convex/PREREG.md`](docs/orth1/convex/PREREG.md) md5 3a8f0518352ac45a10912496364a479f (original 45bfad6bf7d9467031b8774e98d3dcc6)
@@ -1702,7 +1702,7 @@ Can a sign source for Weil's form R come from a canonical defect of the product 
 - [`orth1/REVIEW_ORTH1_CONVEX.md`](docs/orth1/REVIEW_ORTH1_CONVEX.md) md5 e95098e27d8ade56a455fc491e5ef69f (original e95098e27d8ade56a455fc491e5ef69f)
 - [`orth1/REVIEW_ORTH1_DEFECT.md`](docs/orth1/REVIEW_ORTH1_DEFECT.md) md5 d2a07fd32e44ab89bb2bd0b85cafc978 (original 70e4b514b37bd1b2baf6ac5465933f33)
 - [`orth1/REVIEW_ORTH1_HEIGHTPOS.md`](docs/orth1/REVIEW_ORTH1_HEIGHTPOS.md) md5 02eadc5126b923b041581c3c7df603fe (original 627036ef3d1a64f5b5788ce36a9d1899)
-- [`orth1/REVIEW_ORTH1_KT.md`](docs/orth1/REVIEW_ORTH1_KT.md) md5 f59ad2b50c28574a3f0188934b1465bb (original f59ad2b50c28574a3f0188934b1465bb)
+- [`orth1/REVIEW_ORTH1_KT.md`](docs/orth1/REVIEW_ORTH1_KT.md) md5 96f3611ba4f348ba008e170a268c8d34 (original f59ad2b50c28574a3f0188934b1465bb)
 
 ### ORTH-2: A second orthogonal assault: the pole, Deligne's tensor powers, and non-Galois-invariant weights on ℚ^ab
 
@@ -1736,11 +1736,11 @@ Is the loss of sign at ζ's pole forced, or can a K1-fixed treatment of the pole
 
 *Documents:*
 
-- [`orth2/GATE_ORTH2.md`](docs/orth2/GATE_ORTH2.md) md5 9d3218c38ee3cd210b056770771eafec (original d444ed0e4c8a34294532f1472508cd27)
-- [`orth2/PLAN.md`](docs/orth2/PLAN.md) md5 8922611a1d77730be1219cbbf63722a0 (original 8922611a1d77730be1219cbbf63722a0)
+- [`orth2/GATE_ORTH2.md`](docs/orth2/GATE_ORTH2.md) md5 603bc63eb31bd111eb16edd0a0ab2442 (original d444ed0e4c8a34294532f1472508cd27)
+- [`orth2/PLAN.md`](docs/orth2/PLAN.md) md5 b61d46895c586150b59091bad5ce1893 (original 8922611a1d77730be1219cbbf63722a0)
 - [`orth2/PREREG_LOG.md`](docs/orth2/PREREG_LOG.md) md5 269ace7090b9caf017f38293ddd4451e (original 269ace7090b9caf017f38293ddd4451e)
-- [`orth2/RULES.md`](docs/orth2/RULES.md) md5 41fa388a2ec640eb3696b3d129cb4fe4 (original f0269b86340346d45a9f9fdd8ed83da2)
-- [`orth2/pole/CORE_DELTA_PROPOSAL.md`](docs/orth2/pole/CORE_DELTA_PROPOSAL.md) md5 bf83f0152c7888bbd7d9aa03b7129e9a (original bf83f0152c7888bbd7d9aa03b7129e9a)
+- [`orth2/RULES.md`](docs/orth2/RULES.md) md5 387ad958543baba4e0e583d1358751f6 (original f0269b86340346d45a9f9fdd8ed83da2)
+- [`orth2/pole/CORE_DELTA_PROPOSAL.md`](docs/orth2/pole/CORE_DELTA_PROPOSAL.md) md5 1c686ab45180e1e52f9be9ff14786571 (original bf83f0152c7888bbd7d9aa03b7129e9a)
 - [`orth2/pole/MEMO.md`](docs/orth2/pole/MEMO.md) md5 4ce511ac44785544cab83cb0cc8abc20 (original 4ce511ac44785544cab83cb0cc8abc20)
 - [`orth2/pole/PREREG.md`](docs/orth2/pole/PREREG.md) md5 838e0db668c3e1c9216649e77ddfebf9 (original 2e5fead0c5f20da54be89b6eac341971)
 - [`orth2/pole/PREREG_LEAD.md`](docs/orth2/pole/PREREG_LEAD.md) md5 447fbee51342b61ddcdc2b888e4ce0e8 (original 447fbee51342b61ddcdc2b888e4ce0e8)
@@ -1757,7 +1757,7 @@ Is the loss of sign at ζ's pole forced, or can a K1-fixed treatment of the pole
 - [`orth2/tensor/PREREG_LEAD.md`](docs/orth2/tensor/PREREG_LEAD.md) md5 6a2617950ab38371e260d4aa2cd4d75c (original 6a2617950ab38371e260d4aa2cd4d75c)
 - [`orth2/tensor/PREREG_LEAD_AMEND.md`](docs/orth2/tensor/PREREG_LEAD_AMEND.md) md5 190e8ebb8b18669f564bc45e46ac2f22 (original 190e8ebb8b18669f564bc45e46ac2f22)
 - [`orth2/REVIEW_GATE_ORTH2.md`](docs/orth2/REVIEW_GATE_ORTH2.md) md5 531bdc2b1f7b50be21b1a39e9711550b (original 531bdc2b1f7b50be21b1a39e9711550b)
-- [`orth2/REVIEW_ORTH2_KT.md`](docs/orth2/REVIEW_ORTH2_KT.md) md5 9e8a1daf7f30e58356fe037ea3ba25af (original 9e8a1daf7f30e58356fe037ea3ba25af)
+- [`orth2/REVIEW_ORTH2_KT.md`](docs/orth2/REVIEW_ORTH2_KT.md) md5 ccf329d8282285280c28d789d459ecdb (original 9e8a1daf7f30e58356fe037ea3ba25af)
 - [`orth2/REVIEW_ORTH2_POLE.md`](docs/orth2/REVIEW_ORTH2_POLE.md) md5 66e666041702f43e4517666f3c6629b9 (original 66e666041702f43e4517666f3c6629b9)
 - [`orth2/REVIEW_ORTH2_QAB.md`](docs/orth2/REVIEW_ORTH2_QAB.md) md5 d27b4f8d3d368340048fcd02962821b9 (original d27b4f8d3d368340048fcd02962821b9)
 - [`orth2/REVIEW_ORTH2_TENSOR.md`](docs/orth2/REVIEW_ORTH2_TENSOR.md) md5 6c70be0aac5bac111f95b33d0bd70c1d (original 6c70be0aac5bac111f95b33d0bd70c1d)
@@ -1793,9 +1793,9 @@ Can Weil's Hermitian form R_K be certified positive on a WHOLE window class V_L 
 - [`rk1/MEMO.md`](docs/rk1/MEMO.md) md5 66203fa53c513ccea6a7e987e5ef962a (original 1a52a8168b668b5ac9c3083e148ecc36)
 - [`rk1/PREREG.md`](docs/rk1/PREREG.md) md5 c475c3579f5bb94604bbf0d6db7708b8 (original c475c3579f5bb94604bbf0d6db7708b8)
 - [`rk1/PREREG_AMEND1.md`](docs/rk1/PREREG_AMEND1.md) md5 033763631b24992bd84ce8c740c27f1f (original 033763631b24992bd84ce8c740c27f1f)
-- [`rk1/PREREG_AMEND2.md`](docs/rk1/PREREG_AMEND2.md) md5 2be87b9bcd881a75db50f7a1a53b6558 (original 8708230c1d0f5e3b75f25b1012efe453)
+- [`rk1/PREREG_AMEND2.md`](docs/rk1/PREREG_AMEND2.md) md5 84c922b8cbd597b3ada5bf9d1c297c83 (original 8708230c1d0f5e3b75f25b1012efe453)
 - [`rk1/PREREG_AMEND3.md`](docs/rk1/PREREG_AMEND3.md) md5 f6d2cca7fcd7e5a21458ad621abb8220 (original f6d2cca7fcd7e5a21458ad621abb8220)
-- [`rk1/PREREG_LEAD.md`](docs/rk1/PREREG_LEAD.md) md5 31ff233c5ed00d2bcc3d20717b5c833f (original 31ff233c5ed00d2bcc3d20717b5c833f)
+- [`rk1/PREREG_LEAD.md`](docs/rk1/PREREG_LEAD.md) md5 403a00f4caa9ef95b419940e3e8e0729 (original 31ff233c5ed00d2bcc3d20717b5c833f)
 - [`rk1/PREREG_LOG.md`](docs/rk1/PREREG_LOG.md) md5 af0fdf2e889157de5faf4f9d10ac57ed (original af0fdf2e889157de5faf4f9d10ac57ed)
 - [`rk1/REVIEW_RK1.md`](docs/rk1/REVIEW_RK1.md) md5 cc014a4268a588b9d1ad884d30b7f31a (original cc014a4268a588b9d1ad884d30b7f31a)
 
@@ -1837,8 +1837,8 @@ What RK-1 has that ζ does not: a second scale. Does the conductor family of R_K
 - [`rk2/A/a1/PREREG_AMEND_A1b.md`](docs/rk2/A/a1/PREREG_AMEND_A1b.md) md5 63b622b6c785c136adac9f35d572d6b1 (original 63b622b6c785c136adac9f35d572d6b1)
 - [`rk2/A/a1/PREREG_AMEND_A1c.md`](docs/rk2/A/a1/PREREG_AMEND_A1c.md) md5 4d6f3d30e60a5b92d45f1e46132e3045 (original 4d6f3d30e60a5b92d45f1e46132e3045)
 - [`rk2/A/a1/PREREG_AMEND_A1d.md`](docs/rk2/A/a1/PREREG_AMEND_A1d.md) md5 eaa36e70e3c02b8d14fa071b1879b51f (original eaa36e70e3c02b8d14fa071b1879b51f)
-- [`rk2/B/MEMO.md`](docs/rk2/B/MEMO.md) md5 fad25f2560eb8fffa69c56106495bb62 (original fad25f2560eb8fffa69c56106495bb62)
-- [`rk2/B/PREREG.md`](docs/rk2/B/PREREG.md) md5 62a6aadda45c6307257c37a20357427a (original 62a6aadda45c6307257c37a20357427a)
+- [`rk2/B/MEMO.md`](docs/rk2/B/MEMO.md) md5 95bde50c4e855987197f40b08f6b91a3 (original fad25f2560eb8fffa69c56106495bb62)
+- [`rk2/B/PREREG.md`](docs/rk2/B/PREREG.md) md5 94e4a032cf0d480320e549bb693d281a (original 62a6aadda45c6307257c37a20357427a)
 - [`rk2/B/PREREG_AMEND1.md`](docs/rk2/B/PREREG_AMEND1.md) md5 447770f8e99effc38d0e0994352f8fe3 (original 447770f8e99effc38d0e0994352f8fe3)
 - [`rk2/B/PREREG_AMEND2.md`](docs/rk2/B/PREREG_AMEND2.md) md5 ca6f2e95f54104971223ced6ad6cf708 (original ca6f2e95f54104971223ced6ad6cf708)
 - [`rk2/B/PREREG_AMEND3.md`](docs/rk2/B/PREREG_AMEND3.md) md5 2ed254b5248cb11592c69a11694f4ed9 (original 2ed254b5248cb11592c69a11694f4ed9)
@@ -1848,16 +1848,16 @@ What RK-1 has that ζ does not: a second scale. Does the conductor family of R_K
 - [`rk2/C/MEMO.md`](docs/rk2/C/MEMO.md) md5 c486ca8df908cf4d5a2462e249df39db (original c486ca8df908cf4d5a2462e249df39db)
 - [`rk2/C/PREREG.md`](docs/rk2/C/PREREG.md) md5 1aa9d765afd0281823295a3ff780cdc0 (original 0cb64570b2e14578de86406f1c2a4016)
 - [`rk2/C/PREREG_LEAD.md`](docs/rk2/C/PREREG_LEAD.md) md5 13f4649f7528b4546a9a8eb0cf2eda35 (original 7d21197e3ac8d4ab59ef87493997b35c)
-- [`rk2/GATE_RK2.md`](docs/rk2/GATE_RK2.md) md5 617b49878f2067d20c7398a9e36099c7 (original 67b9adf65de3576d1d9dda792a08ffed)
-- [`rk2/PLAN.md`](docs/rk2/PLAN.md) md5 7dba0289804274d8ee841ce65298204c (original 7dba0289804274d8ee841ce65298204c)
+- [`rk2/GATE_RK2.md`](docs/rk2/GATE_RK2.md) md5 c8389e44069320ae98102e30fd8ffb42 (original 67b9adf65de3576d1d9dda792a08ffed)
+- [`rk2/PLAN.md`](docs/rk2/PLAN.md) md5 79624851952d90fa03caa120769afabf (original 7dba0289804274d8ee841ce65298204c)
 - [`rk2/PREREG_LOG.md`](docs/rk2/PREREG_LOG.md) md5 dd9fe3d56e7977b7f5044e83b6a0332a (original dd9fe3d56e7977b7f5044e83b6a0332a)
-- [`rk2/RULES.md`](docs/rk2/RULES.md) md5 e4570936c1c5b3600551881139d57439 (original 76bfa64287a901f4fd9d1478c9b55d92)
+- [`rk2/RULES.md`](docs/rk2/RULES.md) md5 e9f6583db41068cbd1a64a4c3c5c5f26 (original 76bfa64287a901f4fd9d1478c9b55d92)
 - [`rk2/A/REVIEW_RK2_A0.md`](docs/rk2/A/REVIEW_RK2_A0.md) md5 da87f008c5affa1bb54a9feda27a7c41 (original da87f008c5affa1bb54a9feda27a7c41)
 - [`rk2/A/a1/REVIEW_A1_FINAL.md`](docs/rk2/A/a1/REVIEW_A1_FINAL.md) md5 edb5554a276ab8e0fee92aed43132f5d (original edb5554a276ab8e0fee92aed43132f5d)
 - [`rk2/A/a1/REVIEW_A1_STOP.md`](docs/rk2/A/a1/REVIEW_A1_STOP.md) md5 f9b04956d625d8ad835f94362d571cb1 (original f9b04956d625d8ad835f94362d571cb1)
 - [`rk2/B/REVIEW_RK2_B.md`](docs/rk2/B/REVIEW_RK2_B.md) md5 4f028653fd74e4852cae459429b01a41 (original 4f028653fd74e4852cae459429b01a41)
 - [`rk2/C/REVIEW_RK2_C.md`](docs/rk2/C/REVIEW_RK2_C.md) md5 0aa7e49718b05b218202e231de1f3e7c (original ba507fd67276ccc9b22cef4cf9f7763f)
-- [`rk2/C/REVIEW_RK2_RELEASE_v110.md`](docs/rk2/C/REVIEW_RK2_RELEASE_v110.md) md5 651b77a71317c0df138e5f8eb9dbfcde (original 7b6b0feb56c088c2fcd143377e7c2f79)
+- [`rk2/C/REVIEW_RK2_RELEASE_v110.md`](docs/rk2/C/REVIEW_RK2_RELEASE_v110.md) md5 34ff285d8d301b1c284356f4c5e01e7c (original 7b6b0feb56c088c2fcd143377e7c2f79)
 - [`rk2/REVIEW_RK2_KT.md`](docs/rk2/REVIEW_RK2_KT.md) md5 00b32c06b1ca882b18bebc0509b5e9a7 (original 00b32c06b1ca882b18bebc0509b5e9a7)
 
 *External records:* doi:10.5281/zenodo.24053448
@@ -1891,14 +1891,14 @@ Can height T serve ζ as the second scale that RK-2 found in the conductor, so t
 - [`rk3/F/MEMO.md`](docs/rk3/F/MEMO.md) md5 4485eafb5e6ddba96efff4c8c1b7907d (original 56d4887a1a457bccf2851961c68f5cf2)
 - [`rk3/F/PREREG.md`](docs/rk3/F/PREREG.md) md5 e6c6cd58fa94540b3979b252852e1301 (original 6f9cb4e710cf04b9abc8b2bb38442251)
 - [`rk3/F/PREREG_LEAD.md`](docs/rk3/F/PREREG_LEAD.md) md5 23d22b34eac9b087cc0f1d6a406fb19c (original 81a8fd822ae773877c7a16cb346cf857)
-- [`rk3/GATE_RK3.md`](docs/rk3/GATE_RK3.md) md5 e530b3abf69b94d9363c3a8e6a7518ff (original e530b3abf69b94d9363c3a8e6a7518ff)
+- [`rk3/GATE_RK3.md`](docs/rk3/GATE_RK3.md) md5 93da4256d8930ab4428d0b153c34abe2 (original e530b3abf69b94d9363c3a8e6a7518ff)
 - [`rk3/H/MEMO.md`](docs/rk3/H/MEMO.md) md5 0155bb368c327652d07282ae2a6b815d (original 59543d19154315d93f333488125c8ef9)
 - [`rk3/H/PREREG.md`](docs/rk3/H/PREREG.md) md5 1a423e307388538ebccaf4d9c50701c3 (original 1a423e307388538ebccaf4d9c50701c3)
 - [`rk3/H/PREREG_AMEND.md`](docs/rk3/H/PREREG_AMEND.md) md5 462e70111ba0b1ca1226b67566fe2759 (original 462e70111ba0b1ca1226b67566fe2759)
 - [`rk3/H/PREREG_LEAD.md`](docs/rk3/H/PREREG_LEAD.md) md5 dedab6e616beb893b74d11ea1427288c (original dedab6e616beb893b74d11ea1427288c)
-- [`rk3/PLAN.md`](docs/rk3/PLAN.md) md5 c3709403a4a2b1fdf41142729475ed24 (original c3709403a4a2b1fdf41142729475ed24)
+- [`rk3/PLAN.md`](docs/rk3/PLAN.md) md5 4a2a6ea97a82e6fac66cf449a5331471 (original c3709403a4a2b1fdf41142729475ed24)
 - [`rk3/PREREG_LOG.md`](docs/rk3/PREREG_LOG.md) md5 171f0b42ae4e7699bacc0f207e867b60 (original 171f0b42ae4e7699bacc0f207e867b60)
-- [`rk3/RULES.md`](docs/rk3/RULES.md) md5 f8e42652c7e0211d94b7587fd50716f4 (original 0db83922d813f6ce9d17a6a0ddc3061c)
+- [`rk3/RULES.md`](docs/rk3/RULES.md) md5 2d6273402f2010daad6f737bf753132f (original 0db83922d813f6ce9d17a6a0ddc3061c)
 - [`rk3/S/MEMO.md`](docs/rk3/S/MEMO.md) md5 157f4552b18a5bc722002ffb1151062b (original 56bca47c44911c1e58caa02fa4d3f0e8)
 - [`rk3/S/PREREG.md`](docs/rk3/S/PREREG.md) md5 117f809651a893e082e787a1ecd37fa2 (original 1a001fa3d3f7bef6fc4fd2129cdfd6f6)
 - [`rk3/S/PREREG_AMEND.md`](docs/rk3/S/PREREG_AMEND.md) md5 830b60a680ab59b882e4ed9a5646ced2 (original 830b60a680ab59b882e4ed9a5646ced2)
@@ -1934,7 +1934,7 @@ Can the one prime-derived positivity, applied across heights 0, T, 2T, … by de
 
 *Documents:*
 
-- [`rk4/GATE_RK4.md`](docs/rk4/GATE_RK4.md) md5 2258fc6ff7380369cb839346c3ef5245 (original 2258fc6ff7380369cb839346c3ef5245)
+- [`rk4/GATE_RK4.md`](docs/rk4/GATE_RK4.md) md5 804ec0074cf3a7d9eb87e6b0855f3ac7 (original 2258fc6ff7380369cb839346c3ef5245)
 - [`rk4/M/MEMO.md`](docs/rk4/M/MEMO.md) md5 002865896fa64ac23db1326e4d9c4775 (original 16b8de49773ace964f1499c05e2f3ded)
 - [`rk4/M/PREREG.md`](docs/rk4/M/PREREG.md) md5 1457cebead31f6f0fa3c696e62f3efa3 (original 1457cebead31f6f0fa3c696e62f3efa3)
 - [`rk4/M/PREREG_LEAD.md`](docs/rk4/M/PREREG_LEAD.md) md5 996a34208e657b98d9ebaadb08b92e64 (original 996a34208e657b98d9ebaadb08b92e64)
@@ -1951,18 +1951,18 @@ Can the one prime-derived positivity, applied across heights 0, T, 2T, … by de
 - [`rk4/N/V2/PREREG_AMEND.md`](docs/rk4/N/V2/PREREG_AMEND.md) md5 1c3edf5e2636bf76b880034df295664d (original 1c3edf5e2636bf76b880034df295664d)
 - [`rk4/N/V4/MEMO.md`](docs/rk4/N/V4/MEMO.md) md5 80eaa746a1a86d26171c83e681c243a4 (original 80eaa746a1a86d26171c83e681c243a4)
 - [`rk4/N/V4/PREREG.md`](docs/rk4/N/V4/PREREG.md) md5 2193bca7f3b0f018df19f735881f9fb3 (original 2193bca7f3b0f018df19f735881f9fb3)
-- [`rk4/PLAN.md`](docs/rk4/PLAN.md) md5 ac2dc7ae0b223b72499e159c4ed26fe5 (original ac2dc7ae0b223b72499e159c4ed26fe5)
-- [`rk4/PLAN_II.md`](docs/rk4/PLAN_II.md) md5 72579e6889895f9705c96e0a4c629997 (original 72579e6889895f9705c96e0a4c629997)
+- [`rk4/PLAN.md`](docs/rk4/PLAN.md) md5 10235633f7244ead80b3e88423634b4f (original ac2dc7ae0b223b72499e159c4ed26fe5)
+- [`rk4/PLAN_II.md`](docs/rk4/PLAN_II.md) md5 21fc3b0fe9fd18bc59bf5846d3463825 (original 72579e6889895f9705c96e0a4c629997)
 - [`rk4/PREREG_LOG.md`](docs/rk4/PREREG_LOG.md) md5 63304d93e087f93d307b2fd552e161a7 (original 63304d93e087f93d307b2fd552e161a7)
-- [`rk4/RULES.md`](docs/rk4/RULES.md) md5 5a620f7a84909be08cd9999369492a38 (original 2fd495128c144c8c7d5119f90220a4a2)
+- [`rk4/RULES.md`](docs/rk4/RULES.md) md5 48d88d0c24bbc7c59eb49901f259d1fe (original 2fd495128c144c8c7d5119f90220a4a2)
 - [`rk4/V3/MEMO.md`](docs/rk4/V3/MEMO.md) md5 19a57274d405f9ce9db18bd7e904bae2 (original 19a57274d405f9ce9db18bd7e904bae2)
 - [`rk4/V3/PREREG.md`](docs/rk4/V3/PREREG.md) md5 65fb603eb045fa45e3c2a6e632097a44 (original 65fb603eb045fa45e3c2a6e632097a44)
 - [`rk4/V3/PREREG_AMEND.md`](docs/rk4/V3/PREREG_AMEND.md) md5 27b12cb790cecc0b520b5e5c27418c6c (original 27b12cb790cecc0b520b5e5c27418c6c)
 - [`rk4/REVIEW_GATE_RK4.md`](docs/rk4/REVIEW_GATE_RK4.md) md5 3323537d6b3e6f8e2ab0cb8238c54351 (original 3323537d6b3e6f8e2ab0cb8238c54351)
 - [`rk4/REVIEW_RK4_ISFIX.md`](docs/rk4/REVIEW_RK4_ISFIX.md) md5 2a18487098be32e9f5bc123d67c2fc82 (original 2fd254dbbeadc10f5929c3ee1dcbac13)
 - [`rk4/REVIEW_RK4_PHASE_I.md`](docs/rk4/REVIEW_RK4_PHASE_I.md) md5 b836c2b83ae34a17d5bd4152e0f6295e (original b836c2b83ae34a17d5bd4152e0f6295e)
-- [`rk4/REVIEW_RK4_PLAN_II.md`](docs/rk4/REVIEW_RK4_PLAN_II.md) md5 d27804d7b9ac4641c8f1c959d644cf5d (original d27804d7b9ac4641c8f1c959d644cf5d)
-- [`rk4/REVIEW_RK4_PLAN_KT.md`](docs/rk4/REVIEW_RK4_PLAN_KT.md) md5 6e3d3c5e68571ee69136e3f3b6a20ad0 (original 6e3d3c5e68571ee69136e3f3b6a20ad0)
+- [`rk4/REVIEW_RK4_PLAN_II.md`](docs/rk4/REVIEW_RK4_PLAN_II.md) md5 50cff2de638bce094ca5e6ecfbadef9b (original d27804d7b9ac4641c8f1c959d644cf5d)
+- [`rk4/REVIEW_RK4_PLAN_KT.md`](docs/rk4/REVIEW_RK4_PLAN_KT.md) md5 4ce5e6570b0e99aef34870472c1003ef (original 6e3d3c5e68571ee69136e3f3b6a20ad0)
 - [`rk4/REVIEW_RK4_V1_PREREG.md`](docs/rk4/REVIEW_RK4_V1_PREREG.md) md5 0f56b340bad7ea4c8ec9a2770162706a (original 0f56b340bad7ea4c8ec9a2770162706a)
 - [`rk4/REVIEW_RK4_V2.md`](docs/rk4/REVIEW_RK4_V2.md) md5 cdbe056e423cb63a20bbf273e5916dea (original cdbe056e423cb63a20bbf273e5916dea)
 - [`rk4/REVIEW_RK4_V2_PREREG.md`](docs/rk4/REVIEW_RK4_V2_PREREG.md) md5 b36d852dda3eea4102cf882246c868a4 (original b36d852dda3eea4102cf882246c868a4)
@@ -1994,9 +1994,9 @@ From a blind three-way exchange: is there one companion configuration that no de
 
 - [`rk5/D2/MEMO.md`](docs/rk5/D2/MEMO.md) md5 0ab4056f403cdcf92d14669ad1c54e94 (original 8de692c1c9187f4f2dc066ec99c2a737)
 - [`rk5/D2/PREREG.md`](docs/rk5/D2/PREREG.md) md5 92023f0fae89f1fb9d1c8bcd894be421 (original 92023f0fae89f1fb9d1c8bcd894be421)
-- [`rk5/GATE_RK5.md`](docs/rk5/GATE_RK5.md) md5 9c4c3ff128dca57da71e0e0fb3082eb1 (original 9c4c3ff128dca57da71e0e0fb3082eb1)
-- [`rk5/LOG.md`](docs/rk5/LOG.md) md5 dc6e53c4663862233aafb1c6a75c3f73 (original dc6e53c4663862233aafb1c6a75c3f73)
-- [`rk5/PLAN.md`](docs/rk5/PLAN.md) md5 ff1616adbdd0faf1e04bc0cd1b6aa68b (original ff1616adbdd0faf1e04bc0cd1b6aa68b)
+- [`rk5/GATE_RK5.md`](docs/rk5/GATE_RK5.md) md5 3a47b1e31fdc63a6146897e0e4614f78 (original 9c4c3ff128dca57da71e0e0fb3082eb1)
+- [`rk5/LOG.md`](docs/rk5/LOG.md) md5 5e4fa1592a0da94782c31b1e90a08668 (original dc6e53c4663862233aafb1c6a75c3f73)
+- [`rk5/PLAN.md`](docs/rk5/PLAN.md) md5 0afb9d605b12240f7c87224e787b4a03 (original ff1616adbdd0faf1e04bc0cd1b6aa68b)
 - [`rk5/W/MEMO.md`](docs/rk5/W/MEMO.md) md5 9a4a1cf891f28e736bc3f7246706a0fb (original edca717189d9d06802fba5c855003db7)
 - [`rk5/W/PREREG.md`](docs/rk5/W/PREREG.md) md5 1e2e96ea72435cedcb5a2e854d5caeb8 (original 1e2e96ea72435cedcb5a2e854d5caeb8)
 - [`rk5/W/PREREG_AMEND.md`](docs/rk5/W/PREREG_AMEND.md) md5 27134d545036274f45c1b2664545d879 (original 27134d545036274f45c1b2664545d879)
@@ -2050,8 +2050,8 @@ Can the Polymath15 criterion, at kernel-feasible heights, certify a de Bruijn–
 
 - [`A/lambda_curve.md`](docs/A/lambda_curve.md) md5 3d38db752043b85c19cd4aba3cc25c26 (original 0395ddeafc597a3f86131a513ca7c70b)
 - [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 882aeb34df2f0c046425056b9567d5d7 (original 882aeb34df2f0c046425056b9567d5d7)
-- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 47c01216b82c0b1da8b2fb25b6f72ceb (original 0a7b8d93302dd2d2583a588d17543c60)
-- [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 3e552900f83b2d77493f8920b55139d5 (original 77d6840902dcc3704e5d958741334c4c)
+- [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 f450708c0be74b450aa3ca5bb34a9f1a (original 0a7b8d93302dd2d2583a588d17543c60)
+- [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 34b2818c59e6aaf483da2bb2497199c1 (original 77d6840902dcc3704e5d958741334c4c)
 - [`contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md`](docs/contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md) md5 e677cb6b197f17020898ac7bb9940e38 (original e677cb6b197f17020898ac7bb9940e38)
 - [`contrarian/synthesis_1029/bb/REVIEW_INGHAM.md`](docs/contrarian/synthesis_1029/bb/REVIEW_INGHAM.md) md5 25fea5a65d874c5f56073ba967d4c9a4 (original 25fea5a65d874c5f56073ba967d4c9a4)
 - [`contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md`](docs/contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md) md5 c52cda8fda7931bdb8f8828eab6bb191 (original c8f47e7d0356d16a57a97d99fb07f72b)
@@ -2089,7 +2089,7 @@ Full-class Weil positivity is kernel-checked on the prime-free window 2L ≤ log
 
 - [`mirrormere/cleanup/REPORT.md`](docs/mirrormere/cleanup/REPORT.md) md5 018f2fe848d0755b1c4dacdd81980873 (original eb11a5f6c404f860aec7705ba97e35ec)
 - [`gates/kwin2_one_prime_decision.md`](docs/gates/kwin2_one_prime_decision.md) md5 a7bcc70585e44dd5cb89766439295c3d (original 5b18f65998abdadc8ec0d82b19eab3b4)
-- [`ww1/PLAN.md`](docs/ww1/PLAN.md) md5 13a766b21ac557c240e9d308f8b4191d (original 3ccd8fee501c28bfe4e220b6d816e5b2)
+- [`ww1/PLAN.md`](docs/ww1/PLAN.md) md5 227226be1b42abbc74bc741769d23604 (original 3ccd8fee501c28bfe4e220b6d816e5b2)
 - [`ww1/W4/window.md`](docs/ww1/W4/window.md) md5 30204ca433be968b45395e6072a971d8 (original d0027e61dc0218b0038f4f8674b96e79)
 - [`ww1/gates/gate0.md`](docs/ww1/gates/gate0.md) md5 bf5df92a574db8685a33d6a60b3b941d (original bf01c550da757454ac77ab08ae5a1c2a)
 - [`geometry/gate0/connes_consani_map.md`](docs/geometry/gate0/connes_consani_map.md) md5 22c58f43c4b40bcc72805a3bbf1fa56c (original 22c58f43c4b40bcc72805a3bbf1fa56c)
@@ -2125,8 +2125,8 @@ Does a mechanism fail at exactly the axiom each zoo fake breaks, are the team's 
 *Documents:*
 
 - [`core/CORE.md`](docs/core/CORE.md) md5 93f889a822ca5e781efdde94160a9848 (original 066f9c3515661afeaa01fa21e4cff396)
-- [`telperion_rest/STATUS.md`](docs/telperion_rest/STATUS.md) md5 1b63d97fa50d6a174e3c6cab62bda9a5 (original 21bf057556da688e73ef060f530b8f5a)
-- [`external/SURVEY_zenodo_rh_blur_2026-10-15.md`](docs/external/SURVEY_zenodo_rh_blur_2026-10-15.md) md5 f1d28aaf74c18c2d50847f5180806f29 (original 3f67115531e1a1b84a497b191e912615)
+- [`telperion_rest/STATUS.md`](docs/telperion_rest/STATUS.md) md5 21c338fa95b987644237751f424b1dfc (original 21bf057556da688e73ef060f530b8f5a)
+- [`external/SURVEY_zenodo_rh_blur_2026-10-15.md`](docs/external/SURVEY_zenodo_rh_blur_2026-10-15.md) md5 a54d88964fbc5ea425e3d065863b7cb9 (original 3f67115531e1a1b84a497b191e912615)
 - [`external/berzai_dh/CROSSCHECK.md`](docs/external/berzai_dh/CROSSCHECK.md) md5 accc3d3a46a3fc4bf361f99b6be0f6ae (original c9e9d4393d4aceaa22b646bb62056a5e)
 - [`external/cathedral/AUDIT.md`](docs/external/cathedral/AUDIT.md) md5 41e08a0e6228a3d49c00edea3aae9ec1 (original 781f901e39a5e98f6401c855742e818b)
 - [`papers/2610.00200/REPLAY_REPORT.md`](docs/papers/2610.00200/REPLAY_REPORT.md) md5 0466850c06d13c0973135ee8dd212b53 (original 5ce5cfe3fa4188784044a7df0cb34260)
@@ -2161,9 +2161,9 @@ R. Mori's preprint frees OpenAI's moment parameter κ below 3/4 and claims a zer
 *Documents:*
 
 - [`mori/CONTRARIAN_NOTES.md`](docs/mori/CONTRARIAN_NOTES.md) md5 8c91b3056b29f62353750fdf38519df2 (original 8c91b3056b29f62353750fdf38519df2)
-- [`mori/KILL_TEST_QRH_ROUTE_2026-10-15.md`](docs/mori/KILL_TEST_QRH_ROUTE_2026-10-15.md) md5 18ad10257b4fdec0a6d08b8142bae494 (original 68e220555d22d1f46c5e3c75db87958b)
-- [`mori/NOTE.md`](docs/mori/NOTE.md) md5 b3abcc6ea0590bf6402bb38fa0f50bca (original 3d6257615f79eca25b9d71441f0b94d3)
-- [`mori/PLAN.md`](docs/mori/PLAN.md) md5 81e7b1d64fed4abd85f9201576679acd (original 2424a84831cca8ace6b082991aa447c4)
+- [`mori/KILL_TEST_QRH_ROUTE_2026-10-15.md`](docs/mori/KILL_TEST_QRH_ROUTE_2026-10-15.md) md5 a23fd86a887aa9ed19ecca143ebe784d (original 68e220555d22d1f46c5e3c75db87958b)
+- [`mori/NOTE.md`](docs/mori/NOTE.md) md5 b9fc4c1f6e40e7bf0fda542dff6fb1ed (original 3d6257615f79eca25b9d71441f0b94d3)
+- [`mori/PLAN.md`](docs/mori/PLAN.md) md5 07cf0d07eee03f9817d0336554070884 (original 2424a84831cca8ace6b082991aa447c4)
 - [`mori/hkappa_constraints.md`](docs/mori/hkappa_constraints.md) md5 1d4f4e5d3b98ecc907d92442107c390e (original 0a6eb8eb281352648dfd1c3ca47d1d29)
 
 *External records:* doi:10.5281/zenodo.23355293, doi:10.5281/zenodo.23356078
@@ -2194,11 +2194,11 @@ The Riemann–Siegel C0 remainder constant, read from the kernel proofs: where d
 *Documents:*
 
 - [`rsc0/C0_CONSTANT_SCOPING_2026-10-15.md`](docs/rsc0/C0_CONSTANT_SCOPING_2026-10-15.md) md5 29fdf193d121f10af1043e932ec42db0 (original 4fbc095990eb671ba5ae18161e2979b0)
-- [`rsc0/PLAN.md`](docs/rsc0/PLAN.md) md5 f1c81dadbf0582420a834e5705099269 (original 828b5500657e97c1e39721fa8b41c5d6)
+- [`rsc0/PLAN.md`](docs/rsc0/PLAN.md) md5 9b30d2b42cb10bee79ab4047cb890d93 (original 828b5500657e97c1e39721fa8b41c5d6)
 - [`rsc0/THRESHOLD_AUDIT_2026-10-15.md`](docs/rsc0/THRESHOLD_AUDIT_2026-10-15.md) md5 f6bfc186aeb933b090eee08e5686856f (original ba29a800f9f34ec3bfddd84a4ce559dd)
 - [`rsc0/TIER0_SKELETON_2026-10-15.md`](docs/rsc0/TIER0_SKELETON_2026-10-15.md) md5 378ce5698b98603987faf4533364d9d4 (original bde4937744dcf2d873fe53949ff159c2)
 - [`rsc0/T_tier0_check.md`](docs/rsc0/T_tier0_check.md) md5 506e1716c554c6c3a89cd0d2adc841e4 (original b6142e4624cba7c4c28cde03f0d5fe5b)
-- [`rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md`](docs/rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md) md5 9560a30785d9754b93376ab8bf8d2d61 (original 1d7ee4afa96979c62ef7d39507a358af)
+- [`rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md`](docs/rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md) md5 9cc55e200a5c773bdfcb99e4e021e27c (original 1d7ee4afa96979c62ef7d39507a358af)
 
 ### ZERO-LADDER: Kernel-checked zero ladders: height 11 004 (granted) and the h280000 campaign
 
@@ -2263,45 +2263,45 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 
 *Documents:*
 
-- [`rec1/BRIEF_RANGE1.md`](docs/rec1/BRIEF_RANGE1.md) md5 958e73dc81d6f6d3f97e4eb33e7e5145 (original 8e1dc746c7748a14cea49a92f2f4b4f9)
-- [`rec1/KT_REC1_v1.md`](docs/rec1/KT_REC1_v1.md) md5 d5dc287ba4e6db69c066b27dbcf46978 (original d5dc287ba4e6db69c066b27dbcf46978)
-- [`rec1/KT_REC1_v2.md`](docs/rec1/KT_REC1_v2.md) md5 6eaae52f0c284c8c2da2e282d176eb3f (original 6eaae52f0c284c8c2da2e282d176eb3f)
-- [`rec1/PLAN.md`](docs/rec1/PLAN.md) md5 23880a23e8bbfccc42da7786e9ee5a69 (original bcb7a5959bf5e603c623df3455e2c69f)
+- [`rec1/BRIEF_RANGE1.md`](docs/rec1/BRIEF_RANGE1.md) md5 a0926cf5570a0b74ae5fa6531253afd9 (original 8e1dc746c7748a14cea49a92f2f4b4f9)
+- [`rec1/KT_REC1_v1.md`](docs/rec1/KT_REC1_v1.md) md5 1f14a6f6e47bd5d65a6ce38052a3b9df (original d5dc287ba4e6db69c066b27dbcf46978)
+- [`rec1/KT_REC1_v2.md`](docs/rec1/KT_REC1_v2.md) md5 9b38ad8ec26fdccd8387922b233fe89c (original 6eaae52f0c284c8c2da2e282d176eb3f)
+- [`rec1/PLAN.md`](docs/rec1/PLAN.md) md5 3924b5fcaddc61350a4c745790bab234 (original bcb7a5959bf5e603c623df3455e2c69f)
 - [`rec1/R2_HECKE.md`](docs/rec1/R2_HECKE.md) md5 d2665af5c23424364bcfeb379df09eec (original d2665af5c23424364bcfeb379df09eec)
 - [`rec1/RANGE2_MJ16.md`](docs/rec1/RANGE2_MJ16.md) md5 25048c19fa54efbfc7af489bc3ba832c (original 25048c19fa54efbfc7af489bc3ba832c)
 - [`rec1/STATEMENTS.md`](docs/rec1/STATEMENTS.md) md5 bc392a3c8275174f7e9fa2eb40a75a15 (original bc392a3c8275174f7e9fa2eb40a75a15)
 - [`elem/BRIEF_COMMON.md`](docs/elem/BRIEF_COMMON.md) md5 483c6d0aecd941b4ad7cd02548249489 (original 27607afaf48cf61b1486577f2b40433b)
-- [`hcn/BRIEF_COMMON.md`](docs/hcn/BRIEF_COMMON.md) md5 286d986262622dda28eca005396db451 (original 6d38895d150beedde26f904753916b1e)
+- [`hcn/BRIEF_COMMON.md`](docs/hcn/BRIEF_COMMON.md) md5 8ce3090d483028f1da37dbe254c13fcf (original 6d38895d150beedde26f904753916b1e)
 - [`ehc1/ADIST_DESIGN.md`](docs/ehc1/ADIST_DESIGN.md) md5 885e8833e5850f83bea3c289d437a4da (original 885e8833e5850f83bea3c289d437a4da)
-- [`ehc1/COUNTED1_RESULT.md`](docs/ehc1/COUNTED1_RESULT.md) md5 fa9e466f13fe41a3081918aa82910e26 (original 673dce2345886564043ce04aeca5a0b1)
+- [`ehc1/COUNTED1_RESULT.md`](docs/ehc1/COUNTED1_RESULT.md) md5 5c0f406204ee2d4462e0675efb6a6763 (original 673dce2345886564043ce04aeca5a0b1)
 - [`ehc1/KT_EHC1_v1.md`](docs/ehc1/KT_EHC1_v1.md) md5 f24b99e13544ce661f9d2e3f1f04dbc3 (original 9f0b5f4b2d05b75ed5e2803f5256be08)
-- [`ehc1/KT_EHC1_v2.md`](docs/ehc1/KT_EHC1_v2.md) md5 c7c022c9c706325f2858affa89fd4622 (original 9e96ec4872c07b192e9cc8b2ea986560)
+- [`ehc1/KT_EHC1_v2.md`](docs/ehc1/KT_EHC1_v2.md) md5 2b651acb3aae2dd7c501aff8f14a2bea (original 9e96ec4872c07b192e9cc8b2ea986560)
 - [`ehc1/LEAN_FACTS.md`](docs/ehc1/LEAN_FACTS.md) md5 5b32f3b5c681ea03b954e3370b78bbfa (original 6b496dd76f6558d86e1163ef6489e351)
 - [`ehc1/README_draft.md`](docs/ehc1/README_draft.md) md5 be946734f46cdad6812c3fb4f94cc4c5 (original be946734f46cdad6812c3fb4f94cc4c5)
 - [`ehc1/SCOPE.md`](docs/ehc1/SCOPE.md) md5 5a5b0cc23c000d4cc615e9f88a9c4b4b (original 5a5b0cc23c000d4cc615e9f88a9c4b4b)
 - [`ehc1/kt_rev3_blocks.md`](docs/ehc1/kt_rev3_blocks.md) md5 6cff7dfa7605f0c3fdd32ab040a4a520 (original 6cff7dfa7605f0c3fdd32ab040a4a520)
-- [`cmp1/DEEPER.md`](docs/cmp1/DEEPER.md) md5 16ea2282ed6a057d59c0a2eb031bf2bd (original 16ea2282ed6a057d59c0a2eb031bf2bd)
-- [`cmp1/PLAN.md`](docs/cmp1/PLAN.md) md5 add560aea2e5dc165ad8089868186298 (original 8292d9da1b7d729c3359939727cffe35)
+- [`cmp1/DEEPER.md`](docs/cmp1/DEEPER.md) md5 68878a6ba5c74570beba440c091c6e2b (original 16ea2282ed6a057d59c0a2eb031bf2bd)
+- [`cmp1/PLAN.md`](docs/cmp1/PLAN.md) md5 df1b6d8ff45fecaef5d4552d854d3601 (original 8292d9da1b7d729c3359939727cffe35)
 - [`cmp1/STEP0_INVENTORY.md`](docs/cmp1/STEP0_INVENTORY.md) md5 4726cdbbe5466258acb0bef0177dca8a (original 7f43391e92753be0fd240c12441cd729)
-- [`cmp2/PLAN.md`](docs/cmp2/PLAN.md) md5 97c68f69c6e9af27f70b3fdf182d036b (original 97c68f69c6e9af27f70b3fdf182d036b)
-- [`cmp3/PLAN.md`](docs/cmp3/PLAN.md) md5 0fe2833ad4fa23dbb4bcc4c746065c68 (original 6398713f2fa08ab1de21048c31c8855b)
-- [`cmp3/progress.md`](docs/cmp3/progress.md) md5 3ed8d44b33284fd038fff79529a78176 (original fcdc534bda552c23900bb8b68379c872)
+- [`cmp2/PLAN.md`](docs/cmp2/PLAN.md) md5 7e30ef7ae317464f2698fea7c0939aee (original 97c68f69c6e9af27f70b3fdf182d036b)
+- [`cmp3/PLAN.md`](docs/cmp3/PLAN.md) md5 d521959adc49b58de10c7759d1714791 (original 6398713f2fa08ab1de21048c31c8855b)
+- [`cmp3/progress.md`](docs/cmp3/progress.md) md5 4b74dc27c09a1d5932cb229aa436a4c1 (original fcdc534bda552c23900bb8b68379c872)
 - [`kc1/INVENTORY.md`](docs/kc1/INVENTORY.md) md5 e23453abae1db50a7c1a7ebb1a18929f (original 69fd2394cd107364ae2138a14d825354)
-- [`kc1/PILOT_K2.md`](docs/kc1/PILOT_K2.md) md5 eedc8d25564074b019586deb90fd3675 (original 027c7a6d500e38a1bcfeed5dd06f977f)
-- [`kc1/PLAN.md`](docs/kc1/PLAN.md) md5 df178df147d6cad530e0cb66710ef2eb (original a170380852a60627c39063b8a0a81134)
-- [`chung331/BRIEF.md`](docs/chung331/BRIEF.md) md5 043f4e442dbbf08e033c3188222ea2df (original 6f29236ea838b1e82557fe67258b7ccc)
+- [`kc1/PILOT_K2.md`](docs/kc1/PILOT_K2.md) md5 1df41882041b404d21b6c7f4297ed0aa (original 027c7a6d500e38a1bcfeed5dd06f977f)
+- [`kc1/PLAN.md`](docs/kc1/PLAN.md) md5 ac52970545e19b97567511bac0ca80dd (original a170380852a60627c39063b8a0a81134)
+- [`chung331/BRIEF.md`](docs/chung331/BRIEF.md) md5 dc88d0c482e897318eab144504186182 (original 6f29236ea838b1e82557fe67258b7ccc)
 - [`q78/G/G_CLOSE.md`](docs/q78/G/G_CLOSE.md) md5 b2b0b2e14882308817b66d8b7980082b (original cd166668b55e2d80e670db3a5cdc00d6)
-- [`q78/G/G_VARIATIONS.md`](docs/q78/G/G_VARIATIONS.md) md5 32f21168b7a417d5812ea61bb1cf0ae6 (original 32f21168b7a417d5812ea61bb1cf0ae6)
-- [`q78/G/memos/BRIEF_G124.md`](docs/q78/G/memos/BRIEF_G124.md) md5 744d78cd14f0c995d7b20ba32f06c955 (original 2125a14ddba0dcc083a0bec985d862ce)
-- [`q78/G/memos/G1_K2.md`](docs/q78/G/memos/G1_K2.md) md5 8b3d7f1f3c0af9ccf208933a59ebf3af (original 474e06b7ae4ff6e911201f74b945b051)
+- [`q78/G/G_VARIATIONS.md`](docs/q78/G/G_VARIATIONS.md) md5 711628111ebbc71e5c44af8918c24955 (original 32f21168b7a417d5812ea61bb1cf0ae6)
+- [`q78/G/memos/BRIEF_G124.md`](docs/q78/G/memos/BRIEF_G124.md) md5 04f0c036ee5b21d17b664c782b7e3197 (original 2125a14ddba0dcc083a0bec985d862ce)
+- [`q78/G/memos/G1_K2.md`](docs/q78/G/memos/G1_K2.md) md5 d6674c654c3f3846bf2e8b5a82fd6624 (original 474e06b7ae4ff6e911201f74b945b051)
 - [`q78/G/memos/G2_LITMAP.md`](docs/q78/G/memos/G2_LITMAP.md) md5 955822d3c8f5f7416e96c8931cbd86e5 (original 955822d3c8f5f7416e96c8931cbd86e5)
-- [`q78/G/memos/G3_HYBRID.md`](docs/q78/G/memos/G3_HYBRID.md) md5 aa6a807c842b63e8897ef78d649e196b (original 499c9409d69772d4c81286c9ffb306de)
+- [`q78/G/memos/G3_HYBRID.md`](docs/q78/G/memos/G3_HYBRID.md) md5 03f7c065533df8915af31a23af248eec (original 499c9409d69772d4c81286c9ffb306de)
 - [`q78/G/memos/G4_CURVE.md`](docs/q78/G/memos/G4_CURVE.md) md5 8d981699a41bfd6f292c82099558f850 (original 14ba0632c09bfb05c392cabc9eacd571)
-- [`q78/G_PROGRAMME.md`](docs/q78/G_PROGRAMME.md) md5 c7ef9297a1a7fbf2b809393fe3ff9306 (original c7ef9297a1a7fbf2b809393fe3ff9306)
+- [`q78/G_PROGRAMME.md`](docs/q78/G_PROGRAMME.md) md5 9dcaa6c2e8d8ab770be78c1f08f13aeb (original c7ef9297a1a7fbf2b809393fe3ff9306)
 - [`wed1/P547/P547.md`](docs/wed1/P547/P547.md) md5 505293923b3558a6814d817e3ccf5049 (original f577b5f07e635df434732e98376962bc)
 - [`next_rounds/genh/THEOREM_A.md`](docs/next_rounds/genh/THEOREM_A.md) md5 d11002a6913650e4daf7476bae1be158 (original 85f914eb0b27c2668f4b5fabfc984661)
-- [`review_1104/AUDIT.md`](docs/review_1104/AUDIT.md) md5 603685b3d9c55de9d4baaf97d34f57bc (original ebc2d5c092565560339090207e1b432f)
-- [`rec1/REVIEW_KERNEL_ROUTE.md`](docs/rec1/REVIEW_KERNEL_ROUTE.md) md5 a44f0c857ebd08ee96346c8949b1a787 (original ddfbd530c71833b1dc4127c81152b47b)
+- [`review_1104/AUDIT.md`](docs/review_1104/AUDIT.md) md5 a8bdb82b3a88e6bfaf2b6771a71bc674 (original ebc2d5c092565560339090207e1b432f)
+- [`rec1/REVIEW_KERNEL_ROUTE.md`](docs/rec1/REVIEW_KERNEL_ROUTE.md) md5 7cd3ab7b78c5761aa35e327bf014aa97 (original ddfbd530c71833b1dc4127c81152b47b)
 - [`rec1/REVIEW_KT_REC1_v1.md`](docs/rec1/REVIEW_KT_REC1_v1.md) md5 eedc6e86654b67c2ea7f9ba818541330 (original eedc6e86654b67c2ea7f9ba818541330)
 - [`rec1/REVIEW_REC1_A2.md`](docs/rec1/REVIEW_REC1_A2.md) md5 b3cec6793ea2c3f174bcf753d4f71f4e (original bde08405cf596b0b7c78e229c27f3cd4)
 - [`rec1/REVIEW_REC1_P35.md`](docs/rec1/REVIEW_REC1_P35.md) md5 b8c340f6bbc71994e60c8c0a84834c13 (original edf5dddfdda4469b63b9933d27af395e)
@@ -2315,8 +2315,8 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`rec1/REVIEW_REC1_STATEMENTS.md`](docs/rec1/REVIEW_REC1_STATEMENTS.md) md5 fb1f7259a385b1da462373c0d1911669 (original 0a695a407265c5d77d108424c3153187)
 - [`cn1/REVIEW_F135.md`](docs/cn1/REVIEW_F135.md) md5 86095d047929a4b00744c6902ee31f02 (original 84dcce8c47f847152bb5f9decd743a53)
 - [`cn1/REVIEW_KT5.md`](docs/cn1/REVIEW_KT5.md) md5 a5e9288072efe977c5a83e442f381487 (original 640271c84e400b821a41d4d135e969a0)
-- [`cn1/REVIEW_PLAN_CN1.md`](docs/cn1/REVIEW_PLAN_CN1.md) md5 0e628841bba7205440e545bc54477152 (original 5ca6f24117890ad20b710a30a60d7ff2)
-- [`cn1/REVIEW_REPO.md`](docs/cn1/REVIEW_REPO.md) md5 32e5a1b522116ade855cb17135039a41 (original 9c8e19a8d5bc54c522ddf080c9a0e3e5)
+- [`cn1/REVIEW_PLAN_CN1.md`](docs/cn1/REVIEW_PLAN_CN1.md) md5 15ad521e35ccc78463957a609bf21759 (original 5ca6f24117890ad20b710a30a60d7ff2)
+- [`cn1/REVIEW_REPO.md`](docs/cn1/REVIEW_REPO.md) md5 8ecf948326b4c1b8c73c87e0160f41c6 (original 9c8e19a8d5bc54c522ddf080c9a0e3e5)
 - [`cn1/REVIEW_WA.md`](docs/cn1/REVIEW_WA.md) md5 ad7ec24714f9ba84c78d3b491b24d8dd (original ad7ec24714f9ba84c78d3b491b24d8dd)
 - [`cn1/REVIEW_WB.md`](docs/cn1/REVIEW_WB.md) md5 85134e223604d3184df7e196e8869ad5 (original e920fc629cb03c45a04afebad43775d5)
 - [`cn1/REVIEW_WC.md`](docs/cn1/REVIEW_WC.md) md5 60018a733ffa9f19521f160d693a7c8d (original 60018a733ffa9f19521f160d693a7c8d)
@@ -2326,29 +2326,29 @@ From Tao's tenth-discriminant challenge: can the class number one theorem for im
 - [`elem/REVIEW_ELEM_KT6_E3B_FINAL.md`](docs/elem/REVIEW_ELEM_KT6_E3B_FINAL.md) md5 339a43fd94b388ef352ac43f3eb8f0e1 (original 15e962fe9e75898d00e7184d546c875a)
 - [`elem/REVIEW_ELEM_KT6_REPLAY.md`](docs/elem/REVIEW_ELEM_KT6_REPLAY.md) md5 f9b7cc5550d03ccf8b7107c29f5f10bc (original 1908a87e0e49e1e5834a391f70a3babb)
 - [`elem/REVIEW_ELEM_KT6_W2.md`](docs/elem/REVIEW_ELEM_KT6_W2.md) md5 f3309706d8b5321e6cc5bc6cf48b414d (original e36b766fa592b77cbf72eaafd93d730d)
-- [`elem/REVIEW_PR1_DETERMINANT.md`](docs/elem/REVIEW_PR1_DETERMINANT.md) md5 876d66b019a6fb02d0b34c520739682f (original 3bd8f5f34a5e04636ea8ea553c43f79d)
+- [`elem/REVIEW_PR1_DETERMINANT.md`](docs/elem/REVIEW_PR1_DETERMINANT.md) md5 12e8bf352aaa78aefad9d623c08bfd8d (original 3bd8f5f34a5e04636ea8ea553c43f79d)
 - [`hcn/REVIEW_HCN_CEN.md`](docs/hcn/REVIEW_HCN_CEN.md) md5 711041c846712202e461c36d3cc53b75 (original 3ad64678d76517db27c0d143534c3d59)
 - [`hcn/REVIEW_HCN_F.md`](docs/hcn/REVIEW_HCN_F.md) md5 57de0dc93b0b3fb1baa0f5bbb829f72a (original 11166111a3824eaa15dbe3ea2abf87e4)
 - [`hcn/REVIEW_HCN_H0.md`](docs/hcn/REVIEW_HCN_H0.md) md5 bb0e58b8149e4b8724a9ea68f6e45229 (original 9c4d0772852b2eca954f1d3e3dd92e83)
 - [`hcn/REVIEW_HCN_KT5_REPLAY.md`](docs/hcn/REVIEW_HCN_KT5_REPLAY.md) md5 f60d1199c83b18c0ae033ecf36ac19fc (original e71528592da033293609ed0ad714257b)
 - [`hcn/REVIEW_HCN_PAPER.md`](docs/hcn/REVIEW_HCN_PAPER.md) md5 190108b4bafbf99edb510b8d88c919dc (original 2244098eef0a735585050de2d7ccf3bb)
-- [`hcn/REVIEW_HCN_STAGING.md`](docs/hcn/REVIEW_HCN_STAGING.md) md5 e5d1b0370fb4b14a890227f19bbc2564 (original 901b82ae225cbc6d347710ba63260fa1)
+- [`hcn/REVIEW_HCN_STAGING.md`](docs/hcn/REVIEW_HCN_STAGING.md) md5 87fadb157f155e41780f08b112a7d029 (original 901b82ae225cbc6d347710ba63260fa1)
 - [`ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md`](docs/ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md) md5 f8d9c8fba4c4414556ae6739c752e9e3 (original c2b08fd5e4ab1867bad6bb6dc310ed89)
-- [`ehc1/REVIEW_EHC1_PAPER.md`](docs/ehc1/REVIEW_EHC1_PAPER.md) md5 2dd765d8e08eeac71fe9ba95973ac373 (original 90593934fc7101e03ade24b5abac8486)
+- [`ehc1/REVIEW_EHC1_PAPER.md`](docs/ehc1/REVIEW_EHC1_PAPER.md) md5 00288643c0c9d83d0762f7769ce7e8c4 (original 90593934fc7101e03ade24b5abac8486)
 - [`ehc1/REVIEW_EHC1_PHASE1.md`](docs/ehc1/REVIEW_EHC1_PHASE1.md) md5 26831e562ca6200c0e0f4a1e53a6ffc8 (original 24e7c8638becb29374ba681ebf61cf05)
-- [`ehc1/REVIEW_EHC1_RELEASE5.md`](docs/ehc1/REVIEW_EHC1_RELEASE5.md) md5 0be929cd795b362784bf4cde469fec66 (original 01b7d7406ccbc1fa1405564ae4665a8c)
-- [`ehc1/REVIEW_EHC1_V2.md`](docs/ehc1/REVIEW_EHC1_V2.md) md5 ce88d99e94ff513bc74f92578222a3de (original c8fb3cdee28e64a5d29b7e33830089f9)
+- [`ehc1/REVIEW_EHC1_RELEASE5.md`](docs/ehc1/REVIEW_EHC1_RELEASE5.md) md5 b3bb80c93a502144f803f0b787ede70f (original 01b7d7406ccbc1fa1405564ae4665a8c)
+- [`ehc1/REVIEW_EHC1_V2.md`](docs/ehc1/REVIEW_EHC1_V2.md) md5 ea27a0ca6d28ddc5f065207a77949a5d (original c8fb3cdee28e64a5d29b7e33830089f9)
 - [`ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md`](docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md) md5 f40626a3721d0fdc3bc58b72efc94142 (original f70db68a212647ed8cd50db0b73b12bc)
 - [`ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md`](docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md) md5 b000634523b538d80e9d13e8b1c7fb64 (original d128084d8f3bc1570bdf9c30856867ca)
-- [`cmp1/REVIEW_CMP1_DEEPER.md`](docs/cmp1/REVIEW_CMP1_DEEPER.md) md5 75fe3ed1fd1c09b2be393f7a353c5b64 (original 7a0417afcdd1024b3ec1127071df40d7)
+- [`cmp1/REVIEW_CMP1_DEEPER.md`](docs/cmp1/REVIEW_CMP1_DEEPER.md) md5 1a12ffe60993d374827475df65e0ed21 (original 7a0417afcdd1024b3ec1127071df40d7)
 - [`cmp1/REVIEW_CMP1_GRH.md`](docs/cmp1/REVIEW_CMP1_GRH.md) md5 76a4c2e67fe1efa829f533666ca0161e (original 745594c4fcd0c234160ba43431e86aaf)
 - [`cmp1/REVIEW_CMP1_PLAN.md`](docs/cmp1/REVIEW_CMP1_PLAN.md) md5 b57c1152f3a4a3334f445441f78bee01 (original c8bcc87e930483047cc4b94c33799fd5)
 - [`cmp1/REVIEW_CMP1_RCS.md`](docs/cmp1/REVIEW_CMP1_RCS.md) md5 de9349391785f8b7ccca55a1bd260f8e (original eebfc197838bb2762b7c449aceb36310)
 - [`cmp1/REVIEW_CMP1_STEP0.md`](docs/cmp1/REVIEW_CMP1_STEP0.md) md5 1a492841a587ed89feac5ba19c81ee8b (original 20563c589736265e1d1be915a4d091b2)
-- [`cmp2/REVIEW_CMP2_PLAN.md`](docs/cmp2/REVIEW_CMP2_PLAN.md) md5 dda2ae902bd74552a5446280715ee286 (original 5ca7bf102cdb2a39248da9c45c7c15db)
-- [`cmp2/REVIEW_CMP2_R0_LOG.md`](docs/cmp2/REVIEW_CMP2_R0_LOG.md) md5 c47542a3a6d374756eede1a51f27363f (original bbf111f2de7fa317e21e63b7b62285d0)
+- [`cmp2/REVIEW_CMP2_PLAN.md`](docs/cmp2/REVIEW_CMP2_PLAN.md) md5 d782a404de541c8dd7c386a94ff71562 (original 5ca7bf102cdb2a39248da9c45c7c15db)
+- [`cmp2/REVIEW_CMP2_R0_LOG.md`](docs/cmp2/REVIEW_CMP2_R0_LOG.md) md5 fc5d3a6b7a30252fdb707ce8580e05b2 (original bbf111f2de7fa317e21e63b7b62285d0)
 - [`cmp2/REVIEW_CMP2_X1_DESIGN.md`](docs/cmp2/REVIEW_CMP2_X1_DESIGN.md) md5 f36b81a0eac2766c0d64f0d74698a149 (original 744c95ce398318142942942ad8ec9b2b)
-- [`cmp3/REVIEW_CMP3_PLAN.md`](docs/cmp3/REVIEW_CMP3_PLAN.md) md5 1ae8d1b38c41b2e1637a025c87fba021 (original cc60573d563601658410843ff0c6fdb2)
+- [`cmp3/REVIEW_CMP3_PLAN.md`](docs/cmp3/REVIEW_CMP3_PLAN.md) md5 ad09949697e09e085e4f15f6dc934f69 (original cc60573d563601658410843ff0c6fdb2)
 - [`kc1/REVIEW_KC1_PLAN_F0.md`](docs/kc1/REVIEW_KC1_PLAN_F0.md) md5 4c8f74975336d8b1d6c3468f8219e30a (original 4c8f74975336d8b1d6c3468f8219e30a)
 - [`chung331/REVIEW_331.md`](docs/chung331/REVIEW_331.md) md5 7456417eedd1c8468aea50f16e50a433 (original 21771d7c46b88179251046dd5558b484)
 - [`q78/G/REVIEW_G_VARIATIONS.md`](docs/q78/G/REVIEW_G_VARIATIONS.md) md5 b6464ddfafdd0e0dade2767155d682e0 (original 9cddcc1a02494df90b57fc81b61717ae)
@@ -2388,25 +2388,25 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 
 *Documents:*
 
-- [`pub_lambda_chi/COMPARATOR_RUN_SPEC.md`](docs/pub_lambda_chi/COMPARATOR_RUN_SPEC.md) md5 3c8c42c08d5d6106c45d1e1adc42b543 (original 3fc6b5d6b663696e5df9012969ac5115)
+- [`pub_lambda_chi/COMPARATOR_RUN_SPEC.md`](docs/pub_lambda_chi/COMPARATOR_RUN_SPEC.md) md5 fe1286bba2b86d0b2f28c7d1eda89552 (original 3fc6b5d6b663696e5df9012969ac5115)
 - [`pub_lambda_chi/NOTE_CONSTAR_PROVENANCE.md`](docs/pub_lambda_chi/NOTE_CONSTAR_PROVENANCE.md) md5 28c0783c3dfa38b5ed82cd37fe28e27c (original 28c0783c3dfa38b5ed82cd37fe28e27c)
 - [`pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md`](docs/pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md) md5 ff11da618592152a1d04aa5cc7f1f031 (original 80e01a75aa044b92212baef811803b76)
 - [`pub_lambda_chi/WRITER_REPORT.md`](docs/pub_lambda_chi/WRITER_REPORT.md) md5 8253721c65fadf17676a1e64ec0f6af6 (original f69753f5be46782c234856e648dba702)
 - [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 882aeb34df2f0c046425056b9567d5d7 (original 882aeb34df2f0c046425056b9567d5d7)
 - [`contrarian/synthesis_1029/bb/NOTE_D2_GAUSS_SIGN.md`](docs/contrarian/synthesis_1029/bb/NOTE_D2_GAUSS_SIGN.md) md5 4b690f598e32b3d43d1be6bb73cdbe46 (original 4b690f598e32b3d43d1be6bb73cdbe46)
-- [`contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md`](docs/contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md) md5 2689aa51c0ca024ffc3d64e484607459 (original 2010d4f88abb905fcae4e4620b1a592a)
+- [`contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md`](docs/contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md) md5 b64e3748af7d2f5b505253bc7810b23d (original 2010d4f88abb905fcae4e4620b1a592a)
 - [`pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md`](docs/pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md) md5 b2867622f789a9d2e2bd9a48c396ef99 (original 975fe2883c1760172f0b8dc8dfcd86eb)
-- [`pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md`](docs/pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md) md5 ece52eeb8cdf2404762e0198afe64ada (original 2ec741e352f0ea74eaf1ae1c429a60bc)
+- [`pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md`](docs/pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md) md5 24abce0de97de25c5917ad970d453ffa (original 2ec741e352f0ea74eaf1ae1c429a60bc)
 - [`pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI.md`](docs/pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI.md) md5 c6a7e2a0337ee33c909dc63d914cde58 (original 603fa0db37603917351e6f1eafa7d57a)
 - [`pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md`](docs/pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md) md5 617cb453d7252cef07ae1e05e50cd051 (original 29c207433583bdd66982796bf3311d16)
 - [`pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM2.md`](docs/pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM2.md) md5 0b37f988114a9096011341a6d30e645a (original 77e170df648884ea72f0eaf1558dbf71)
 - [`pub_lambda_chi/REVIEW_CT_RERUNS.md`](docs/pub_lambda_chi/REVIEW_CT_RERUNS.md) md5 ba18ea2fdbcb8cf879d05bccdcbf4c64 (original ba18ea2fdbcb8cf879d05bccdcbf4c64)
-- [`pub_lambda_chi/REVIEW_ISLAND_RJ.md`](docs/pub_lambda_chi/REVIEW_ISLAND_RJ.md) md5 1360507cb64ce14900d4c19d4359e3df (original 1360507cb64ce14900d4c19d4359e3df)
+- [`pub_lambda_chi/REVIEW_ISLAND_RJ.md`](docs/pub_lambda_chi/REVIEW_ISLAND_RJ.md) md5 49cfc0cabe0f32b98ee652ad21446665 (original 1360507cb64ce14900d4c19d4359e3df)
 - [`pub_lambda_chi/REVIEW_ISLAND_RJ18.md`](docs/pub_lambda_chi/REVIEW_ISLAND_RJ18.md) md5 28b336868c571139c6e582bff2ccf38c (original d0caef142ca46bb03376ffcf5a91fcb7)
 - [`pub_lambda_chi/REVIEW_ISLAND_RJ18b.md`](docs/pub_lambda_chi/REVIEW_ISLAND_RJ18b.md) md5 1a71bc3cc05b96f08aefddb50f90ec47 (original 9cedcee4fc1fcf4f68acabf6315e1edb)
-- [`pub_lambda_chi/REVIEW_ISLAND_ZZ19.md`](docs/pub_lambda_chi/REVIEW_ISLAND_ZZ19.md) md5 d60692b75434e0164f327e48b70412d6 (original d60692b75434e0164f327e48b70412d6)
+- [`pub_lambda_chi/REVIEW_ISLAND_ZZ19.md`](docs/pub_lambda_chi/REVIEW_ISLAND_ZZ19.md) md5 a46da578249e6daca83e5783b6e65601 (original d60692b75434e0164f327e48b70412d6)
 - [`pub_lambda_chi/REVIEW_ISLAND_ZZ19b.md`](docs/pub_lambda_chi/REVIEW_ISLAND_ZZ19b.md) md5 0f2a4499b6de3f9d119ea8fbf523c092 (original 591ba80c2d04d3efdbd6dd53daceee5e)
-- [`pub_lambda_chi/REVIEW_ISLAND_ZZ2.md`](docs/pub_lambda_chi/REVIEW_ISLAND_ZZ2.md) md5 9b17d9f975e0a21cf54e5913898f3d85 (original af328ce61fe3efab56f18ae572a15600)
+- [`pub_lambda_chi/REVIEW_ISLAND_ZZ2.md`](docs/pub_lambda_chi/REVIEW_ISLAND_ZZ2.md) md5 78df29186a945fafc323e78914e6387a (original af328ce61fe3efab56f18ae572a15600)
 - [`pub_lambda_chi/REVIEW_OVERLAY_R1R2_FIX.md`](docs/pub_lambda_chi/REVIEW_OVERLAY_R1R2_FIX.md) md5 a4999b6b4b64411ef8c41f6432a32157 (original ea125570f32b9695e2da79e2346a851f)
 - [`pub_lambda_chi/REVIEW_OVERLAY_WEIL_236dea6.md`](docs/pub_lambda_chi/REVIEW_OVERLAY_WEIL_236dea6.md) md5 7d0e0b691dacf0d6418e2035782a9dd9 (original 6b6eeb4b8a9b6e40b54a0333654898c3)
 - [`pub_lambda_chi/REVIEW_PAPER_v1.md`](docs/pub_lambda_chi/REVIEW_PAPER_v1.md) md5 66f7e07b4ba2576262f75dbd379e1559 (original 633070a7b0690b6fdc64afcfab0a38f4)
@@ -2421,29 +2421,29 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 - [`pub_lambda_chi/REVIEW_PAPER_v2_28_delta.md`](docs/pub_lambda_chi/REVIEW_PAPER_v2_28_delta.md) md5 a6b1322f3971e98b4e0e027d27980b63 (original a6b1322f3971e98b4e0e027d27980b63)
 - [`pub_lambda_chi/REVIEW_PAPER_v2_delta.md`](docs/pub_lambda_chi/REVIEW_PAPER_v2_delta.md) md5 645fcaa1820c840d9559908e7f5e9c92 (original 645fcaa1820c840d9559908e7f5e9c92)
 - [`pub_lambda_chi/REVIEW_PLAN_FP_CLOSURE.md`](docs/pub_lambda_chi/REVIEW_PLAN_FP_CLOSURE.md) md5 6c8f3de6ee02fe53da95205fcf915853 (original 0aefdf7b3ef62f45e2a189e78c51e4a1)
-- [`pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md) md5 124a88d19058d3435414fb87d235e7f5 (original 311dac6b01661e3ee7076c18ce3339e2)
+- [`pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md) md5 13923ef670ac231b75005e89e86db1ad (original 311dac6b01661e3ee7076c18ce3339e2)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md) md5 f5f1f10eb46f3d7c9015e97b04b5c31c (original d3a2e9ebb56fe28a8482b8269ceaa810)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0_delta.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0_delta.md) md5 2a0185606d1e26d50d82ffabdc7812d6 (original db828adaa6823f0ae112c7b70a0b119d)
 - [`pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md`](docs/pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md) md5 4f06eeba4298f785d7656b73ea48dff0 (original 0825acd30d69963345b9c638630f1879)
 - [`pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md`](docs/pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md) md5 597e4dafb2478662e9f47002a91ca3b6 (original 37bfa864e1cdaa45ea149846c3164313)
 - [`pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.1.0.md`](docs/pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.1.0.md) md5 8e0824f003980e85f1c825e57ae0184d (original 4b0c7de11ff3810f214176cf8d480e58)
 - [`pub_lambda_chi/REVIEW_PUBLISHED_v1.0.0.md`](docs/pub_lambda_chi/REVIEW_PUBLISHED_v1.0.0.md) md5 dcd9f87016a34225158284cc4a709d79 (original dcd9f87016a34225158284cc4a709d79)
-- [`pub_lambda_chi/REVIEW_RC2_140c513.md`](docs/pub_lambda_chi/REVIEW_RC2_140c513.md) md5 7cc1068d056db50147aba218a7b31379 (original cb0377057d615844a8bdd64e05484f35)
+- [`pub_lambda_chi/REVIEW_RC2_140c513.md`](docs/pub_lambda_chi/REVIEW_RC2_140c513.md) md5 5f77ce899fcfc4241abc213de9f79f09 (original cb0377057d615844a8bdd64e05484f35)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v1.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v1.md) md5 459a1a67b5722866a68cbf89a3bf03e6 (original d935c0438354000c05a863b89ce5dc32)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0.md) md5 c2e54105d537ea8c6d0934e5edf1a4e7 (original 1727bc214a5a1a1455cf2f1c76a06adb)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0_step5.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0_step5.md) md5 8f96a56391d17886ac6662e9fccebfc5 (original 268763a9f97c834ddb06dfa573733a0a)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md) md5 b1c41dfa72c4ab1821f727355ee6e35f (original 69119d62fcb58c01f6e7f75b42765f52)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v3_delta.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v3_delta.md) md5 bf77530912d2bdc2beb85e1abf3602f9 (original 2b1e8c9b84f05ebcb7f62441843e6d57)
 - [`pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md`](docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md) md5 48f820dd5f682d28ddd6232b3e9b2942 (original d19dc356e54a13435082ef5137b33f20)
-- [`pub_lambda_chi/REVIEW_STEP6_289f078.md`](docs/pub_lambda_chi/REVIEW_STEP6_289f078.md) md5 5a1a87324f105bd781876a4462f4550c (original 47251087fda93b1a12b8c73edc0af1f1)
-- [`pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md`](docs/pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md) md5 6d8c27b18441dc904d0c59e60c37ce43 (original 593ce01595302239caeab1ee14f87d15)
+- [`pub_lambda_chi/REVIEW_STEP6_289f078.md`](docs/pub_lambda_chi/REVIEW_STEP6_289f078.md) md5 904599993ad2331acf16766d9d357fef (original 47251087fda93b1a12b8c73edc0af1f1)
+- [`pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md`](docs/pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md) md5 4da36250a7e40b58060a2350aab8486a (original 593ce01595302239caeab1ee14f87d15)
 - [`pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md`](docs/pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md) md5 151fe9a73563427cba4a5965fdc73a4d (original 54a29a4d91a1aad40337684a993e9be5)
 - [`contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md`](docs/contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md) md5 e677cb6b197f17020898ac7bb9940e38 (original e677cb6b197f17020898ac7bb9940e38)
 - [`contrarian/synthesis_1029/bb/REVIEW_D2b_BRIDGE.md`](docs/contrarian/synthesis_1029/bb/REVIEW_D2b_BRIDGE.md) md5 643cde35f986c932f8045f5442143807 (original 643cde35f986c932f8045f5442143807)
 - [`contrarian/synthesis_1029/bb/REVIEW_D2bp_CHI4.md`](docs/contrarian/synthesis_1029/bb/REVIEW_D2bp_CHI4.md) md5 1167143a49d5a6cd9e8d2b3ddb62d97f (original 1167143a49d5a6cd9e8d2b3ddb62d97f)
 - [`contrarian/synthesis_1029/bb/REVIEW_D2c_STRIP.md`](docs/contrarian/synthesis_1029/bb/REVIEW_D2c_STRIP.md) md5 cf2f84117c9ba07758c8d70f79160261 (original dd096c052452f5c2830dfdb6de15827e)
-- [`contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md`](docs/contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md) md5 4f8a22bfe140af222df9ac38da3017b1 (original cade7fd18590b80e9020a66c43fe2be5)
-- [`contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md`](docs/contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md) md5 d81853e0e6d9e3a9c06c30648986ba76 (original 60956a7223b87f05e1ca9ea0bcad74f9)
+- [`contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md`](docs/contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md) md5 d0b9d779cfe83998c99e73ff27b6bc01 (original cade7fd18590b80e9020a66c43fe2be5)
+- [`contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md`](docs/contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md) md5 68f9c80256096565a31330ebbbd7f33d (original 60956a7223b87f05e1ca9ea0bcad74f9)
 - [`contrarian/synthesis_1029/bb/REVIEW_GEN_D1_D2a.md`](docs/contrarian/synthesis_1029/bb/REVIEW_GEN_D1_D2a.md) md5 2095279e7b2a79e51ef24cc70bc5e80a (original 2095279e7b2a79e51ef24cc70bc5e80a)
 - [`contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md`](docs/contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md) md5 c52cda8fda7931bdb8f8828eab6bb191 (original c8f47e7d0356d16a57a97d99fb07f72b)
 - [`papers/2610.00200/ctq/REVIEW_CTQ.md`](docs/papers/2610.00200/ctq/REVIEW_CTQ.md) md5 eedf16d3ef7fb35e308ea1a3c926a6f6 (original 8479d27805e1499b2d2da21eeab60e8b)
@@ -2507,7 +2507,7 @@ Can RK-1's certified floors of Weil's form R_K, for four imaginary quadratic fie
 
 - [`rk2/C/MEMO.md`](docs/rk2/C/MEMO.md) md5 c486ca8df908cf4d5a2462e249df39db (original c486ca8df908cf4d5a2462e249df39db)
 - [`rk2/C/REVIEW_RK2_C.md`](docs/rk2/C/REVIEW_RK2_C.md) md5 0aa7e49718b05b218202e231de1f3e7c (original ba507fd67276ccc9b22cef4cf9f7763f)
-- [`rk2/C/REVIEW_RK2_RELEASE_v110.md`](docs/rk2/C/REVIEW_RK2_RELEASE_v110.md) md5 651b77a71317c0df138e5f8eb9dbfcde (original 7b6b0feb56c088c2fcd143377e7c2f79)
+- [`rk2/C/REVIEW_RK2_RELEASE_v110.md`](docs/rk2/C/REVIEW_RK2_RELEASE_v110.md) md5 34ff285d8d301b1c284356f4c5e01e7c (original 7b6b0feb56c088c2fcd143377e7c2f79)
 
 *External records:* doi:10.5281/zenodo.24053448
 

@@ -1,6 +1,6 @@
 # ORTH-2: a second orthogonal assault on the sign source (round plan, v1.1, 2026-11-05; §3 after bb REVIEW_ORTH2_KT 4d58a781 O-1, O-2; v1 kept as PLAN_v1_2caa4717.md)
 
-The lead's plan, on the user's word ("Launch another creative orthogonal assault at the wall", given after ORTH-1, which the user
+The lead's plan, on the user's word (asking for another creative orthogonal assault at the wall, after ORTH-1, which the user
 holds open). The kill test KT-ORTH2 (§3) is IN FORCE: bb PASS (REVIEW_ORTH2_KT 9e8a1daf), approved by the user 2026-11-05. conjecture1_proved = False. Nothing here is progress on RH.
 
 ## 0. The lessons that set the direction

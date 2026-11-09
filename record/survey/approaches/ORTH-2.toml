@@ -100,12 +100,12 @@ source = "orth2/GATE_ORTH2.md §4"
 
 [[evidence]]
 path = "orth2/GATE_ORTH2.md"
-md5_published = "9d3218c38ee3cd210b056770771eafec"
+md5_published = "603bc63eb31bd111eb16edd0a0ab2442"
 md5_original = "d444ed0e4c8a34294532f1472508cd27"
 
 [[evidence]]
 path = "orth2/PLAN.md"
-md5_published = "8922611a1d77730be1219cbbf63722a0"
+md5_published = "b61d46895c586150b59091bad5ce1893"
 md5_original = "8922611a1d77730be1219cbbf63722a0"
 
 [[evidence]]
@@ -115,12 +115,12 @@ md5_original = "269ace7090b9caf017f38293ddd4451e"
 
 [[evidence]]
 path = "orth2/RULES.md"
-md5_published = "41fa388a2ec640eb3696b3d129cb4fe4"
+md5_published = "387ad958543baba4e0e583d1358751f6"
 md5_original = "f0269b86340346d45a9f9fdd8ed83da2"
 
 [[evidence]]
 path = "orth2/pole/CORE_DELTA_PROPOSAL.md"
-md5_published = "bf83f0152c7888bbd7d9aa03b7129e9a"
+md5_published = "1c686ab45180e1e52f9be9ff14786571"
 md5_original = "bf83f0152c7888bbd7d9aa03b7129e9a"
 
 [[evidence]]
@@ -206,7 +206,7 @@ md5_original = "531bdc2b1f7b50be21b1a39e9711550b"
 
 [[reviews]]
 path = "orth2/REVIEW_ORTH2_KT.md"
-md5_published = "9e8a1daf7f30e58356fe037ea3ba25af"
+md5_published = "ccf329d8282285280c28d789d459ecdb"
 md5_original = "9e8a1daf7f30e58356fe037ea3ba25af"
 
 [[reviews]]

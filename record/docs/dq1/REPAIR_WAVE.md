@@ -1,13 +1,12 @@
 # DQ-1 repair wave: a creative way around every obstruction in the earlier quasicrystal rounds (brief, 2026-10-31)
 
-**Decision (the user, 2026-10-31):** "Let's also apply the same framework of trying a creative workaround for each obstruction they hit
-for all our prior attempts and obstructions in our other Dyson quasicrystal research attempt rounds."
+**Decision (the user, 2026-10-31):** apply the same framework, a creative workaround for each obstruction, to all the
+obstructions of the earlier Dyson quasicrystal rounds.
 
 **Framework (the user, 2026-10-31):**
-- "Let's have a positive mindset. Do not fall prey to the limiting belief that RH cannot be proven just because this is a notoriously
-  hard problem to solve."
-- "if you find obstructions then the next step should always be to attempt a creative way around the obstruction. Also we should
-  utilize Telperion as much as possible where appropriate."
+- a positive mindset: the difficulty of the problem is not taken as a reason to believe RH cannot be proven;
+- for every obstruction found, the next step is to attempt a creative way around it, using Telperion as much as is
+  appropriate.
 
 conjecture1_proved = False is a status, not a prediction. A gate verdict of NO on an earlier round closed that round's *mechanism as
 posed*. It did not close the idea. This wave re-opens each obstruction and ATTEMPTS a way around it.

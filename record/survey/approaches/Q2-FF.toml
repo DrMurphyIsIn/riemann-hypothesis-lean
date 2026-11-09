@@ -32,7 +32,7 @@ source = "core/KT_INDEX.md KT2"
 
 [[evidence]]
 path = "geometry/ASSESSMENT_RH_2026-10-12.md"
-md5_published = "47c01216b82c0b1da8b2fb25b6f72ceb"
+md5_published = "f450708c0be74b450aa3ca5bb34a9f1a"
 md5_original = "0a7b8d93302dd2d2583a588d17543c60"
 
 [[evidence]]
@@ -42,6 +42,6 @@ md5_original = "26b2d21388598f0fdf4c52b625f1871c"
 
 [[evidence]]
 path = "core/KT_INDEX.md"
-md5_published = "6968110c8fa7b27c5d6eb1d489fc4df5"
+md5_published = "5dfea0fe493ccc4e4ba98ccc1eb891ac"
 md5_original = "a3a0b9801fcbe0714cc4fce174fd9f8e"
 earlier_md5 = ["9859ad51ebbdf6e4de1e83660fb9f566"]

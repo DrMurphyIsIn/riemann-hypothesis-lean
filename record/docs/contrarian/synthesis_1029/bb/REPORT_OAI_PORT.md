@@ -1,7 +1,7 @@
 # bb: OAI-pin port and composition. Λ_{χ₋₄} ≤ 9/32 proved in one environment
 
 *AI work by bb, NOT an operator read-back.* Thu 2026-10-29.
-- **Authorisation.** Run on this Mac with the user's direct approval in bb's session (AskUserQuestion: "Yes, run it all here").
+- **Authorisation.** Run on the user's direct approval to bb (2026-10-29).
 - **Audit.** The contrarian audited it: PASS on logic and statement, CONDITIONAL on (a)–(c) below. All three are now met.
 
 ## The result

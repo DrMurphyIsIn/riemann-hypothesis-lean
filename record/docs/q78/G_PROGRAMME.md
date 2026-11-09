@@ -1,8 +1,7 @@
 # The 199 programme (G1-G4): toward a uniform real-zero-free strip for quadratic L-functions (CLOSED 2026-10-28 under SG1 as a written negative: see G/G_CLOSE.md; v1.8. PLANNING TRACK v1.7 (fbb06402) corrected the Conrey-Soundararajan parity per bb REVIEW_G2; v1.6 was 562e8f95; KT-G0 v1.4 APPROVED by the user; SG2 = 3.5 agent-days by the user; G_VARIATIONS v1.1 folded in per bb REVIEW_G_VARIATIONS Add.1 9cddcc1a; applies bb REVIEW_G_PROGRAMME b1936b94 F1-F5 and Add.2 2ed45011)
 
-Status: **ADOPTED as a planning track by the user (2026-10-27: "Yes for the 199 programme, write these up as a planning track")**,
-after bb's review (REVIEW_G_PROGRAMME, closed at Add.2/v1.2). KT-G0 (section 4, branched as in v1.4) was APPROVED by the user on 2026-10-27
-("Approved on the KT-G0 kill test"). It is IN FORCE once bb's delta-check of v1.4 (md5 084f116e) passes. It runs AFTER Wednesday's queued work. G1 needs Q78 Track A's constraint table first. It is not RH, not GRH, and no
+Status: **ADOPTED as a planning track by the user (2026-10-27)**,
+after bb's review (REVIEW_G_PROGRAMME, closed at Add.2/v1.2). KT-G0 (section 4, branched as in v1.4) was APPROVED by the user on 2026-10-27. It is IN FORCE once bb's delta-check of v1.4 (md5 084f116e) passes. It runs AFTER Wednesday's queued work. G1 needs Q78 Track A's constraint table first. It is not RH, not GRH, and no
 schedule toward 199 is promised.
 
 ## 0. The target, honestly framed
@@ -122,7 +121,7 @@ the earlier example here was wrong and is dropped per bb REVIEW_G2 / REVIEW_G_PR
 
 **Stop rules:**
 - SG1: G1 finds k = 2 DEGENERATE and G3 names no input. CLOSE with the memos, as a written negative.
-- SG2: a budget of 3.5 agent-days for G1-G4 combined (the user, 2026-10-27: "3.5"; was 3 agent-days for G1-G3 before G4).
+- SG2: a budget of 3.5 agent-days for G1-G4 combined (set by the user, 2026-10-27; was 3 agent-days for G1-G3 before G4).
 - SG3: any candidate failing (2) or (3) is killed.
 
 ## 5. Placement

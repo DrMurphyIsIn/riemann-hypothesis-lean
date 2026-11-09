@@ -166,7 +166,7 @@ See INVENTORY.md (69fd2394, in this directory). In summary:
 - **Low-precision items:** X1 (new K-Bessel bound, L5), K(1/9) (new), row constants (log/sqrt), and the prime-bound profile
   (hypotheses).
 
-## 8. For the user, the lead and the other streams
+## 8. Notes for the lead and the other streams
 
 - [internal operating detail omitted from this copy]
 - **UNCOND stream:** in-kernel exact θ by trial division is infeasible beyond about 10^4-10^5 (10^5 timed out at 23 GB). X0 = 10^6-10^8

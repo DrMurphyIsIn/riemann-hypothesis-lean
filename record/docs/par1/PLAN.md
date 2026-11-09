@@ -2,14 +2,14 @@
 
 conjecture1_proved = False. All the work is AI work. Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs.
 
-**History.** v1 (out/PLAN_pre_v2_b842c517.md) was the plan the user approved in plan mode (out/approved_plan.md, 8566219d). bb's review
+**History.** v1 (out/PLAN_pre_v2_b842c517.md) was the plan the user approved (out/approved_plan.md, 8566219d). bb's review
 of it ([auditor's tree]/review_par1/REVIEW_PLAN_PAR1.md, 1dbde65c) found KT-PAR1 v1 NOT READY (PB1–PB4) and five overreaches in §0
 (O1–O5). On 2026-10-20 the lead reassessed the round in that light, and the user chose a **lean v2** (A cut to a note, B the main
 track, C a quick literature check) with **both θ = 1/2 and Elliott–Halberstam** as levels of distribution, the second as a separate,
 labelled conditional variant. v2 (out/PLAN_pre_v3_1169bd55.md) went to bb; its delta check (REVIEW_PLAN_PAR1_v2.md, 172e0a6e) found
 seven text items Q1–Q7 and notes N1–N5, applied in v3 (out/PLAN_pre_v3_1_57e4760b.md). bb's delta check of v3
 (REVIEW_PLAN_PAR1_v3.md) found it READY after one fix, R1 (a total-mass lower bound does not break parity in comb form), applied in
-this v3.1. The user approved KT-PAR1 v3 on 2026-10-20 (in the lead's session); it is IN FORCE from that date. Pre-approval copy:
+this v3.1. The user approved KT-PAR1 v3 (2026-10-20); it is IN FORCE from that date. Pre-approval copy:
 out/PLAN_pre_inforce_ef80e9ef.md.
 
 This round will not prove RH. Its honest output is a sharper version of SYN-1's labelled hypothesis: which faces are the parity
@@ -104,7 +104,7 @@ HODGE-1 L ≤ 0.5493, and L*_DH = 1.75 is CERTIFIED (negative witness at L = 1.7
 Score each face under §3's criteria. If any face is SUPPORTED, propose for the user's decision a CORE line naming parity for that face
 only. Negatives go to the user first.
 
-## 3. KT-PAR1 v3 (IN FORCE: approved by the user in the lead's session on 2026-10-20, after bb's READY with R1 applied)
+## 3. KT-PAR1 v3 (IN FORCE: approved by the user on 2026-10-20, after bb's READY with R1 applied)
 
 **The class 𝒮 (PB1, corrected per Q1).** Two frameworks are kept apart.
 - (i) **Divisibility-sieve form**, the source of parity: a sequence being sifted, with A_d = Σ_{d|n} a_n = g(d)X + r_d (for the integers
@@ -115,10 +115,10 @@ only. Negatives go to the user first.
   The link from (i) to comb twins in (ii) (for instance P₂-weighted combs) is to be shown at source in B1.
 
 A parity-blind argument is one whose premises are only membership of 𝒮_θ plus ζ's archimedean and pole data.
-**Clarification 1 (the user's decision, 2026-10-20, in the lead's session; pre-edit copy out/PLAN_pre_clar1_033c93b5.md).** ζ's
+**Clarification 1 (the user's decision, 2026-10-20; pre-edit copy out/PLAN_pre_clar1_033c93b5.md).** ζ's
 moments and exponent pairs (the LV_ζ inputs) also count as parity-blind premises. They are data about ζ itself, which every parity
 twin shares, since twins change only the prime data. Raised by bb in REVIEW_B1b Addendum 1 (R1).
-**Clarification 1a (the user's decision, 2026-10-20, in the lead's session; pre-edit copy out/PLAN_pre_clar1a_f41178e1.md).** The
+**Clarification 1a (the user's decision, 2026-10-20; pre-edit copy out/PLAN_pre_clar1a_f41178e1.md).** The
 Type I structure of ζ's coefficients also counts as parity-blind premises: the Möbius identity Σ_{m|n} μ(m) = 0 for n > 1
 (μ ⋆ 1 = δ, which the mollifier uses) and the factorization of the mollified polynomial as M·Z. These are facts about ζ's coefficients
 and their inverse, not about Λ, so every comb twin shares them. Identities involving Λ (such as Λ ⋆ 1 = log) remain outside, per the

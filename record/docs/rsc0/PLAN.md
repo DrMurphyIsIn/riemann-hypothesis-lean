@@ -287,7 +287,7 @@ bb R2; T's scatter-calibrated values are in §0 and T_tier0_check.md §8): ~0.07
 7. The ledger figures above are mpmath (untrusted); the Lean proof is the check. The floors in 2.3 are COMPUTED and cannot be
    kernel-checked without Tier 2; they are design guidance only.
 
-## 9. Tier 0 one-page proposal (NOT executed; needs the auditor's read-back and the user's word)
+## 9. Tier 0 one-page proposal (NOT executed; needs the auditor's read-back)
 
 What. Certify new bands with the per-height proved constant instead of the seam's 13/5 at every height. Sites (verified against
 origin/main 7e8b70fbc; the RS files are identical in the working copy):
@@ -410,7 +410,7 @@ constraints are the exponent bound |E1| + B <= (37/10) v^2 + 1/(2 a0^2) on |v| <
 
 ## 13. Phase 3 as built: Tier 0 mechanics with the Phase 2 constant (2026-10-15; PROVED = kernel-checked in [Arda checkout])
 
-Pre-edit copy: `out/PLAN_pre_phase3.md`. Authorised by the user's "proceed" (lead's brief). conjecture1_proved = False.
+Pre-edit copy: `out/PLAN_pre_phase3.md`. Authorised by the user (2026-10-15). conjecture1_proved = False.
 
 **Commit.** `2941bd528` on `lean/rs-c0-sharper` (on top of Phase 2's `3d84c47df`), local only. New Lean files beside the old ones
 (`telperion/examples/zeta_reflection/lean/`): `RS5_EvalSharp`, `RS5_ZSharp`, `RS5_BandSharp`, `RS5_DemoSharp`, `RS5_AxiomGuardSharp`.

@@ -1,7 +1,7 @@
 # Sandboxed Comparator run: Λ_χ ≤ 9/32 for every real primitive χ ≠ 1 (lead, 2026-10-29)
 
-The user said: "This seems worth preparing for publication. Please set up the comparative run in collaboration with the
-contrarian." This is the step that turns bb's five-checker local replays (unsandboxed, macOS) into a sandboxed,
+At the user's request (2026-10-29), the lead set up the comparative run with the
+contrarian. This is the step that turns bb's five-checker local replays (unsandboxed, macOS) into a sandboxed,
 statement-identity-checked result. Nothing is public. Publication is the user's call after this run.
 
 ## Target
