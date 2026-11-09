@@ -757,3 +757,36 @@ Slack κ − 2P(0)(E + ρ), identical over ε to 3 significant figures:
 | 1e1000 | clam | 4eps1 | EFS8 | S | 17.2684632289 | 17.2684357488 | 2.748e-05 | True/True |
 
 cells 144; verdicts changed 0; max |difference| 2.759e-05
+
+## Erratum (2026-11-08; found in RK-6 W2a, value from rk6/W2 quadrature rule rev 4c; bb REVIEW_RK6_W2A_PREREG delta 5)
+
+- **What is wrong.** §2's law (Θ = Σ_j a_jRe[Ĥ(1 − s_j) − Σ_{k≥1}Ĥ(−2k − s_j)]) sums the trivial zeros over k ≥ 1, which is
+  correct. §4.7's θ integrand u₀ = 1 − 1/(2 sinh y) does not match it: 1/(2 sinh y) = Σ_{k≥0}e^{−(2k+1)y}, so u₀ also subtracts a
+  k = 0 term e^{−y}, which corresponds to no zero of ζ. The exact j = 0 integrand is 1 − 1/(e^{3y} − e^y).
+- **Effect on the barrier claims: none (conservative).** W's θ equals the exact value minus a₀∫h e^{−(κ+1)y} ≥ 0. So W's θ is a
+  lower bound of the true one, and every inequality F_R2 ≤ E^{R2} + J − θ in §4.7 stays valid.
+- **Effect on the firing control (i′): immaterial.** At W's (i′) point (ν = 20, κ = 0.5, dlVP, X = 2L₁, w₅) the spurious term is
+  a₀∫h e^{−(κ+1)y} = 6.01457e-4 ± 3.2e-10 (both heights; rk6/W2/out/quad4.out). W's certified F_R2 at the weakest depth is
+  ≥ 6.68·10⁵ (10¹⁰⁰) and ≥ 1.84·10⁶ (10¹⁰⁰⁰). The (i′) verdicts stand.
+- RK-6's W2 code uses the exact integrand. Its quadrature item Q5 checks that the two integrands differ by exactly this term
+  (20/20 cells, resolved > 0).
+- Pre-erratum copy: MEMO_70373c15.md.
+- **Second omission, same date (bb, REVIEW_RK6_W2A_PREREG delta 6, S3-R1).** §4.7's patch side bounds the sites with the smooth
+  profile η̃(x_k). Z_ε itself has the floored η_k for |k| ≤ K and on-line sites for |k| > K. Arm 1 charges that difference as ρ_err
+  (§4.2), but (R2) omitted it. The (R2) analogue: |K_η − K_η′| ≤ X|η − η′|∫h e^{−κy}. So the term is ≤ 2P(0)·X·B·∫h e^{−κy}, with
+  B = (2K + 1)·10⁻⁶⁰ + 2Σ_{k>K}η̃(x_k) = ρ_err/(16L cosh L). Relative to Θ's main part it is ≤ 9.85e-33 at every (height,
+  member, depth, P) (rk6/W2/out/step3r.out), against the regime A/B margins: negligible. RK-6 W2 carries it explicitly (w2_step3r.py).
+  Pre-edit copy of this addition: MEMO_519f1608.md.
+- **Wording nits from bb's independent verifier C (2026-11-08, REVIEW_RK6_W2A_PREREG delta 12; none changes a cell):**
+  - ‖w₅″‖∞ is 577.3503…, not 577.35. The 1.14 slack factor in J absorbs the difference.
+  - Regime B's u₀ ≥ 0.9727 holds on [X(1 − 1/ν), X] ⊂ [3.973, ∞), not on [3.6, ∞): u₀(3.6) = 0.97266.
+  - The rounding term B should use 2·10⁻⁶⁰ per site, because the straddle branch of sites() floors one unit further. ρ_err's
+    first term is understated by at most a factor 2, and it is negligible against every margin.
+  - Pre-edit copy of this addition: MEMO_38e1f711.md.
+  - (bb delta 7) Regime B's "the bound is increasing in ν" is not literally true: its exponential pieces decrease. Termwise
+    monotonicity gives sup ≤ ratio(150) + ratio(2·10⁴) ≤ 9.4·10⁻², so the conclusion holds. RK-6 AMEND5 then checked every integer
+    ν ∈ [150, 2·10⁴] directly: worst 4.680·10⁻².
+- **Correction to this erratum's (i′) bullet (bb, 2026-11-08).** W's (i′) control does not use §4.7's θ. Its main term is pole-only:
+  a₁Ĥ(−(κ + ε)) − a₀Ĥ(−κ) (w_ctrl.py :75), which drops every trivial zero. A pole-only Θ exceeds the true Θ, so W's (i′) firing
+  claim is conservative, and the spurious k = 0 term does not enter it at all. The 6.01457e-4 figure is the size of that term at
+  the (i′) point, given for scale only. Pre-edit copy: MEMO_a44c8136.md.

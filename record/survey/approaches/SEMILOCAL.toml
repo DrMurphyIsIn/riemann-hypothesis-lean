@@ -1,0 +1,83 @@
+id = "SEMILOCAL"
+title = """Semilocal and semibounded Weil forms, HODGE-2, and the sphere spectrum as absolute point"""
+family = "gate0"
+question = """After gates 0–12: does a semilocal construction S = {∞} ∪ {p ≤ P} fix the δ-term at u = 1 with a sign and pass gate 12's kill test (beat the Gram-point residual 0.237 on ζ while failing on DH); does HODGE-2 (two primes inside) keep a certifiable margin; and is the sphere spectrum the arithmetic absolute point?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["GEOMETRY-GATES", "HODGE-1", "THM-N", "PAPER"]
+dates = { opened = 2026-10-14, closed = 2026-10-14 }
+verdict = { text = """Track 1 (semilocal): NO, no derived sign, and the kill test is amended; track 2 (absolute point): NO. Every route ends at the same place: a sign derived from geometry, not equivalent to RH by collapse, acting on derived intersection numbers that include Δ². The semilocal objects give positions without signs, and the sphere spectrum a diagonal without a square.""", source = "next/gates/gate0.md §Net" }
+
+[[established]]
+text = """A finite S does not fix the δ at u = 1: C_S ≅ ℝ*₊ × Π ℤ_p^× has no compact open subgroup along ℝ*₊; only Poisson self-duality of ℤ[1/S] fixes it, at c_∞, which is Tate's functional equation again, with no sign."""
+label = "NOT-A-PROOF"
+scope = """PROVED (elementary) + CITED in the gate; AI work, same-session, not independently reviewed (obstruction/CLAIMS.md row A1)"""
+source = "next/gates/gate0.md §Track 1, semilocal: NO (no derived sign). The kill test is AMENDED."
+
+[[established]]
+text = """The pole-free semilocal form is W_S(g) = ∫|ĝ|² dN_S with N_S = (θ + arg ζ_S)/π; N_S′(0) < 0 for every S, so it is indefinite until S covers the window, where it equals Weil."""
+label = "NOT-A-PROOF"
+scope = """PROVED and COMPUTED in the memo; same-session"""
+source = "next/gates/gate0.md §Track 1, semilocal: NO (no derived sign). The kill test is AMENDED."
+
+[[established]]
+text = """Kernel-checked RH-equivalent reformulations: W_S = W once S covers the window, RH ⇔ semilocal positivity, and a semilocal Hodge-index phrasing with Δ² as input (weilFormS_zero_eq_of_window, rh_iff_semilocal_positive, semilocalHodgeIndex_iff, rh_iff_semilocal_hodge_index)."""
+label = "EQUIVALENCE"
+scope = """kernel-checked (SemilocalWeil.lean, Arda main, #732); same-session (e9-authored and e9-reviewed only), not independent of the e9 review"""
+source = "obstruction/CLAIMS.md row A2b"
+
+[[established]]
+text = """For every c, the pole-free Weil form plus c‖g‖² is semibounded on pole-free tests iff RH (rh_iff_poleFree_weil_semibounded, rh_iff_poleFree_weil_shift_semibounded); under RH its infimum is 0."""
+label = "EQUIVALENCE"
+scope = """kernel-checked (#732/#734, Arda main) for the equivalences; the sharpness inf = 0 stays PROVED in the gate-12 memo; registry nodes with a cross-session AI read-back and an operator grant; probably known (Yoshida-style, attributed from memory), no novelty claim"""
+source = "obstruction/CLAIMS.md row E18"
+
+[[established]]
+text = """Gate 12's kill test is passed by known objects, so it is too weak: Gonek's symmetrised finite Euler product reaches 0.0069 at P = 9973 against the Gram 0.237 and fails DH only structurally at P ≥ 7; the CCM zeta spectral triple is about 10³ better than Gram and fails DH only at L ≥ 1.86, Weil on a window. Positions and sign decouple. Amended (adopted): a candidate must also supply a derived sign that is not RH-equivalent by collapse."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED, same-session; gate 12's analysis.py conventions re-run verbatim (the Gram rows reproduce 0.2369 / 0.2031); the amendment became kill test 8's wording (CLAIMS revision 3, before the v1.0 deposit; KT_INDEX labels it v1.1); CLAIMS A3: on DH the triple also fails on [20,68] at L = 1.75; 1.86 is the [20,85] window, distinct from the restricted form's 1.713"""
+source = "next/gates/gate0.md §Track 1, semilocal: NO (no derived sign). The kill test is AMENDED."
+
+[[established]]
+text = """HODGE-2 (S = {∞, 2, 3}): the pole-free margin goes like exp(10.6 − 56L²), 6.6e-5 at L = 0.60 and 2.3e-6 at 0.65; certifiable there at 20–40 times the cost of 1b-B and infeasible past log 2; p = 3 is pinned 10²–10⁴ times more loosely than p = 2; DH is comfortably positive on every window up to log(5)/2, so no window positivity there separates ζ from DH. No HODGE-2 Lean."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED (float64), the cost an estimate; same-session"""
+source = "next/gates/gate0.md §Track 1, semilocal: NO (no derived sign). The kill test is AMENDED."
+
+[[established]]
+text = """ABS-1: ℤ ⊗_𝕊 ℤ is the square and THH(ℤ) the derived Δ² inside it, but π₀𝕊 = ℤ, so rationally the square collapses to the diagonal (no off-diagonal classes, no NS, no Hodge index); the Frobenius-plus-weight ℕ^× action is CC's Θ with integer Tate weights, so its determinants are Γ-factors, never zeros; c_∞ = ψ(1/2) − log 2π − π/2 and THH gives only ψ(1/2)."""
+label = "NOT-A-PROOF"
+scope = """PROVED (standard) and COMPUTED (20 digits) in the memo; same-session (obstruction/CLAIMS.md rows A8–A10)"""
+source = "next/gates/gate0.md §Track 2, absolute point (sphere spectrum): NO."
+
+[[open_items]]
+text = """On the absolute-point route, a heuristic analogy, the missing base would need π₀ strictly below ℤ, so that ℤ ⊗ ℤ has off-diagonal rational rank, with a non-Tate H¹ and the archimedean periods inside it."""
+source = "next/gates/gate0.md §Track 2, absolute point (sphere spectrum): NO."
+
+[[evidence]]
+path = "next/PLAN.md"
+md5_published = "93e7a49a83874ccaafc33d1d01564dd6"
+md5_original = "c21c026261ba6feb449418c9da9b7909"
+
+[[evidence]]
+path = "next/abs/sphere.md"
+md5_published = "406cfa7ee62e5417bff2cff8045f3227"
+md5_original = "3c486a91d270105d60495787f35ddfce"
+
+[[evidence]]
+path = "next/gates/gate0.md"
+md5_published = "ab782cd99bc905ce9795fb6510ad7332"
+md5_original = "ab782cd99bc905ce9795fb6510ad7332"
+
+[[evidence]]
+path = "next/hodge2/hodge2.md"
+md5_published = "35f4f85b33293ece7e36484037a26dfb"
+md5_original = "59d6122b71d7c95f87ea7ffcc80b1767"
+
+[[evidence]]
+path = "next/semi/semilocal.md"
+md5_published = "a146dd4adb4fedac30f90173e9fc9590"
+md5_original = "ad4fec4e25e499bd7a8fd06d1179a81f"

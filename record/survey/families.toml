@@ -100,3 +100,17 @@ title = "The orthogonal assaults (ORTH-1, ORTH-2)"
 summary = "Two rounds aimed orthogonally at the product-formula mirror that closed SQ-2: adelic degree defects, convexity, height positivity and stability conditions, then poles, quantum-arithmetic and tensor routes; both held open by the user."
 origin = "SQ-2's closure (metric Theorem M)"
 order = 11
+
+[[family]]
+id = "gate0"
+title = "Phase 0, the geometry gates and the early positivity rounds (Phase 0, Gate 0, HODGE-1 to SEARCH-2, the obstruction paper, the geometry gates)"
+summary = "The opening of the programme: Phase 0's scoping tracks, the Gate-0 solution shape, one-prime Weil positivity, the function-field filter and the RR-square criterion, semilocal forms and Theorem N, similitude polarization, Lee–Yang on the prime torus, the two-leg analogue, Lefschetz, the theta-square bridge and multiplicative positivity, the obstruction paper with KT1–KT13, and the 10-12 assessment with geometry gates 1–12."
+origin = "The Sept-16 roadmap's routes B and D, and the 10-12 assessment"
+order = 4
+
+[[family]]
+id = "adjacent"
+title = "Kernel-checked and published adjacent results (dBN bounds, Riemann–Siegel, Mori, Λ_χ, the zero-free ladder, RK-2 floors, the zero ladders, the class-number arc, the Weil windows, calibration)"
+summary = "The durable results that came out of the programme but are not progress on RH: the de Bruijn–Newman bounds, the sharper Riemann–Siegel constant, Mori's κ-extension, Λ_χ below 9/32, the zero-free full-class ladder, the RK-2 Weil floors, the kernel-checked zero ladders to heights 11 000 and 280 000, the class-number arc, the prime-free and one-prime Weil windows, and the calibration zoo with the external-claims audits."
+origin = "Adjacent, decidable targets with a finite certificate (the 11-05 reassessment's Lane C)"
+order = 13

@@ -329,3 +329,12 @@ def test_earlier_md5_accepts_prefix_or_full(record, edit, value, ok):
     edit(record / R1, 'md5_original = "', f'earlier_md5 = ["{value}"]\nmd5_original = "')
     errs = errors_of(record)
     assert (errs == []) == ok, errs
+
+
+def test_external_records_render_neutrally(record, edit):
+    # bb A-R35: `external` lists the team's publications and audited third-party records alike, so it renders neutrally
+    edit(record / R1, "lean = []", 'lean = []\nexternal = ["doi:10.5281/zenodo.1"]')
+    assert build.run(record) == 0
+    md = (record / "SURVEY.md").read_text(encoding="utf-8")
+    assert "*External records:* doi:10.5281/zenodo.1" in md
+    assert "Published elsewhere" not in md

@@ -71,8 +71,9 @@ md5_original = "ff1616adbdd0faf1e04bc0cd1b6aa68b"
 
 [[evidence]]
 path = "rk5/W/MEMO.md"
-md5_published = "4fdf2b6ee1e6a6479c27e8285fa6f751"
-md5_original = "70373c15b8241f1d0b7a77f0e1845274"
+md5_published = "9a4a1cf891f28e736bc3f7246706a0fb"
+md5_original = "edca717189d9d06802fba5c855003db7"
+earlier_md5 = ["70373c15b8241f1d0b7a77f0e1845274"]
 
 [[evidence]]
 path = "rk5/W/PREREG.md"
@@ -113,8 +114,3 @@ md5_original = "2c242dd76f4749e1c63c142066ff384a"
 path = "rk5/REVIEW_RK5_W_PREREG.md"
 md5_published = "ccb099e74b8580ceb20689216c5ec1e3"
 md5_original = "ad89fc4a966af041a12a40d5fc7fec51"
-
-[[reviews]]
-path = "rk6/REVIEW_RK6_PLAN.md"
-md5_published = "b482ed7cce39f85b996bcc0e24b4885e"
-md5_original = "b482ed7cce39f85b996bcc0e24b4885e"

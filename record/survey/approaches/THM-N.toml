@@ -1,0 +1,45 @@
+id = "THM-N"
+title = """Theorem N on conformal laminations, and the corollary fix"""
+family = "gate0"
+question = """Does Theorem N (a fixed point of a leafwise conformal flow on a compact Riemann-surface lamination forces a Euclidean leaf) make Deninger's dictionary inconsistent for every K ≠ ℚ, and can its covering corollary be repaired after the referee found two gaps?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["GEOMETRY-GATES", "SEMILOCAL", "PAPER"]
+dates = { opened = 2026-10-13, closed = 2026-10-14 }
+verdict = { text = """Theorem N holds in its topological form; the arithmetic reading 'only K = ℚ' and the covering corollary were gaps. The corollary is replaced by Corollary N′, a dynamical Riemann–Hurwitz constraint (bb: PROVED-WITH-CORRECTED-SCOPE): a no-go for the smooth, form-level, functorial version of the dictionary, not for Deninger's programme. 'Only K = ℚ' is withdrawn.""", source = "thmN_gap/corollary_fix.md §0. Summary" }
+
+[[established]]
+text = """Theorem N, topological form: a fixed point of a leafwise conformal flow (α ≠ 0) on a compact Riemann-surface lamination forces a Euclidean leaf, with χ_Co = 0 for some invariant transverse measure supported in the closure of that leaf."""
+label = "PROVED"
+scope = """Fact A plus Candel Thm 4.3; cross-session AI review (the window session's referee, not human): CONFIRMED; the reviewer's independent proof avoiding Candel is itself unreviewed"""
+source = "obstruction/CLAIMS.md row O51"
+
+[[established]]
+text = """The arithmetic reading 'only K = ℚ' rests on Deninger's heuristic item (29), χ_Co = −log|d_K|, which the referee shows conflicts with α = 1 for every K (naturality forces χ_Co = 0 for every K), and the covering corollary had two gaps (uniqueness of the transverse measure is not inherited; a ramified closed orbit is incompatible with a smooth α-conformal metric)."""
+label = "NOT-A-PROOF"
+scope = """GAP verdicts by cross-session AI review; the referee's replacement arguments are its own, unreviewed"""
+source = "thmN_gap/corollary_fix.md §0. Summary"
+
+[[established]]
+text = """Corollary N′: in a finite, flow-equivariant, leafwise-holomorphic branched covering whose branch set is a locally finite union of closed orbits and fixed points, with smooth leafwise metrics conformal for the flows with factors α ≠ 0 and α̃ (closed orbits transverse to the leaves), the conformal factor satisfies α̃ = α/e at every branched periodic or fixed point, so if α̃ = α (or one periodic or fixed point upstairs is unbranched) the covering is unbranched, Σ_j f_j = d over every closed orbit, and every fixed point has exactly d preimages."""
+label = "PROVED"
+scope = """an elementary multiplier argument; cross-session AI review by bb: PROVED-WITH-CORRECTED-SCOPE, a dynamical Riemann–Hurwitz constraint, not a no-go for Deninger's programme; the branch set is assumed a locally finite union of closed orbits and fixed points (a hypothesis bb required); multiplier_check.py is illustrative only (it hard-codes the multiplier)"""
+source = "thmN_gap/corollary_fix.md §3. Corollary N′ (topological form; PROVED)"
+
+[[established]]
+text = """Arithmetic consequence: for K ≠ ℚ there is no finite, flow-equivariant, leafwise-holomorphic branched covering X_K → X_ℚ satisfying (K1a), (K1b) and (K2) whose leafwise metric is smooth and conformal along the orbits over ramified primes."""
+label = "CONDITIONAL"
+scope = """PROVED given K1a (Deninger's orbit/prime correspondence, heuristic), K1b (the memo's own covering assumption, not Deninger's), K2, and smoothness over ramified primes; Deninger's actual construction (1807.06400) lies outside N′ (citations as reported by bb, not re-read by the lead); the earlier citation '2204.02714 (2.10)' for this functoriality was wrong and is withdrawn"""
+source = "thmN_gap/corollary_fix.md §4. Arithmetic consequence (PROVED, given the dictionary items listed)"
+
+[[open_items]]
+text = """Singular metrics (cone angle 2πe along ramified knots, conformal with the same α) are GENUINELY OPEN. A finite-isotropy orbifold X_Q cannot serve every K at once, though it could serve finitely many fields, and its compatibility with the trace formula is unchecked. Profinite isotropy stays open (bb's guess, unchecked). Conformality only on cohomology (Deninger's own exit) is untouched."""
+source = "thmN_gap/corollary_fix.md §5. What this does not say, and the exits"
+
+[[evidence]]
+path = "thmN_gap/corollary_fix.md"
+md5_published = "3629109d1659167465bd91024cd138e7"
+md5_original = "026d0a29357a1c462b9eadbb68f80b65"

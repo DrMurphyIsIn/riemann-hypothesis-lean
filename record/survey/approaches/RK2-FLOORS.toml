@@ -1,0 +1,55 @@
+id = "RK2-FLOORS"
+title = """Kernel-checked floors of Weil's form R_K on fixed windows (the RK-2 published package)"""
+family = "adjacent"
+question = """Can RK-1's certified floors of Weil's form R_K, for four imaginary quadratic fields on fixed windows, be made kernel-checked theorems, with every input the kernel does not check carried as a named hypothesis, and published?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+external = ["doi:10.5281/zenodo.24053448"]
+related = ["RK-2", "RK-1"]
+dates = { opened = 2026-11-06, closed = 2026-11-08 }
+verdict = { text = """An adjacent result, not progress on RH or on GRH: every statement covers one fixed window, and R_K ≥ 0 on every window is GRH for ζ_K. Published as riemann-hypothesis-lean v1.1.0 (package rk2-weil-floors), it proves an explicit rational floor for each of 18 cells as an implication from named hypotheses; the kernel proves the head floors in 11 cells (for every matrix in the Arb box) and all the arithmetic.""", source = "doi:10.5281/zenodo.24053448 title" }
+
+[[established]]
+text = """For each of 18 cells (ℚ(√−3), ℚ(i), ℚ(√−5) and ℚ(√−23) at windows L from 1 to 2.4, plus an Epstein zeta control), RK2.Asm_<cell>.rk_floor proves, from named hypotheses (Arb enclosures of the head boxes or head floors, λ_D and ε_C, and Theorem RK / RK′ as hchain), that an explicit rational c is ≤ Qinf, which hchain links to inf R_K(g)/‖g‖² over complex g ∈ C_c^∞(−L, L)."""
+label = "CONDITIONAL"
+scope = """each an implication from named hypotheses, never asserted: Arb enclosures (the head boxes, λ_D, ε_C, and in 7 cells the head floor) and Theorem RK (RK′, its signed self-dual variant, for the Epstein control), proved on paper in an unpublished memo, AI-written and AI-reviewed, not refereed; kernel: Lean 4.34.1 and nanoda, standard 3 axioms; reviewed by one separate AI session, no human read-back (the DOI record)"""
+source = "doi:10.5281/zenodo.24053448 title"
+
+[[established]]
+text = """In 11 of the 18 cells (22 of 36 heads; every cell at L = 1.0, 1.45, 1.493945 and 2.0) the head floor is a kernel theorem for every real matrix in the Arb box, through a new packed-row certificate shape (PGC, Mathlib only)."""
+label = "CERTIFIED"
+scope = """kernel-checked given the Arb box, itself a named hypothesis; bb (AI review, not an operator read-back) decoded all 22 kernel instances against RK-1's Arb pickles (0 violations) and replayed K-23 L = 1 with nanoda; forged certificates are rejected by decide and planted digits by nanoda's type checker, controls on the L ≤ 1.45 instances only"""
+source = "rk2/C/REVIEW_RK2_C.md Verdict"
+
+[[established]]
+text = """EP5 has a floor at L = 1.45 conditional on the same named hypotheses as the first entry (Theorem RK′ for hchain, and the Arb hD, hC); RK-1's kernel refusals at EP5's crossing and for DH were rebuilt from verbatim copies; there, given the Arb box, the kernel checks a negative direction of the head matrix, so the pipeline certifies no floor."""
+label = "CALIBRATION"
+scope = """the fakes only; the EP5 floor is one of the 18 conditional assemblies (Theorem RK′ on paper, AI-written, unrefereed); the refusals assume the Arb box; interval_gram_inertia's count for the EP5 refusal is not kernel-checked"""
+source = "rk2/C/MEMO.md §4"
+
+[[established]]
+text = """The published tag is the reviewed commit, and the four large certificates are release assets, which fetch_assets.sh verifies by sha256 (local assets and offline runs checked before the push); the Zenodo record is as reported by the lead, and bb did not access it."""
+label = "NOT-A-PROOF"
+scope = """process record; bb's pre-push review (its workflow's adversarial verifiers did not run, rate limit; bb verified the load-bearing items itself) and post-publication check"""
+source = "rk2/C/REVIEW_RK2_RELEASE_v110.md §Post-publication check"
+
+[[open_items]]
+text = """Not kernel-checked: the head boxes (Bessel quadrature), λ_D and ε_C (beyond the e^{L²/8} factor), the Schur bound, Theorem RK itself, the head floors at L ≥ 2.25, and the EP5 refusal's inertia count; any window not in the table; the ζ_K Weil form R_K as a Lean object (Qinf is abstract; hchain links it)."""
+source = "rk2/C/MEMO.md §8"
+
+[[evidence]]
+path = "rk2/C/MEMO.md"
+md5_published = "c486ca8df908cf4d5a2462e249df39db"
+md5_original = "c486ca8df908cf4d5a2462e249df39db"
+
+[[reviews]]
+path = "rk2/C/REVIEW_RK2_C.md"
+md5_published = "0aa7e49718b05b218202e231de1f3e7c"
+md5_original = "ba507fd67276ccc9b22cef4cf9f7763f"
+
+[[reviews]]
+path = "rk2/C/REVIEW_RK2_RELEASE_v110.md"
+md5_published = "651b77a71317c0df138e5f8eb9dbfcde"
+md5_original = "7b6b0feb56c088c2fcd143377e7c2f79"

@@ -6,7 +6,7 @@ status = "CLOSED-NO"
 kt = ["KT74", "KT75", "KT76"]
 obstructions = ["precision", "sign-source-Z", "reach", "phase"]
 lean = []
-related = ["DHZ-1", "SYN-1"]
+related = ["DHZ-1", "SYN-1", "Y1-LADDER", "LAMBDA-CHI"]
 dates = { opened = 2026-10-31, closed = 2026-11-03 }
 verdict = { text = """No route to RH. DQ-1 has no gate. Its waves produced certified records, proved lemmas, sharpened obstructions and new calibration objects, each claim in the synthesis AI-reviewed by bb, none an operator read-back; nothing here is progress on RH. The round is CLOSED NO on the user's census answer.""", source = "dq1/SYNTHESIS_WAVES.md title" }
 

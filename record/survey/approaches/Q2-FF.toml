@@ -1,0 +1,46 @@
+id = "Q2-FF"
+title = """The function-field filter on the polarized-dynamics bridge"""
+family = "gate0"
+question = """Does the discrete polarized-dynamics bridge of gate-2 question Q2 (the toy G_m with z ↦ zⁿ on P¹ × P¹, whose cyclotomic 0-cycle pairing reproduces Weil's prime kernel, computed, exactly on S-units) survive its function-field analogue, the Carlitz module over F_q(T), where the analogue of RH is Weil's theorem?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+open_items = []
+related = ["GEOMETRY-GATES", "HODGE-1", "PAPER"]
+dates = { opened = 2026-10-12, closed = 2026-10-12 }
+verdict = { text = """e9, AI work, not reviewed: NO-GO for the discrete polarized-dynamics bridge. The Carlitz analogue reproduces the toy model exactly and is indefinite over F_q(T) (q = 2, 3, 5), where the analogue of RH is Weil's theorem, and the Hodge index for the Galois-automorphism graphs sees how many zeros each character has, never where. Adopted as a standing filter: over F_q(T), a candidate sign must depend on the positions of the Frobenius eigenvalues, not only on their number.""", source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-2 research questions (2026-10-12; memos in `gate2/`)" }
+
+[[established]]
+text = """The Carlitz analogue reproduces the toy model exactly (resultants and discriminants with n → M, log n → deg M log q; 501 pairs, 42 moduli) and is indefinite, with λ_min ≈ −1.55 d log q (matching the number field's 1.57 log N), also on degree zero, at q = 2, 3, 5, although Weil proved the analogue of RH there."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; AI work, not reviewed; the memo is in the auditor's tree and is not staged here (recorded in the assessment and in obstruction/CLAIMS.md row G8 as COMPUTED, unreviewed)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-2 research questions (2026-10-12; memos in `gate2/`)"
+
+[[established]]
+text = """On the Carlitz curve X_P the Hodge index for the Galois-automorphism graphs is Σ_χ d_χ|â(χ)|²: it depends only on how many zeros each character has, never where, and moduli of equal degree give identical toy data with different zero sets; the sign lives on the q-Frobenius graph (the degree-averaged Hecke sum), whose number-field analogue is the ℝ_{>0} scaling direction."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; AI work, not reviewed; the memo is in the auditor's tree and is not staged here; hodge1/gates/gate0.md gives a shorter, consistent summary (counts, not positions; the sign on the q-Frobenius graph)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-2 research questions (2026-10-12; memos in `gate2/`)"
+
+[[established]]
+text = """Kill test 2 of the obstruction paper v1.0 (guard G2, positions): build the function-field version; it must accept every true curve (the 21-curve harness) and reject FK1, FK2, FK4, FK5 and DH1–DH3 by its sign, and FK3 by effectivity. Among the constructions it killed: polarized dynamics and Carlitz."""
+label = "NOT-A-PROOF"
+scope = """a kill test of paper v1.0 (2026-10-14), active; the index's statement is a quote or close paraphrase of the paper's defining text"""
+source = "core/KT_INDEX.md KT2"
+
+[[evidence]]
+path = "geometry/ASSESSMENT_RH_2026-10-12.md"
+md5_published = "47c01216b82c0b1da8b2fb25b6f72ceb"
+md5_original = "0a7b8d93302dd2d2583a588d17543c60"
+
+[[evidence]]
+path = "hodge1/gates/gate0.md"
+md5_published = "941c81574d6f566388ef56f00b6aaf60"
+md5_original = "26b2d21388598f0fdf4c52b625f1871c"
+
+[[evidence]]
+path = "core/KT_INDEX.md"
+md5_published = "21ad454620224af392100799ea71b475"
+md5_original = "9859ad51ebbdf6e4de1e83660fb9f566"

@@ -6,7 +6,7 @@ status = "ADJACENT-RESULT"
 kt = ["KT77"]
 obstructions = []
 lean = []
-related = ["DQ-1"]
+related = ["DQ-1", "CALIBRATION", "DBN-BOUNDS"]
 dates = { opened = 2026-10-23, closed = 2026-11-05 }
 verdict = { text = """PASS on bb's close review and independent replay: the EP5 fake's off-line zero and the barrier are kernel-checked, and every KT-DHZ1 v2 item for EP5 is met (DH target 2 and control 2j deferred by the user); the user approved the close after the read-back, and KT-DHZ1 v2 became KT77. A theorem about a calibration object, not about ζ; not progress on RH.""", source = "dhz1/REVIEW_DHZ1_CLOSE.md Verdict" }
 

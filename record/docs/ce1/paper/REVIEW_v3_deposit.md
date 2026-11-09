@@ -145,7 +145,7 @@ through Zenodo's public API and doi.org. bb's copies are in [auditor's tree]/rev
 
 **Verdict.** The live v1.2.0 record is exactly what bb reviewed. PASS.
 
-**Open, not bb's.** The token file has been deleted (per the lead), and the user is to revoke the token. N2 and N3 stay as recorded
+**Open, not bb's.** [an internal security follow-up, omitted from this copy] N2 and N3 stay as recorded
 non-blocking notes. conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.

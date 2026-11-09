@@ -1,0 +1,126 @@
+id = "CALIBRATION"
+title = """Calibration and tool soundness: the fake zoo, Telperion, and audits of external claims"""
+family = "adjacent"
+question = """Does a mechanism fail at exactly the axiom each zoo fake breaks, are the team's certifiers and checkers sound, and what exactly do six external RH-related artefacts establish when checked at their own pins and DOIs?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+external = ["https://drmurphyisin.github.io/Arda/explorer/", "doi:10.5281/zenodo.24053448", "doi:10.5281/zenodo.20803093", "doi:10.5281/zenodo.21910255", "https://github.com/AxiomMath/DedekindZetaZeroFree"]
+related = ["DHZ-1", "RK2-FLOORS", "LAMBDA-CHI", "DBN-BOUNDS"]
+dates = { opened = 2026-10-12, closed = 2026-11-05 }
+verdict = { text = """Calibration and tool-soundness results, not progress on RH. A mechanism passes the calibration set only if it fails on each zoo fake at the axiom that fake breaks, and an empty calibration set is never passed. In the six external-claims audits, about each artefact at its version or DOI: the Cathedral package derives RH only from an axiom of RH strength or more; the surveyed records that state their result as conditional end at an RH-equivalent gate; the DH census agrees with ours wherever the two overlap; and the AxiomMath/DedekindZetaZeroFree proof at 284348a4 replays under both kernels, while its shipped Challenge/Solution pair fails Comparator on an instance path (a packaging defect, not a soundness problem).""", source = "core/CORE.md §Closure rule" }
+
+[[established]]
+text = """The closure rule: a mechanism passes the calibration set iff (i) on each zoo fake it FAILS at exactly the axiom that fake breaks, with the failing step named (DH, EP5/EPQ2: no Euler product; TW: FE and continuation; G: single pole and Ramanujan; N8/ζ_A: real weights; BDR-deletion, PT2: no FE or support), (ii) on the quadratic ζ_K it is consistent with the verified zeros, (iii) run on Weng's RH-true W it does not fail at any RH-type step, (iv) it fails on the counterfeits W_T (0 < T < 1) where its theory says, and (v) if its positivity for ζ runs through the Weng lift, it says what distinguishes ξ from ξ·P at the constituent level."""
+label = "NOT-A-PROOF"
+scope = """an operational rule of CORE (v18.4; clauses (iii)–(v) added at v.18 on the user's approval)"""
+source = "core/CORE.md §Closure rule"
+
+[[established]]
+text = """The Weng zoo objects: W is RH-true (Lagarias–Suzuki Thm 1, cited); W_T is RH-false for T < 1, with off-line zeros Arb-certified at T = 0.5, 0.8 and 0.95 (W_0.5's first at 0.1473 + 9.9905i, with 2 on-line zeros below)."""
+label = "CALIBRATION"
+scope = """Arb-certified zeros (bb's review of the Weng zoo); W_T's RH-falsity for T < 1 is a remark unproved in the source, and the certified zeros are the evidence"""
+source = "core/CORE.md §Closure rule"
+
+[[established]]
+text = """Telperion's soundness fixes (the DOI's v1.0.2 note): the winding-number zero counts had been evaluated only at sample points and are now rigorous in Arb interval arithmetic; the DH inventory had missed a fifth off-line zero below height 300 (ρ ≈ 0.86953 + 240.40467i) and is now proved complete (214 = 204 + 2·5); the Báez-Duarte emitter's false label was replaced by Bagchi's family. Every previously certified box was re-checked and remains correct, and no theorem depended on these defects."""
+label = "CALIBRATION"
+scope = """found by an independent AI audit, not by human review; the winding counts are rigorous in Arb, not kernel-checked (the DOI record); the re-check and no-dependence sentence is the DOI record's own statement, not re-checked in a staged document; earlier releases stated 4 zeros and needed correction"""
+source = "doi:10.5281/zenodo.24053448 title"
+
+[[established]]
+text = """The DH census at Zenodo 21910255 is the same function as our DH and agrees exactly where the two overlap (5/5 off-line zeros to height 300, 28/28 to 1000, 84/84 to 2000, maximum coordinate difference 5.1e−9; 848 on-line zeros to 1000 on both sides). Its own 'certified' is a sampled winding. Its 1,232 distinct rows (1,235 with 3 duplicates) are all Arb-certified by our run, every tested row correct; with our 5 zeros it lacks, the extended list is a certified SUBSET of DH's off-line zeros to T = 20000 (≥ 1,237 pairs), not a complete census, as the record itself states (~4.9% un-enumerated)."""
+label = "CALIBRATION"
+scope = """the DH fake only; ARB = python-flint interval arithmetic through arb_fakes at a pinned commit, not a kernel check; the overlap beyond 300 and the on-line counts are COMPUTED (float); one agent, one session, not audited; a statement about the artefact at its DOI"""
+source = "external/berzai_dh/CROSSCHECK.md §0. Verdict in five lines"
+
+[[established]]
+text = """'The Cathedral' (Zenodo 20803093): every theorem of type RiemannHypothesis in the package outside the archive directories derives it from an axiom that is RH-strength or stronger, and the backward implication is not formalised; the package's main paper disclaims an unconditional proof; the converse direction of Nyman–Beurling (d_N → 0 gives the hypothesis), the known easy direction of Nyman–Beurling–Báez-Duarte, appears formalised with no custom axiom; the 'Oracle Crown' axiom quantifies over every N ≥ 55441, so no finite computation discharges it; and mertens_34_unconditional implies the open zero-free region Re s > 3/4."""
+label = "NOT-A-PROOF"
+scope = """a STATIC audit only: nothing compiled or kernel-checked on our side; an AI session, CONFIRMED by bb as second reader; confidence high for the axiom structure, medium for the converse's axiom-freedom; about the artefact at its DOI"""
+source = "external/cathedral/AUDIT.md §8. Verdict (plain language)"
+
+[[established]]
+text = """Two Zenodo communities (zenodo.org/communities/rh and zenodo.org/communities/helson-blur-space) and a keyword search of 147 records: the packages that state their result as conditional all end at the same gate (Nyman–Beurling distance, Weil positivity or Li) and say so, none of the records runs the calibration test on a fake (a matched L(s, χ) control in the DH census is the nearest thing), and PIHR-RH LIV (LIII also read in full) is a correct classical reduction (Landau) plus hypotheses stated as unproved."""
+label = "NOT-A-PROOF"
+scope = """AI reading of metadata, three full texts (the PRH BP2 note; PIHR-RH LIII and LIV) and about ten abstracts; 107 restricted records not read; statements about the artefacts at their records; the LIV reading is from the survey's §1"""
+source = "external/SURVEY_zenodo_rh_blur_2026-10-15.md §3"
+
+[[established]]
+text = """AxiomMath/DedekindZetaZeroFree at commit 284348a4 (Cureton–Thorner Theorem 1.1 at 5999/6000): DedekindZetaZeroFree.main builds, with axioms exactly propext, Classical.choice and Quot.sound, and nanoda and Lean's kernel accept it against the Mathlib-only challenge; but the shipped Challenge/Solution pair FAILS Comparator (statement mismatch: the same text elaborates NormedCommRing ℂ along a different, defeq instance path), and the kernels' acceptance is of a pair whose Solution carries one added attribute [-instance] line, statement and proof unchanged. The tampered control is rejected."""
+label = "CERTIFIED"
+scope = """about the artefact at that commit; an AI replay, not a human review; unsandboxed (pass-through shim); Comparator's no-prior-compile assumption not met; the Mathlib cache trusted; solution closure only; the statement's fidelity to Theorem 1.1 is REVIEW.md's reading, not checked by the replay; a packaging defect, not a soundness problem; the upstream note was not sent (operator's call)"""
+source = "papers/2610.00200/REPLAY_REPORT.md Verdict"
+
+[[established]]
+text = """The paper hexagon:2610.00200v1 claims ζ_K(s) ≠ 0 for Re s > 1 − 1/6000 for every number field K (and every finite-order Hecke L-function), a genuine generalisation, uniform over all number fields; for ζ this is far weaker than OpenAI's 7/8, and the method carries no positivity content."""
+label = "NOT-A-PROOF"
+scope = """a reading of the paper and its repository; the claims are the paper's"""
+source = "papers/2610.00200/REVIEW.md Verdict"
+
+[[established]]
+text = """The CT@ℚ corollary: given the Challenge statement of Cureton–Thorner's main at commit 09afbb4, ζ(s) ≠ 0 for 31/32 < Re s, s ≠ 1, on Mathlib's riemannZeta (a kernel-checked reduction, Mathlib only)."""
+label = "CERTIFIED"
+scope = """the reduction kernel-checked by bb on Mathlib only, tamper controls rejected; AI review, not an operator read-back; weaker than 7/8 for ζ; a second formal library, independent as a check, not as a method; the proof of main itself not replayed by bb (external code is read, not run); CT's own Comparator --paranoid run, six checkers accepting, RELAYED (bb does not hold the log), with the no-prior-compile assumption NOT met in that run; the later cap-drop re-runs are recorded under LAMBDA-CHI"""
+source = "papers/2610.00200/ctq/REVIEW_CTQ.md Verdict"
+
+[[established]]
+text = """Telperion's scaled-interval atoms (inv, π, log, cos) with sharding: 7 single-file instances and a 413-node sharded instance, each kernel-checked, with forged boxes rejected by the kernel."""
+label = "CERTIFIED"
+scope = """kernel-checked on Lean v4.32.0, 13 guard anchors with the standard three axioms; a local branch, nothing pushed, no PR; AI work, not an operator read-back; no review on record"""
+source = "telperion_rest/STATUS.md §E0 notes"
+
+[[established]]
+text = """Tool findings: the unified Lean lexer (local branch, not merged) fixes four mis-lex hazards (the old lint blanked a sorry that followed a quote character literal); the regeneration audit found that the tenth-discriminant certificate generator fails on CPython ≥ 3.11 (its 34,977-digit integer exceeds the int-to-string limit)."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED; local branch, nothing pushed; the repository fix is the user's call and is not applied"""
+source = "telperion_rest/STATUS.md §Tools notes"
+
+[[open_items]]
+text = """The remaining unbuilt Telperion emitters E2, E8–E11, E14, N4/N5 and the Comparator tamper harness (E12 committed at the stop, unreviewed), tabled by the user."""
+source = "telperion_rest/STATUS.md title"
+
+[[open_items]]
+text = """A complete DH census to T = 20000 needs our own rigorous N(T) per band and an on-line sign count."""
+source = "external/berzai_dh/CROSSCHECK.md §7. Is the census usable as a 10x extension of our DH data for Q3/Q4?"
+
+[[evidence]]
+path = "core/CORE.md"
+md5_published = "93f889a822ca5e781efdde94160a9848"
+md5_original = "066f9c3515661afeaa01fa21e4cff396"
+
+[[evidence]]
+path = "telperion_rest/STATUS.md"
+md5_published = "1b63d97fa50d6a174e3c6cab62bda9a5"
+md5_original = "21bf057556da688e73ef060f530b8f5a"
+
+[[evidence]]
+path = "external/SURVEY_zenodo_rh_blur_2026-10-15.md"
+md5_published = "f1d28aaf74c18c2d50847f5180806f29"
+md5_original = "3f67115531e1a1b84a497b191e912615"
+
+[[evidence]]
+path = "external/berzai_dh/CROSSCHECK.md"
+md5_published = "accc3d3a46a3fc4bf361f99b6be0f6ae"
+md5_original = "c9e9d4393d4aceaa22b646bb62056a5e"
+
+[[evidence]]
+path = "external/cathedral/AUDIT.md"
+md5_published = "41e08a0e6228a3d49c00edea3aae9ec1"
+md5_original = "781f901e39a5e98f6401c855742e818b"
+
+[[evidence]]
+path = "papers/2610.00200/REPLAY_REPORT.md"
+md5_published = "3a49dfb061acc3aa9cb28f61883719dc"
+md5_original = "5ce5cfe3fa4188784044a7df0cb34260"
+
+[[reviews]]
+path = "papers/2610.00200/REVIEW.md"
+md5_published = "ceee058fa81a125a79a2859fc137cdf0"
+md5_original = "0a4ddb6c1a15fe19eaf3124900d0a280"
+
+[[reviews]]
+path = "papers/2610.00200/ctq/REVIEW_CTQ.md"
+md5_published = "eedf16d3ef7fb35e308ea1a3c926a6f6"
+md5_original = "8479d27805e1499b2d2da21eeab60e8b"

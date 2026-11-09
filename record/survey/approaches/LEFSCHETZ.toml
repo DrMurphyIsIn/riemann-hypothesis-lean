@@ -1,0 +1,72 @@
+id = "LEFSCHETZ"
+title = """The local Lefschetz term at 0 on BC(O(1))"""
+family = "gate0"
+question = """Does the Lefschetz–Verdier local term at the fixed point 0 of u ∈ ℚ_p^× acting on BC(O(1)) reproduce Connes's local weight geometrically, including the conductor term for ramified characters?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["GEOMETRY-GATES", "TWOLEG"]
+dates = { opened = 2026-10-12, closed = 2026-10-12 }
+verdict = { text = """Answered, modulo (L), the one load-bearing unwritten lemma, and the other stated formal inputs: in the pullback convention loc₀(u) = 1/|1 − u|_p, which is Connes's 1/|1 − u⁻¹|_p in his convention, with p^{v(u−1)} on the unit shell and the conductor reproduced for ramified characters. The result is purely local: it places Connes's p-adic weight as a geometric fixed-point term on the Fargues–Scholze space and says nothing about Weil positivity.""", source = "lefschetz/STATUS.md §Scope" }
+
+[[established]]
+text = """The local term at 0 is well defined (Hansen–Kaletha–Weinstein 1709.06651 §5.3), and Fix(u) is the zero section for every u ≠ 1."""
+label = "PROVED"
+scope = """an independent referee agent of a different session (session 23): claim (1) CONFIRMED, no mathematical error found in claims (1)–(4); also checked by two referee agents of the authoring (Riemann) session; AI review only, no human referee"""
+source = "lefschetz/STATUS.md §Results"
+
+[[established]]
+text = """The fixed-point multiplicity p^{v(u−1)} equals Serre's i_G, and the global traces are 1 (RΓ) and |u|⁻¹ (RΓ_c)."""
+label = "NOT-A-PROOF"
+scope = """PROVED in STATUS; same-session (referee 1, verify/report.md: the i_G corollary under Claim 4, the traces under Claim 6); the cross-session referee did not review the global traces; it recomputed Serre's i_G by hand as an input and did not audit the identification, which was confirmed only in-session (referee 1); it called the script's i_G line tautological"""
+source = "lefschetz/verify/report.md §Claim 6"
+
+[[established]]
+text = """For |u| ≠ 1, loc₀ = 1 (contracting) and |u|⁻¹ (expanding); also loc₀ = 1/|1 − u|_p for u ∈ μ_{p−1} ∖ 1 (value 1) and for p = 2, u = −1 (value 2)."""
+label = "CONDITIONAL"
+scope = """PROVED modulo (L): local terms are unchanged by restriction to an open set for v-sheaf correspondences (HKW Lemma 4.3.7 covers the identity case; not in print in general); the cross-session referee also requires the ♦ comparison of cohomology; the μ_{p−1} case uses Varshavsky 2003.06815, CITED-UNVERIFIED in the memo"""
+source = "lefschetz/STATUS.md §Results"
+
+[[established]]
+text = """On the unit shell, |u| = 1 with u ≠ 1, loc₀ = p^{v(u−1)} (Route A: interpolation over the closed s-disc and an Artin–Schreier witness)."""
+label = "CONDITIONAL"
+scope = """PROVED modulo (L), the corrected tube lemma (T) (proved in verify2) and deperfection (citation-level, and avoidable per the independent referee); Route A holds only over the closed s-disc; coefficients: HKW works with torsion Λ, so 'loc = p^n' needs a stated passage over all ℓ^k and all ℓ ≠ p (STATUS §Independent referee's points)"""
+source = "lefschetz/STATUS.md §Results"
+
+[[established]]
+text = """The conductor: Pf_triv − Pf_χ = m log p · f(0) for every character, via Artin's formula; the values of the geometric local terms reproduce the conductor, not a single trace producing it."""
+label = "CONDITIONAL"
+scope = """PROVED modulo (L) and deperfection; the character sums were checked mod 2⁶, 3⁴, 5³, 7³ in floating point at 1e-9, not in exact arithmetic; coefficients: HKW works with torsion Λ, so 'loc = p^n' needs a stated passage over all ℓ^k and all ℓ ≠ p (STATUS §Independent referee's points)"""
+source = "lefschetz/STATUS.md §Results"
+
+[[established]]
+text = """Corrections: the memo's 'Fontaine-sequence identity' loc = |1/(1 − u)|_p is a tautology and its check is vacuous, and gate 2's 'holomorphic Lefschetz' lead (Q1 Lemma C) is false on a single space; the boundary/Teichmüller bookkeeping was wrong; referee 1's tube lemma was wrong as written and is corrected; several script checks are tautological or hard-coded and are not evidence."""
+label = "NOT-A-PROOF"
+scope = """process record"""
+source = "lefschetz/STATUS.md §Corrections recorded"
+
+[[open_items]]
+text = """(L) is the one load-bearing unwritten lemma (five formal items, including separatedness of Fix(c) → S); the j_! local term = −Swan needs additivity of local terms for v-sheaves (a GAP, not in print); torsion coefficients need a stated passage to real values; the half-density |u|^{−1/2} of the unitary weight is put in by hand."""
+source = "lefschetz/STATUS.md §Independent referee's points (session 23, gate3/lv_referee/report.md)"
+
+[[evidence]]
+path = "lefschetz/STATUS.md"
+md5_published = "d522f17402b93e38cfd196b482e3457c"
+md5_original = "f6d5e0c54b11a80743d9dae8527738ee"
+
+[[evidence]]
+path = "lefschetz/memo.md"
+md5_published = "a4029e9797572b6d5248ae5d90abb4d2"
+md5_original = "9d8da14f345e4b4be2b432227a1706a8"
+
+[[evidence]]
+path = "lefschetz/verify/report.md"
+md5_published = "85c14af4666edbb9b1c4fd921c458e5e"
+md5_original = "ef7875f035f6c4bf4ce8de0e31c7ffe3"
+
+[[evidence]]
+path = "lefschetz/verify2/report.md"
+md5_published = "579787dc95dccb4da67134af6bc1fb7e"
+md5_original = "579787dc95dccb4da67134af6bc1fb7e"

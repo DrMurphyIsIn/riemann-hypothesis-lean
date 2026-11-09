@@ -1,0 +1,88 @@
+id = "MORI"
+title = """Mori's κ-extension of Liu's zero-free half-plane: the rational core, kernel-checked"""
+family = "adjacent"
+question = """R. Mori's preprint frees OpenAI's moment parameter κ below 3/4 and claims a zero-free half-plane Re s > 0.874957020, 5·10⁻⁸ beyond Liu's: what of it can be kernel-checked on the Liu island, and what would a formalisation of the rest require?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+external = ["doi:10.5281/zenodo.23355293", "doi:10.5281/zenodo.23356078"]
+related = ["DBN-BOUNDS"]
+dates = { opened = 2026-10-15, closed = 2026-10-15 }
+verdict = { text = """An adjacent result, not progress on RH: everything here concerns a zero-free half-plane Re s > θ* ≈ 0.874957, not Re s > 1/2. The rational core of the preprint's argument (doi:10.5281/zenodo.23355293) and its premise step from Liu's kernel-checked bound are kernel-checked; the preprint's analytic steps are not. On the owner's scope decision (stop after arithmetic) there is no conditional theorem, no registry node and no fork of OpenAI's Lean. If those steps hold, freeing κ would buy the eighth digit (the kernel-checked gap B_L − θ* is 4.98·10⁻⁸).""", source = "mori/NOTE.md title" }
+
+[[established]]
+text = """The preprint (doi:10.5281/zenodo.23355293) extends the moment parameter from κ ≥ 3/4 to 7499/10000 ≤ κ ≤ 3/4 under the same Hecke-family premise and, with Liu's bound supplying the premise, claims the boundary 43747851/50000000 = 0.874957020, about 4.98·10⁻⁸ beyond Liu's stated boundary."""
+label = "NOT-A-PROOF"
+scope = """the preprint's claim, stated by its author relative to cited analytic sources (OpenAI's 7/8, Liu 2610.12234v1) that it does not reprove; not peer reviewed; not formalised in Lean; AI assistance disclosed"""
+source = "mori/NOTE.md §The claim"
+
+[[established]]
+text = """Mori Lemma 5.1 (Mori.strict_endpoint: E(δ, x) < −1/(5·10⁹) on the parameter rectangle, by the completed square 4AQ = (2Aδ + D₁)² + V), Lemma 5.2, (3.3), (3.5)–(3.7), the algebraic part of Prop 4.1, and the premise step: θ* < B_L, 4.9799·10⁻⁸ < B_L − θ* < 4.98·10⁻⁸, and β ≤ (1 + κ*)/2 supplied by Liu's Lean."""
+label = "CERTIFIED"
+scope = """kernel-checked at the Liu island's pin (Lean v4.34.1, Mathlib d13f23b), 43 axiom lines all standard 3; the premise module imports Liu's kernel-checked Lean at pin 7d10420; the Appendix-A coefficients transcribed from the certificate by script; a local branch, not pushed, no registry node; built once by the drafting session; no replay or post-build statement audit outside that session on record; bb reviewed the plan, the contrarian the scale and gate; the certificate record's checker (doi:10.5281/zenodo.23356078) also run (ok)"""
+source = "mori/NOTE.md §Kernel-checked"
+
+[[established]]
+text = """At κ = 7499/10000 the inequality ell ≤ M/21 fails (ell = 2500/52491 > 1/21; slot_budgets_old_fails), so the step slot_budgets of openai/math at adc7f124, whose hypothesis is 3/4 ≤ κ, cannot be reused below 3/4."""
+label = "CERTIFIED"
+scope = """kernel-checked counterexample (slot_budgets_old_fails), standard 3 axioms; about openai/math at adc7f124"""
+source = "mori/NOTE.md §Kernel-checked"
+
+[[established]]
+text = """The hypothesis 3/4 ≤ κ appears 58 times in 42 files of openai/math at adc7f124; a κ-extension must re-thread them."""
+label = "NOT-A-PROOF"
+scope = """a read of the Lean source (use-site census), not a check"""
+source = "mori/NOTE.md §NOT verified: Mori's analytic steps"
+
+[[established]]
+text = """A draft conditional theorem was struck: its probe hypothesis was equivalent to its conclusion (bb proved the abstract equivalence with no axioms), so it assumed the preprint's Theorem A under another name. Any future conditional must pass the gates G1–G3 (no field carries the bound; each field's 3/4 instance closes by OpenAI's proof; the conclusion follows by OpenAI's route)."""
+label = "NOT-A-PROOF"
+scope = """process record; the nonvacuity gate endorsed by bb and the lead"""
+source = "mori/NOTE.md §NOT verified: Mori's analytic steps"
+
+[[established]]
+text = """The kill test for the QRH route: κ and ℓ together are worth 4.3·10⁻⁵ in σ, and only the symbol order k moves the constant by more; k = 4 is blocked at an open problem (explicit coefficients of the n-fold metaplectic theta are known only for n ≤ 3), not at a tuning choice. A proposal that changes neither k, nor the low-side law, nor the high-side witness-count bin is a hair."""
+label = "NOT-A-PROOF"
+scope = """the contrarian's test, COMPUTED; the Hasse–Davenport sub-claim VERIFIED by hand and re-checked by bb at four primes; the metaplectic and quartic claims CITED, survey-checked; the k = 4 open-problem clause is from the test's §2"""
+source = "mori/KILL_TEST_QRH_ROUTE_2026-10-15.md §1"
+
+[[established]]
+text = """The public record overstated: the explorer called Liu's value 'the exact optimum of OpenAI's method' unscoped, although the repository's own correction scopes it to κ = 3/4; the scoped wording 'optimum at κ = 3/4' is on main (#745)."""
+label = "NOT-A-PROOF"
+scope = """process record (honesty edit)"""
+source = "mori/KILL_TEST_QRH_ROUTE_2026-10-15.md §3"
+
+[[open_items]]
+text = """The preprint's (doi:10.5281/zenodo.23355293) Prop 3.1 (the moment extension), the analytic half of its Prop 4.1 and its §6 assembly are unverified here; a κ-extension of the Lean would be an Arda fork of 42 files of openai/math at adc7f124 plus a re-instantiation of Liu's modules, not authorised (the user's call by name)."""
+source = "mori/NOTE.md §NOT verified: Mori's analytic steps"
+
+[[open_items]]
+text = """The expectation that, after re-threading, the premise dominates every Lean-side constraint, so that the route's limit is the bootstrap fixed point about 6·10⁻¹¹ below θ*: not computed, not verified."""
+source = "mori/NOTE.md §Unverified EXPECTATION"
+
+[[evidence]]
+path = "mori/CONTRARIAN_NOTES.md"
+md5_published = "8c91b3056b29f62353750fdf38519df2"
+md5_original = "8c91b3056b29f62353750fdf38519df2"
+
+[[evidence]]
+path = "mori/KILL_TEST_QRH_ROUTE_2026-10-15.md"
+md5_published = "18ad10257b4fdec0a6d08b8142bae494"
+md5_original = "68e220555d22d1f46c5e3c75db87958b"
+
+[[evidence]]
+path = "mori/NOTE.md"
+md5_published = "b3abcc6ea0590bf6402bb38fa0f50bca"
+md5_original = "3d6257615f79eca25b9d71441f0b94d3"
+
+[[evidence]]
+path = "mori/PLAN.md"
+md5_published = "caf2df3dafca512e9716a5db9207c3b8"
+md5_original = "2424a84831cca8ace6b082991aa447c4"
+
+[[evidence]]
+path = "mori/hkappa_constraints.md"
+md5_published = "1d4f4e5d3b98ecc907d92442107c390e"
+md5_original = "0a6eb8eb281352648dfd1c3ca47d1d29"

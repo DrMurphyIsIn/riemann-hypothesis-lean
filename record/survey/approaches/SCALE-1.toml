@@ -1,0 +1,78 @@
+id = "SCALE-1"
+title = """A Hermitian polarization from the scaling direction"""
+family = "gate0"
+question = """Can an archimedean positivity structure coupled to the primes, the analogue of the Hodge index on a surface with the sign coming from the continuous scaling flow rather than from discrete Hecke data, be built (route B, a similitude polarization on Deninger's suspension; route J, Weil's Jacobian proof)?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["RR-SQUARE", "LY-1", "TWOLEG", "GEOMETRY-GATES"]
+dates = { opened = 2026-10-13, closed = 2026-10-13 }
+verdict = { text = """NO-GO on both routes. Route B's similitude polarization is RR-□'s conclusion in GNS form and can only record RH; route J's ampleness is equivalent to RH. The obstruction is sharpened: route J needs three things at once (a connected scaling family with multiplier e^t, a geometrically preserved nef cone, a non-toric H¹), and each of the five candidates tried supplies at most two (gate 9's W, C, C1, C3 meet all three, but none does so for ζ while passing G1–G5).""", source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened" }
+
+[[established]]
+text = """SP ⇔ RR-□ ⇔ RH as statements; as constructions SP is RR-□'s conclusion written in GNS form (the d → 0 rung of gate 5)."""
+label = "EQUIVALENCE"
+scope = """PROVED in the memo, combining the kernel-checked RR-□ Lean with elementary steps; same-session check only (obstruction/CLAIMS.md row O21)"""
+source = "scale1/gates/gate0.md §Phase 0, B (similitude polarization SP): NO-GO"
+
+[[established]]
+text = """The Euler product sits in the effectivity axiom S4, independent of positivity in both directions: 764 integer Euler products pass S4 (d ≤ 40) and fail positivity; the archimedean band gives negative index 4, 8 and 12 at L = 1, 2, 3, against 1 for C₂ over F₅, so positivity must be global."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; same-session"""
+source = "scale1/gates/gate0.md §Phase 0, B (similitude polarization SP): NO-GO"
+
+[[established]]
+text = """Route J's sign axiom is nef stability (χ(nΘ + ξ*Θ) has all roots real and ≤ 0): FK3 passes it, all 22 curves pass, and every other fake (FK1, FK2, FK4, DH1–DH3, the 764 integer products) fails with a witness ξ = F − c."""
+label = "CALIBRATION"
+scope = """computed on the named curves and fakes; same-session; the location of the sign in J3 (with J5) is PROVED in the memo, same-session"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[established]]
+text = """χ(nΘ + D) is computable from Λ(n) and Γ_ℝ without zeros: its power sums match 60-zero sums to 1e-39 (RR-□ has no counterpart)."""
+label = "NOT-A-PROOF"
+scope = """computed; same-session"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[established]]
+text = """The hyperbolicity of χ(nΘ + D), i.e. ampleness, is equivalent to RH; truncated Hermite/Stieltjes tests are only necessary conditions."""
+label = "EQUIVALENCE"
+scope = """PROVED in the gate, same-session"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[established]]
+text = """Connes–Consani's Jacobian (arXiv:2602.15941, read in full) is Pic/ℝ*₊ ≅ Pic(Spec ℤ) × {0, ∞}, a monoid on which the scaling acts trivially, with no ample class, theta, Riemann–Roch, Rosati involution or positivity; a compact Kähler object with a continuous polarized scaling flow (multiplier e^t) is impossible (φ_t* = id on homotopy-invariant cohomology)."""
+label = "NOT-A-PROOF"
+scope = """a reading of the paper; the Kähler impossibility is PROVED in the gate, same-session (obstruction/CLAIMS.md rows O23, O24)"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[established]]
+text = """The three-way obstruction: across the five candidates tried, every object supplies at most two of (1) a cohomology where a connected scaling family has multiplier e^t, (2) a geometrically preserved nef cone, (3) a non-toric H¹."""
+label = "NOT-A-PROOF"
+scope = """a survey of five candidates, same-session; after review the relevant notion in (3) is a pure (weight-graded) H¹ (obstruction/CLAIMS.md row O25)"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[open_items]]
+text = """Lead (SPECULATIVE): gate 8's regularised Δ_B excess intersection in characteristic one meets (1) and (2); can it carry a non-toric H¹ (after review: a pure, weight-graded H¹) correction and stay Lorentzian, proved geometrically?"""
+source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an ample Θ with χ(L) = L^g/g!): NO-GO, obstruction sharpened"
+
+[[evidence]]
+path = "scale1/B/similitude.md"
+md5_published = "b503d920c846ce1f68d0d09825c2d096"
+md5_original = "0b526fbbfa5fbcea587344418d5fd446"
+
+[[evidence]]
+path = "scale1/J/jacobian.md"
+md5_published = "a99af529be045c47dcdfbf324fe1d8d1"
+md5_original = "a57d055c6636ac784bc0e869baae063d"
+
+[[evidence]]
+path = "scale1/PLAN.md"
+md5_published = "74807643b355d4c6478798ab15d9192b"
+md5_original = "45bc669a66b1961b8b8a49c7b7943e7b"
+
+[[evidence]]
+path = "scale1/gates/gate0.md"
+md5_published = "f877bcc18c70c2e2bd7699389af97558"
+md5_original = "f877bcc18c70c2e2bd7699389af97558"

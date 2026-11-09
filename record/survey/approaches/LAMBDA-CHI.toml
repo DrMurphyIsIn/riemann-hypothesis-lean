@@ -1,0 +1,390 @@
+id = "LAMBDA-CHI"
+title = """Λ_χ ≤ 9/32 for every nontrivial real primitive Dirichlet character, kernel-checked, with the OAI-free and weaker-class bounds"""
+family = "adjacent"
+question = """Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Bruijn–Newman constant at most 9/32' be proved end to end in the Lean kernel and published with careful credit and a readable paper, together with the OAI-free companion results for ζ, and later with bounds that do not use OpenAI's half-plane?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+external = ["doi:10.5281/zenodo.23840082", "doi:10.5281/zenodo.23858929", "doi:10.5281/zenodo.23931764"]
+related = ["DBN-BOUNDS", "DQ-1"]
+dates = { opened = 2026-10-29, closed = 2026-11-03 }
+verdict = { text = """An adjacent result, not progress on RH or on GRH (which would be Λ_χ ≤ 0), and not a new analytic bound: the kernel proof that, for every real primitive χ ≠ 1 and every t ≥ 9/32, every zero of the de Bruijn–Newman heat flow of Λ(s, χ) is real, published as v1.0.0 and checked against the public record. Versions 2.0.0 and 2.1.0 add bounds on the same constant in weaker trust classes, not kernel-checked.""", source = "doi:10.5281/zenodo.23840082 title" }
+
+[[established]]
+text = """For every real primitive Dirichlet character χ ≠ 1 and every t ≥ 9/32, every zero of the de Bruijn–Newman heat flow of the completed L-function Λ(s, χ) is real; the Lean theorem bb_real_primitive_meaning_oai is its conjunction with the bridge Hchi χ 0 z = (1/8)·N^{(s+k)/2}·completedLFunction χ s, s = ½ + iz/2."""
+label = "CERTIFIED"
+scope = """kernel-checked in one environment (Lean v4.34.1, Mathlib d13f23b) with OpenAI's Dirichlet 7/8 at adc7f124 (Lean proof kernel-checked, manuscript unrefereed); axioms standard 3; five local, unsandboxed checkers from three lineages, each rejecting a skipKernelTC control; a sandboxed Comparator run against a separately written challenge accepted it (verdicts relayed, the solution export reproduced byte for byte by bb); trust base also Mathlib's definitions and the challenge's Hchi; FGMPS's own conditional statement (2610.27343 Rem. 3.1, 3.4) with its hypothesis discharged, so not a new analytic bound; the statement read by the author, no outside reader; not yet refereed"""
+source = "doi:10.5281/zenodo.23840082 title"
+
+[[established]]
+text = """Gauss's sign theorem in Mathlib's normalisation: rootNumber χ = 1 for every real primitive Dirichlet character χ."""
+label = "CERTIFIED"
+scope = """a classical theorem (Gauss), formalised; kernel-checked on Mathlib only (Lean v4.35.0-rc3, Mathlib 0493595e), standard 3 axioms, tampers rejected; its six source files byte-identical, rebuilt (rc 0) in OpenAI's environment; bb's own numerics for every fundamental discriminant 0 < |D| ≤ 2000; AI review, not an operator read-back"""
+source = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md Part A: Gauss's sign theorem at the CT pin"
+
+[[established]]
+text = """Reusable components: de Bruijn's theorem for a generic even kernel (the island's dbn_debruijn_parametric re-derived verbatim from the generic library) and Fourier injectivity in place of Φ > 0."""
+label = "CERTIFIED"
+scope = """kernel-checked, standard 3 axioms, bb PASS on D1 and D2a (AI review); de Bruijn's theorem: a classical theorem (de Bruijn 1950), formalised; its Thm 13 itself is CITED-SECOND, via FGMPS Thm 2.6 and Polymath15"""
+source = "contrarian/synthesis_1029/bb/REVIEW_GEN_D1_D2a.md Verdict"
+
+[[established]]
+text = """The Mellin bridge from the theta kernel to Mathlib's completedLFunction, under the evenness hypothesis heven (equivalent to rootNumber χ = 1; discharged for real primitive χ by D2b′ and Gauss's sign theorem, entry 2)."""
+label = "CERTIFIED"
+scope = """kernel-checked, standard 3 axioms, bb PASS on D2b (AI review); the bridge statement takes heven as a hypothesis (bb: still CONDITIONAL on Φ_χ even ⇔ ε(χ) = 1 until D2b′)"""
+source = "contrarian/synthesis_1029/bb/REVIEW_D2b_BRIDGE.md Verdict"
+
+[[established]]
+text = """The OAI-free companion for ζ (P2), CT-free conditional form (BbP2.dbn_real_zeros_of_ct): if ζ(s) ≠ 0 for Re s > 31/32, s ≠ 1, every zero of H_t is real for t ≥ 225/512 = 2(31/32 − ½)²; no Cureton–Thorner or OpenAI code in the closure."""
+label = "CERTIFIED"
+scope = """bb's replay: six checkers, the must-reject control rejected 6 of 6 (REVIEW_CTFREE_KERNELS); the composition kernel-replayed with CTRat's conclusion as hypothesis, 3 tampers rejected (REVIEW_P1P6_BUNDLE §1); AI review, not an operator read-back"""
+source = "contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md title"
+
+[[established]]
+text = """Given Cureton–Thorner's main at 09afbb4 (Comparator acceptance relayed; not replayed by the auditor): every zero of H_t is real for t ≥ 225/512, with no openai/math module in the closure (static import-graph check)."""
+label = "CONDITIONAL"
+scope = """conditional on CT's main at 09afbb4, whose kernel acceptance is relayed only: Comparator --paranoid, six kernels, bwrap as uid 0 with all capabilities dropped, verdicts RELAYED; tamper 224/512 rejected; the P2 challenge's definitions match the audited DBNDefs; the CT@ℚ reduction audited by bb, the proof of main not replayed (REVIEW_CTQ); 69 of CT's 3,867 files are adapted from openai/math code (independent as a formal witness, not as a method); weaker than 9/32; reported in the paper's companion section for ζ"""
+source = "pub_lambda_chi/REVIEW_CT_RERUNS.md §6"
+
+[[established]]
+text = """Version 2.0.0, (1): unconditionally, for every real primitive χ of conductor N ≥ 10⁸, Λ_χ ≤ T(ℓ) + b(ℓ)/2 < 9/32 with ℓ = log(N/π) (0.27643 at N = 10⁸; asymptotically √5·log log N/log N); no GRH, no zero-free half-plane, no zero verification, Siegel zeros allowed."""
+label = "CERTIFIED"
+scope = """NOT kernel-checked (the DOI record): Arb certificates reproduced by a separate AI auditor session, identical in every field except wall time (T2); AI-written proofs reviewed by one AI reviewer (T3); unrefereed preprints (Planat 2609.37164, Hakimoglu-Brown 2610.12803; T4); inputs not verified at source: de Bruijn Thm 13 (via FGMPS Thm 2.6), Rademacher's convexity bound (via BMOR Lemma 5.6); FGMPS Thm 4.3/Prop 4.18 read at source by the auditor only; the Planat and Hakimoglu-Brown steps read at source and re-derived by the auditor; only the arithmetic fact C2bound(N) < 9/32 for N ≥ 10⁸ is a Lean theorem, built once"""
+source = "doi:10.5281/zenodo.23858929 title"
+
+[[established]]
+text = """Version 2.0.0, (2) and (3): given OpenAI's 7/8 as in version 1, Λ_χ ≤ 0.27912 < 9/32 for every real primitive χ; unconditionally, Λ_χ ≤ 0.49330 for every real primitive χ."""
+label = "CERTIFIED"
+scope = """NOT kernel-checked; the same trust classes T2–T4 as (1); inputs not verified at source: de Bruijn Thm 13 (via FGMPS Thm 2.6), Rademacher's convexity bound (via BMOR Lemma 5.6); FGMPS Thm 4.3/Prop 4.18 read at source by the auditor only; the Planat and Hakimoglu-Brown steps read at source and re-derived by the auditor; bb's pre-release review found no mathematical error and required seven wording or label corrections (R1–R7), among them that the Lean-rational displays are not upper bounds"""
+source = "pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md Verdict"
+
+[[established]]
+text = """Version 2.1.0, the middle range: unconditionally Λ_χ ≤ 0.2807226 < 9/32 for every odd real primitive χ with N ≥ 1,650,000, and Λ_χ ≤ 0.2808812 < 9/32 for every even one with N ≥ 3,700,000: on N_min ≤ N ≤ 10⁸ by Hakimoglu-Brown's derivative-kernel comparison (Lemma 10, Theorem 12) with thirty-nine Arb-certified time slabs per parity and exact-rational Bernstein positivity certificates, and for N ≥ 10⁸ by C2 (the first version-2.0.0 entry)."""
+label = "CERTIFIED"
+scope = """NOT kernel-checked, and unlike (1) it has no Lean statement at all; the same trust classes as (1); the tails use Rademacher's convexity bound via BMOR Lemma 5.6, not verified at source; Hakimoglu-Brown's Lemma 10 and Thm 12 are unrefereed working-draft results about ζ, checked at source and re-derived by the auditor, and transposed by an AI-written T3 argument; the auditor re-swept all 78 slabs from the shipped code, every ledger field equal except sec and the certifier stamp; nothing in version 2.0.0 is withdrawn"""
+source = "doi:10.5281/zenodo.23931764 title"
+
+[[established]]
+text = """Each published record (v1.0.0, v2.0.0, v2.1.0) is byte-identical to the reviewed release: the zip equals bb's own git archive of the tag, and the PDF the committed paper."""
+label = "NOT-A-PROOF"
+scope = """process record; bb's unauthenticated public-record checks; AI review, not an operator read-back"""
+source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.1.0.md Verdict"
+
+[[open_items]]
+text = """An outside reader: the definitions and the statement were read by the author before publication, and no outside reader has checked them."""
+source = "pub_lambda_chi/WRITER_REPORT.md §v2.20"
+
+[[open_items]]
+text = """The Hexagon submission of version 2, through the user's account (the user's gate)."""
+source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md Verdict"
+
+[[evidence]]
+path = "pub_lambda_chi/ASSEMBLER_REPORT.md"
+md5_published = "f5ba8bbb6f7e55575afa340d7a06f0b6"
+md5_original = "fa715c8d19f6b5f34b78eebbde3d1111"
+
+[[evidence]]
+path = "pub_lambda_chi/COMPARATOR_RUN_SPEC.md"
+md5_published = "9bcd64d08761894ab895c73714c60998"
+md5_original = "3fc6b5d6b663696e5df9012969ac5115"
+
+[[evidence]]
+path = "pub_lambda_chi/NOTE_CONSTAR_PROVENANCE.md"
+md5_published = "28c0783c3dfa38b5ed82cd37fe28e27c"
+md5_original = "28c0783c3dfa38b5ed82cd37fe28e27c"
+
+[[evidence]]
+path = "pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md"
+md5_published = "ff11da618592152a1d04aa5cc7f1f031"
+md5_original = "80e01a75aa044b92212baef811803b76"
+
+[[evidence]]
+path = "pub_lambda_chi/PUBLICATION_PLAN.md"
+md5_published = "8c3b0758157d7afa360c278d4347afb6"
+md5_original = "996c5d0125db234e3d36a90e9c61a45e"
+
+[[evidence]]
+path = "pub_lambda_chi/WRITER_REPORT.md"
+md5_published = "8253721c65fadf17676a1e64ec0f6af6"
+md5_original = "f69753f5be46782c234856e648dba702"
+
+[[evidence]]
+path = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
+md5_published = "5376b1815d60cbeea289fd08a150d576"
+md5_original = "5376b1815d60cbeea289fd08a150d576"
+
+[[evidence]]
+path = "contrarian/synthesis_1029/bb/NOTE_D2_GAUSS_SIGN.md"
+md5_published = "4b690f598e32b3d43d1be6bb73cdbe46"
+md5_original = "4b690f598e32b3d43d1be6bb73cdbe46"
+
+[[evidence]]
+path = "contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md"
+md5_published = "019521a9607472f6c4cde4e043a6cf8a"
+md5_original = "2010d4f88abb905fcae4e4620b1a592a"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md"
+md5_published = "b2867622f789a9d2e2bd9a48c396ef99"
+md5_original = "975fe2883c1760172f0b8dc8dfcd86eb"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md"
+md5_published = "ece52eeb8cdf2404762e0198afe64ada"
+md5_original = "2ec741e352f0ea74eaf1ae1c429a60bc"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI.md"
+md5_published = "c6a7e2a0337ee33c909dc63d914cde58"
+md5_original = "603fa0db37603917351e6f1eafa7d57a"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md"
+md5_published = "81a825121940a47af370d0312b9b2635"
+md5_original = "29c207433583bdd66982796bf3311d16"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM2.md"
+md5_published = "49cdb57325c8ede0d5e61041128ca78e"
+md5_original = "77e170df648884ea72f0eaf1558dbf71"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_CT_RERUNS.md"
+md5_published = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
+md5_original = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_RJ.md"
+md5_published = "1360507cb64ce14900d4c19d4359e3df"
+md5_original = "1360507cb64ce14900d4c19d4359e3df"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_RJ18.md"
+md5_published = "28b336868c571139c6e582bff2ccf38c"
+md5_original = "d0caef142ca46bb03376ffcf5a91fcb7"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_RJ18b.md"
+md5_published = "1a71bc3cc05b96f08aefddb50f90ec47"
+md5_original = "9cedcee4fc1fcf4f68acabf6315e1edb"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_ZZ19.md"
+md5_published = "d60692b75434e0164f327e48b70412d6"
+md5_original = "d60692b75434e0164f327e48b70412d6"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_ZZ19b.md"
+md5_published = "0f2a4499b6de3f9d119ea8fbf523c092"
+md5_original = "591ba80c2d04d3efdbd6dd53daceee5e"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_ISLAND_ZZ2.md"
+md5_published = "9b17d9f975e0a21cf54e5913898f3d85"
+md5_original = "af328ce61fe3efab56f18ae572a15600"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_OVERLAY_R1R2_FIX.md"
+md5_published = "a4999b6b4b64411ef8c41f6432a32157"
+md5_original = "ea125570f32b9695e2da79e2346a851f"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_OVERLAY_WEIL_236dea6.md"
+md5_published = "7d0e0b691dacf0d6418e2035782a9dd9"
+md5_original = "6b6eeb4b8a9b6e40b54a0333654898c3"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v1.md"
+md5_published = "66f7e07b4ba2576262f75dbd379e1559"
+md5_original = "633070a7b0690b6fdc64afcfab0a38f4"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_10_delta.md"
+md5_published = "beac01b71a43998deb901f4effa3dc4f"
+md5_original = "beac01b71a43998deb901f4effa3dc4f"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_13_delta.md"
+md5_published = "6f3edfe02ef1f1d89d6dae9078222b7c"
+md5_original = "0ff36cea5147cd34d0bfd88caef1bb19"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_14_delta.md"
+md5_published = "658a15d238438fca1c83b1a966c96937"
+md5_original = "658a15d238438fca1c83b1a966c96937"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_15_delta.md"
+md5_published = "f260af1a338c5c672788c6168b43eb79"
+md5_original = "f260af1a338c5c672788c6168b43eb79"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_17b_delta.md"
+md5_published = "267f6916fd7240cfaefbe878c75f8ea3"
+md5_original = "267f6916fd7240cfaefbe878c75f8ea3"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_19_delta.md"
+md5_published = "055f366d43272fa78c0a660b9cce1f04"
+md5_original = "055f366d43272fa78c0a660b9cce1f04"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_22_delta.md"
+md5_published = "f3006c025a73a888e11f924a9f4ffa8c"
+md5_original = "f3006c025a73a888e11f924a9f4ffa8c"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_27_delta.md"
+md5_published = "6cc077584d52c728adeb23b805ced23a"
+md5_original = "20f88d3195176a67af01207e6f149535"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_28_delta.md"
+md5_published = "a6b1322f3971e98b4e0e027d27980b63"
+md5_original = "a6b1322f3971e98b4e0e027d27980b63"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PAPER_v2_delta.md"
+md5_published = "645fcaa1820c840d9559908e7f5e9c92"
+md5_original = "645fcaa1820c840d9559908e7f5e9c92"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PLAN_FP_CLOSURE.md"
+md5_published = "6c8f3de6ee02fe53da95205fcf915853"
+md5_original = "0aefdf7b3ef62f45e2a189e78c51e4a1"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md"
+md5_published = "69a9a71d38023ecd18eb2829fd98dc51"
+md5_original = "311dac6b01661e3ee7076c18ce3339e2"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0.md"
+md5_published = "f5f1f10eb46f3d7c9015e97b04b5c31c"
+md5_original = "d3a2e9ebb56fe28a8482b8269ceaa810"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PRERELEASE_v2.0.0_delta.md"
+md5_published = "2a0185606d1e26d50d82ffabdc7812d6"
+md5_original = "db828adaa6823f0ae112c7b70a0b119d"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md"
+md5_published = "4f06eeba4298f785d7656b73ea48dff0"
+md5_original = "0825acd30d69963345b9c638630f1879"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md"
+md5_published = "597e4dafb2478662e9f47002a91ca3b6"
+md5_original = "37bfa864e1cdaa45ea149846c3164313"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.1.0.md"
+md5_published = "8e0824f003980e85f1c825e57ae0184d"
+md5_original = "4b0c7de11ff3810f214176cf8d480e58"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_PUBLISHED_v1.0.0.md"
+md5_published = "dcd9f87016a34225158284cc4a709d79"
+md5_original = "dcd9f87016a34225158284cc4a709d79"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RC2_140c513.md"
+md5_published = "7cc1068d056db50147aba218a7b31379"
+md5_original = "cb0377057d615844a8bdd64e05484f35"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v1.md"
+md5_published = "459a1a67b5722866a68cbf89a3bf03e6"
+md5_original = "d935c0438354000c05a863b89ce5dc32"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0.md"
+md5_published = "c2e54105d537ea8c6d0934e5edf1a4e7"
+md5_original = "1727bc214a5a1a1455cf2f1c76a06adb"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0_step5.md"
+md5_published = "8f96a56391d17886ac6662e9fccebfc5"
+md5_original = "268763a9f97c834ddb06dfa573733a0a"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md"
+md5_published = "9a4b8da8c056cb1636648cec742e6bd3"
+md5_original = "69119d62fcb58c01f6e7f75b42765f52"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v3_delta.md"
+md5_published = "bf77530912d2bdc2beb85e1abf3602f9"
+md5_original = "2b1e8c9b84f05ebcb7f62441843e6d57"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md"
+md5_published = "0e4461862b771e4e7a8fd626dbbbe04f"
+md5_original = "d19dc356e54a13435082ef5137b33f20"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_STEP6_289f078.md"
+md5_published = "62ff3894569db4c4c6cef1f68d17a38a"
+md5_original = "47251087fda93b1a12b8c73edc0af1f1"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md"
+md5_published = "6d8c27b18441dc904d0c59e60c37ce43"
+md5_original = "593ce01595302239caeab1ee14f87d15"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md"
+md5_published = "151fe9a73563427cba4a5965fdc73a4d"
+md5_original = "54a29a4d91a1aad40337684a993e9be5"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md"
+md5_published = "e677cb6b197f17020898ac7bb9940e38"
+md5_original = "e677cb6b197f17020898ac7bb9940e38"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_D2b_BRIDGE.md"
+md5_published = "643cde35f986c932f8045f5442143807"
+md5_original = "643cde35f986c932f8045f5442143807"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_D2bp_CHI4.md"
+md5_published = "1167143a49d5a6cd9e8d2b3ddb62d97f"
+md5_original = "1167143a49d5a6cd9e8d2b3ddb62d97f"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_D2c_STRIP.md"
+md5_published = "cf2f84117c9ba07758c8d70f79160261"
+md5_original = "dd096c052452f5c2830dfdb6de15827e"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md"
+md5_published = "4f8a22bfe140af222df9ac38da3017b1"
+md5_original = "cade7fd18590b80e9020a66c43fe2be5"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md"
+md5_published = "d501eab29953fc54f71155b37a38437e"
+md5_original = "60956a7223b87f05e1ca9ea0bcad74f9"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_GEN_D1_D2a.md"
+md5_published = "2095279e7b2a79e51ef24cc70bc5e80a"
+md5_original = "2095279e7b2a79e51ef24cc70bc5e80a"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md"
+md5_published = "c52cda8fda7931bdb8f8828eab6bb191"
+md5_original = "c8f47e7d0356d16a57a97d99fb07f72b"
+
+[[reviews]]
+path = "papers/2610.00200/ctq/REVIEW_CTQ.md"
+md5_published = "eedf16d3ef7fb35e308ea1a3c926a6f6"
+md5_original = "8479d27805e1499b2d2da21eeab60e8b"
+
+[[reviews]]
+path = "dq1/REVIEW_W2B3.md"
+md5_published = "3990acc3575a4909936302b4c089c008"
+md5_original = "e195ebaaa87168742940cc674019cdd2"

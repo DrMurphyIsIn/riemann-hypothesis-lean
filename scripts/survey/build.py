@@ -425,7 +425,7 @@ def _render_approach(a: dict) -> list:
               for e in docs]
         L.append("")
     if a.get("external"):
-        L += ["*Published elsewhere:* " + ", ".join(a["external"]), ""]
+        L += ["*External records:* " + ", ".join(a["external"]), ""]
     if a["lean"]:
         L += ["*Registry nodes:* " + ", ".join(f"`{n}`" for n in a["lean"]), ""]
     return L
