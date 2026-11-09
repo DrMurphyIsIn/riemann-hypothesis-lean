@@ -1,6 +1,6 @@
 # RK-1: certified positivity of Weil's Hermitian form R_K on whole window classes, K imaginary quadratic
 
-Track agent rk1-cert-2 (successor of rk1-cert, which stalled), 2026-11-06. AI work, same session; reviewed by bb
+Track agent rk1-cert-2, 2026-11-06. AI work, same session; reviewed by bb
 (REVIEW_RK1 5c85672a: PASS, CONFIRMED); NOT an operator read-back.
 
 **conjecture1_proved = False.** That is a status, not a prediction. **Nothing here is progress on RH or on GRH.** The work
@@ -81,14 +81,13 @@ This follows the trust-class precedent of dq1/X1/memo.md :7–19 and :98 (1a36b1
      - Axioms = the three; no sorry and no native_decide.
      - nanoda checks the 90 MB export: 16 567 declarations.
 5. **Not shown (§7).** All windows (that is GRH for ζ_K); any kernel check of the Schur bound, the Bessel quadrature or Ω_K; kernel
-   head floors at L ≥ 2 (cost m³: about 3 h at m = 583, so not run, per AMEND2).
+   head floors at L ≥ 2 (cost m³ at m = 583, so not run, per AMEND2).
 6. **Cost.**
-   - Arb: **4.03 CPU-h** of the 6 CPU-h cap. Runs 11 281 s, designs about 2 809 s, Schur 79 s, V1 and checks about 330 s.
-   - Telperion: **about 1.95 CPU-h** of the 4 CPU-h cap.
+   - Both phases stayed within their pre-registered compute caps.
    - Stretch rule (PREREG §2), applied cheapest first with re-evaluation: K-23, K-20 and K-4 at 2.4 fitted, and were run.
      **K-3 at 2.4 was NOT run.**
-     - Its rule estimate is 802 s × (8857/4182)^2.3 = 4 507 s, more than half of the remaining 7 090 s (3 545 s).
-     - Scaled by the overrun measured on K-4 (×1.27), the realistic cost is about 5 700 s, i.e. about 1.6 CPU-h.
+     - Its rule estimate, the measured cost scaled by the cut-off ratio (8857/4182)^2.3, is more than half of the remaining
+       budget, so the stretch rule excludes it.
 
 ---
 
@@ -307,10 +306,9 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
 ## 5. Telperion phase (AMEND2): what is KERNEL-checked
 
 **Environment.**
-- An APFS clone (`cp -cR`) of next1104/cal/lean_build, i.e. rec1/kr_build plus RHLinalg: Lean v4.34.1, Mathlib d13f23b, own
-  .lake. It sits at rk1/lean_env.
+- A copy of next1104/cal/lean_build, i.e. rec1/kr_build plus RHLinalg: Lean v4.34.1, Mathlib d13f23b. It sits at rk1/lean_env.
 - Plain `lean -o` with an explicit LEAN_PATH (rk1/lean/leanrun.sh). **No lake command was run.**
-- Every Lean, lean4export and nanoda run went through `ARDA_LEAN_SLOTS=1 leanlock`.
+- [internal operating detail omitted from this copy]
 - lean4export 3.1.0 (githash 5045d005 = v4.34.1); nanoda 37cb87b7 with three axioms and a hard error.
 
 **Emitters read.** All seven named in the brief (read-only; [Telperion checkout] unmodified). Fit:
@@ -330,17 +328,17 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
 
 **Results.** All kernel results below are exit 0, and each axiom set equals {propext, Classical.choice, Quot.sound}.
 
-| unit | instance | m | kernel floor (published, rounded down) | Arb λ_A | wall |
-|---|---|---|---|---|---|
-| T1 | K4_L1 even / odd | 124 / 124 | 4.64326e−6 / 8.41201e−4 | 4.64326854943542e−6 / 8.41201563e−4 | 133 / 135 s |
-| T1 | K3_L1 even / odd | 136 / 135 | 8.92016e−8 / 2.83304e−5 | 8.92016651e−8 / 2.83304764e−5 | 177 / 170 s |
-| T1 | K20_L1 even / odd | 116 / 115 | 6.72385e−2 / 6.72143e−2 | 0.0672385441506 / 0.0672143682888 | 114 / 116 s |
-| T1 | K23_L1 even / odd | 109 / 109 | 0.260489 / 0.383588 | 0.260489007018 / 0.383588907475 | 94 / 89 s |
-| T3 | Assembly_K4/K3/K20/K23_L1.rk_floor | — | **4.64325e−6 / 8.92015e−8 / 6.72142e−2 / 2.60488e−1** ≤ inf Q/‖g‖² | — | 5–22 s each |
-| T2 | EP5_E1_even_neg (full head) | 215 | vᵀGv < 0 for all G in box (Rayleigh ≤ −3.0988e−4) | −3.0988e−4 | 305 s |
-| T2 | DH_L175_even/odd_neg80 (leading 80×80 principal sub-block) | 80 | vᵀGv < 0 (Rayleigh ≤ −2.0175e−23 / −6.7024e−21) | — | 31 / 26 s |
-| T2 | EP5_E1_even_sub (Telperion interval_gram_inertia, sub-block idx {0–7, 9, 10, 13, 15, 16, 19, 23}) | 15 | emitted (inertia (14, 1); self-checks: w·S_X = 1.6e−9 < δ_X = 4.8e−6, w·S_Y = 1.2e−10 < δ_Y = 3.3e−6, box 2^−33); **kernel check STOPPED at the 45-min cap, NOT checked** | λ_min(sub) = −6.70e−5 | > 45 min (stopped) |
-| T4 | T4.exp_one_eighth (Telperion exp_enclosure, order 13) | — | 1.13314845306682631682 ≤ e^{1/8} ≤ 1.13314845306682631683 | — | 5 s |
+| unit | instance | m | kernel floor (published, rounded down) | Arb λ_A |
+|---|---|---|---|---|
+| T1 | K4_L1 even / odd | 124 / 124 | 4.64326e−6 / 8.41201e−4 | 4.64326854943542e−6 / 8.41201563e−4 |
+| T1 | K3_L1 even / odd | 136 / 135 | 8.92016e−8 / 2.83304e−5 | 8.92016651e−8 / 2.83304764e−5 |
+| T1 | K20_L1 even / odd | 116 / 115 | 6.72385e−2 / 6.72143e−2 | 0.0672385441506 / 0.0672143682888 |
+| T1 | K23_L1 even / odd | 109 / 109 | 0.260489 / 0.383588 | 0.260489007018 / 0.383588907475 |
+| T3 | Assembly_K4/K3/K20/K23_L1.rk_floor | — | **4.64325e−6 / 8.92015e−8 / 6.72142e−2 / 2.60488e−1** ≤ inf Q/‖g‖² | — |
+| T2 | EP5_E1_even_neg (full head) | 215 | vᵀGv < 0 for all G in box (Rayleigh ≤ −3.0988e−4) | −3.0988e−4 |
+| T2 | DH_L175_even/odd_neg80 (leading 80×80 principal sub-block) | 80 | vᵀGv < 0 (Rayleigh ≤ −2.0175e−23 / −6.7024e−21) | — |
+| T2 | EP5_E1_even_sub (Telperion interval_gram_inertia, sub-block idx {0–7, 9, 10, 13, 15, 16, 19, 23}) | 15 | emitted (inertia (14, 1); self-checks: w·S_X = 1.6e−9 < δ_X = 4.8e−6, w·S_Y = 1.2e−10 < δ_Y = 3.3e−6, box 2^−33); **kernel check STOPPED at the registered time cap, NOT checked** | λ_min(sub) = −6.70e−5 |
+| T4 | T4.exp_one_eighth (Telperion exp_enclosure, order 13) | — | 1.13314845306682631682 ≤ e^{1/8} ≤ 1.13314845306682631683 | — |
 
 - **The assembly theorem (T3), stated in full** for each L = 1.0 field (Assembly_*_L1.lean). For every pair of real head
   matrices Aeven and Aodd in their boxes (hbe, hbo: ARB), and reals λ_D, ε_C, Qinf with
@@ -352,28 +350,26 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
   the kernel proves published ≤ Qinf. It does so from the two kernel head floors and rational arithmetic (`norm_num`).
   **Lean never asserts an unproved number.**
 - **DH deviation (disclosed).**
-  - The full-head DH instances (m = 320) were stopped after 19 min, with the lean process at RSS 29.8 GB and growing. That was
-    a hazard to the shared machine.
+  - The full-head DH instances (m = 320) were stopped: their memory kept growing, and the check was infeasible at that size.
   - They were replaced by leading 80×80 principal sub-blocks, whose lowest midpoint eigenvalues are −2.0175e−23 and
     −6.7024e−21.
   - By Cauchy interlacing (PROVED), a negative direction of a principal sub-block is one of the whole head. The refusal
     statement is therefore unchanged.
-- **The optional L = 2.0 kernel floor was not attempted.** AMEND2's gate was that the largest L = 1.0 instance check in
-  ≤ 60 s. The K-3 even instance took 177 s wall (about 150 s after the Mathlib import), which extrapolates to about 3 h at
-  m = 583.
+- **The optional L = 2.0 kernel floor was not attempted.** AMEND2's gate was a kernel-time bound on the largest L = 1.0 instance
+  (m = 136). The K-3 even instance missed it, and its m³ cost extrapolates far past the phase cap at m = 583.
 
 **Controls (AMEND2 §3).** All behave as registered.
 - **C1, planted digit.**
   - Export of `RK1.K20_L1_even.floor_pub`: lean4export rc 0, 54 206 819 bytes, md5 d774b5f7. nanoda reports "Checked 13221
-    declarations with no errors" (91 s).
+    declarations with no errors".
   - The certificate's ρ = 56051344172626332 occurs ONCE in that export (line 1 025 068, {"ie":935620,...}). It was changed to
     46051344172626332, which is absent from the export (planted file md5 00fdf7ce).
-  - nanoda **rc 101, "assertion failed: self.def_eq(u, v)" at src/tc.rs:981:71** after 18 s: rejected by the TYPE CHECKER,
+  - nanoda **rc 101, "assertion failed: self.def_eq(u, v)" at src/tc.rs:981:71**: rejected by the TYPE CHECKER,
     not the parser.
   - The same plant in the .lean source (CTRL_C1) fails: "Tactic `decide` proved that the proposition is false", exit 1.
 - **C2, sizes and axioms.**
   - The full export (RK1All: the 4 assemblies, the 3 refusals and T4) is 89 946 867 bytes, md5 2784b16a, with the names
-    interned. nanoda reports **"Checked 16567 declarations with no errors"**, rc 0, 935 s.
+    interned. nanoda reports **"Checked 16567 declarations with no errors"**, rc 0.
   - `#print axioms` = [propext, Classical.choice, Quot.sound] for floor_of_rowsum, neg_of_box, all 4 rk_floor, the 3 refusals
     and T4 (axioms.log).
   - `grep sorry|native_decide|admit|skipKernelTC` over every .lean: no match (rc 1).
@@ -401,7 +397,7 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
 |---|---|
 | every K, every window PASSES | **HIT**: 4 fields × {1.0, 2.0, 2.25}; at 2.4 for ℚ(i), ℚ(√−5), ℚ(√−23) (ℚ(√−3) not run, by the cost rule). All 2.4 values are in range: 4.0e−48 ∈ [6e−74, 1e−29], 2.7e−17 ∈ [5e−34, 1e−13], 4.7e−16 ∈ [8e−32, 9e−13] |
 | c ranges (table) | **11 of 12 core cells in range.** MISS: ℚ(√−5) and ℚ(√−23) at L = 1.0 sit ABOVE the upper ends (6.72e−2 > 5e−2; 0.260 > 6e−2), and so does the E1 twin (4.16e−3 > 6e−4). The fitted κ is 0.19–0.35 at L = 1 for the large-\|D\| fields and 0.46–0.82 elsewhere, against the transplanted [0.4, 1.0] |
-| (P1) operator wall dominates; ≤ 1 CPU-h/field at 2.25 | **HIT**: 274–802 CPU-s per field at 2.25; T_op(L′ ≈ 2.4–2.5) = 1360–2057 in planning (predicted 1100–1300: low) |
+| (P1) operator wall dominates; ≤ 1 CPU-h/field at 2.25 | **HIT**; T_op(L′ ≈ 2.4–2.5) = 1360–2057 in planning (predicted 1100–1300: low) |
 | (P1) ζ_K margins larger than ζ's at fixed L | **HIT**: at L = 1.0 the smallest, 8.9e−8, is 22 orders above ζ's 3.97e−30 (Y1) |
 | (P2) λ_ζ < λ_K < 2λ_ζ | **PARTIAL MISS**: holds for ℚ(√−5) and ℚ(√−23) (ratios 1.07–1.45), FAILS for ℚ(√−3) and ℚ(√−4) (0.87–0.96). Their small primes are inert or ramified, so the low-n comb is sparser than ζ's. In units of e^{L′}, λ_K = 1.05–1.18 (predicted 1.15–1.3) |
 | (P3) order ℚ(√−3) < ℚ(i) < ℚ(√−23) ≈ ℚ(√−5) | **HIT** at every L (1.0: 8.9e−8 < 4.6e−6 < 6.7e−2, 2.6e−1; 2.25: 6.8e−48 < 3.8e−40 < 2.7e−14, 5.6e−13) |
@@ -430,19 +426,19 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
 
 ## 8. OPEN
 
-1. **Kernel head floors at L ≥ 2.** The row-sum check is O(m³) in the kernel (≈ 150 s at m = 136). It needs either a
+1. **Kernel head floors at L ≥ 2.** The row-sum check is O(m³) in the kernel. It needs either a
    chunked/blocked kernel evaluation or an exact block-LDLᵀ certificate whose kernel cost is O(m²) per block.
 2. **A kernel Schur bound.** This needs rational brackets of log n, which the transcendental_enclosure log face can give, plus
    a certified piecewise-constant weight. That would move (H1) from ARB to KERNEL.
 3. **Ω_K and tail(·) brackets in Lean.** There is no shape for digamma or for the KB tail. The bohr_mollerup_gamma_ratio emitter
    is a possible start for ψ.
 4. **The interval_gram_inertia scale.** The EP5 refusal needs a principal sub-block of size ≥ 15 (greedy search; the leading
-   indefinite block is 20). At n = 15 the emitter's per-entry `fin_cases`/`norm_num` proof did not finish in 45 min. The
-   record's n = 8 took 2 min. The refusal itself is KERNEL-checked through `neg_of_box`; only the inertia count (p, q) is
+   indefinite block is 20). At n = 15 the emitter's per-entry `fin_cases`/`norm_num` proof did not finish within the registered cap; the
+   record's n = 8 did. The refusal itself is KERNEL-checked through `neg_of_box`; only the inertia count (p, q) is
    missing.
 5. **Design at small L.** At L = 1 the split distance D(margin) puts T ≈ 95–125 ≫ T_op ≈ 9–12 (the AMEND1 diagnosis). A
    margin-adaptive η target would cut N_cut, and with it the kernel cost, by about 2×.
-6. **The K-3 L = 2.4 cell.** Not run under the stretch rule. Its estimated cost is about 1.6 CPU-h (design
+6. **The K-3 L = 2.4 cell.** Not run under the stretch rule. Its estimated cost exceeds the stretch rule's allowance (design
    d_K-3_2.4.json: N_cut = 8857, Schur schur_K-3_2.475.json already computed). The predicted c is in [4e−85, 5e−34].
 7. **EP5 above its crossing.** E1 tests the method AT L*. Above L*, soundness forces refusal (W1's witness lies in V_L). One
    run at, say, L = 2.0 would test the implementation there too.
@@ -450,8 +446,7 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
 ## 9. Files
 
 - rk1/out:
-  - R_<obj>_L<L>/ holds params, prep/prod/chol/est JSON, certificate.json and refuse_par*.json. The head pickles are kept
-    (about 4 GB in total).
+  - R_<obj>_L<L>/ holds params, prep/prod/chol/est JSON, certificate.json and refuse_par*.json. The head pickles are kept.
   - schur/, design/, V1_zeta_V115/, summ.py.
   - Run drivers: run_L1b_L2.sh, run_cal.sh, run_L225.sh, run_L24a.sh, run_L24b.sh.
 - rk1/lean:

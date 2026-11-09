@@ -1,6 +1,6 @@
 # CX-1 / X1b: the membership table completed, the property lattice, and the fakes that bar it
 
-2026-10-18 (work started 2026-10-17 late). Revision 2: §9 reproduce note on BLAS pinning only (pre-edit copy out/lattice_pre_v2.md, md5 261e3085). Revision 3: bb's X1b-B1 (§5.1 table transcription) and X1b-B2 (z = −3 excluded; growth clause stated; L3 upper side), and erratum Ec2 (PLAN.md Addendum 4, approved 2026-10-18: 'Ramanujan' = a(n) ≪ n^ε; the Euler-product growth clause is not a lattice property; H breaks Λ ≥ 0; TW's pole cell ✗) cited wherever the reading mattered (pre-edit copy out/lattice_pre_v3.md, md5 eaabf6f3). Round CX-1 (lead: the Riemann researcher, [session id]), track X1b as
+2026-10-18 (work started 2026-10-17 late). Revision 2: §9 reproduce note only (pre-edit copy out/lattice_pre_v2.md, md5 261e3085). Revision 3: bb's X1b-B1 (§5.1 table transcription) and X1b-B2 (z = −3 excluded; growth clause stated; L3 upper side), and erratum Ec2 (PLAN.md Addendum 4, approved 2026-10-18: 'Ramanujan' = a(n) ≪ n^ε; the Euler-product growth clause is not a lattice property; H breaks Λ ≥ 0; TW's pole cell ✗) cited wherever the reading mattered (pre-edit copy out/lattice_pre_v3.md, md5 eaabf6f3). Round CX-1 (lead: the Riemann researcher, [session id]), track X1b as
 briefed by the lead. One agent, one session, **unreviewed** until bb records it. **conjecture1_proved = False. Nothing here is progress on
 RH**: this memo measures barriers (KT-CX1 v2 item 5 inputs) and sorts lattice nodes into D's three outcomes; it proposes no class
 theorem and passes no kill test. Sibling X1a computes the one-prime function c\*; nothing here duplicates it, but §6.3 hands it one fact.
@@ -19,7 +19,7 @@ Labels: **PROVED** (argued here), **CERTIFIED** (python-flint arb, every operati
 kernel check), **COMPUTED** (float64, N named; values below 1e-12 are noise), **CITED-READ** (file and line named), **CITED-SECOND**
 (statement read in a named secondary), **FROM MEMORY**.
 
-Scripts (all in `X1b/out/`, python3 3.9 + python-flint 0.6.0, BLAS pinned to one thread **at the shell level** — see §9):
+Scripts (all in `X1b/out/`, python3 3.9 + python-flint 0.6.0):
 
 | file | does | writes |
 |---|---|---|
@@ -448,13 +448,9 @@ Both are below the proved KWin2 window (2L ≤ 1): the proofs that exist use ζ'
 
 ```sh
 cd cx1/X1b/out
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1   # at the SHELL level:
-#   the scripts imported numpy BEFORE cx1lib set the variables, so an in-process pin came too late (lead's diagnosis, 2026-10-18: the first,
-#   unpinned launch of fam_zZ.py ran 12 x 32 threads; those stale processes were killed by the lead). Every script now sets the five
-#   variables at its top, before numpy. The recorded results all come from shell-pinned drivers; the family (i) batch was re-run pinned
-#   at 6 concurrent (2 threads, <= 100 % CPU per process) and is identical to the record to every printed digit (out/rerun/diff_vs_record.txt)
+#   the family (i) batch was re-run and is identical to the record to every printed digit (out/rerun/diff_vs_record.txt)
 python3 test_lib.py            # W1 reproduced to all digits (test_lib.txt)
 python3 members.py             # membership cells (members.txt)
 ./run_zZ.sh; ./run_batch2.sh; ./run_batch3.sh    # families (i), (b), FE-less, Epstein, S^#_1, prime-free table (logs/, *.log, *.json, witness_*.npy)
 ```
-No Lean, no git, nothing written outside `cx1/X1b/`. Inherited trees were only read. Disk free at the end: 108 GB.
+No Lean. Inherited trees were only read.

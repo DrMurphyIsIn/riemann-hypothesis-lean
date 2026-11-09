@@ -360,7 +360,7 @@ Precise failure point: the convergence step (C). For every structural family, ei
 No approximant property separates ζ from EP5, DH and FK5 while being strictly weaker than RH.
 
 ## Files
-- `common.py`: helpers (BLAS pinned; EP5, Q1, DH definitions).
+- `common.py`: helpers (EP5, Q1, DH definitions).
 - `m1_heat_flow.py` → `out/m1_heat_flow.txt`: Epstein kernels, L-side check, EP5 off-line zero under the heat flow.
 - `m2_jensen.py` → `out/m2_jensen.txt`: kernel signs, Jensen hyperbolicity (arb), GORZ shape.
 - `m3_euler_models.py` → `out/m3_euler_models.txt`: fixed-s divergence of Z_X; A_X zeros for EP5 and DH;

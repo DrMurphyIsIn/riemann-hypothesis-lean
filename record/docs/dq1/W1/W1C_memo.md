@@ -2,8 +2,8 @@
 
 **Labels:** PROVED (here, by hand) / CITED-READ / CITED (standard reference, not re-read; numerically verified) / CERTIFIED (python-flint Arb) / COMPUTED (float) / SKETCH.
 **Inputs read in full:** W1/memo.md e50cd752 (incl. §10–12), REVIEW_W1.md, REVIEW_W1_S12_PRECHECK.md, Z1/memo.md 08a73ccc §2.4 and §4, Y1/memo.md d31309bd §0 and §13, WAVE5.md §2, WAVE6.md.
-**Scripts (all in W1/, BLAS pinned to 1, single process, < 25 MB, < 3 s each):**
-w1c_law.py a3586733 → w1c_law.out 643e0032, w1c_law.json 80d0a370; w1c_msup.py ca2eac5d → w1c_msup.out 30066675, w1c_msup.json d1ed9db5 (DONE file written); w1c_binet.py 3bdea519 → w1c_binet.out c4521459; w1c_cluster.py 0f6a3379 → w1c_cluster.out a3099820, w1c_cluster.json 6dee21d3.
+**Scripts (all in W1/):**
+w1c_law.py a3586733 → w1c_law.out 643e0032, w1c_law.json 80d0a370; w1c_msup.py ca2eac5d → w1c_msup.out 30066675, w1c_msup.json d1ed9db5; w1c_binet.py 3bdea519 → w1c_binet.out c4521459; w1c_cluster.py 0f6a3379 → w1c_cluster.out a3099820, w1c_cluster.json 6dee21d3.
 Nothing here is progress on RH.
 
 ## 0. One screen
@@ -70,7 +70,7 @@ The η² has cancelled: (∗) is a condition on x = ηL alone, up to the mirror 
 | 10²⁰ | 2.569 (0.7) | 2.580 | 2.741 | 2.28–2.45 |
 (The exact root is η-independent to 10⁻⁴ except through the mirror term; W1's sharp values vary with η because M_a's true sup is below 16 cosh² x·a²/η².)
 
-**CERTIFIED sharp table (W1-B1; w1c_msup.out).** w1c_msup.py bounds M_a rigorously: adaptive Arb cover of [0, 20] (initial width 1/(8L), bisection, 0.5 % tolerance, every discarded interval's upper end retained in the running max, memory guard) plus Lemma 1.3's majorant at 20; then 2Δ_lo² > (M̄_a/a) Ξ_up + 8e^{4x}/γ₀² with Arb Ξ. All 30 entries: CERTIFIED at L = 1.005 L_c (ratios 0.976–0.988) and at 1.02 L_c (0.905–0.949); NOT at 1.000 L_c (1.0013–1.0031). Evaluations 1.1k–7.9k per (entry, a), 8 levels, 2.8 s total, 22 MB. (The SIGKILLed w1_cert.py used tolerance 10⁻⁴, which refines every near-max sidelobe to width 10⁻⁹; not the method.)
+**CERTIFIED sharp table (W1-B1; w1c_msup.out).** w1c_msup.py bounds M_a rigorously: adaptive Arb cover of [0, 20] (initial width 1/(8L), bisection, 0.5 % tolerance, every discarded interval's upper end retained in the running max, memory guard) plus Lemma 1.3's majorant at 20; then 2Δ_lo² > (M̄_a/a) Ξ_up + 8e^{4x}/γ₀² with Arb Ξ. All 30 entries: CERTIFIED at L = 1.005 L_c (ratios 0.976–0.988) and at 1.02 L_c (0.905–0.949); NOT at 1.000 L_c (1.0013–1.0031). Evaluations 1.1k–7.9k per (entry, a), 8 levels. (The SIGKILLed w1_cert.py used tolerance 10⁻⁴, which refines every near-max sidelobe to width 10⁻⁹; not the method.)
 
 ## 4. Cluster case: the §12 route with explicit pieces (SKETCH except where marked)
 4.1 **Window count (PROVED, CERTIFIED values).** With s = ½ + a + iγ₀, every zero ρ = ½ + η_ρ + i(γ₀ + u) with |u| < W has Re 1/(s − ρ) = (a − η_ρ)/((a − η_ρ)² + u²) ≥ (a − ½)/((a + ½)² + W²) (η_ρ ∈ (−½, ½)), so D(W, γ₀) := #{ρ : |γ_ρ − γ₀| < W} ≤ Ξ(a, γ₀)((a + ½)² + W²)/(a − ½). With W = 2 (Z1's W = 2B + 1, B = ½) and a = 3: D ≤ 9.2 (85.7), 24.6 (10⁴), 54.6 (10⁸), 88.1 (3·10¹²), 92.0 (10¹³), 144.4 (10²⁰) (CERTIFIED, w1c_cluster.out); in closed form D ≤ 8 Ξ̄(3/2, γ₀) ≤ 4 log(γ₀/2π) + 11.1 + 8/γ₀ (a = 3/2, Lemma 3.3 extended to δ = 1).

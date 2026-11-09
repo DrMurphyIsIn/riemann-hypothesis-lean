@@ -1,4 +1,4 @@
-# RK-3 track H0 (theory): lead's pre-registered goals (2026-11-06; PLAN.md 550c0047 §1 H0; KT-RK3 DRAFT). Do not edit.
+# RK-3 track H0 (theory): lead's pre-registered goals (2026-11-06; PLAN.md 550c0047 §1 H0; KT-RK3 DRAFT).
 # Your PREREG.md first, md5 to the lead BEFORE any proof write-up or deciding run.
 Objects. ζ's Weil form R on V_L (dq1/Y1 (C2) normalisation), and height-localised test functions g_T(x) = g(x)e^{iTx} (or the
 convention you register), so ĝ_T concentrates near ±T; the archimedean density near T ≈ log(T/2π) ("analytic conductor").

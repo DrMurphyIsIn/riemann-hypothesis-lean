@@ -6,7 +6,7 @@
 **v1.4 note.** Where sections 2-5 below conflict with section 8 (bb Addendum 5: the term rule D1, the per-class run D2, the second-cusp replacement D3, and the combined verdict), section 8 governs. The superseded v1.3 passages are marked [SUPERSEDED, see section 8].
 
 Status (v1.3 text): a PROPOSAL for bb's agreement BEFORE any run, as Q78_SCOPE §5 and §4.2 require. Nothing has been run. Execution comes after
-the gate (Wed 2026-10-28 16:00 ET), and after CMP-3's S2/S2b/S2c by the user's priority. Labels follow Q78_SCOPE.
+the gate, and after CMP-3's S2/S2b/S2c by the user's priority. Labels follow Q78_SCOPE.
 
 ## 1. The question (H-DUAL's premise, Q78_SCOPE §4.2)
 
@@ -132,7 +132,7 @@ The slope s is the least-squares fit of log rho against log(N/H) over N/H in [4,
 
 ## 7. Effort
 
-About 1 agent-day for B1's formula plus E-B's code and run, in Python, at most 8 workers, with no Lean.
+B1's formula plus E-B's code and run, in Python, with no Lean.
 
 ## 8. bb Addendum 5, D1-D3 (VERBATIM from REVIEW_E_B_PROTOCOL.md md5 8e7003431069bdd0f2854056c44cac55, lines 274-329)
 

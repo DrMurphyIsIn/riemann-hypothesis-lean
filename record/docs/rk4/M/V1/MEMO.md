@@ -39,7 +39,7 @@ are in V1/out_void_sinh/ (32 files, listed in MOVED_LIST.txt).
    - V1(d) argmin pole-law member: Q6 HIT (gap 1/32).
    - V1(b) density for S_far: Q5 PARTIAL MISS. Every density source read is beaten by the local count.
    - 5c DH: Q7 HIT. DH has no cancelling clusters, and the law fails for DH at the Euler-product input anyway (Λ_DH(3) < 0).
-7. **Cost:** ≈ 4.0 CPU-h of the 4 + 0.5 allowed, including ≈ 2.2 h of VOID pre-fix runs. No process is running.
+7. **Cost:** the registered budget was reached, a large part of it on VOID pre-fix runs.
 
 ## 1. The clustering law (V1(c)), CONDITIONAL on (Iso_k), SKETCH
 

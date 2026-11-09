@@ -23,19 +23,19 @@ calibration fakes, their Dirichlet coefficients and Γ-data (W1's Arb code).
      negative direction per parity, matching κ_DH ≥ 2. DH itself is certified negative there (W1/gate 3).
    - New pieces: a Kaiser–Bessel split kernel, adaptive exact-midpoint Bessel tables (Miller turned out unnecessary), and a blocked
      split verified Cholesky. Prolate columns were not needed.
-   - Cost ≈ 7.5 CPU-h against the 16 CPU-h cap. **CONFIRMED by bb** (REVIEW_Y1_L175 965a9b4c; findings T1, T2, D1, P1 applied, §13.5).
+   - **CONFIRMED by bb** (REVIEW_Y1_L175 965a9b4c; findings T1, T2, D1, P1 applied, §13.5).
 1. **The zero-free rung exists and is cheap. It is certified full class to L = 1.495, past EP5's certified crossing.**
    - For every complex g ∈ C_c^∞(−L, L), with NO zero input (CERTIFIED, Arb; bb PASS (REVIEW_Y1 5dcc2b16; AI review, not an operator read-back)):
 
-     | L | Q(g)/‖g‖² ≥ | CPU |
-     |---|---|---|
-     | 1.0 | 3.9736e−30 | 68 s |
-     | 17/16 | 3.4663e−35 | 127 s |
-     | 1.15 | 1.4208e−43 | 237 s |
-     | 1.2 | 3.8649e−49 | 145 s |
-     | 1.3 | 4.1678e−62 | 383 s |
-     | 1.4 | 5.8947e−78 | 656 s |
-     | **1.495** | **2.9648e−96** | **2319 s** |
+     | L | Q(g)/‖g‖² ≥ |
+     |---|---|
+     | 1.0 | 3.9736e−30 |
+     | 17/16 | 3.4663e−35 |
+     | 1.15 | 1.4208e−43 |
+     | 1.2 | 3.8649e−49 |
+     | 1.3 | 4.1678e−62 |
+     | 1.4 | 5.8947e−78 |
+     | **1.495** | **2.9648e−96** |
 
    - Gates: inside Zhu's two-sided certified enclosure at L = 0.8 (1.0641e−17 ∈ [8.9e−18, 2.27e−17]). At 1.15 it sits above X1's
      banking value and inside X1's bracket [1.4125e−43, 4.8118e−43]. The head blocks agree with X1's independent geometric
@@ -45,7 +45,7 @@ calibration fakes, their Dirichlet coefficients and Γ-data (W1's Arb code).
    verified Cholesky.
    - Its only inputs are Λ(n) for log n ≤ 2L′, the digamma function and the Arb Schur bound on λ_max(P_{L′}).
    - **The zeros never bought reach; the operator bound did.** The zero-free head is the same size as X1's zero-side head, so the
-     zero-free certificate costs the same: 105 CPU-s against X1's 324 at L = 1.15.
+     zero-free certificate costs no more than X1's at L = 1.15.
 3. **Calibration: the certificate fails at the axiom each fake breaks.**
    - **Full class, same parameters:** ζ passes and the fake is refused at the head.
      - Gdiv at 0.555: ζ ≥ 2.4832e−8.
@@ -53,14 +53,14 @@ calibration fakes, their Dirichlet coefficients and Γ-data (W1's Arb code).
      - EP5 at 1.495: ζ ≥ 2.9648e−96, while EP5 is certified negative from 1.493945 (W1).
    - **Class level, both sides certified zero-free:** ζ ≥ 7.9431e−101 and DH ≤ −2.2132e−23 on V_192 at 1.75, and likewise for EP5,
      H and Gdiv at their crossings. Each fake's value equals W1's independent witness to 10–12 digits.
-4. **Bottleneck toward DH (1.75), measured:** the head size N_cut ≈ eLT♯/2 is set by T♯ ≈ max(T_op(L′), T* + D(margin)). At 1.75 the design is N_cut = 22 162, ≈ 260 000 nodes, ~170 digits, and the upward Bessel recurrence breaks down even at 12 288 bits. Probe-measured unit costs give **≈ 200 CPU-h as built, ≈ 10–13 CPU-h with all the designed workarounds**.
+4. **Bottleneck toward DH (1.75), measured:** the head size N_cut ≈ eLT♯/2 is set by T♯ ≈ max(T_op(L′), T* + D(margin)). At 1.75 the design is N_cut = 22 162, ≈ 260 000 nodes, ~170 digits, and the upward Bessel recurrence breaks down even at 12 288 bits. Probe-measured unit costs put the as-built route far above the route with all the designed workarounds.
    - Workarounds that WORK: exact ψ² from T* (−30% modes), wide ellipses (−59% nodes), adaptive Bessel precision, split jobs.
    - Better Schur weights cannot help: λ_max is twist-invariant (PROVED), and the bound is within about 1% of it.
    - The band split FAILS as a certificate for a located, PROVED reason, Lemma B: forms with a compactly supported symbol are PSD
      on PW_L only if the symbol is ≥ 0 a.e. This is so even though all 54 bands at 1.75 have positive local margins (COMPUTED).
      Next: a coupled multi-band LDLᵀ.
    - Designed, not built: a Kaiser–Bessel kernel (split distance ÷ e) and a prolate basis.
-   - **Full class at 1.75 was beyond the 4 CPU-h cap: STOPPED, cost reported (§5.3). SUPERSEDED: approved and certified, §13.**
+   - **Full class at 1.75 (N_cut = 22 162 as built) was beyond this wave's limits: STOPPED, cost reported (§5.3). SUPERSEDED: approved and certified, §13.**
 5. **What it means (§7).**
    - It is not RH and not banking. It uses no RH input. It is ζ-specific.
    - It is a zero-free separation, in the sense "ζ certified positive at an L where F is certified negative", of ζ from TW, EPQ2,
@@ -174,7 +174,7 @@ the head must reach the frequency T♯ where the pointwise floor β > 0 holds (C
 ### 3.2 Validation (before any number below is quoted)
 
 - **(V1) Smoke, L = 0.5:** Q ≥ 6.5822e−7‖g‖², below W1's certified upper bound 9.334e−7 (RECORD X1/memo.md:393) and above KWin2's
-  kernel-checked 3.5e−7 (RECORD X1/memo.md:993–994; gates/kwin2_one_prime_decision.md:17). 5 CPU-s.
+  kernel-checked 3.5e−7 (RECORD X1/memo.md:993–994; gates/kwin2_one_prime_decision.md:17).
 - **(V2) Gate, L = 0.8 (the R0 test X1 used):** even ≥ 1.0641e−17, odd ≥ 1.0903e−14. Both lie inside Zhu's certified two-sided
   enclosures, even [8.9e−18, 2.27e−17] and odd [8.206e−15, 2.347e−14] (RECORD X1/memo.md:1122). Zhu's certificate is itself on the
   prime side; ours sits 20% above his lower end. **PASS.**
@@ -216,23 +216,23 @@ the head must reach the frequency T♯ where the pointwise floor β > 0 holds (C
 c(L) as in the "full class" column. The values are lower ends of Arb balls, rounded DOWN at the 5th digit. The inputs are only
 Λ(n) for log n ≤ 2L′, the digamma function, and λ ≥ λ_max(P_{L′}).
 
-| run | L | mode | ε, k | L′ | λ (≥ Arb sup) | T₁ | T | T♯ | N_cut | nodes | η | β | ‖C_AD‖ | **full class c(L) ≥** | odd sector ≥ | CPU-s | wall-s | peak RSS (GB) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| smoke_L0.5 | 0.5 | op | 0.8, 20 | 0.9 | 1.6651557847379626 | 33.217 | 122 | 137 | 232 | 2209 | 4.5e−12 | 0.2369 | 2.1e−91 | **6.5822e−7** | 1.3198e−4 | 5.4 | 2.4 | 0.35 |
-| C1_L0.555 | 0.555 | star | 0.8, 20 | 0.955 | 1.7697243560608669 | 19.1 | 114 | 131 | 240 | 2432 | 6.6e−14 | 0.2869 | 7.1e−92 | **2.4832e−8** | 7.2518e−6 | 3.4 | 1.4 | 0.19 |
-| Z0_L0.8 | 0.8 | op | 0.8, 20 | 1.2 | 2.745840688724518 | 97.878 | 216 | 247 | 407 | 4384 | 4.9e−23 | 0.3225 | 2.3e−72 | **1.0641e−17** | 1.0903e−14 | 17.0 | 6.7 | 1.06 |
-| Z0s_L0.8 | 0.8 | star | 0.8, 20 | 1.2 | 2.745840688724518 | 31.2 | 150 | 185 | 345 | 3439 | 2.2e−23 | 0.2539 | 8.2e−80 | 8.7702e−18 | 9.1328e−15 | 11.7 | 4.8 | 0.83 |
-| Z1_L1.0 | 1.0 | op | 0.6, 30 | 1.3 | 3.2339700800620386 | 159.47 | 400 | 450 | 750 | 9251 | 2.2e−35 | 0.2958 | 4.9e−65 | **3.9736e−30** | 1.0124e−26 | 67.6 | 24.7 | 2.97 |
-| Z1s_L1.0 | 1.0 | star | 0.8, 30 | 1.4 | 3.727233982008139 | 46.5 | 262 | 338 | 600 | 7115 | 3.0e−39 | 0.2511 | 3.1e−68 | 3.2434e−30 | 8.3142e−27 | 40.4 | 15.1 | 1.94 |
-| Z2_L17_16 | 17/16 | op | 0.6, 40 | 1.3625 | 3.550415307998193 | 218.83 | 524 | 582 | 980 | 12020 | 9.7e−41 | 0.2767 | 7.1e−64 | **3.4663e−35** | 1.2862e−31 | 126.6 | 46.2 | 5.69 |
-| Z3s_L1.15 | 1.15 | star | 0.6, 40 | 1.45 | 4.007545974988206 | 62.7 | 389 | 483 | 895 | 10331 | 7.9e−49 | 0.2644 | 1.2e−64 | 1.1792e−43 | 5.7016e−40 | 104.5 | 39.3 | 5.01 |
-| Z3_L1.15 | 1.15 | op | 0.5, 40 | 1.4 | 3.727233982008139 | 261.15 | 653 | 722 | 1270 | 15109 | 5.6e−49 | 0.2764 | 1.4e−63 | **1.4208e−43** | 6.8984e−40 | 236.8 | 86.9 | 9.71 |
-| Z4s_L1.2 | 1.2 | star | 0.6, 50 | 1.5 | 4.315665784655873 | 69.3 | 471 | 608 | 1135 | 15247 | 5.6e−58 | 0.2508 | 6.0e−65 | **3.8649e−49** | 2.5160e−45 | 144.7 | 56.1 | 2.77 |
-| Z4w_L1.2 | 1.2 | star, wide panels | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | 1135 | **6200** | 〃 | 〃 | 〃 | 3.8649e−49 (identical) | 〃 | 304.7 (250 s were Gauss roots, since cached) | 288 | 2.45 |
-| Z5s_L1.3 | 1.3 | star, wide | 0.5, 60 | 1.55 | 4.609696979082146 | 84.6 | 654 | 822 | 1595 | 10368 | 3.2e−66 | 0.2511 | **3.6e−63** | **4.1678e−62** | 4.1972e−58 | 383.4 | 274.3 | 4.69 |
-| Z6s_L1.4d | 1.4 | star, wide, HIPREC 3072 | 0.4, 60 | 1.6 | 4.923489629010791 | 103.3 | 864 | 1112 | 2346 | 16576 | 1.0e−78 | 0.2508 | 2.4e−103 | **5.8947e−78** | 1.1184e−73 | 655.6 | 338.6 | 9.62 |
-| **Z7s_L1.495** | **1.495** | star, wide, HIPREC 4096, split jobs | 0.3, 80 | 1.645 | 5.213830398818928 | 124.9 | 1452 | 1705 | 3694 | 29056 | 2.1e−100 | 0.2554 | 5.7e−101 | **2.9648e−96** | 6.8809e−92 | 1858 + 2 × 231 | 710 + 233 | 10.4 (main), 9.9 per worker |
-| **L175_full/Z** | **1.75** | star, **Kaiser–Bessel b = 110**, h = b = 64, split jobs (§13) | 0.12 | 1.81 | 6.405054467283569 | 208.07 | 4172 | 4781 | 11 810 | 31 184 | 3.1e−187 | 0.0527 | 1.1e−191 | **1.8266e−167** | 1.2534e−162 | ≈ 24 000 | — | 13.6 (main), 9.8 per worker |
+| run | L | mode | ε, k | L′ | λ (≥ Arb sup) | T₁ | T | T♯ | N_cut | nodes | η | β | ‖C_AD‖ | **full class c(L) ≥** | odd sector ≥ |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| smoke_L0.5 | 0.5 | op | 0.8, 20 | 0.9 | 1.6651557847379626 | 33.217 | 122 | 137 | 232 | 2209 | 4.5e−12 | 0.2369 | 2.1e−91 | **6.5822e−7** | 1.3198e−4 |
+| C1_L0.555 | 0.555 | star | 0.8, 20 | 0.955 | 1.7697243560608669 | 19.1 | 114 | 131 | 240 | 2432 | 6.6e−14 | 0.2869 | 7.1e−92 | **2.4832e−8** | 7.2518e−6 |
+| Z0_L0.8 | 0.8 | op | 0.8, 20 | 1.2 | 2.745840688724518 | 97.878 | 216 | 247 | 407 | 4384 | 4.9e−23 | 0.3225 | 2.3e−72 | **1.0641e−17** | 1.0903e−14 |
+| Z0s_L0.8 | 0.8 | star | 0.8, 20 | 1.2 | 2.745840688724518 | 31.2 | 150 | 185 | 345 | 3439 | 2.2e−23 | 0.2539 | 8.2e−80 | 8.7702e−18 | 9.1328e−15 |
+| Z1_L1.0 | 1.0 | op | 0.6, 30 | 1.3 | 3.2339700800620386 | 159.47 | 400 | 450 | 750 | 9251 | 2.2e−35 | 0.2958 | 4.9e−65 | **3.9736e−30** | 1.0124e−26 |
+| Z1s_L1.0 | 1.0 | star | 0.8, 30 | 1.4 | 3.727233982008139 | 46.5 | 262 | 338 | 600 | 7115 | 3.0e−39 | 0.2511 | 3.1e−68 | 3.2434e−30 | 8.3142e−27 |
+| Z2_L17_16 | 17/16 | op | 0.6, 40 | 1.3625 | 3.550415307998193 | 218.83 | 524 | 582 | 980 | 12020 | 9.7e−41 | 0.2767 | 7.1e−64 | **3.4663e−35** | 1.2862e−31 |
+| Z3s_L1.15 | 1.15 | star | 0.6, 40 | 1.45 | 4.007545974988206 | 62.7 | 389 | 483 | 895 | 10331 | 7.9e−49 | 0.2644 | 1.2e−64 | 1.1792e−43 | 5.7016e−40 |
+| Z3_L1.15 | 1.15 | op | 0.5, 40 | 1.4 | 3.727233982008139 | 261.15 | 653 | 722 | 1270 | 15109 | 5.6e−49 | 0.2764 | 1.4e−63 | **1.4208e−43** | 6.8984e−40 |
+| Z4s_L1.2 | 1.2 | star | 0.6, 50 | 1.5 | 4.315665784655873 | 69.3 | 471 | 608 | 1135 | 15247 | 5.6e−58 | 0.2508 | 6.0e−65 | **3.8649e−49** | 2.5160e−45 |
+| Z4w_L1.2 | 1.2 | star, wide panels | 〃 | 〃 | 〃 | 〃 | 〃 | 〃 | 1135 | **6200** | 〃 | 〃 | 〃 | 3.8649e−49 (identical) | 〃 |
+| Z5s_L1.3 | 1.3 | star, wide | 0.5, 60 | 1.55 | 4.609696979082146 | 84.6 | 654 | 822 | 1595 | 10368 | 3.2e−66 | 0.2511 | **3.6e−63** | **4.1678e−62** | 4.1972e−58 |
+| Z6s_L1.4d | 1.4 | star, wide, HIPREC 3072 | 0.4, 60 | 1.6 | 4.923489629010791 | 103.3 | 864 | 1112 | 2346 | 16576 | 1.0e−78 | 0.2508 | 2.4e−103 | **5.8947e−78** | 1.1184e−73 |
+| **Z7s_L1.495** | **1.495** | star, wide, HIPREC 4096, split jobs | 0.3, 80 | 1.645 | 5.213830398818928 | 124.9 | 1452 | 1705 | 3694 | 29056 | 2.1e−100 | 0.2554 | 5.7e−101 | **2.9648e−96** | 6.8809e−92 |
+| **L175_full/Z** | **1.75** | star, **Kaiser–Bessel b = 110**, h = b = 64, split jobs (§13) | 0.12 | 1.81 | 6.405054467283569 | 208.07 | 4172 | 4781 | 11 810 | 31 184 | 3.1e−187 | 0.0527 | 1.1e−191 | **1.8266e−167** | 1.2534e−162 |
 
 Hashes (params → result; first 8): smoke 20e869cd→0c2fc8e8; C1 fe86cbdd→b6be9910; Z0 7a9c1ce9→9c813953; Z0s b07cb7f9→caa9c133;
 Z1 7627542d→11557158; Z1s 2ab1b960→7f86fb2f; Z2 8daab665→04e41353; Z3s 1e3323cd→b90832e5; Z3 ba302ca7→e619d0f0; Z4s
@@ -257,8 +257,8 @@ The working precisions were 256, 192, 256, 256, 256, 256, 288, 320, 320, 352, 35
   W3/gate 3 bounds λ*(1.5) ≤ 2.3e−81 (N = 192 Ritz value, RECORD gate0.md:26), and the 1.495 lower bound 2.96e−96 is consistent with
   it.
 - **"The smallest L at which a zero-free certificate is feasible" (task 2).** Every L tried is feasible. The zero-free certificate
-  costs about the same as X1's zero-side one, not 100× more: 105 CPU-s against X1's 324 at L = 1.15.
-  - X1 expected the zero-free version to need Zhu-type 10–30 CPU-hour heads (X1/memo.md:487, :551).
+  costs about the same as X1's zero-side one at L = 1.15, not 100× more.
+  - X1 expected the zero-free version to need Zhu-type heads (X1/memo.md:487, :551).
   - The reason it does not: once X1's operator bound and the smooth split are in place, both heads must reach the same T♯ ≳ T_op(L′),
     the frequency where W ≥ β pointwise.
   - The zeros only made the low band a sum of squares. They never shortened the head.
@@ -292,8 +292,8 @@ by two independent walls:
 
 | target | T* | λ(L′) | T_op(L′) | D(δ), sinc^k | design T♯ | N_cut | digits | status |
 |---|---|---|---|---|---|---|---|---|
-| 1.4 (run) | 103 | 4.9235 (L′ = 1.6) | 864 | 755 at margin 1e−72 | 1112 | 2346 | ~95 | **CERTIFIED** 5.8947e−78, 656 CPU-s |
-| 1.495 (run) | 125 | 5.2138 (1.645) | 1155 | 1327 at 1e−94 | 1705 | 3694 | ~110 | **CERTIFIED** 2.9648e−96, 2319 CPU-s |
+| 1.4 (run) | 103 | 4.9235 (L′ = 1.6) | 864 | 755 at margin 1e−72 | 1112 | 2346 | ~95 | **CERTIFIED** 5.8947e−78 |
+| 1.495 (run) | 125 | 5.2138 (1.645) | 1155 | 1327 at 1e−94 | 1705 | 3694 | ~110 | **CERTIFIED** 2.9648e−96 |
 | 1.75 (DH; design only) | 208 | 6.7065 (1.85) | 5138 | 8668 at 1e−160 | 9221 | 22 162 | ~170 | not run: cost §5.3 |
 
 At 1.75 the split wall dominates (T* + D = 8876 > T_op = 5138).
@@ -342,35 +342,34 @@ IMPLEMENTED.
 fall only 31%, because the Legendre tables are still needed to build the prolate columns. Not attempted.
 
 **(g) Engineering.** All **WORK** and enabled 1.4 / 1.495:
-- memory-light accumulation (RSS 1.06 → 0.28 GB at 0.8);
+- memory-light accumulation;
 - split product and Cholesky jobs;
 - Gauss-rule rounding and a disk cache;
 - adaptive Bessel precision (HIPREC 3072 / 4096).
 
 ### 5.3 The 1.75 rung (DH's window): measured probe and cost
 
-**Probe** (scripts/y1_probe175.py → out/probe175.json 693a1d07; 23 CPU-s; unit costs MEASURED, totals COMPUTED from them).
+**Probe** (scripts/y1_probe175.py → out/probe175.json 693a1d07).
 - **Bessel tables.** At the largest node x = L·T♯ = 16 136 with N = 22 162, the upward recurrence's ball radius becomes INFINITE at
   n = 10 887 (4096 bits), 14 785 (8192 bits) and 17 971 (12 288 bits). For x < n < ex/2 the analytic switch bound x^n/(2n+1)!! is > 1
   and cannot help. At x = 5379 a precision of 8192 bits suffices (radius 7.7e−121).
-  - So the as-built table method needs more than 16 000 bits at 1.75, at ≥ 0.3 s per node.
+  - So the as-built table method needs more than 16 000 bits at 1.75.
   - **A rigorous Miller (backward) recurrence is required there.** It is not built.
-- **Arb matrix products:** 6.2 ns per multiply-add at 448 bits and 9.9 ns at 704 bits (1200 × 600 × 1200, full-precision entries).
-- **Verified Cholesky:** 6.0 s at m = 600 and 704 bits. The 1.495 run took 230 s at m = 1847 and 448 bits.
+- [internal operating detail omitted from this copy]
 
-| configuration at L = 1.75 | N_cut | m per parity | nodes | products | Cholesky (both parities) | Bessel tables | total |
-|---|---|---|---|---|---|---|---|
-| as built: sinc^k, star | 22 162 | 11 081 | ≈ 2.6e5 (16 per unit x) | 2·m²·nodes·9.9 ns ≈ **176 CPU-h** | (m/600)³·6 s·2 ≈ **21 CPU-h** | upward recurrence is not usable; Miller ≈ 3 CPU-h | **≈ 200 CPU-h** |
-| + Kaiser–Bessel kernel, ε ≈ 0.1 (T♯ ≈ 4000) | ≈ 9750 | 4875 | ≈ 8e4 | ≈ 10.5 CPU-h | ≈ 1.8 CPU-h | ≈ 1 CPU-h | **≈ 13 CPU-h** |
-| + prolate columns | ≈ 4450 | 2225 | ≈ 8e4 | ≈ 7 CPU-h | ≈ 0.2 CPU-h | ≈ 1 CPU-h | **≈ 8–10 CPU-h** |
-| op mode (COMPUTED design: ε 0.3, T♯ 13 805) | 32 976 | 16 488 | — | — | — | — | worse |
+| configuration at L = 1.75 | N_cut | m per parity | nodes |
+|---|---|---|---|
+| as built: sinc^k, star | 22 162 | 11 081 | ≈ 2.6e5 (16 per unit x) |
+| + Kaiser–Bessel kernel, ε ≈ 0.1 (T♯ ≈ 4000) | ≈ 9750 | 4875 | ≈ 8e4 |
+| + prolate columns | ≈ 4450 | 2225 | ≈ 8e4 |
+| op mode (COMPUTED design: ε 0.3, T♯ 13 805) | 32 976 | 16 488 | — |
 
-Memory: the 1.495 run peaked at 10.4 GB (main) and 9.9 GB per worker. At 1.75 the as-built design needs about 36× more (m²).
+Memory: at 1.75 the as-built design needs about 36× the memory of the 1.495 run (m²).
 
-**Verdict (at the time): the full-class zero-free certificate at 1.75 is over the 4 CPU-h cap in every configuration. STOPPED, and
-the cost is reported here.** **SUPERSEDED by §13:** the user approved 16 CPU-h, and the Kaiser–Bessel route ran at ≈ 7.5 CPU-h and
-certified it. The cheapest credible route is about 10 CPU-h: Kaiser–Bessel kernel + Miller tables + (optionally) prolate columns
-+ C-level Cholesky. The decision belongs to the lead and the user.
+**Verdict (at the time): the full-class zero-free certificate at 1.75 (N_cut ≈ 4450–22 162 by configuration) is beyond this
+wave's limits. STOPPED, and the cost is reported here.** **SUPERSEDED by §13:** the user approved the run, and the Kaiser–Bessel
+route certified it. The cheapest credible route is the Kaiser–Bessel kernel + Miller tables + (optionally) prolate columns
++ C-level Cholesky.
 
 
 
@@ -427,7 +426,7 @@ rounded outward.
 - ζ's values agree with X1's zero-side class values, which must lie below the truth because they truncate the zero sum:
   2.94e−34, 2.339e−33, 1.442e−42 and ≥ 1.0e−101 (RECORD X1/memo.md:412–415, :760).
 - **The DH row is a zero-free, ζ-positive / DH-negative certificate at L = 1.75 on the finite class of polynomials of degree
-  < 192.** Cost: 272 CPU-s, 1 core.
+  < 192.**
 - **The DH-negative side is a certified negative index, not a float λ_min** (lead, relaying bb REVIEW_Y4 bd73844d, RECORD). The two
   sector witnesses (odd ≤ −7.2e−21, even ≤ −2.2e−23) live in Q-orthogonal parity sectors, so κ_DH(1.75) ≥ 2 is CERTIFIED.
   - Our zero-free class Gram certifies the same two negative directions independently: −7.1717e−21 (odd) and −2.2132e−23 (even),
@@ -527,7 +526,7 @@ Each pairing is named; none is pursued here.
 - **A5 (zero-free class Gram) × W1/WW-1 calibration set.** It runs every Γ_R/Γ_C fake on any V_N in minutes. EPQ2 and TW are not run
   (TW has no Γ-FE; EPQ2 needs W1's semigroup data, which prime_list_arb already supports).
 - **A8 (Lemma B), the C4 floor and the chol_floor lemma × LEAN (116 proved).** These are elementary and suitable for the lead's
-  leanlock build (§11).
+  Lean build (§11).
 - **Telperion (WAVE4 §5)** was not used: no verb fits. The verified Cholesky is in-process, because Telperion `psd` cannot take
   matrices of this size through argv (X1/memo.md:580).
 
@@ -538,7 +537,7 @@ Each pairing is named; none is pursued here.
 | obstruction | workaround | outcome | next |
 |---|---|---|---|
 | X1's certificates consume RH to 11 000 (banking) | read the low band on the PRIME side (§2 chain) | **WORKS**: zero-free full class at 0.5 … 1.495; 1.15 matches and slightly beats X1's banking constant | bb review of §2 and y1_fz2 |
-| zero-free head expected 10–30 CPU-h (X1:487) | X1's operator bound + smooth split, so T♯ ≈ T_op is the same as for the zero side | **WORKS**: 105–237 CPU-s at 1.15, 656 CPU-s at 1.4 | — |
+| zero-free head expected to be Zhu-sized (X1:487) | X1's operator bound + smooth split, so T♯ ≈ T_op is the same as for the zero side | **WORKS** at 1.15 and at 1.4 | — |
 | ψ tiny on all of [0, T_op] forces T − T_op ≥ D | exact ψ² in the head from T₁ = T* (star mode) | **WORKS** (−30% N at 1.15) | — |
 | nodes ~15/unit with narrow ellipses | wide ellipses h = b = 8 | **WORKS** (−59% nodes) | — |
 | Bessel upward recurrence loses ~580 digits for x < n < ex/2 at x ≈ 1557 (1.4c VOID) | adaptive HIPREC 3072/4096; then per-node precision from the predicted wrapping growth at exact midpoints, plus a Lipschitz radius (§13) | **WORKS** to x = 8367 (radius 4.6e−200), validated against Arb's bessel_j | Miller only if X ≳ 16 000 |
@@ -548,7 +547,7 @@ Each pairing is named; none is pursued here.
 | split wall D(δ) ≈ 2e ln(1/δ)/ε dominates at 1.75 (8668) | Kaiser–Bessel kernel, D ÷ e | **WORKS** (§13): N_cut 22 162 → 11 810 at 1.75 | — |
 | head must reach T♯ ≈ 9200 at 1.75 | frequency band split, local band certificates from 1.3T* | numerically promising (54/54 bands positive, COMPUTED); **FAILS as a certificate**, Lemma B (compact-symbol forms are PSD iff the symbol ≥ 0 a.e.) | coupled multi-band LDLᵀ (block-tridiagonal over overlapping bands), or an explicit PW_L concentration inequality |
 | Legendre needs eLT♯/2 modes | prolate basis (2LT♯/π) | analysed: products −31%, Cholesky ÷10; not attempted | only with (e) |
-| full-class 1.75 cost (≈ 200 CPU-h as built) | (b) + (e) Kaiser–Bessel + adaptive exact-midpoint Bessel tables + blocked split Cholesky (§13) | **WORKS** (user-approved): CERTIFIED Q ≥ 1.8266e−167 at 1.75, ≈ 7.5 CPU-h; DH refused | bb review of §13 |
+| full-class 1.75 cost as built | (b) + (e) Kaiser–Bessel + adaptive exact-midpoint Bessel tables + blocked split Cholesky (§13) | **WORKS** (user-approved): CERTIFIED Q ≥ 1.8266e−167 at 1.75; DH refused | bb review of §13 |
 | DH separation without full class | zero-free class Gram on V_192 at 1.75 | **WORKS**: ζ ≥ 7.9431e−101, DH ≤ −2.2132e−23 / −7.1717e−21 | extend N (V_256) or L |
 | EP5 twin needs Δ for Γ_C | Δ_EP5 = (1/2π)∫_{\|t\|<T♯}\|ĝ\|²(Ω_EP5 − Ω) + prime differences (Ω_EP5 − Ω ≥ 0 beyond T♯, so it may be dropped) | not built | build in y1_controls |
 
@@ -570,7 +569,7 @@ Each pairing is named; none is pursued here.
   polynomials, with two-sided certified class minima. It reproduces W1's witnesses to 12 digits. Y1/scripts/y1_class.py:101, :155.
 - A6. A rigorous Bernstein-ellipse quadrature for Weil-symbol integrands: a digamma rectangle bound by maximum modulus, χ, ψ and
   comb bounds. Y1/scripts/y1_lib.py:125, y1_fz2.py:61–:93.
-- A7. A verified Cholesky at m ≈ 1850 and 448 bits in about 4 min (blocked midpoint factor + Arb residual Frobenius). Ready for any
+- A7. A verified Cholesky at m ≈ 1850 and 448 bits (blocked midpoint factor + Arb residual Frobenius). Ready for any
   head. Y1/scripts/y1_lib.py:273, y1_chol.py.
 - A8. Lemma B, PROVED: a compactly supported symbol gives a PSD form on PW_L iff it is ≥ 0 a.e. It is the obstruction to every
   "local band certificate". Y1/memo.md §5.2(d) (:321).
@@ -585,13 +584,13 @@ Each pairing is named; none is pursued here.
   Y1/scripts/y1_kb.py:16.
 - A13. Rigorous adaptive-precision exact-midpoint spherical Bessel tables (Lipschitz radius, wrapping-growth precision), validated
   against Arb's bessel_j to x = 8300. Y1/scripts/y1_bessel.py:65.
-- A14. Blocked split verified Cholesky at m ≈ 5900 and 672 bits: factor about 10 min plus 2 × 5 min of residual per parity.
+- A14. Blocked split verified Cholesky at m ≈ 5900 and 672 bits: a factor plus two residual jobs per parity.
   Y1/scripts/y1_bchol.py.
 - A15. The DH |b| Schur bound (λ_max(P^{|b|}_{1.81}) ≤ 6.18419577128656) and the certified lower bound 4.02625 for the signed DH
   operator. Y1/scripts/y1_schur_dh.py, y1_dh_wall.py.
 
 **NEW BLOCKERS**
-- B1. **RESOLVED (§13).** Full class at L = 1.75 cost ≈ 200 CPU-h as built. The Kaiser–Bessel route certified it in ≈ 7.5 CPU-h. Y1/memo.md §5.3 (:352), §13.
+- B1. **RESOLVED (§13).** Full class at L = 1.75 was too costly as built. The Kaiser–Bessel route certified it. Y1/memo.md §5.3 (:352), §13.
 - B2. **RESOLVED at this X (§13).** The upward Bessel recurrence fails at X ≈ 16 000 even at 12 288 bits. At X ≤ 8367 it runs with
   per-node predicted precision. Miller is still needed beyond X ≈ 16 000. out/probe175.json 693a1d07.
 - B3. Band-local certificates cannot be PSD (Lemma B). A coupled multi-band certificate is needed to use the positive local margins
@@ -670,22 +669,9 @@ Notes for the lead (R-vac):
 
 ---
 
-## 12. Files, hashes, as-run code, cost
+## 12. Files, hashes, as-run code
 
-**Cost of this agent's work (measured, CPU-s; all jobs ≤ 4 workers, BLAS pinned, DONE files, foreground or notified waits).**
-
-| item | CPU-s |
-|---|---|
-| designs, scans, explorations (float) | ≈ 600 |
-| L ≤ 1.15 runs (smoke, C1, Z0, Z0s, Z1, Z1s, Z2, Z3s, Z3, Z0v2) | ≈ 640 |
-| 1.2 (Z4w, Z4s) | 449 |
-| 1.3 (Z5s) | 383 |
-| 1.4: VOID 1.4b (≈ 900, killed, no result file), VOID 1.4c (1189), certificate 1.4d (656) | ≈ 2750 |
-| 1.495 (products 1858 + Cholesky 2 × 231) | 2320 |
-| controls (C1G, C2H) + witnesses (2 × 92) + Gdiv evaluator check (44) | ≈ 350 |
-| class Grams (4 at N = 64, DH v1 and v2 at N = 192) | ≈ 490 |
-| band test, Schur record, probe | ≈ 120 |
-| **total** | **≈ 8100 CPU-s ≈ 2.25 CPU-h** (under the 4 CPU-h cap; the result.json files alone sum to 5281 CPU-s) |
+[internal operating detail omitted from this copy]
 
 **Run directories** (Y1/out/; each with params.json, log.txt, result.json, DONE):
 - smoke_L0.5, C1_L0.555, Z0_L0.8, Z0s_L0.8, Z0v2_L0.8, Z1_L1.0, Z1s_L1.0, Z2_L17_16, Z3s_L1.15, Z3_L1.15, Z4s_L1.2, Z4w_L1.2,
@@ -705,12 +691,11 @@ asrun_Z4 (y1_fz2 f9499844); asrun_Z5 (b2c3d0ce; 3a948608); asrun_Z6 (3a948608, y
 assembly); class/y1_class_asrun.py 0a9136d9, y1_class_asrun_v2.py 1e4d5130.
 
 
-## 13. The full-class DH rung at L = 1.75 (user-approved 2026-11-01; cap 16 CPU-h)
+## 13. The full-class DH rung at L = 1.75 (user-approved 2026-11-01)
 
 **Brief** (lead, relaying the user's approval): build the Kaiser–Bessel kernel, rigorous Bessel tables for large X and the
 prolate columns; validate each piece against the current pipeline at smaller L; pilot and measure; then run the full class at
-1.75 for ζ (positive) and DH (negative) with identical parameters. Limits: ≤ 6 workers, BLAS = 1, jobs ≤ 30 min, DONE files,
-foreground waits, no pgrep. All work is in Y1/out/L175_full/ and Y1/scripts/; bb's Z7s_L1.495 was not touched.
+1.75 for ζ (positive) and DH (negative) with identical parameters. All work is in Y1/out/L175_full/ and Y1/scripts/; bb's Z7s_L1.495 was not touched.
 
 ### 13.1 What was built, and two deviations from the brief
 
@@ -745,7 +730,7 @@ foreground waits, no pgrep. All work is in Y1/out/L175_full/ and Y1/scripts/; bb
 - If the final radius exceeds 2^{−(prec+32)}, the node is recomputed with 4096 more bits. That is rigorous either way.
 - Validation: at x = 3.75, 600.25, 4100.5 and 8300.125 (N = 11 700), the tables agree with Arb's independent bessel_j, evaluated
   at P + 2000 bits, at orders n = 0, x/2, x and 1.2x. All balls overlap, with differences ≤ 7e−215.
-- Cost: 0.01–0.09 s per node at x ≤ 8300 (P ≤ 11 671 bits).
+- Precision: P ≤ 11 671 bits at x ≤ 8300.
 - Why Miller became unnecessary: the probe of §5.3 failed at x = 16 136, where the wrapping growth needs about 20 000 bits. The KB
   kernel brings the largest node down to x = L·T♯ = 8367, where the predicted precision (≈ 11 800 bits) is affordable, and P is
   now set per node from the prediction instead of from a fixed ladder.
@@ -773,7 +758,7 @@ Each new piece was validated against the existing pipeline, or against independe
 | blocked Cholesky (y1_bchol) against y1_lib.chol_floor | the same 415 × 415 head at the same shift | **identical** floor 8.67502350694794e−44 |
 | split Cholesky (factor + 2 residual jobs + floor) against cert | the same head | **identical** floor |
 | sub-block shift estimate (256 of 415 modes) | against the full-matrix estimate | equal to 12 digits |
-| full pipeline, L = 1.495 (V1495; KB ε 0.25, b 68, N 3112, 9456 nodes) | certificate against sinc^k Z7s (bb-reproduced) | **Q ≥ 2.4599e−96** against 2.9648e−96. Consistent; 535 CPU-s against 2319 (4.3× cheaper). The gap is design, not error (bb, §13.5) |
+| full pipeline, L = 1.495 (V1495; KB ε 0.25, b 68, N 3112, 9456 nodes) | certificate against sinc^k Z7s (bb-reproduced) | **Q ≥ 2.4599e−96** against 2.9648e−96. Consistent; 4.3× cheaper. The gap is design, not error (bb, §13.5) |
 
 ### 13.3 The L = 1.75 runs
 
@@ -855,23 +840,7 @@ ln(poly), not the 230 that sufficed up to 1.495.
 - The negative index matches the certified κ_DH(1.75) ≥ 2 (bb REVIEW_Y4 bd73844d, RECORD).
 - DH's own negativity, Q^DH < 0 on the full class, is the certified W1/gate 3 witness (and §6.2), not this refusal.
 
-**Measured cost of the 1.75 phase (CPU-s, from /usr/bin/time):**
-
-| item | CPU-s |
-|---|---|
-| ζ products, 4 jobs (2 parts × 2 parities, 6 workers, ≈ 17 min wall each) | 20 275 |
-| ζ prep (plus one void prep) | 347 + 347 |
-| head assembly | 2 × 103 |
-| sub-block estimates | 2 × 80 |
-| factorizations | 2 × 615 |
-| residuals, 4 jobs | 1151 |
-| DH twin (prep 78, products 67, refusal 47) | 192 |
-| validations V115 / V1495 | ≈ 30 / 535 |
-| design, kernel and Bessel tests, killed slow design scans | ≈ 2500 |
-| **phase total** | **≈ 27 000 CPU-s ≈ 7.5 CPU-h** (cap 16) |
-
-Peak memory: main ≈ 13.6 GB and ≈ 9.8 GB per worker during products; ≈ 12.6 GB per factorization job. Disk: 14 GB in Z/ (head and
-L pickles, product partials).
+[internal operating detail omitted from this copy]
 
 ### 13.4 What it means
 
@@ -887,8 +856,7 @@ L pickles, product partials).
   - It does not isolate the Euler product as the cause. DH also differs in Γ-factor and conductor.
   - It uses no RH input, so it is not banking.
 - **Status.** AI work, CONFIRMED by bb's AI review (REVIEW_Y1_L175 965a9b4c: prep and head assembly reproduced byte-identically,
-  independent residual gives identical λ_A; §13.5). Not an operator read-back. Release is the user's decision. The cost was ≈ 7.5 CPU-h, against my §5.3
-  estimate of 10–13 CPU-h for the Kaiser–Bessel route.
+  independent residual gives identical λ_A; §13.5). Not an operator read-back.
 - **The next rung.** Each step is doubly exponential: N ∝ e^{λ_max(P_{L′})}, and digits ∝ −log λ* ≈ e^{2L}. A next rung at
   L ≈ 1.86 would cost roughly an order of magnitude more. That is a COMPUTED extrapolation from the §4/§13 cost laws, not a design.
   There is no inductive step.
@@ -915,7 +883,7 @@ tail bounds.
   - The bug: both remainders applied one ratio test to the sum of the Ω part and the pole part. Each part's term ratio decreases,
     but the sum's need not.
   - Fixed: y1_fz3.tail_bounds now bounds each component's geometric tail separately: K1/K2 for ε_C, and d1/d2 for DD.
-  - Re-evaluated with the fixed function on the as-run parameters (a few CPU-s):
+  - Re-evaluated with the fixed function on the as-run parameters:
     - ζ: ε_C ≤ 1.08435511000e−191 (as-run 1.0843551e−191), and DD ≤ 2.163891453e−392 (unchanged). This matches bb's
       independent recomputation (REVIEW :82).
     - DH: ε_C ≤ 1.24491008538e−191, and DD ≤ 2.484287913e−392. Both are equal to the as-run values at the printed digits.

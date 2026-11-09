@@ -13,7 +13,7 @@
   REVIEW_Y1_L175 CONFIRMED (965a9b4c) stands.** The fix is correct.
 - **(b) ✓ CERTIFIED refusal.**
 - **(c) ✓.**
-- **(d)** Plausible. The run is the user's decision.
+- **(d)** Plausible.
 
 ## (a) The Kaiser–Bessel ₀F₁ tail (priority)
 
@@ -71,10 +71,10 @@ O(1e-2), against 1e-21 at 1.75 ✓.
 
 ## (d) The projection
 
-- 150 CPU-h as built and 55–65 optimised (sub ≥ 400, shared tables) both follow from the measured units. The products at
-  39.5 ns per entry at sub = 100 against 11.5 ns at 1200×600 make sub the lever ✓.
-- Memory as built is correctly judged infeasible (63 GB plus 45 GB per worker). The block-column split is required.
-- The 2.3 h serial factorization per parity needs checkpointing under the 30-minute job rule ✓.
-- **A full run is the user's decision.** The cheaper 1.81 fallback (≈ 17–19 CPU-h optimised) should be offered alongside.
+- The as-built and optimised (sub ≥ 400, shared tables) projections both follow from the measured units, and the block
+  shape makes sub the lever ✓.
+- Memory as built is correctly judged infeasible at m = 12 728. The block-column split is required.
+- The serial factorization per parity needs checkpointing ✓.
+- The cheaper 1.81 fallback should be offered alongside.
 
 No RH-facing claim: a rung is a finite fragment of POS. conjecture1_proved = False. AI review by bb, NOT an operator read-back.

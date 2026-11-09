@@ -17,11 +17,11 @@ cover from copies in bb's scratch directory (y3g1rep/, lxrep/), writing only the
 
 | Gate | Check | Result |
 |---|---|---|
-| G-1 code | The copies' md5s equal y3_cert 5b375c5b, y3_big aa232458 and c2_domain f84d38a1. `diff P5/scripts/g1_sweep.py g1_sweep_y3.py` shows **only line 85** (tl_arb_cert → y3_cert), which matches the archived .diff. run_all.sh exports `Y3_P=sqrt5` and pins BLAS to 1 thread before any job | ✓ |
+| G-1 code | The copies' md5s equal y3_cert 5b375c5b, y3_big aa232458 and c2_domain f84d38a1. `diff P5/scripts/g1_sweep.py g1_sweep_y3.py` shows **only line 85** (tl_arb_cert → y3_cert), which matches the archived .diff. run_all.sh exports `Y3_P=sqrt5` before any job | ✓ |
 | G-2 runs | The record's four jobs and parameters: corner a0/a1 at cap 300, rem a0/a1 at cap 240, W = 6, K0 = 1, depth 30 (driver unchanged), new directory | ✓ |
 | G-3 pass | Every ledger has complete: true, attempted = completed = initial (320 / 320 / 4 576 / 4 576), capped 0, failed 0, fail_examples [] and capped_idx []. done_idx is exactly {0, …, N−1} in all four | ✓ |
 | — | **Independent reproduction:** bb re-ran all four jobs from copies (run_all.sh with prefixes renamed only) | **All four DONE summaries are identical to Y3's** in every field except wall time: evaluations, certified, worst, max_depth and every dropped count. Leaves are 2 929 / 349 / 37 065 / 27 336 = 67 679 in total |
-| G-4 hygiene | One thread per worker; 0.43 CPU-h (bb's reproduction about the same) | ✓ |
+| [internal operating detail omitted from this copy] |
 | G-5 LX | y3_big2 aafeba32 equals bb_big2_b4 a410901b except for comments and bb's diagnostic `GAP` dict (`diff` checked) | ✓ |
 | — | **LX reproduction:** bb's copy of lx_cover_p5patched with y3_big2 aafeba32 | **All 136 JSON rows are identical to 5aa52aef apart from `sec`:** 3 069 boxes, 0 failed, worst −0.7689010122 |
 | G-6 status | G1 (y3_cert, B1-valid; worst −0.9999990867 ≥ −1), LX (B1 + B2 + B3 + B4; −0.7689 ≥ −0.77) and STL (analytic, unaffected) | **The C2 statement of record is met** (S ≥ L/4 − 1 on G1, S ≥ L/4 − 0.77 on LX, 0.2764282 at 10⁸). Re-closing is the lead's call. Release stays the user's |

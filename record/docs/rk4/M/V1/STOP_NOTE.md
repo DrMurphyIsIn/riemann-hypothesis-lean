@@ -98,5 +98,5 @@ grows like 2 log T·r. So no unconditional zero-free consequence follows from it
 
 ## 6. Cost and state
 
-About 4.0 CPU-h used, including ≈ 2.2 h of VOID pre-fix runs. The budget is reached. No process is running. Waiting for the lead and
+The registered budget is reached, a large part of it on VOID pre-fix runs. No process is running. Waiting for the lead and
 bb before any memo.

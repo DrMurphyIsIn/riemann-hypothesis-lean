@@ -462,7 +462,7 @@ Not changed: the NO verdict, §1.3–1.6 (apart from labels), and §2.3.
   ([Arda checkout]). It is not yet on main.
 - (b) "Lowest zero" always means lowest with σ ≥ 0.51. Nothing is certified in 1/2 < σ < 0.51.
 - (c) Rerun after the pole guard (arb_fakes at 72470dd5f on wall2/telperion-fakes): `arb_slivers.py` now passes
-  `poles=[(1, 0)]` for the two low strips, and `out/arb_slivers.json` was regenerated with track T's venv against the
+  `poles=[(1, 0)]` for the two low strips, and `out/arb_slivers.json` was regenerated with track T's environment against the
   current branch code. Results are unchanged:
   - EP5 and EPQ2 low strips [0.51,3]×[−1/2,1/2]: winding −1 (the declared simple pole), so 0 zeros;
   - slivers [0.51,3]×[15.6,15.667] (EP5) and [0.51,3]×[7.6,7.628] (EPQ2): winding 0.

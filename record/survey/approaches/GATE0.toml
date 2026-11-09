@@ -90,7 +90,7 @@ md5_original = "22c58f43c4b40bcc72805a3bbf1fa56c"
 
 [[evidence]]
 path = "geometry/gate0/dh_diagnostic.md"
-md5_published = "b1b2c1744a7ae8b0f98ed68b841b459a"
+md5_published = "16d03d8c201337af6e809058c85b3168"
 md5_original = "961d57213597cf5cb990b0e99eb1e874"
 
 [[evidence]]
@@ -100,10 +100,10 @@ md5_original = "a197d4fd0397323ec15bf7341449937f"
 
 [[evidence]]
 path = "geometry/gate0/leeyang_approximants.md"
-md5_published = "7fb39533a9ce79175824b7cc8e3f95d9"
+md5_published = "f0b7aa4f46a9266ffdabfb83f8335358"
 md5_original = "c4e77856ff76d70d31c6baa6d0965588"
 
 [[evidence]]
 path = "geometry/gate0/weil_ladder.md"
-md5_published = "5aeb71e0e6e74d58276201e673eb32b0"
+md5_published = "6a82378130b574f272793c6a79481e20"
 md5_original = "523d724fa139e0b32f021adf5800c249"

@@ -140,12 +140,11 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 4. **Obstruction.** ":26-28 The ladder shows that positivity rungs below L of about 1.86 cannot separate zeta from Davenport-Heilbronn.
    DH has no pole and no knife edge: lambda_min is about 0.22. Going from 2L <= 1 to 2L <= 1.098 adds 10% of window and no
    information about the zeros (PR #604)." Addendum: ":62 **The binding cost is the minorant, not the head.**"
-5. **Positive results.** [atlas] None labelled. References the existing L = 1/2 certificate (":17-18 That certificate already costs 19 GB
-   of memory and 50 CPU-minutes") and KWin2_Par12.lean (":62"). Floor numbers (":50-55") are e9's 60-digit Legendre-basis values,
+5. **Positive results.** [atlas] None labelled. References the existing L = 1/2 certificate (:17-18) and KWin2_Par12.lean (":62"). Floor numbers (":50-55") are e9's 60-digit Legendre-basis values,
    unlabelled.
 6. **Kill tests.** [atlas] NONE.
 7. **What would change the verdict.** ":31 ## What would change the decision" ... ":37-38 If that split reproduces the L = 1/2 theorem
-   at well under 19 GB, it is an emitter improvement worth having. The L = 0.549 extension then becomes cheap enough to do." Addendum
+   […], it is an emitter improvement worth having. The L = 0.549 extension then becomes cheap enough to do." Addendum
    caveat: ":64 So any extension past about L = 0.53, split form or not, needs a tighter minorant first." WW-1 later cites this file as
    "The governing decision" (ww1/gates/gate0.md:135-136).
 
@@ -547,7 +546,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 6. **Kill tests.** KT53–KT57 (:110-130), restated in full (KT_INDEX.md:24 "The closed WALL-7 gate restates KT53–KT57 in full
    (wall7/gates/gate0.md:110–130)"). KT_INDEX rows KT53–KT57 (KT_INDEX.md:179-183). Hypothesis scope binding: ":16-18".
 7. **What would change the verdict.** [atlas] No section. ":148 - No mechanism toward RH survived; no new mechanism was proposed. The
-   round sharpens the map; it does not move the wall." ":257 - No next round queued; nothing starts without the user's word."
+   round sharpens the map; it does not move the wall." ":257 - No next round queued."
 
 ## 18. WALL-8 gate 0 (wall8/gates/gate0.md)
 
@@ -656,8 +655,8 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    agent limit resets, 2026-10-21) - W1: the other 26 certificates; the λ_min scans; ... - W2: the κ values, the tolerance law and the fake
    runs ...; the 4-digit anchor reproduction; Lemma 3 term by term (item 4's "two prime-free windows coupled by dE" is Lemma 3). - W3:
    Theorem W3.2's constant chase and the law fits; ...; the admissibility assumption in the radical bound; ... - Gate 3's Ritz values
-   (including the 2.3e−81 at L = 1.5)." W4 (outside the test): ":133-135 a staged pipeline re-proves KWin2's L = 1/2 window at 9.3 GB
-   instead of 19 GB, and reports a new kernel-checked full-class window 2L ≤ 1.05 (a same-session claim, not reviewed, not granted);
+   (including the 2.3e−81 at L = 1.5)." W4 (outside the test): ":133-135 a staged pipeline re-proves KWin2's L = 1/2 window […],
+   and reports a new kernel-checked full-class window 2L ≤ 1.05 (a same-session claim, not reviewed, not granted);
    2L ≤ 1.07 and 2L ≤ 1.098 are in progress. Local commits on lean/kwin3-window-log3."
 6. **Kill tests.** KT-WW1 v2 (:55-58): "Provisional label KT-WW1; to be numbered at the next KT index cut." Now KT66 (KT_INDEX.md:192).
 7. **What would change the verdict.** ":126-129 An inequality on Λ over [1, e^{2L+2δ}], from multiplicativity and integrality alone,
@@ -899,8 +898,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    cloud session [session id] (the "Riemann contrarian session"), relayed by the user (RELAY_RECORD_2026-10-19.md
    467e8b15 ...); bb did not see them produced." Reviewer records cited: REVIEW_ITEM5_RELAY_2026-10-19 ea4a9375 (:12), REVIEW_PLAN_CE1
    361b8607 / bd5f99a6 / 98061b6a (:19-20), REVIEW_LR 40f24667 (:51), REVIEW_TC 54e75f98 (:114), REVIEW_FOLLOWUP_ODLYZKO 0599d935 (:122).
-   Deposit: the gate's own note reads ":143-144 a data deposit is staged at ce1/release/ce1_window_H0_v1/ for the user's
-   review, nothing uploaded"; [atlas] per bb (REVIEW_SYN1.md:137, outside the gate) the deposit is since published, "Zenodo
+   Deposit: the gate's own note reads ":143-144 a data deposit is staged at ce1/release/ce1_window_H0_v1/ […], nothing uploaded"; [atlas] per bb (REVIEW_SYN1.md:137, outside the gate) the deposit is since published, "Zenodo
    10.5281/zenodo.23486196, verified by bb, REVIEW_DEPOSIT e0ad709d".
 2. **Verdict.** ":11-14 **No counterexample (no C1, no C2).** The round's outputs are a region statement B (C4), a certified window (C3)
    and a table of detection horizons, each in the scope stated below. KT-CE1 item 5 (bb, REVIEW_ITEM5_RELAY_2026-10-19 ea4a9375): C3
@@ -934,7 +932,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    (:22-25); ":27 **Clause that fired:** the first: A1 stated B, A2 certified its production window (reproduced by bb, item 5), A3
    filled its table. No C1/C2."
 7. **What would change the verdict.** [atlas] No section. Implicit: the stop rule's second clause, ":25 or earlier, at a claimed C1/C2,
-   which stops everything and goes to the user." Open items: ":126-130 **F4 (to the user first; not to leave the team):** in arXiv v2 of
+   which stops everything." Open items: ":126-130 **F4:** in arXiv v2 of
    Yang's paper the proof of Cor. 1.2 does not cover log γ ∈ (45.594, 50.132)"; and the "## Not established" list (:110-135), which includes
    ":134-135 Equivalence theorems for Li, Robin, Nicolas, Riesz, Hardy–Littlewood read at source (CITED-SECOND); horizon theorems for Robin,
    Lagarias, Nicolas (NOT FOUND); Oesterlé at source (unpublished)."
@@ -1008,7 +1006,7 @@ column is [atlas].
 | 11 | cx1:95 | "**Theorem T1 (X1a, X3, W3 C1; RECORDED; both ends re-certified by bb).**" | WW-1 W3 | WEAKER-IN-SOURCE; a list of T1's inputs; "C1" does not occur in the WW-1 gate, where W3 appears only as Theorems W3.1/W3.2 (ww1:77, :82) |
 | 12 | cx1:123 | "the sieve identity is W2's S_sieve, vacuous" | WW-1 W2 | SUPPORTED |
 | 13 | cx1:126-127 | "**Theorem (PROVED-sketch modulo W3.2's admissibility; unconditional; not ζ-specific)**" | WW-1 W3 Theorem W3.2 | WEAKER-IN-SOURCE; a dependency on an unverified hypothesis, not a reduction: ww1:82-83 "(PROVED modulo admissibility of Φ and h_L)", ww1:120 "the admissibility assumption in the radical bound" under "Not verified" |
-| 14 | ww1:133-136 | "a staged pipeline re-proves KWin2's L = 1/2 window at 9.3 GB instead of 19 GB, and reports a new kernel-checked full-class window 2L ≤ 1.05 (a same-session claim, not reviewed, not granted) ... The governing decision is gates/kwin2_one_prime_decision.md (2026-10-11)." | KWin2 decision | WEAKER-IN-SOURCE; engineering lineage "outside the kill test" (ww1:131) that "carries no information about the zeros" (ww1:133); not an obstruction relation |
+| 14 | ww1:133-136 | "a staged pipeline re-proves KWin2's L = 1/2 window […], and reports a new kernel-checked full-class window 2L ≤ 1.05 (a same-session claim, not reviewed, not granted) ... The governing decision is gates/kwin2_one_prime_decision.md (2026-10-11)." | KWin2 decision | WEAKER-IN-SOURCE; engineering lineage "outside the kill test" (ww1:131) that "carries no information about the zeros" (ww1:133); not an obstruction relation |
 | 15 | ww1:84 | "The fitted law ln λ_min ≈ −(9 ± 1)·L e^{2L} is COMPUTED and CONJECTURED; the earlier exp(−57L²) and exp(−57.4L) are local tangents of it" | no gate named by WW-1 | UNSUPPORTED; WW-1 names no gate; hodge1:23 reads "roughly like exp(-57 L^2)" and next:17 "exp(10.6 − 56L²)", neither of which is the "exp(−57.4L)" form, which appears in no gate; the relation is "local tangents" of a COMPUTED and CONJECTURED fit. v1's "→ HODGE-1 / next" was the atlas's inference |
 | 16 | ww1:73 | "Davenport–Heilbronn 1.75 (−7.17e−21, gate 3's vector re-certified; gate 3's onset 1.710–1.715 is COMPUTED)" | obstruction-paper gate 3 / KT4 ("DH's form first fails at L ≈ 1.713", KT_INDEX.md:130) | SUPPORTED |
 | 17 | qc1:102 | "its lattice hull has toric Riemann–Roch but L_Q(m) ≠ Ψ(x^m, y), so degree is tied to scale (FF-1's piece (i) again)" | FF-1 missing piece (i) (ff1:91-92; "a literature survey result, not a theorem", ff1:91) | SUPPORTED |

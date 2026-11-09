@@ -59,17 +59,17 @@ source = "scale1/gates/gate0.md §Phase 1, J (Route J: Weil's Jacobian proof, an
 
 [[evidence]]
 path = "scale1/B/similitude.md"
-md5_published = "b503d920c846ce1f68d0d09825c2d096"
+md5_published = "8998fbeb0afacccd2930e2827d81190a"
 md5_original = "0b526fbbfa5fbcea587344418d5fd446"
 
 [[evidence]]
 path = "scale1/J/jacobian.md"
-md5_published = "a99af529be045c47dcdfbf324fe1d8d1"
+md5_published = "80dd475ab266ad4b406cdb2cf672d4b5"
 md5_original = "a57d055c6636ac784bc0e869baae063d"
 
 [[evidence]]
 path = "scale1/PLAN.md"
-md5_published = "74807643b355d4c6478798ab15d9192b"
+md5_published = "a9fb653a01f17d5dcee55851ac7cc6e1"
 md5_original = "45bc669a66b1961b8b8a49c7b7943e7b"
 
 [[evidence]]

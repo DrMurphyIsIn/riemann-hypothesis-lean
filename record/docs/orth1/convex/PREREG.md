@@ -1,6 +1,6 @@
 # PREREG: ORTH-1 track "convex" (geodesic convexity source), 2026-11-05
 
-Agent orth1-convex (Fable). RULES.md 21e04f36 and PLAN.md 653a920c bind. conjecture1_proved = False.
+Agent orth1-convex. RULES.md 21e04f36 and PLAN.md 653a920c bind. conjecture1_proved = False.
 Written BEFORE any computation. Never edited afterwards (amendments, if any, go to PREREG_AMEND.md).
 
 ## 0. Status of the track when this is written
@@ -31,7 +31,7 @@ Since the basis is L2-orthonormal (G = I up to Arb width), lam_min(H_E) = lam_mi
 
 Parameters: prec 512 bits; kind "leg"; zeta: L in {0.5, 1.0, 1.5}, N = 16, gam = 0; DH: L in {0.6, 1.95}, N = 24,
 gam = 0 at L = 0.6 and gam = 85.70 at L = 1.95 (the record's modulated class, ladder section 1).
-Cost bound: < 10 CPU-minutes, 1 process.
+Cost bound: < 10 CPU-minutes.
 
 ## 2. Predictions (each can fail) and what falsifies them
 

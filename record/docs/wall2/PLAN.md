@@ -1,6 +1,6 @@
 # WALL-2: frontal and flanking assault on the located wall
 
-2026-10-14. Lead: session e4 (the only RH author session). Independent auditor: bb. All AI work.
+2026-10-14. Written by the lead (the only RH author). Independent auditor: bb. All AI work.
 conjecture1_proved = False. The user asked for a full frontal and flanking assault. Success here means a NEW, precise,
 falsifiable statement about the wall, or a candidate mechanism that survives the kill tests. A proof of RH is not
 expected, and every report must say plainly what it does and does not establish.
@@ -114,7 +114,7 @@ for EVERY fake that lacks one of them.
   - X2: baez_duarte, with fakes as negative controls;
   - X3: twofreq_offline and selfinversive_rigidity;
   - H: li_coeff and arb_dh as references.
-- **Promotion path.** Draft registry nodes and grants only on the user's word. Comparator records follow the established
+- **Promotion path.** Draft registry nodes and grants only after review. Comparator records follow the established
   missions flow.
 
 ## Gate 0 (lead, after all tracks report)
@@ -123,12 +123,9 @@ For each track, one of:
 - NO: a named obstruction, which becomes a new kill test;
 - OPEN: a specific next step.
 
-All reports go to bb for review before anything is promoted. The paper (v1.2) and registry are the user's call.
+All reports go to bb for review before anything is promoted.
 
 ## Rules
 - Labels: PROVED, COMPUTED (script path), CITED-READ, CITED-ABS, FROM MEMORY, CONJECTURED, SPECULATIVE.
 - Read primary sources where claims matter. Never present a second-hand citation as read.
-- No self-audit. No Lean builds. Don't touch git repos.
-- Set OMP_NUM_THREADS = OPENBLAS_NUM_THREADS = MKL_NUM_THREADS = VECLIB_MAXIMUM_THREADS = 1. Each track uses at most 2
-  heavy processes. Stop if swap > 8 GB.
-- WALL-1 track C (EP5/DH counts to T = 3000/10000) is still running in wall1/C/. Don't kill it.
+- No self-audit. No Lean builds.

@@ -202,7 +202,7 @@ Notation:
 - The thing that breaks Bohr-torus translation invariance here is the archimedean chirp M_t (F1). That same chirp is
   what destroys the crystal at t > 0.
 
-**Numerical check (COMPUTED; mpmath, 1 core per run, ~6 min).**
+**Numerical check (COMPUTED; mpmath).**
 - Files are in R2/calc/:
   - decryst.py (md5 4ddfada207118de1be34fe8f995ae6e4);
   - analyse.py (4e5a9451118ec1ee2fb917e81f7a64ea);
@@ -353,7 +353,7 @@ de Branges–Lagarias/Laguerre–Pólya reformulation (FROM MEMORY for that lite
    - the almost-periodic-to-zero step.
 
    A gap in any of these falsifies (b).
-2. **Larger-height Bragg check (≈ 1 core-hour).** Rerun decryst.py at t = 0.4 on x ∈ [1000, 1100], at ~250 digits
+2. **Larger-height Bragg check.** Rerun decryst.py at t = 0.4 on x ∈ [1000, 1100], at ~250 digits
    (|H_t| ~ e^{−πx/8}).
    - Prediction for the n = 2 ratio: e^{0.048}·2^{−0.2·Re α} ≈ **0.77** (with Re α ≈ ½log(x/4π) + O(1/x) ≈ 2.21).
    - Prediction for the n = 3 ratio: e^{0.121}·3^{−0.2·Re α} ≈ **0.69**.

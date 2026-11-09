@@ -3,7 +3,7 @@
 Binding: orth1/RULES.md 21e04f36; orth1/PLAN.md v2 3952943d (KT-ORTH1 v2 §3 IN FORCE, items 0–8, early stops (a)/(b); v1
 653a920c was the version read at launch); the lead's PREREG_LEAD.md 93b0a9e0 (class D, tests T-D1/T-D2); CORE.md v18.3;
 KT_INDEX.md v.16. Pre-registration: PREREG.md d7f8b8c2 (written before the proofs and the computation; unchanged). Script:
-scripts/defect_run.py feaf4aff → out/defect_run.txt 2d79fcc1 (flint 0.9.0, 1 process, 0.1 s). conjecture1_proved = False.
+scripts/defect_run.py feaf4aff → out/defect_run.txt 2d79fcc1 (flint 0.9.0). conjecture1_proved = False.
 Nothing here is progress on RH.
 
 ## 0. Summary (the verdict in five lines)
@@ -134,7 +134,7 @@ Predictions P1–P5 of PREREG d7f8b8c2: ALL CONFIRMED, none falsified.
     | W_T (0 < T < 1) | same prime side for every T (T enters only through the archimedean factors T^{s−1}, T^{−s}): PASS | (iv) NOT failed at DOM or anywhere: (iv) FAILS |
     Reading: the support criterion is an Euler-product detector (it separates DH/EP5 from ζ/ζ_K exactly at the Euler product) and
     carries no information about zeros (it cannot distinguish the RH-false W_T from the RH-true W). Clause (v): not reached.
-Cost: 0.1 s CPU (PREREG budget < 0.1 CPU-h).
+PREREG budget: < 0.1 CPU-h.
 
 ## 5. Obstruction map (PLAN §2; declared in PREREG §2, outcome here)
 
@@ -183,7 +183,7 @@ ideals) the defect Gram is supported on principal prime-power ratios and so diff
 at n = 6" (Λ_{EP5}(6) = 2 log 6 ≠ 0 while the defect Gram has no entry at a ratio that is not a prime-ideal power; (2) = 𝔭₂², (3) =
 𝔭₃𝔭₃′ in ℚ(√−5)); on the all-ideals target (ζ_K) the support passes and the c-continuum gap remains: a named FAIL on EP5, no false
 PASS. 6. Pre-registration: PREREG.md d7f8b8c2 written before the proofs and the run; P1–P5 reported as registered (§4). 7. No
-collapse: FAIL (KT1 twice). 8. bb: not yet; governance: nothing leaves the team.
+collapse: FAIL (KT1 twice). 8. bb: not yet.
 **Gate default NO stands. Verdict: NO.**
 
 **Early stop (a) — sub-classes closed, with the hypotheses stated in PREREG.md before the proofs (P1, P2, P3):**

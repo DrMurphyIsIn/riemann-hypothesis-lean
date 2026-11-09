@@ -6,7 +6,7 @@ and §0 item 4 (the object was built from B §5.3 as it stood at revision 2, md5
 split as in B revisions 4–5; B's version of record: see the WALL-8 gate). Criteria: [auditor's tree]/review_wall8/CHECKLIST.md
 T1–T6. Sieve X = 10⁹ (headline; D1's scale) and X = 4·10⁹ (extension, PP seeds 1–3 and one control); selection and residue
 to X_A = 8·10⁹. Three seeds for PP, two for each control. Python /usr/bin/python3 (3.9.6, numba 0.56.4, the interpreter the
-D1 pipeline's `py39` numba caches were built with); BLAS pinned to one thread in every script.
+D1 pipeline's `py39` numba caches were built with).
 Revision 2 (2026-10-15): bb REVIEW_GATE.md T-N4..T-N9 applied (§7 and §6 re-derived per bb's correction to T-N1, with the
 matching lines of §0 and §8); pre-edit copy `out/pp_check_pre_rev2.md`, md5 cc7492fb5cc11a02d140dc9ed306eb12. History in §9.
 Revision 3 (2026-10-15): bb REVIEW_GATE.md Round 2 applied (T-R2-1: PP(γ₁)'s labels split as in B revision 4; bb's
@@ -115,7 +115,7 @@ unlike D1's BDR runs, no block has to be excluded for residue drift; slopes use 
 with D1's loops extended to m ∈ {0, 1, 2, 3}; D1's `stats` kept verbatim (sup over x just before/after each integer, rms
 of E(n + ½) over the block) plus values of E and M on the log-uniform grid x_j = 2^{20 + j/256} for the projections.
 Error hunt: a ∗ μ = δ exactly for random m ∈ {0,…,3} on 400 primes, n ≤ 2·10⁴; a(n) agrees with brute force for n ≤ 3000;
-the unselected run gives N(x) = ⌊x⌋ exactly. Run time 13 s per object at 10⁹, 55 s at 4·10⁹; swap stayed at 0.
+the unselected run gives N(x) = ⌊x⌋ exactly.
 
 **Slopes** as in D1: least squares of log(stat_k) on k log 2 over blocks 16..K−1 ("16+") and 22..K−1 ("22+"). Ratios
 stat_k / x^θ use x = 2^{k+1} (D1's convention).

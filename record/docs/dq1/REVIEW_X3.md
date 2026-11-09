@@ -255,8 +255,7 @@ X3's three parts against KT17(c):
 KT75 is the positivity-ceiling test: Lax–Phillips reaches Re w ≥ 1. The Heegner edge is the cusp-dominance test, a different
 mechanism, so folding into KT75 would mis-file it.
 
-**Recommendation.** No new number. Add an annotation to the KT17 row, citing X3 §2–4 and this review (user-approved
-KT_INDEX edits only; the user's call). In the KT75 row, cross-reference that the CM-period escape is height-bounded by KT17(c).
+**Recommendation.** No new number. Add an annotation to the KT17 row, citing X3 §2–4 and this review. In the KT75 row, cross-reference that the CM-period escape is height-bounded by KT17(c).
 X3's §7.1 escape clause should cite corrected Lemma W (R2), and X3 §7.1 and §9 should cite KT17(c).
 
 ## 8. Lean §8 and the Telperion emit

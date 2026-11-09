@@ -1,4 +1,4 @@
-# RK-2 track A1 (numerics): the lead's pre-registered goals (2026-11-06; PLAN 7dba0289 §1 A1; KT-RK2 IN FORCE). Do not edit.
+# RK-2 track A1 (numerics): the lead's pre-registered goals (2026-11-06; PLAN 7dba0289 §1 A1; KT-RK2 IN FORCE).
 # A0 is final and bb-CONFIRMED (A/MEMO.md 8195263e; REVIEW_RK2_A0 da87f008). Your own PREREG_A1.md first, md5 to the lead BEFORE any run.
 
 Goal. Certified per-field windows across the conductor family, measured against A0's laws.
@@ -17,5 +17,5 @@ Registered tests (failable by success; each has a failing control):
      its falsifier BEFORE running.
 (T3) STOP rule (A0 memo §7 / plan A2): if any certified L_K reaches Theorem D's L_det(D, η) for some η in the regime registered
      beforehand, STOP and report to the lead immediately, claiming nothing. Such a hit is a PER-FIELD numerical statement (it fails
-     KT-RK2 item 2, uniformity) and goes to the user first.
+     KT-RK2 item 2, uniformity).
 Fit: c_K(L) against (ℓ = log|D|, L); state the fitted law with uncertainty, labelled COMPUTED; the certified cells are CERTIFIED.

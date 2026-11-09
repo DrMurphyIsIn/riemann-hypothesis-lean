@@ -1,7 +1,7 @@
 # REVIEW_X1_PILOT: bb's independent re-run of X1's L = 1.0 full-class pilot (gate for the L = 1.15 run)
 
 2026-10-31. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. Every run was a copy of X1's code in bb's scratch directory,
-with output to the scratch directory. No X1 file was written. BLAS was pinned to 1 thread, and each run used ≤ 4 workers and ≤ 2 CPU-minutes.
+with output to the scratch directory. No X1 file was written.
 
 **Object.** X1/memo.md **58b92cf86612d85cfe26ff04c1076745** (§14, §0 item 00).
 - Pilot script out/x1_pilot_as_run_L1.0.py 583c9eda, library out/x1_pilot_lib_as_run_L1.0.py baad6871, result
@@ -14,7 +14,7 @@ with output to the scratch directory. No X1 file was written. BLAS was pinned to
 
 | check | result |
 |---|---|
-| (1) Re-run of the as-run pilot (583c9eda + baad6871), L = 1.0, 4 workers | **Bit-identical** to X1's result: all 108 non-timing fields equal. Certificate: full class ≥ **4.216965024183777e−30** (even), odd ≥ 1.0592537251762774e−26. 63 CPU-s |
+| (1) Re-run of the as-run pilot (583c9eda + baad6871), L = 1.0 | **Bit-identical** to X1's result: all 108 non-timing fields equal. Certificate: full class ≥ **4.216965024183777e−30** (even), odd ≥ 1.0592537251762774e−26. |
 | (2) Re-run of X1's iterated Schur at L′ = 1.3 (M = 1600, 600 iterations), X1's functions | schur_upper_arb = **3.2339700800620377**, matching x1_schur_iter_scan.jsonl. The pilot uses 3.233970080062038 (rounded up) ✓ |
 | (3) **Independent** Schur evaluator (bb's own code, mpmath dps 50, no flint, no X1 code) on X1's final weight | sup (Pw)/w = **3.2339700800620374806**, which is ≤ (2) ✓. Λ(n) is computed independently (n ∈ {2, 3, 4, 5, 7, 8, 9, 11, 13}). All 30 400 sub-intervals are decided (minimum breakpoint gap 1.14e−5), and every cell assignment is decided with a 1e−40 margin. L is taken as double(1.3) ≥ 13/10, so by monotonicity this bounds λ_max(P_{13/10}) |
 | (4) Verified Cholesky (lib.chol_floor), read | **Sound.** A midpoint Cholesky L of G − cI; LLᵀ is enclosed exactly in Arb; the residual R is G − cI − LLᵀ with ball entries. Weyl gives λ_min(G) ≥ c − ‖R‖₂ ≥ c − n·max\|R_ij\| for every symmetric matrix in the balls |

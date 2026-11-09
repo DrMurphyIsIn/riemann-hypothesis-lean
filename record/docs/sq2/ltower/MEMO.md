@@ -257,7 +257,7 @@ finite-rank level pairing converging to −R_K; CM λ-towers give finite rank (�
 
 - PREREG.md 68d492d8d71ee1060785a5278914d179; PREREG_AMEND.md 6923e1546c61abb629bbbcd752de300e (both unchanged after writing).
 - MEMO.md rev. 2 (after bb REVIEW_SQ2_LTOWER a68419cc); pre-edit copy memo_pre_bb_f6a0a1b2.md (md5 f6a0a1b2531a09e91e0194cf69767889).
-- scripts/ltower_exact.py (sympy, exact; ~10 s), out/ltower_exact.json (P1: identity on 200 random pairs ×3 rings, primitive rank 2,
+- scripts/ltower_exact.py (sympy, exact), out/ltower_exact.json (P1: identity on 200 random pairs ×3 rings, primitive rank 2,
   max eigenvalue 0; P3: Theorem O identity and the scalar action, k ≤ 4 ×3 rings: all True).
-- scripts/ltower_floor.py (python-flint 0.9.0, prec 200; < 1 s), out/ltower_floor.json (Parts A, B certified; Part C computed).
-Cost: 2 CPU-min total (far below the 10 CPU-h budget); one alphaXiv read (Yuan–Zhang 1304.3538); no Lean, no subagents.
+- scripts/ltower_floor.py (python-flint 0.9.0, prec 200), out/ltower_floor.json (Parts A, B certified; Part C computed).
+One alphaXiv read (Yuan–Zhang 1304.3538); no Lean.

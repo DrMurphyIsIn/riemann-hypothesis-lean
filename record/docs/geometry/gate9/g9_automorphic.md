@@ -2,7 +2,7 @@
 
 2026-10-13. Agent g9-automorphic. AI work, not reviewed. conjecture1_proved = False. Nothing here is progress on RH.
 Scripts and outputs: `gate9/automorphic/` (`a1_split_lengths.py`, `a2_tate_weil.py`,
-`a3_fibre_weil.py`, each with `*_output.txt`; BLAS pinned to 1). Labels: PROVED (argument given here, or a standard
+`a3_fibre_weil.py`, each with `*_output.txt`). Labels: PROVED (argument given here, or a standard
 result cited), COMPUTED, CONJECTURED, SPECULATIVE. Citations marked "from memory" were not re-checked this session.
 
 ## Verdict table

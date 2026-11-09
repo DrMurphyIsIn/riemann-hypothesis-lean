@@ -604,8 +604,7 @@ supported perturbations, nothing about existence, and nothing about RH (bb's sco
   the domain.
 - Nothing here passes or fails KT-CX1 v2; nothing here is a kill-test candidate. conjecture1_proved = False.
 
-## 8. Reproduce (python3 3.9.6, numpy 1.23.5, scipy 1.13.1, mpmath 1.3.0, python-flint 0.6.0; BLAS pinned to one thread in
-every process; at most 8 processes at any time; all under `cx1/X5/out/`)
+## 8. Reproduce (python3 3.9.6, numpy 1.23.5, scipy 1.13.1, mpmath 1.3.0, python-flint 0.6.0; all under `cx1/X5/out/`)
 
 | script | does | writes |
 |---|---|---|
@@ -620,8 +619,7 @@ every process; at most 8 processes at any time; all under `cx1/X5/out/`)
 | `x5_gauss_model.py` | gate-3's Xi e^{a r^2} model against the computed nu_2, refitted a | `gauss_model.txt` |
 | `x5_summary.py`, `x5_tables.py` | the N-convergence summary and the Markdown tables of this memo | `summary.txt`, `tables.md` |
 
-Timings: matrices 12 s (N = 96), 36 s (128), 67 s (160) per window; chords 15-50 s (96), 1-3 min (128), 5-12 min (160) per window;
-certificates 1-4 s each. Imports from `ww1/W1/out` and `gate0/weil_ladder` are read-only.
+Imports from `ww1/W1/out` and `gate0/weil_ladder` are read-only.
 
 ## 9. Label summary
 

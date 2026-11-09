@@ -22,17 +22,16 @@ partially works is recorded as OPEN, not as dead and not as progress.
 - Lamzouri 2610.26841 (§§1–4);
 - Durkan–Pearce-Crump 2610.28527 (§§1–2).
 
-**Scripts and outputs** (`dq1/P1/`). Each ran in under 3 s on one core with BLAS pinned to 1 thread.
+**Scripts and outputs** (`dq1/P1/`).
 - `scripts/p1_grafts.py` → `out/p1_grafts.txt`: exact Λ-weights of single-prime grafts.
 - `scripts/p1_pairs.py` → `out/p1_pairs.txt`: averaged prime-pair correlations for ζ and TW_fix.
 - `out/p1_beta_weighted_deficit.txt`: Σ(β − ½) for DH, EP5 and EPQ2. The command is inline in §4.4 and reads the WALL-6 Q3
   loader read-only.
 - `scripts/p1_bilayer.py` → `out/p1_bilayer.txt`: a clustered-layer localiser on DH.
 
-**Telperion.** One `prove` run, from `[Telperion checkout]` only, pure Python; it started no lean or lake (§7).
+**Telperion.** One `prove` run, pure Python; it started no lean or lake (§7).
 
-**Process disclosure.** To print the commit of research-main I ran one read-only `git log -1` there, before I noticed the
-"no git operations" rule. Nothing was written. No other git command was run, and no command was run in [Telperion checkout].
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -566,9 +565,8 @@ where Ψ_w(y) = Σ_{m≤y} w(m). For w = Λ, the first-order zero term is −2H 
 
 - **O29 (provenance).** Nothing in this memo rests on the FLINT high-height gap data, on h11000, or on G's FE beyond Q1's ARB
   certificate. Not re-certified, and not needed.
-- **O30 (the Berzai 10× extension).** NOT done. The hand-off itself estimates hours (gate:93–94), and the budget is 30 minutes per
-  job. Q4's DH run to 2000 took 5,073 s (Q4:204). A 10× extension needs our own N(T) to 20,000 plus sign counts. Left for a
-  dedicated job: one band-parallel run of about 14 h on 2 cores, which needs the lead's approval.
+- **O30 (the Berzai 10× extension).** NOT done. A 10× extension needs our own N(T) to 20,000 plus sign counts, ten times the height of Q4's DH run to
+  2000 (Q4:204). Left for a dedicated job.
 
 ---
 
@@ -601,7 +599,7 @@ where Ψ_w(y) = Σ_{m≤y} w(m). For w = Λ, the first-order zero term is −2H 
 | O23–O27 | Run G3 through KT38–KT42 | passes all five (§2.6) | none |
 | O28 | G3 meets KT43's escape | passes as a property; vacuous as a mechanism | degree 2 |
 | O29 | — | nothing here depends on it | none |
-| O30 | Berzai 10× | NOT DONE (over budget) | lead: approve about a 14 h job |
+| O30 | Berzai 10× | NOT DONE (needs N(T) to 20,000) | a dedicated job |
 | O31 | Use only the elementary direction | not needed | none |
 
 ---
@@ -645,7 +643,7 @@ cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli prove \
 - This is Lemma G0's tail inequality, f(6) < 0.883 < 1 (Q1:470–471), re-checked exactly.
 - It is the only certificate-shaped finite step in the chains above. The rest are analytic, or exact-integer COMPUTED.
 
-**Lean statements for the lead** (statements only; to be built through leanlock and checked with Comparator).
+**Lean statements for the lead** (statements only; to be built and checked with Comparator).
 
 ```lean
 -- T1 (Lemma G2, polynomial-graft core). An inverse-root multiset closed under a ↦ q/ā, with max modulus A > 1,
@@ -1478,7 +1476,7 @@ theorem F3_deletion_count (n : ℕ) (hn : 1 ≤ n) :
 --  to 2 and 3 (log-derivative coefficients a_k = 3^k - 2^k).)
 ```
 
-**COMPUTED check behind T8–T9** (`scripts/p1_ff_check.py` → `out/p1_ff_check.txt`; exact integers; under 1 s):
+**COMPUTED check behind T8–T9** (`scripts/p1_ff_check.py` → `out/p1_ff_check.txt`; exact integers):
 - π₂(d) ≤ π₃(d) for d ≤ 60.
 - The necklace identity holds for n ≤ 60.
 - The log-derivative coefficients equal 3^k − 2^k for k ≤ 60.

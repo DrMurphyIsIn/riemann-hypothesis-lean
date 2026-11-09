@@ -16,4 +16,4 @@
 2026-11-06 15:24:32 A1 PREREG_AMEND_A1b 63b622b6c785c136adac9f35d572d6b1 (mtime 15:24:22) received before any rerun; bb conditions 1-5 adopted
 2026-11-06 15:46:06 A1 PREREG_AMEND_A1c 4d6f3d30e60a5b92d45f1e46132e3045 (mtime 15:45:51) feasibility, before governed cells: T1 rerun PASSED after A1b (-45208, -121972 at c=0.9 est, labelled shift fallback; -261627, -424708 at 0.99); OVER_CAP beta fallback, beta-capped pairs = UNDECIDED; K-3163 L=0.34 design crash (empty comb) rerun, STOP if it fails
 2026-11-06 16:16:19 A1 STOP #2 (own-code crash in AMEND_A1c: empty-comb cell -3163 L=0.34, H3 guard A>=lambda); STOP #1 resolved; T1 48/48, T1-O 28/28; T3 no hit; H_lead window clause FALSIFIED, H_A1 HIT; memo 5c34b07e
-2026-11-06 16:16:39 A1 PREREG_AMEND_A1d eaa36e70e3c02b8d14fa071b1879b51f (mtime 16:16:31) received before runs: empty-comb fix + 8 contrast reruns, cap 0.5 CPU-h
+2026-11-06 16:16:39 A1 PREREG_AMEND_A1d eaa36e70e3c02b8d14fa071b1879b51f (mtime 16:16:31) received before runs: empty-comb fix + 8 contrast reruns

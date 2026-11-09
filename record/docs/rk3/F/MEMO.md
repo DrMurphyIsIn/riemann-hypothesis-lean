@@ -70,7 +70,7 @@ quotient of an exact rational vector as a ball < 0) · COMPUTED (mpmath float, u
      suffices: counterfeit (c) obeys Hasse–Weil for every m ≤ 27, well past genus⁴, and is still negative (bb R-1).
    - Over Spec ℤ, rationality with finitely many eigenvalues has no analogue on record (orth2/tensor N2), and nor does the F_{q^r}
      tower at fixed genus on record (FF-1 gate0.md :91–93).
-8. **Cost.** gp 13 s; Arb/mpmath about 2.5 CPU-min in total (p1 33 s, cert 37 s, fake search ≈ 90 s, inert 5 s). Disk under 1 MB.
+8. **Cost.** Far inside the registered budget.
    No gp or python process left running.
 
 ---
@@ -339,7 +339,7 @@ over ℚ (CITED-RECORD ww1 W3.2, memory), where the "rank" is infinite.
 | 4 Detection | In FF detection is EXACT, not W1C: any off-circle w makes T_M indefinite for some M (F-2 converse). Certified at M = 2–6 for every control. W1C's Theorem A is not used, so not scored. |
 | 5 Calibration | Closure rule by hypotheses: DH, EP5, TW, G, Weng, BDR are number-field objects and outside this track's class, not run. The FF counterpart of CORE (i)–(v): genuine curves certified at every L, counterfeits refused at the Weil step (P6, including an in-class and a Hasse–Weil-blind one). Minimal pair (vi): (G2F3, FF fake) share c₁, c₃, c₄ and N_1 = 2 and are separated at M = 3, where the fake goes negative while G2F3 stays positive to L = 2.197 and nonnegative beyond. FF fake is refused at the trivial bound as well. |
 | 6 Known limits | Consistent with Weil/BS (a theorem being checked). Nothing beyond VK is claimed for ζ. AH and (Phase) are not engaged. Within FF, F-3/F-4 are the analogues of RK-2 Theorem O and H Theorem O_T. |
-| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK3_F 80e10172. Nothing leaves the team without the user's word. |
+| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK3_F 80e10172. |
 
 **Gate: NO (for ζ).** Positive control: PASS.
 
@@ -392,5 +392,4 @@ over ℚ (CITED-RECORD ww1 W3.2, memory), where the "rank" is infinite.
   - fake.out 64d73510, fake_search.json 5c6a6983, fake_cert.json 4b1122ec;
   - inert.out 59b0a3fa, inert.json 640390db.
   - DONE files: p1.DONE, cert_AB.DONE, fake.DONE.
-- **Environment:** python-flint 0.9.0 + mpmath 1.3 ([local venv]), PARI/gp (exited via quit), BLAS threads 1,
-  1 worker.
+- **Environment:** python-flint 0.9.0 + mpmath 1.3 ([local venv]), PARI/gp.

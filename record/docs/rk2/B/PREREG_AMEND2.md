@@ -17,4 +17,4 @@ Predictions (fixed now):
 - E1. At least one extension D has a CERTIFIED real zero β ∈ (½, 1); real zeros appear exactly above some threshold Im τ = y*,
   with y* ∈ (3.6, 6.0), monotonically (every D with Im τ > y* in the set has one, none below).
 - E2. For the real-zero pairs, P3 (L_w ∈ [0.5, 2.5]), P4 and P5 apply unchanged.
-Cost cap for the extension: 1 CPU-h of the 4.
+A cost cap applies to the extension.

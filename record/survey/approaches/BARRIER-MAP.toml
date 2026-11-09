@@ -34,12 +34,12 @@ source = "core/laneB/b2/BARRIER_MAP.md §4"
 
 [[evidence]]
 path = "laneB/b1/CORE_DELTA_v18_4.md"
-md5_published = "9cefa5d1cb95310cc18b45fb91513a80"
+md5_published = "0fd0bc8c83828b3606cfcbb65a096f53"
 md5_original = "9cefa5d1cb95310cc18b45fb91513a80"
 
 [[evidence]]
 path = "laneB/b1/MEMO.md"
-md5_published = "ae530897c0b21c8676a2d06609ad52d9"
+md5_published = "f96a5c29729a5cc25bf1f623e1e6d90f"
 md5_original = "494a75a12ce7dc892b2a436d4c9b2ada"
 
 [[evidence]]
@@ -54,7 +54,7 @@ md5_original = "d73ef91e4450cff6211530e5cff8334e"
 
 [[reviews]]
 path = "laneB/b1/REVIEW_CORE_DELTA_v18_4.md"
-md5_published = "be77b755b5aa4234576ef0afe8bd5e8e"
+md5_published = "430d27007da5db661108405a46b69725"
 md5_original = "28553ba36d647975ca2843ab98e30917"
 
 [[reviews]]

@@ -15,7 +15,7 @@ AI work, not reviewed. No Lean, no git. Written only under `next/abs/`.
 
 Labels:
 - PROVED: an argument given here, or a standard textbook fact with the reason stated.
-- COMPUTED: script `scripts/abs1_sphere.py`, output `out/abs1_sphere.txt`. It runs with `[local engine dir]/venv/bin/python`, BLAS pinned, mpmath at 30 digits, in about 5 s.
+- COMPUTED: script `scripts/abs1_sphere.py`, output `out/abs1_sphere.txt`. It uses mpmath at 30 digits.
 - CITED-READ: read in the primary text saved in `refs/`, with the location given.
 - UNVERIFIED: from memory.
 - CONJECTURED.

@@ -20,7 +20,7 @@ source = "geometry/gate0/connes_consani_map.md §Correction"
 [[established]]
 text = """KWin2_BridgeHeavy.weil_positivity_window_half: full-class Weil positivity past p = 2, for 2L ≤ 1 (floors 4.5e−6 at L = 9/20 and 3.5e−7 at L = 1/2); separately, PoleFree2 gives the pole-free class to L = 5493/10000 (HODGE-1, PR #710)."""
 label = "CERTIFIED"
-scope = """kernel-checked certificates; the L = 1/2 certificate costs 19 GB and 50 CPU-minutes; on main at fed5a6159; a heavy module, not in CI, not registered or granted (obstruction/CLAIMS.md K1, 'not counted'); no comparator or grant record in these documents; the pole-free window is recorded under HODGE-1"""
+scope = """kernel-checked certificates; the L = 1/2 certificate is a heavy module; on main at fed5a6159; a heavy module, not in CI, not registered or granted (obstruction/CLAIMS.md K1, 'not counted'); no comparator or grant record in these documents; the pole-free window is recorded under HODGE-1"""
 source = "ww1/PLAN.md §Where we start"
 
 [[established]]
@@ -67,27 +67,27 @@ source = "mirrormere/cleanup/REPORT.md §Open items"
 
 [[evidence]]
 path = "mirrormere/cleanup/REPORT.md"
-md5_published = "018f2fe848d0755b1c4dacdd81980873"
+md5_published = "1a04d75e3dcde153860dd9a839347cef"
 md5_original = "eb11a5f6c404f860aec7705ba97e35ec"
 
 [[evidence]]
 path = "gates/kwin2_one_prime_decision.md"
-md5_published = "a7bcc70585e44dd5cb89766439295c3d"
+md5_published = "5c887d21fc5c6fd03f5d40bac60f6091"
 md5_original = "5b18f65998abdadc8ec0d82b19eab3b4"
 
 [[evidence]]
 path = "ww1/PLAN.md"
-md5_published = "227226be1b42abbc74bc741769d23604"
+md5_published = "107deff7cdaa1616df13914d968c0ee3"
 md5_original = "3ccd8fee501c28bfe4e220b6d816e5b2"
 
 [[evidence]]
 path = "ww1/W4/window.md"
-md5_published = "30204ca433be968b45395e6072a971d8"
+md5_published = "ffb1d4193179af5b63bf49998e72a651"
 md5_original = "d0027e61dc0218b0038f4f8674b96e79"
 
 [[evidence]]
 path = "ww1/gates/gate0.md"
-md5_published = "bf5df92a574db8685a33d6a60b3b941d"
+md5_published = "37da9f20026905a70a573fd6016a953d"
 md5_original = "bf01c550da757454ac77ab08ae5a1c2a"
 
 [[evidence]]
@@ -97,5 +97,5 @@ md5_original = "22c58f43c4b40bcc72805a3bbf1fa56c"
 
 [[evidence]]
 path = "obstruction/CLAIMS.md"
-md5_published = "07c67f6a90b53a1ff1c8c947a471ade4"
+md5_published = "af819d76734ee85cfa74f3fd10779177"
 md5_original = "e5284b46bf5de75c725db91927def9c2"

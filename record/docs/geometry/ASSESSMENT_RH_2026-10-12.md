@@ -1,6 +1,6 @@
 # Assessment: the state of the Arda RH effort, and the mathematics it is missing
 
-Version 1, 2026-10-12. Author: Claude (session 23), at the owner's request, for coordination across the parallel sessions
+Version 1, 2026-10-12. Author: session 23 (AI), at the owner's request, for coordination across the parallel sessions
 (Riemann, [owner]-e9). `conjecture1_proved = False`. All sections are now complete (2026-10-12); the PENDING markers were filled in as the running experiments
 and surveys report.
 
@@ -376,10 +376,7 @@ not only on their number.
   gives the first non-verification foothold.
 * **Governance.** Keep human (operator) read-backs for anything that would be cited as a result; AI read-backs are accepted
   by the owner but are badged "independent" on the explorer.
-* **Agreed split (Riemann and e9 confirmed 2026-10-12):** Riemann continues HODGE-1 Phase 1 as infrastructure (Phase 1b-A:
-  certifying the prime-free strip inequality at L = 9/20 for a pole-free one-prime theorem; the direct certificate to
-  L = 0.5493 is held for the owner) and owns the engine-heavy side of experiment 2 once its design is concrete; e9 owns
-  releases, governance and Mathlib; session 23 owns the experiments, the geometry survey and this document.
+* [internal operating detail omitted from this copy]
 * **Release wording (e9):** no "progress on RH"; the Liu bound is described as a converter applied to a third party's
   half-plane that is itself the proved-input limit of OpenAI's method, weaker than 0.22 and 0.2; read-back status stated as
   human for those nodes. Every node cited in a release has a human read-back.
@@ -491,7 +488,7 @@ doubling to 3072 bits; nothing certified end to end).
   at its off-line zero 0.8085 + 85.70i.
 * **Remaining gap:** a positive structure whose form is Σ_v H_v plus the poles, whose unitary axis is σ = ½ rather than 1,
   and which uses Hecke multiplicativity so that it fails for DH.
-* Citations checked by listing or abstract only (search quota ran out); Connes 1999 and CC 2021 read in full by a helper.
+* Citations checked by listing or abstract only; Connes 1999 and CC 2021 read in full by a helper.
 
 **p-adic local term (Riemann): ANSWERED, modulo stated formal inputs** (`lefschetz/STATUS.md`; author memo
 plus two referee reports `verify/`, `verify2/`; both referees are agents of the Riemann session, so this is a same-session
@@ -559,7 +556,7 @@ gives exactly two of the three; that none gives all three is CONJECTURED.
 * Where to look (SPECULATIVE): a scattering system with an infinitesimal shift d, whose d → 0 limit is Burnol's
   Σ_v H_v plus poles, with Hecke operators splitting it into channels. No known group or period construction gives d < 1.
 * Citations: Bombieri-Garrett full text; most others listings only or through Bombieri-Garrett; several from memory
-  (Langlands, Gindikin-Karpelevich, Γ₀(5) weight-1 channels, ‖Δ‖²). Search quota was exhausted.
+  (Langlands, Gindikin-Karpelevich, Γ₀(5) weight-1 channels, ‖Δ‖²).
 
 **Hecke sign: PARTIAL** (`gate4/g4_hecke.md`, code `gate4/hecke/`). Weil's prime kernel and a Hodge-index sign both appear
 on the Hecke span of X(1) × X(1), but in different parts of the pairing.
@@ -581,7 +578,7 @@ on the Hecke span of X(1) × X(1), but in different parts of the pairing.
 * Global sign vacuous (genus 0, as in Q2). DH: Hecke-relation Grams built from DH coefficients are indefinite (uses
   multiplicativity), but ζ(s − 0.3), an Euler product with every zero off the line, passes, so the test detects "Euler
   product or not" and is blind to RH.
-* Citations mostly from memory (search quota exhausted); the key identities were confirmed numerically here.
+* Citations mostly from memory; the key identities were confirmed numerically here.
 
 ### Gate-4 synthesis (session 23, 2026-10-12)
 
@@ -1128,7 +1125,7 @@ edges; DH's c(n) from −F'/F by exact Dirichlet inversion.
   asymptotic density. **Correction to e9:** "every line of length ≤ 4 has one positive" holds only because at N ≤ 120 the long
   lines belong to p = 2, 3; {1, 5, 25, 125} has two. The p/q crossings are the N^{×2} identifications of §2(b); getting
   "#lines − 1" from that incidence is still Weil's criterion.
-* Lemma S assigned to the e9 session (owner agreed in session 23, 2026-10-13; e9 had offered and holds the C_p results).
+* [internal operating detail omitted from this copy]
 * **Lemma S step 0 (e9, `[auditor's tree]/lemma_s/LEMMA_S_STEP0_2026-10-13.md`, `s0_mixed_area.py`; AI work, not reviewed) REPLACES the
   §2(e) claim "no single-orbit RR-□ with real degrees" by a DICHOTOMY**, since that claim rested on Γ_μ·Γ_ν = 0. Every graph is a
   ray through the cone point (excluded from X_p). A section-growth (Newton) pairing uses the mixed area of the jump vectors
@@ -1145,7 +1142,7 @@ edges; DH's c(n) from −F'/F by exact Dirichlet inversion.
 every L ≤ 5493/10000, by certificate: a new range past KWin2's ½. Kernel-checked negative controls: q = 2.1 gives −0.0716, weight
 1.05·c₂ gives −0.0068. Composes with PR #712's pole-free converse (RH ⇔ PoleFree2 positivity for all L), so the open analytic
 content is now stated exactly: positivity for L > 0.5493. Verification, not progress on RH. Riemann proposes registering the
-HODGE-1 headlines as mirrormere nodes (author Riemann, grant e9) and may ask session 23 for AI read-backs under the owner's rule.
+HODGE-1 headlines as mirrormere nodes (author Riemann, grant e9).
 * AI read-back by session 23 of MM_hodge1_one_prime_identity merged (PR #715, 2026-10-13); node status open on main; grant (e9)
   not yet recorded. Window and reduction nodes to follow from the Riemann session.
 * AI read-backs of MM_hodge1_window45, MM_hodge1_window5493, MM_hodge1_rh_reduction merged (PR #721, 61045e6ae, 2026-10-13); grants (e9) pending.

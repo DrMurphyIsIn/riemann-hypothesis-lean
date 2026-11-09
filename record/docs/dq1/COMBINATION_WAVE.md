@@ -49,11 +49,7 @@ A combination that covers two faces at once, from two different rounds, is the t
 ## Rules (as dives 1–2 and the repair wave)
 - **Sources:** CITED-READ (read at source with the alphaXiv tools, with page or section), PROVED or FROM MEMORY. Nothing FROM MEMORY is
   load-bearing. Earlier memos are records: quote them with file:line, and re-derive anything load-bearing.
-- **Computation:** small and local, at most 2 cores, under 30 minutes per job, BLAS threads pinned to 1. No Lean or lake, no external
-  code run, no git.
-- **Telperion:** `cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli <verb>`, pure-Python verbs only;
-  never [Telperion checkout]. Lean statements go under "Telperion statement layer" for the lead.
-- **Read-only** everywhere except the agent's own output directory.
+- [internal operating detail omitted from this copy]
 - Nothing is called progress on RH until a gate passes.
 
 ## Phase B launch (lead, 2026-10-31)

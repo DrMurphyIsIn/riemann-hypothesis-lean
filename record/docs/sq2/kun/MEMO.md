@@ -248,7 +248,6 @@ identically 0 by the Beauville-weight scaling (kun Theorem K), so a theorem ther
 ## 9. Files (all under sq2/kun/; md5s in out/MD5SUMS.txt)
 
 - PREREG.md c7eb56e5a2dc20dc1f06809dd3cc69fb (unchanged).
-- scripts/kun_floor.py (python-flint 0.9.0, prec 200; exact Fractions for annihilators and b-coefficients; 0.08 s), out/kun_floor.json.
-- Cost: < 1 CPU-min compute; reads: Künnemann 1995 (Numdam PDF, full), Künnemann 2001 (Numdam PDF), Zhang 0812.0371 §5.3, Zhang
-  1001.4788, Gu 2609.33223, Gao–Zhang 2601.11805, Abboud 2503.14099. No Lean, no subagents. (Web search budget was exhausted
-  session-wide; Künnemann 1994 and Gillet–Soulé 1994 are paywalled and were not read directly, see §1.)
+- scripts/kun_floor.py (python-flint 0.9.0, prec 200; exact Fractions for annihilators and b-coefficients), out/kun_floor.json.
+- Reads: Künnemann 1995 (Numdam PDF, full), Künnemann 2001 (Numdam PDF), Zhang 0812.0371 §5.3, Zhang
+  1001.4788, Gu 2609.33223, Gao–Zhang 2601.11805, Abboud 2503.14099. No Lean. (Künnemann 1994 and Gillet–Soulé 1994 are paywalled and were not read directly, see §1.)

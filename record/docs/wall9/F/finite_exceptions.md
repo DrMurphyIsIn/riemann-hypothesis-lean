@@ -1,6 +1,6 @@
 # WALL-9 track F: finite-exception RH (FE-RH), the one-pair calibrators, and KT-F1
 
-Track F (session 016MHXfy, relaunch), 2026-10-15. AI work. **conjecture1_proved = False. Nothing here is progress on RH.**
+Track F (session [session ref], relaunch), 2026-10-15. AI work. **conjecture1_proved = False. Nothing here is progress on RH.**
 Labels: PROVED (argued here; elementary; same-session, unreviewed) / COMPUTED (script under `F/out/`, float) /
 CITED-READ (text read at the lines named in `F/SOURCES.md`) / CITED-SECOND / CITED-ABS / FROM MEMORY / HEURISTIC /
 OPEN. bb's scope notes F1–F5 (`[auditor's tree]/review_wall9/CHECKLIST.md`) are binding and are applied where marked.
@@ -528,7 +528,7 @@ as its T^κ form in the only sense that matters, that no tool gives a lower boun
 
 ## 7. Files
 - `F/finite_exceptions.md` (this memo); `F/SOURCES.md` (every source with what was read and local path).
-- `F/out/f_onepair.py` → `F/out/f_onepair.json` (N8 and FF recurrence scans; 25 s; BLAS pinned).
+- `F/out/f_onepair.py` → `F/out/f_onepair.json` (N8 and FF recurrence scans).
 - `F/out/finite_exceptions_pre_bbnits.md` (pre-edit copy for revision 2: the version bb judged, md5
   23d4d8fed10b273d7eb2b9c43c858b05; read-only).
 - `F/out/finite_exceptions_pre_fn7.md` (pre-edit copy for revision 3, F-N7: the revision-2 memo, md5

@@ -72,7 +72,7 @@ Plus "instant de-crystallisation": for t > 0, H_t is in no Gonçalves pair.
 ## Rules (as dive 1)
 - **Sources:** read at source with the alphaXiv tools. Mark each claim CITED-READ (with page or section) or FROM MEMORY. Nothing
   FROM MEMORY may be load-bearing.
-- **Computation:** small and local only (mpmath; under 2 cores; under 30 minutes). No Lean or lake, and no external code run.
+- [internal operating detail omitted from this copy]
 - **Output:** dq1/S<k>/memo.md, containing:
   - a literature map;
   - 2–5 candidates, each with an exact statement, an F1–F12 score with the failing line named, which of (a), (b) and (c) it escapes,
@@ -87,7 +87,7 @@ The difficulty of the problem is not taken as a reason to believe RH cannot be p
 - Every obstruction gets a **Repair**: the concrete construction, structure or strengthened hypothesis that would get past it,
   and why the zoo fakes would fail it.
 - Each memo ends with the most promising repair and its next concrete step.
-- Unchanged: the labels, calibration, F1–F12 scoring, compute limits and bb gates. A direction with a plausible repair is OPEN.
+- Unchanged: the labels, calibration, F1–F12 scoring and bb gates. A direction with a plausible repair is OPEN.
 
 ## Amendment 2 (the user, 2026-10-31): attempt the way around; use Telperion
 For every obstruction found, the next step is to attempt a creative way around it, using Telperion as much as is
@@ -97,9 +97,7 @@ appropriate.
   - record what happened. If the attempt itself hits a new obstruction, attempt a way around that one too, at least two levels
     deep where the budget allows.
 - **Telperion, used wherever a step is certificate-shaped.**
-  - Run it only from the detached main worktree `[Telperion checkout]` (main 49f930b), as
-    `cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli <verb>`.
-  - NEVER run it in [Telperion checkout], which is the live step-6 branch.
+  - [internal operating detail omitted from this copy]
   - Allowed: the pure-Python verbs, which do exact triage and emit Lean text:
     - `prove` (a single goal `0 <= expr`: a kernel-checkable discharge, or FALSE with a rational counterexample);
     - `probe`, `hunt`, `relax`, `sharpen`, `margins`, `certify` (symbolic self-checks), `sonc`, `psd`;
@@ -109,11 +107,6 @@ appropriate.
     ZeroFreeRegionEmitter.
   - Use Telperion to settle finite or inequality sub-lemmas exactly, and to certify calibration facts on the fakes, instead of
     floating-point checks.
-  - **Lean stays with the lead.** Any step that would run lean or lake goes to the lead, who builds it via leanlock and checks it
-    with Comparator. This covers probe-negation, fingerprint, emit-and-build, and `verify` if it builds. If a verb starts to
-    invoke lean or lake, stop it.
-    - Write each candidate lemma that is ready to formalize as an exact Lean statement in the memo, under "Telperion statement
-      layer".
-  - No `island` or `mission` writes.
-- Everything else in the rules is unchanged: the compute limits (under 2 cores, under 30 minutes per job), the labels, the
+  - [internal operating detail omitted from this copy]
+- Everything else in the rules is unchanged: the labels, the
   calibration and the bb gates.

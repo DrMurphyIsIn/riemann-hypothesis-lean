@@ -8,7 +8,7 @@
 5. **New structure.** C2's spectrum is independent of the δ-coefficient (PROVED). CCM's semilocal prolate operator (C3) is in the limit-circle case in each Z/2 block (COMPUTED). It therefore needs one free boundary parameter per block, and its spectrum is not determined; the kill test was not run on C3 (UNVERIFIED). As P grows, plain C1 improves until about P ~ T², then breaks on the pole term. The pole-corrected C1 keeps converging, and that convergence is the Deep-RH/Conrad statement.
 6. **Verdict.** Semilocal objects pass gate 12's test for free, because positions and DH-failure come from the Euler product and the explicit formula (gate-10 T2). They supply no sign: positions get better exactly as semilocal positivity gets worse. Convergence as P → ∞ is RH or stronger. The kill test is necessary, not sufficient; it should require a derived T3. conjecture1_proved = False.
 
-Labels: PROVED (argument here, elementary), COMPUTED (script + log named), CITED (source; "read" = full text read, "abstract" = abstract only), CONJECTURED, UNVERIFIED. AI work, not reviewed. BLAS pinned to 1 thread in every script; no Lean, no git.
+Labels: PROVED (argument here, elementary), COMPUTED (script + log named), CITED (source; "read" = full text read, "abstract" = abstract only), CONJECTURED, UNVERIFIED. AI work, not reviewed. No Lean.
 
 Files (all under `next/semi/`):
 - `refs/`: Connes math/9811068; CC 2006.13771, 2106.01715, 2008.10974; CCM 2310.18423, 2511.22755; CM 2112.05500 (`cm_prolate`); Connes 2602.04022; CC 2606.06604; Meyer math/0311468 (pdf + txt, copied from gate10/e9 local copies).

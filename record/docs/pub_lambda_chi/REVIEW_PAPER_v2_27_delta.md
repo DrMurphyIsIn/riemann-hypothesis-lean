@@ -50,7 +50,7 @@ each with its md5, in the \path{provenance/} directory of the release repository
 **What the public head (098d09b) holds.** provenance/ has only REVIEW_COMPARATOR_LAMBDA_CHI.md, its ADDENDUM1 and ADDENDUM2, and
 REVIEW_CT_RERUNS.md. There is no md5 manifest for provenance/, so "each with its md5" is also not yet true.
 
-**The 13 that are not archived.** bb pre-scanned them (read-only). Each exists in a single version on this machine. None
+**The 13 that are not archived.** bb pre-scanned them (read-only). Each exists in a single version here. None
 contains a /Users/ path, a session ID or URL, an email address or a token.
 
 | Record | md5 |
@@ -73,14 +73,13 @@ Notes on the scan:
 - "Arda" appears in REVIEW_INGHAM and REVIEW_CTFREE_KERNELS as the name of Lean modules (the "Arda bricks"). The name is already
   public in the repo, in lean/gen/GenDefs.lean.
 - REVIEW_CTQ says "cloud scratch directory" as prose, not as a path.
-- These are md5-only previews. Before publication, someone should do a full read for anything the user would not want public.
+- These are md5-only previews. Before publication, someone should do a full read for anything that should not be public.
 
 The four already archived: 603fa0db, 29c20743, 77e170df, ba18ea2f.
 
 **Two ways to fix it:**
 - **(a) Archive the 13** in provenance/, with provenance/MD5SUMS.txt listing all 17. Ideally do this in the versioned release
-  that adds paper/, so that the paper's sentence is true when the paper is published. Adding files to the public repo is the
-  user's call.
+  that adds paper/, so that the paper's sentence is true when the paper is published.
 - **(b) Reword App. A and the note** to what is true, for example: "Four of them (…) are archived in \path{provenance/} of the
   release repository; the others are the auditor's working records, available on request." This also needs the "each with its
   md5" clause dropped, or the md5s printed in App. A.

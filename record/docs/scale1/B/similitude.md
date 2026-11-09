@@ -2,7 +2,7 @@
 
 2026-10-13. SCALE-1, agent B (`similitude-model`). AI work, not reviewed. `conjecture1_proved = False`. RH for curves is
 Weil's theorem; nothing here is progress on RH for ζ. Scripts and outputs are in `scale1/B/`: `ffcount.py`,
-`rosati.py`, `suspension.py`, `band.py`, and `out/*.json`. Run them with `[local engine dir]/venv/bin/python`, BLAS pinned.
+`rosati.py`, `suspension.py`, `band.py`, and `out/*.json`.
 
 **Summary (6 lines).**
 1. Over F_q the similitude form is explicit. On the Frobenius suspension, ⟨x,y⟩ = (1/ℓ)∫₀^ℓ e^{−u}h₀(x(u),y(u))du satisfies ⟨φ^t x, φ^t y⟩ = e^t⟨x,y⟩ exactly, and that forces Re s = ½. COMPUTED on E/F₅ and a genus-2 curve over F₅.
@@ -396,10 +396,10 @@ None of this is progress on RH. `conjecture1_proved = False`.
 
 ## Reproduce
 
-Run from `scale1/B/` with `[local engine dir]/venv/bin/python`, BLAS pinned to one thread:
+Run from `scale1/B/`:
 
 ```
-ffcount.py   (<1 s)  rosati.py (~20 s)  suspension.py (~50 s)  band.py (~4 s)
+ffcount.py  rosati.py  suspension.py  band.py
 ```
 
 `rosati.py` and `suspension.py` import the gate-6 catalogue read-only from `gate6/ffdict/dictlib.py`,

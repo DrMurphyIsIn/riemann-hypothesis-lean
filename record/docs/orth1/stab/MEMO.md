@@ -1,8 +1,8 @@
 UNREGISTERED (lead ruling 2026-11-05): written after the reasoning; not an early-stop (a) closure; stab is DEFERRED. The early-stop (a) claims in the body (§0, §7) and §8's proposed CORE/KT text are void; superseded by NOTE_STAB.md (bb REVIEW_PLAN2_ORTH O-N16, 2026-11-08). §4 concerns Weng's ξ_{ℚ,n}, not ζ.
 # ORTH-1 track stab — stability-condition and nc-Hodge positivity as a sign source for R: literature map, classification theorem, verdict
 
-Agent orth1-stab (Fable), 2026-11-05. Governed by RULES.md (21e04f36), PLAN.md v2 (3952943d; KT-ORTH1 v2 in force; stab listed
-DEFERRED — this memo is the cheap theorem-level reduction the lead was offered, zero CPU, no new computation). PREREG.md
+Agent orth1-stab, 2026-11-05. Governed by RULES.md (21e04f36), PLAN.md v2 (3952943d; KT-ORTH1 v2 in force; stab listed
+DEFERRED — this memo is the cheap theorem-level reduction the lead was offered, no new computation). PREREG.md
 64c64bb7 (87 lines) was written before the proofs below; nothing in it was changed. Labels per RULES. conjecture1_proved =
 False. Nothing here is progress on RH.
 
@@ -40,7 +40,7 @@ Early stop (a) for the registered classes (S1), (S3)–(S6); (S2) reported OPEN 
   zero-seeing-without-sign witnesses); (Sign source over Z) with ESC-1 (Hodge-index square closed at named steps), SQ-1 (KT81),
   SQ-2 (KT82, metric Theorem M: the canonical-height mirror for every admissible metric).
 - No other hit for "Bridgeland", "stability condition", "noncommutative Hodge", "central charge", "Mukai" in CORE, KT_INDEX or the
-  round memos (grep 2026-11-05; the ehc1/rec1 .lake OAI preprint mirrors are not the record).
+  round memos (grep 2026-11-05; the ehc1/rec1 build-directory preprint mirrors are not the record).
 
 ## 2. Literature map (read at source this session via alphaXiv; page/section given)
 
@@ -203,7 +203,7 @@ charge AND a support-property form for ζ's data; the derived instance (lattices
 (M1 26.1 generalised): FAIL by reduction — that is the early-stop (a) result for these classes; (S2) is the mirror's target restated:
 open, not an escape. 5 Calibration: §6 (mechanism undefined, F6; no-go uniform). 6 PREREG 64c64bb7 written before the proofs;
 outcome as registered (P1, P2, P4, P5 PROVED; P3 equivalence shown; P6 confirmed at source). 7 No collapse: (S3)/(S4) ARE collapses
-(KT1); recorded as such. 8 bb check: pending; governance: nothing leaves the team.
+(KT1); recorded as such. 8 bb check: pending.
 **Gate: NO.** Early stop (a) for the classes (S1), (S3), (S4), (S5), (S6) subject to bb's check; (S2) reported OPEN as "the support
 property is the Hodge-index square in categorical dress" (PREREG §5 names the only door: a derived ker-Z clause for Q = −R + (pole
 terms) on an infinite-rank Λ, with the pole plane Q-represented — the ESC-1 target (α)–(γ)).

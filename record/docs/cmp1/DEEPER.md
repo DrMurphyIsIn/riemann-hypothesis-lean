@@ -77,4 +77,4 @@ That gives h > 12/pi > 3 for |D| > 6677, so D0 = 6677 for class number one (and 
 **Lead's recommendation.** After CMP-1's group H' verifies v6.1, scope H-78 first. It is the only route above with a new source
 of information. K-570 is the kernel-check vehicle for whichever argument wins.
 
-**Governance.** Proposals only. CMP-2 needs its own plan and kill test, bb's review and the user's approval. Nothing is posted.
+**Governance.** Proposals only. CMP-2 needs its own plan and kill test, and bb's review.

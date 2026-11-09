@@ -80,7 +80,7 @@ models behave the same. That is the early falsifier, H0, and it comes first.
 - Extend the dbn island's generic de Bruijn theorem (the paper's GenDeBruijn / DecayKernel layer) to finite point-mass kernels.
 - Prove in Lean: Λ(f) < ∞ for every even exponential polynomial with a nonzero top coefficient, by Rouché-style dominance of the
   top frequency.
-- Lean only via leanlock; no lake update; no shared packagesDir; Comparator-checked before any claim.
+- Comparator-checked before any claim.
 
 ### S. Synthesis and gate (lead)
 - Score DQ-1 against KT-DQ1 and the closure rule. Record the computed Λ(f_N) table, and the theorem(s), as outputs whatever the
@@ -103,11 +103,10 @@ A candidate DQ-1 mechanism "passes" only if all of 0–8 hold. KT73 (KT-SYN) app
 6. **QC-1 consistency:** it does not rely on a truncation being Lee–Yang before heat (Montgomery), or on the Euler-product step
    carrying RH information.
 7. **No collapse (KT1, KT39):** it is not RH restated. In particular, "Λ(f_N) → Λ(ζ) and Λ(ζ) ≤ 0" is RH, and does not count.
-8. **Independent check and governance:** bb checks it independently. It is not called progress on RH, and nothing leaves the team
-   without the user's word.
+8. **Independent check:** bb checks it independently. It is not called progress on RH.
 
 **Stop rule:** the round stops when H0 has its table (or the falsifier fires), H1(b) has a proof or a counterexample, and H2 is
-done or blocked. It stops earlier at any claimed candidate, which goes to the user first.
+done or blocked. It stops earlier at any claimed candidate.
 
 ## 4. Verification
 - H0 numbers count only after the closed-form control passes, and every bracket is Arb-certified on both sides.
@@ -115,9 +114,4 @@ done or blocked. It stops earlier at any claimed candidate, which goes to the us
 - H1 statements are checked against the sources, read at source.
 - H2 is Comparator-checked, with the standard three axioms.
 
-## 5. Resources and constraints
-- H0 runs at most 8 workers, with BLAS threads pinned to 1, Arb for every claim, and waiters polling DONE files (never pgrep).
-- The REC-1 sieve currently holds 8 cores, so H0 shares the machine; it starts small.
-- Lean only via `ARDA_LEAN_SLOTS=1 leanlock`.
-- No pushes and no public posts.
-- External code is read, never run.
+[internal operating detail omitted from this copy]

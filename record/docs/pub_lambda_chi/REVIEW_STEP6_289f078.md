@@ -38,11 +38,11 @@ Checked through the GitHub API (compare):
   - The reason and ISLANDS.md :220–221 say the island "is verified only from a recorded sandbox replay with nanoda". It is not yet
     verified (self-reported); write "can be verified only from …".
   - f823ec5's message "no nanoda replay is recorded yet" means "not yet ingested". #17 did run nanoda (REVIEW_ISLAND_ZZ2).
-- **COMPARATOR.md :89–91 (pre-existing, a8a8ba1; for the user).** "v4.34.1 is the first tagged release that carries the complete set"
+- **COMPARATOR.md :89–91 (pre-existing, a8a8ba1).** "v4.34.1 is the first tagged release that carries the complete set"
   is **false**.
   - The same paragraph says v4.33.1 landed all five fixes, and v4.34.0-rc2 and v4.34.0 carry them as backports.
   - If v4.34.1 stays the floor, the honest reason is that it is the first v4.34 release that also has #15241, #15288 and #15307,
-    which is the owner's choice.
+    which is a policy choice.
 
 ### (2) ISLANDS.md accuracy ✓ (checked against islands.py, cli.py, kernel_policy.py at the pin, and the plan's owner decisions)
 
@@ -89,7 +89,7 @@ Checked through the GitHub API (compare):
 - **fingerprint.py** gains only the docstring line for the nested-inductive refusal (bb's d4ca981 nit) ✓.
 - **Commits.**
   - The author is the noreply identity; the only trailer is Co-Authored-By; there are 0 Claude-Session lines.
-  - A diff scan for claude-0, scratch directory, /Users/, /home/user, the user's email domain, token and password finds nothing ✓.
+  - A diff scan for the scratch prefix, scratch directory, /Users/, /home/user, the user's email domain, token and password finds nothing ✓.
 
 ### (4) The non-Lean count, 4591/304 → 4590/308 ✓ (explained; benign)
 
@@ -104,7 +104,7 @@ Checked through the GitHub API (compare):
 
 [internal operating detail omitted from this copy]
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the owner's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): local commit 26c3e59 (parent 289f078, unpushed); PASS
 
@@ -119,9 +119,9 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
   the very rationale the doc deliberately avoids. If the commit is amended, write "the floor also carries …".
 - **Optional.** docs/superpowers/plans/2026-10-27-step3-kernel-policy.md :27 still says "the first release line carrying the v4.33.1
   kernel soundness fixes". It is a dated plan record, so leave it, or add a one-line dated note pointing to COMPARATOR.md.
-- **Final.** 289f078 + 26c3e59 are FIT. A push is the owner's word.
+- **Final.** 289f078 + 26c3e59 are FIT.
 
 **Amend (2026-11-06): 131700e replaces 26c3e59; PASS.**
 - Its parent is 289f078, and `git diff 26c3e59 131700e` is empty, so the tree is identical.
 - The message now says "The floor, v4.34.1, also carries the later runtime reference-count fixes".
-- Co-Authored-By only. Unpushed; a push is the owner's word.
+- Co-Authored-By only. Unpushed.

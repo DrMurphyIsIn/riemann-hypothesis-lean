@@ -56,5 +56,5 @@ Binding: PLAN_II §5.1 (72579e69); **V4/PREREG.md 2193bca7** (md5 sent to the le
   - The detector grid is finite. A positive sup on the grid already shows "does not cap".
   - The one cell not completed (1e100, ε = 0.00156, A = 0.3) does not change the outcome.
   - Other A values or non-equal-η superpositions were not searched (PLAN_II §5(b)); that is OPEN.
-- **Cost.** About 0.45 CPU-h, over the 0.3 budget, because the n = 45 cells at 1e100 were slow; the last run was killed. No process is
+- **Cost.** Over the registered budget, because the n = 45 cells at 1e100 were slow; the last run was killed. No process is
   left running.

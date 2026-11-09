@@ -312,10 +312,10 @@ against zeros.
 
 ## Reproduce
 
-Run from `scale1/J/` with `[local engine dir]/venv/bin/python`, BLAS pinned:
+Run from `scale1/J/`:
 
 ```
-routej.py   (~6 s)    zeta_hermite.py   (~7 s)
+routej.py    zeta_hermite.py
 ```
 
 `routej.py` imports `B/ffcount.py`, `B/rosati.py` (the R5 enumeration) and gate 6's `dictlib`, read-only. No Lean, no

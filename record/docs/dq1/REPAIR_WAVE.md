@@ -44,21 +44,18 @@ three-way reason (a)/(b)/(c) and filters F1–F12).
         survivor and the small theorem for E_X + X·E_X(1−s); QC-1's same-regime model; WALL-6 Q3's OPEN Goldston + MV item);
      3. the PROVED obstructions. A proved obstruction is attacked by changing its hypotheses, not its proof.
 3. **Telperion wherever a step is certificate-shaped.**
-   - Run it from the detached main worktree only: `cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli
-     <verb>`. NEVER run it in [Telperion checkout].
+   - [internal operating detail omitted from this copy]
    - Allowed: the pure-Python verbs (prove, probe, hunt, relax, sharpen, margins, certify, sonc, psd) and the Arb winding-box zero
      counts.
    - Relevant emitters: PolyaZeros, Interlacing, SturmPositive, LehmerPair, BraggAmplitude, SelfInversiveRigidity, BaezDuarte,
      RobinGrowth, ZeroSumMajorant, ZeroFreeRegion, AlgebraicBracket and WindingBoxZero.
-   - Anything that runs lean or lake goes to the lead. Write it as an exact Lean statement under "Telperion statement layer" in the
-     memo. If a verb starts lean or lake, stop it. No island or mission writes.
+   - [internal operating detail omitted from this copy]
    - Earlier rounds' Arb certificates exist (WALL-6 Q4/certs, arb_fakes); reuse them rather than recompute.
 
 ## Rules (unchanged from dives 1 and 2)
 - **Sources:** read at source with the alphaXiv tools. Mark each claim CITED-READ (with page or section), PROVED or FROM MEMORY.
   Nothing FROM MEMORY may be load-bearing. Earlier memos are records, not sources: re-derive or re-read anything load-bearing.
-- **Computation:** mpmath, python-flint or Arb, small and local: at most 2 cores, under 30 minutes per job, BLAS threads pinned to 1.
-  No Lean or lake. No external code run. No git operations in any repo.
+- [internal operating detail omitted from this copy]
 - **Calibration:** every workaround that claims to separate ζ is run against the fakes, or the memo states exactly why it was not.
 - Nothing is called progress on RH until a gate passes. A workaround that PARTIALLY works is OPEN, not dead.
 - **Output:** dq1/P<k>/memo.md, containing:

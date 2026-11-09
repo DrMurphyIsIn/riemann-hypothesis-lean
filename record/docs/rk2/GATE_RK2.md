@@ -1,8 +1,7 @@
 # GATE_RK2 (lead, DRAFT, 2026-11-06): round RK-2 against KT-RK2 (rk2/PLAN.md §4, IN FORCE)
 
 DRAFT. USER DECISION 2026-11-06: RK-2 is HELD OPEN (the user judged it a promising track); an RK-3
-extension is being planned. Row C is pending its report and bb's review. After bb checks the whole gate, the user decides the verdict, any
-CORE text, clause (vi) and any KT number. Nothing here is progress on RH. conjecture1_proved = False. Gate default: NO.
+extension is being planned. Row C is pending its report and bb's review. Nothing here is progress on RH. conjecture1_proved = False. Gate default: NO.
 
 **Kill test.** KT-RK2 is rk2/PLAN.md §4 (v1.1 c3265e2e, IN FORCE). bb: FIT aca381b7, delta PASS a2595cae / 85cf0c33 / 00b32c06.
 The user approved it on 2026-11-06. The user's priority (2026-11-06): RK-2 comes before the #19 rerun and the Weil island.
@@ -17,7 +16,7 @@ The user approved it on 2026-11-06. The user's priority (2026-11-06): RK-2 comes
 | Track | Final memo (md5) | bb review | Result | Record content |
 |---|---|---|---|---|
 | A0 (theory) | A/MEMO.md 8195263e (pre 4faf0c5c → 47ce3a25 → f0b02fdb) | REVIEW_RK2_A0 7f4bffca → da87f008 (PASS, CONFIRMED) | NO two-scale exclusion; early stop (b) relative to Theorem D | See the A0 results below |
-| B (minimal pair) | B/MEMO.md fad25f25 (pre 81823bd9) | REVIEW_RK2_B 20617d61 → 4f028653 (PASS, CONFIRMED) | Calibration instrument; clause (vi) FIT for the user | See the B results below |
+| B (minimal pair) | B/MEMO.md fad25f25 (pre 81823bd9) | REVIEW_RK2_B 20617d61 → 4f028653 (PASS, CONFIRMED) | Calibration instrument; clause (vi) FIT | See the B results below |
 | A1 (numerics) | A/a1/MEMO.md (rev 4 fc255bf0 + lead status-line fix; pre 4bb7bcb2 → 5c34b07e → 9f149e8e) | REVIEW_A1_STOP f9b04956; REVIEW_A1_FINAL 8854e195 → edb5554a (PASS, CONFIRMED) | NO; T1 STOPPED twice (shift rule; own-code crash), both resolved; T1 49/49, T1-O 28/28, K4 0/~420; T3 no hit | See the A1 results below |
 | C (Lean package) | PENDING | — | — | — |
 

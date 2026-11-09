@@ -72,7 +72,7 @@ since every checker accepted. This replaces the "unexplained" note in REVIEW_CTQ
 - ingham_paranoid: restart 31790024.
 
 **The container restarts** (17:48, ~21:17 and 05:27) remain unexplained. The runner's "no tracked task" explanation was
-falsified at 05:27. The memory logs show con-ron peaking at 9.3 GB against a 13.4 GiB cgroup, with oom_kill 0.
+falsified at 05:27. The memory logs show con-ron within its cgroup limit, with oom_kill 0.
 
 ## 3. Toolchain integrity
 

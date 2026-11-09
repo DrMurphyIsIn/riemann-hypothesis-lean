@@ -40,35 +40,35 @@ md5_original = "9f2b137619e96d48eef9272b9f219b7d"
 
 [[evidence]]
 path = "wall5/D1/frontier.md"
-md5_published = "4a6182611891020b07c9d9bb43ef41f3"
+md5_published = "db5aa917feb274a86493f4256d5d5c09"
 md5_original = "81e8787cf7638974c3d8e6810fd7d0e2"
 
 [[evidence]]
 path = "wall5/D1/position_twist.md"
-md5_published = "f015673cae64a507469b5a2ddaa00f88"
+md5_published = "08c5c84387beb9b8d14f127752214bdd"
 md5_original = "2a3fcd69e61087620494b92f9a874e0a"
 
 [[evidence]]
 path = "wall5/D2/archimedean.md"
-md5_published = "f6fbb904d5e61f144411199a6eecbb1f"
+md5_published = "d977b817fd43b150473de364cfd585d1"
 md5_original = "303730db741e5956b71b5153d3b1dd46"
 
 [[evidence]]
 path = "wall5/LEAD_NOTES.md"
-md5_published = "ea72ec670d10fc2dc23a74b14eee9057"
+md5_published = "10def05dc2acdf3c715fcfc3646621a2"
 md5_original = "ddfc1b3d8d7eb381e3b8d8a9b89f16b9"
 
 [[evidence]]
 path = "wall5/PLAN.md"
-md5_published = "fed818e6dfb341baf0ccaf961417afcf"
+md5_published = "2a560260d4e8996fa782ae26d590025a"
 md5_original = "3cff74d857be6e248ec11c0bf1edac4f"
 
 [[evidence]]
 path = "wall5/T/N9_KERNEL.md"
-md5_published = "cf9c0770c6f4163b25301d74c217c616"
+md5_published = "fecf15f760ddc8ab5573223aa2f411d6"
 md5_original = "e93582e408f4dc6c305724f8de71973e"
 
 [[evidence]]
 path = "wall5/gates/gate0.md"
-md5_published = "c3593ba81f56755dd8f0a8b3f15d2e1c"
+md5_published = "1f271377859081031ae9409bdbbeacf5"
 md5_original = "150306e4c5e1ddd8fa42be7b77b672de"

@@ -74,13 +74,13 @@ modulated families are out of this track's budget; pre-registered omission).
 
 ## 2. Certification
 
-Arb (python-flint 0.9.0, [local venv]), ctx.prec = 128 bits; every integral by acb.integral with rel/abs tol
+Arb (python-flint 0.9.0), ctx.prec = 128 bits; every integral by acb.integral with rel/abs tol
 2^-80 and an explicit tail bound; the comb, poles and Ker in closed form (balls); lambda_min(M, G) both sides: with a float
 Cholesky factor L0 of G, A = L0^{-1} M L0^{-H} and E = L0^{-1} G L0^{-H} - I in balls; eigenvalues of the Hermitian ball
 matrix A by acb_mat.eig; lambda_min(M, G) in [lam/(1 + ||E||_F), lam/(1 - ||E||_F)] (ordered by sign), lam the smallest
 certified eigenvalue ball of A. Reported as [lo, hi] with both endpoints rigorous. A cell whose [lo, hi] straddles 0 is
 reported as UNDECIDED (not as pass or fail).
-Control (float, [local engine dir] venv): w2_2_harness_witt.py re-run unchanged into habiro/control/out; the s4.2 numbers must
+Control (float): w2_2_harness_witt.py re-run unchanged into habiro/control/out; the s4.2 numbers must
 reproduce to the printed digits.
 
 ## 3. Predictions (what would falsify them)
@@ -121,4 +121,4 @@ reproduced negative certified. Early stop (b) of KT-SQ1 applies to R2 (posited) 
 
 ## 5. Budget
 
-<= 12 CPU-h, <= 4 workers, BLAS pinned; W/W_T Corr integrals are the only expensive part and are scoped above.
+<= 12 CPU-h; W/W_T Corr integrals are the only expensive part and are scoped above.

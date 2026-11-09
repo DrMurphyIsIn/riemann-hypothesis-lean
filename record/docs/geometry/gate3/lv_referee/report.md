@@ -1,8 +1,7 @@
 # Independent referee report: local Lefschetz term at 0 on BC(O(1)) (2026-10-12)
 
 Referee: AI agent of session 23 (a different session from the author and both earlier referees, all of the Riemann
-session). Not a human referee. Nothing under the internal tree was edited. Saved by the coordinator from the agent's two messages
-(the harness refused the agent's own file write). Script re-runs: `rerun_*.txt` in this directory.
+session). Not a human referee. Saved by the coordinator from the agent's two messages. Script re-runs: `rerun_*.txt` in this directory.
 conjecture1_proved = False. Local lemma, no bearing on positivity.
 
 ## Overall verdict: CONFIRMED MODULO formal inputs
@@ -83,7 +82,7 @@ whether HKW's "S a geometric point" includes Spd C; Thm 4.3.8 with X' = S covers
 ## D. Script re-runs and tautology audit
 
 All six scripts re-ran with byte-identical output (multiplicity, bs_trace, p1_toy, coherent_vs_ladic,
-verify2/route_a_checks, verify/indep_checks); outputs in rerun_*.txt, BLAS pinned.
+verify2/route_a_checks, verify/indep_checks); outputs in rerun_*.txt.
 - multiplicity.py: unit-shell order via Lucas GENUINE; |u| < 1 part trivially true; "Serre i_G" line TAUTOLOGICAL
   (checks φ(p^N)/φ(p^{N-n}) = p^n only).
 - bs_trace.py: (a) cut-off trace GENUINE; (b) Artin sums GENUINE (tests the Connes-weight identity, as C3 does, not loc₀);

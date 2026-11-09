@@ -435,6 +435,5 @@ qc1/Q2/toric.md (this memo, rev 2); out/toric_pre_rev2.md (rev 1); out/count_smo
 newton_interior.log (newton_interior.json written at the end of the run); out/ehrhart_vs_psi.py → ehrhart_vs_psi.json, .log;
 out/growth_fit.py → growth_fit.txt; out/make_tables.py → tables.md; out/sources/: ht1993_numdam.pdf (+.txt, page images
 ht_p-08..11.png), tenenbaum_survey_friables.pdf, debruijn_enchanter_1212.1579.pdf (+.txt), 1977-Faa-4-english.pdf,
-1978-Faa-1-english.pdf, 1986-Izvestiya-5-english-s-Danilovym.pdf (+.txt), theobald_tropcombinatorics.pdf (+.txt). BLAS threads
-pinned to 1 in every script (OMP/OPENBLAS/MKL/VECLIB_NUM_THREADS); the LP/qhull scripts ran under the Xcode python3 (numpy 1.23.5,
-scipy 1.13.1) because the venv has no scipy; the counting scripts under the venv python 3.12.
+1978-Faa-1-english.pdf, 1986-Izvestiya-5-english-s-Danilovym.pdf (+.txt), theobald_tropcombinatorics.pdf (+.txt). The LP/qhull scripts
+used numpy 1.23.5 and scipy 1.13.1; the counting scripts used python 3.12.

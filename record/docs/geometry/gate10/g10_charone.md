@@ -177,6 +177,6 @@ or torus datum alone (SPECULATIVE: this is LY-1's "position of the line relative
 
 ## Files
 
-`gate10/charone/g10c_checks.py` (K1 twisted Weil forms and controls; K2 Weyl lemma; BLAS pinned, ~1 min),
+`gate10/charone/g10c_checks.py` (K1 twisted Weil forms and controls; K2 Weyl lemma),
 `g10c_checks_out.txt`. An autocorrelation sign bug (invisible at θ = 0) was fixed before the reported run. No Lean, no
 repository edits; [local path] auditor's tree and the internal tree read only.

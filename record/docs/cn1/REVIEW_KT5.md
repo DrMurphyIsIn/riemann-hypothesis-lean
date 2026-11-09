@@ -3,10 +3,7 @@
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back, and NOT the user's
 read-back.
 - **The pin.** The lead's request pinned this replay to source manifest v2, ddd4faeb.
-- **The leanlock rule.** "Lean only through leanlock" was kept: every Lean and Comparator step ran inside
-  `leanlock` with `ARDA_LEAN_SLOTS=1`.
-- **Timing.** The chain (run_kt5.sh 6cb9d687) was queued from 20:55 behind P's fresh-clone build. It ran from 22:05 to 22:22 EDT.
-- Nothing leaves the team without the user's word.
+- [internal operating detail omitted from this copy]
 
 ## Verdict: KT-5 PASS
 
@@ -48,9 +45,9 @@ the workspace. `logs/tree_after.txt` is empty: nothing changed.
   copies ([local path]). So the export step is not independent of the agent's.
 - **bb's nanoda.** nanoda is bb's own build ([local path], 0541475b; the agent's is f6268f7a). Its independence is of build, not
   of implementation.
-- **Not sandboxed.** landrun is a pass-through shim on macOS, so the runs are local and NOT sandboxed.
+- **Not sandboxed.** landrun is a pass-through shim here, so the runs are local and NOT sandboxed.
 - **Same machine** as the agent's runs.
-- **Shared dependency tree.** The workspace is a path dependency on [local path] and shares its `packagesDir`. So the Mathlib,
+- **Shared dependency tree.** The workspace is a path dependency on [local path] and shares its package tree. So the Mathlib,
   OAI, PNT+ and RK `.olean` files and package trees are the ones the agent's runs used. bb verified that tree independently:
   - **OAI.** [local path] equals openai/math adc7f124 `lean/OAI`: 121,734 files, tree hash 96ad5995 (manifest v2:58–61).
   - **The 23 patched packages.** bb rebuilt each one from scratch, as `git archive` at the pinned commit plus `git apply` of
@@ -128,11 +125,11 @@ catches it (§5).
 
 ## 5. The Comparator runs (logs/comparator_*.log)
 
-| run | config | verdict | time | log |
-|---|---|---|---|---|
-| real | 2e31211a | "nanoda kernel accepts the solution", "Lean default kernel accepts the solution", "**Your solution is okay!**", EXIT 0 | 516.09 s real, 9,168,519,168 bytes max RSS | d03f181f |
-| NC1, no 163 | 6c2b49f5 | **REJECTED**: "Challenge and solution theorem statement do not match: 'CN1.classNumber_eq_one_iff'", EXIT 1 | 154.70 s | 7397f745 |
-| NC2, `native_decide` | 6ebc43b7 | **REJECTED**: "Illegal axiom detected: 'CN1KT5.native_fact._native.native_decide.ax_1_1'", EXIT 1 | 121.94 s | 0654ffc9 |
+| run | config | verdict | log |
+|---|---|---|---|
+| real | 2e31211a | "nanoda kernel accepts the solution", "Lean default kernel accepts the solution", "**Your solution is okay!**", EXIT 0 | d03f181f |
+| NC1, no 163 | 6c2b49f5 | **REJECTED**: "Challenge and solution theorem statement do not match: 'CN1.classNumber_eq_one_iff'", EXIT 1 | 7397f745 |
+| NC2, `native_decide` | 6ebc43b7 | **REJECTED**: "Illegal axiom detected: 'CN1KT5.native_fact._native.native_decide.ax_1_1'", EXIT 1 | 0654ffc9 |
 
 Each log records the binaries (comparator 57b65af9, lean4export b8b81a76, nanoda 0541475b) and the config.
 
@@ -150,7 +147,7 @@ permitted-axiom check catches `native_decide` on this toolchain.
 - bb did not run Comparator on the public tree itself.
 
 **The fresh-clone build** from the published lakefile is the agent's record, not bb's: P/logs/clean_build.log, "Build completed
-successfully (11914 jobs)", 3610 s, EXIT 0; the axioms of the main theorem are standard (clean_axioms_main.log); the patch
+successfully (11914 jobs)", EXIT 0; the axioms of the main theorem are standard (clean_axioms_main.log); the patch
 re-check is "all 23 patches applied and verified" (clean_patch_recheck.log).
 
 **Suggested wording for v1.0.1** (the release text says the replay is in progress; this replaces it):

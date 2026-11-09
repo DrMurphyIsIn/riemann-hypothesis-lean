@@ -11,7 +11,7 @@ written.
 
 - **Z-2.** A116, A124, B93, B94, B113, B114, B117, Q5, T1 (§0, §3, §8, §8a), §5.1, §5.9 O-IX, the §5.12 (Precision) delta, §7 rank 6
   and the §0b Y1 row all move to 1.75, consistent with REVIEW_Y1_L175 965a9b4c:
-  - Q ≥ 1.8266e−167, ≈ 7.5 CPU-h, Kaiser–Bessel, N_cut 11 810;
+  - Q ≥ 1.8266e−167, Kaiser–Bessel, N_cut 11 810;
   - DH refused at the head (−2.6897e−23 / −7.7812e−21);
   - the 1.495 KB-vs-sinc^k gap is design, not error.
 

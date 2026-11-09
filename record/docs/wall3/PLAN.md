@@ -1,6 +1,6 @@
 # WALL-3: attacking the wall mapped in paper v1.2 (§8)
 
-2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False.
+2026-10-15. Written by the lead. Independent auditor: bb. All AI work. conjecture1_proved = False.
 - Success means a new precise, falsifiable statement, a surviving mechanism, or the missing calibration object.
 - A proof of RH is not expected.
 - Every report states plainly what it does and does not establish.
@@ -21,8 +21,7 @@
   - FK5 and the FF fakes: lack (F) and geometry.
   - Selberg zeta: real exceptional zeros; (R)/(F) unverified.
 - **Kill tests:** paper v1.2 KT1–KT19 (KT16 folded into KT14). KT14 refutes only. KT19 is the support test.
-- **Tools.** Harness wall2/H/ (README); Telperion arb_fakes on the unpushed branch wall2/telperion-fakes
-  ([Arda checkout]; venv wall2/T/venv); T's TOOLS.md.
+- **Tools.** Harness wall2/H/ (README); Telperion arb_fakes on the unpushed branch wall2/telperion-fakes ([Arda checkout]); T's TOOLS.md.
 
 ## Tracks
 ### Frontal: classical sources of LOWER bounds
@@ -69,15 +68,12 @@
 
 ## Gate 0 (lead)
 For each track: GO (a new statement, a mechanism or the object) / NO (a named obstruction, which becomes a new kill
-test) / OPEN (a specific next step). Every report goes to bb before anything is promoted. The paper, registry and
-release are the user's call.
+test) / OPEN (a specific next step). Every report goes to bb before anything is promoted.
 
 ## Rules
 - **Labels:** PROVED, COMPUTED (script path), ARB, KERNEL, CITED-READ, CITED-ABS, FROM MEMORY, CONJECTURED,
   SPECULATIVE. Read primary sources where claims matter; never present a second-hand citation as read.
 - **Kill-test numbering:** new kill tests are numbered KT20 and up, and must not reuse any number. The lead assigns
   final numbers.
-- **Machine:** OMP/OPENBLAS/MKL/VECLIB _NUM_THREADS=1; at most 2 heavy processes per track; stop if swap > 8 GB.
-- **No Lean builds**, except track T's single-file checks via `ARDA_LEAN_SLOTS=1 leanlock`.
-- **No git** except track T, on its own branch, with no push.
+- [internal operating detail omitted from this copy]
 - No self-audit.

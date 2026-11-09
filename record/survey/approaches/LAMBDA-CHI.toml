@@ -81,7 +81,7 @@ source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md Verdict"
 
 [[evidence]]
 path = "pub_lambda_chi/COMPARATOR_RUN_SPEC.md"
-md5_published = "fe1286bba2b86d0b2f28c7d1eda89552"
+md5_published = "a6ff3d35bfb5cbc95afcceb97182b13f"
 md5_original = "3fc6b5d6b663696e5df9012969ac5115"
 
 [[evidence]]
@@ -91,7 +91,7 @@ md5_original = "28c0783c3dfa38b5ed82cd37fe28e27c"
 
 [[evidence]]
 path = "pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md"
-md5_published = "ff11da618592152a1d04aa5cc7f1f031"
+md5_published = "b342b5961eb7db8108301287a65ff248"
 md5_original = "80e01a75aa044b92212baef811803b76"
 
 [[evidence]]
@@ -101,7 +101,7 @@ md5_original = "f69753f5be46782c234856e648dba702"
 
 [[evidence]]
 path = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
-md5_published = "882aeb34df2f0c046425056b9567d5d7"
+md5_published = "3ab72527b8355d101d71c6dce59b7e5d"
 md5_original = "882aeb34df2f0c046425056b9567d5d7"
 earlier_md5 = ["5376b1815d60cbeea289fd08a150d576"]
 
@@ -112,7 +112,7 @@ md5_original = "4b690f598e32b3d43d1be6bb73cdbe46"
 
 [[evidence]]
 path = "contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md"
-md5_published = "b64e3748af7d2f5b505253bc7810b23d"
+md5_published = "7ba0872fd5000f0ec4401c85c50419b0"
 md5_original = "2010d4f88abb905fcae4e4620b1a592a"
 
 [[reviews]]
@@ -122,12 +122,12 @@ md5_original = "975fe2883c1760172f0b8dc8dfcd86eb"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md"
-md5_published = "24abce0de97de25c5917ad970d453ffa"
+md5_published = "676d384acc1f3adbcc5872d8c0efef34"
 md5_original = "2ec741e352f0ea74eaf1ae1c429a60bc"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI.md"
-md5_published = "c6a7e2a0337ee33c909dc63d914cde58"
+md5_published = "81d952a063fea7c69ef83faadf22526d"
 md5_original = "603fa0db37603917351e6f1eafa7d57a"
 
 [[reviews]]
@@ -142,7 +142,7 @@ md5_original = "77e170df648884ea72f0eaf1558dbf71"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_CT_RERUNS.md"
-md5_published = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
+md5_published = "0f2fc837ae290470c279d98f761b7129"
 md5_original = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
 
 [[reviews]]
@@ -152,22 +152,22 @@ md5_original = "1360507cb64ce14900d4c19d4359e3df"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_ISLAND_RJ18.md"
-md5_published = "28b336868c571139c6e582bff2ccf38c"
+md5_published = "d8797072c62fe123666de71d963f3629"
 md5_original = "d0caef142ca46bb03376ffcf5a91fcb7"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_ISLAND_RJ18b.md"
-md5_published = "1a71bc3cc05b96f08aefddb50f90ec47"
+md5_published = "d237737b3bfd9a0a50e02a2e3ae53ce3"
 md5_original = "9cedcee4fc1fcf4f68acabf6315e1edb"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_ISLAND_ZZ19.md"
-md5_published = "a46da578249e6daca83e5783b6e65601"
+md5_published = "c405389fd1dd835eaa7a9eef9883c378"
 md5_original = "d60692b75434e0164f327e48b70412d6"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_ISLAND_ZZ19b.md"
-md5_published = "0f2a4499b6de3f9d119ea8fbf523c092"
+md5_published = "8dcae68a333479c07c43e8a61b142469"
 md5_original = "591ba80c2d04d3efdbd6dd53daceee5e"
 
 [[reviews]]
@@ -177,12 +177,12 @@ md5_original = "af328ce61fe3efab56f18ae572a15600"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_OVERLAY_R1R2_FIX.md"
-md5_published = "a4999b6b4b64411ef8c41f6432a32157"
+md5_published = "ea60a92c4889dca939abe091524590b5"
 md5_original = "ea125570f32b9695e2da79e2346a851f"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_OVERLAY_WEIL_236dea6.md"
-md5_published = "7d0e0b691dacf0d6418e2035782a9dd9"
+md5_published = "eaf42ff7f38606eba5d7aeb8ed365f3e"
 md5_original = "6b6eeb4b8a9b6e40b54a0333654898c3"
 
 [[reviews]]
@@ -227,7 +227,7 @@ md5_original = "f3006c025a73a888e11f924a9f4ffa8c"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PAPER_v2_27_delta.md"
-md5_published = "6cc077584d52c728adeb23b805ced23a"
+md5_published = "58eeb003d6232b71bf2ec872bc307cae"
 md5_original = "20f88d3195176a67af01207e6f149535"
 
 [[reviews]]
@@ -237,7 +237,7 @@ md5_original = "a6b1322f3971e98b4e0e027d27980b63"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PAPER_v2_delta.md"
-md5_published = "645fcaa1820c840d9559908e7f5e9c92"
+md5_published = "202a01fe42326cc34ebaba06069cf59f"
 md5_original = "645fcaa1820c840d9559908e7f5e9c92"
 
 [[reviews]]
@@ -247,7 +247,7 @@ md5_original = "0aefdf7b3ef62f45e2a189e78c51e4a1"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PRERELEASE_v1.0.0.md"
-md5_published = "13923ef670ac231b75005e89e86db1ad"
+md5_published = "163ee5f681f1446d7dba8bc1053f3f12"
 md5_original = "311dac6b01661e3ee7076c18ce3339e2"
 
 [[reviews]]
@@ -262,12 +262,12 @@ md5_original = "db828adaa6823f0ae112c7b70a0b119d"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PRERELEASE_v2.1.0.md"
-md5_published = "4f06eeba4298f785d7656b73ea48dff0"
+md5_published = "1e9fb99f96af338e6a99ab9ab6217b39"
 md5_original = "0825acd30d69963345b9c638630f1879"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md"
-md5_published = "597e4dafb2478662e9f47002a91ca3b6"
+md5_published = "d34aed73b49433b73cc8c75f3167d14f"
 md5_original = "37bfa864e1cdaa45ea149846c3164313"
 
 [[reviews]]
@@ -277,12 +277,12 @@ md5_original = "4b0c7de11ff3810f214176cf8d480e58"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PUBLISHED_v1.0.0.md"
-md5_published = "dcd9f87016a34225158284cc4a709d79"
+md5_published = "a516ebfaaea9a484d2b4e66214626356"
 md5_original = "dcd9f87016a34225158284cc4a709d79"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RC2_140c513.md"
-md5_published = "5f77ce899fcfc4241abc213de9f79f09"
+md5_published = "f21d9909c101b98b8cf0bd184c81893d"
 md5_original = "cb0377057d615844a8bdd64e05484f35"
 
 [[reviews]]
@@ -292,17 +292,17 @@ md5_original = "d935c0438354000c05a863b89ce5dc32"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0.md"
-md5_published = "c2e54105d537ea8c6d0934e5edf1a4e7"
+md5_published = "04eb8edc8e781f020e221ac18379aca6"
 md5_original = "1727bc214a5a1a1455cf2f1c76a06adb"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2.0.0_step5.md"
-md5_published = "8f96a56391d17886ac6662e9fccebfc5"
+md5_published = "49df77c5d7bc989e92f09534fa0ad899"
 md5_original = "268763a9f97c834ddb06dfa573733a0a"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md"
-md5_published = "b1c41dfa72c4ab1821f727355ee6e35f"
+md5_published = "c0bbf5efbc000b40c79afe0c347d78e8"
 md5_original = "69119d62fcb58c01f6e7f75b42765f52"
 
 [[reviews]]
@@ -312,22 +312,22 @@ md5_original = "2b1e8c9b84f05ebcb7f62441843e6d57"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md"
-md5_published = "48f820dd5f682d28ddd6232b3e9b2942"
+md5_published = "0ca5e54ce72f561bb769310798026d07"
 md5_original = "d19dc356e54a13435082ef5137b33f20"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_STEP6_289f078.md"
-md5_published = "904599993ad2331acf16766d9d357fef"
+md5_published = "92c22c319baac685ea84a5d77f3a1b66"
 md5_original = "47251087fda93b1a12b8c73edc0af1f1"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_STEP6_WHOLE_BRANCH.md"
-md5_published = "4da36250a7e40b58060a2350aab8486a"
+md5_published = "43a881ad5ac3350f394a1e3a07e5476f"
 md5_original = "593ce01595302239caeab1ee14f87d15"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_TASK2B_3c49ed0.md"
-md5_published = "151fe9a73563427cba4a5965fdc73a4d"
+md5_published = "62f1056ba6e6b82a93bd282460a2e7ff"
 md5_original = "54a29a4d91a1aad40337684a993e9be5"
 
 [[reviews]]
@@ -347,35 +347,35 @@ md5_original = "1167143a49d5a6cd9e8d2b3ddb62d97f"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_D2c_STRIP.md"
-md5_published = "cf2f84117c9ba07758c8d70f79160261"
+md5_published = "80b3ee911acf3d690d7efb3f59292158"
 md5_original = "dd096c052452f5c2830dfdb6de15827e"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_BRIDGE_ADD1.md"
-md5_published = "d0b9d779cfe83998c99e73ff27b6bc01"
+md5_published = "c9c48b34b727462057b54c4dd0f8575a"
 md5_original = "cade7fd18590b80e9020a66c43fe2be5"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md"
-md5_published = "68f9c80256096565a31330ebbbd7f33d"
+md5_published = "7bbdbcc2acd4e6f4bb072eb1da624650"
 md5_original = "60956a7223b87f05e1ca9ea0bcad74f9"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_GEN_D1_D2a.md"
-md5_published = "2095279e7b2a79e51ef24cc70bc5e80a"
+md5_published = "bd3237b2dc0baf3f68b8bb0fc2e15b39"
 md5_original = "2095279e7b2a79e51ef24cc70bc5e80a"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md"
-md5_published = "c52cda8fda7931bdb8f8828eab6bb191"
+md5_published = "ce2ec42274ee07ae63ea180d0860a090"
 md5_original = "c8f47e7d0356d16a57a97d99fb07f72b"
 
 [[reviews]]
 path = "papers/2610.00200/ctq/REVIEW_CTQ.md"
-md5_published = "eedf16d3ef7fb35e308ea1a3c926a6f6"
+md5_published = "b490920e1327f600374690353b6642ce"
 md5_original = "8479d27805e1499b2d2da21eeab60e8b"
 
 [[reviews]]
 path = "dq1/REVIEW_W2B3.md"
-md5_published = "3990acc3575a4909936302b4c089c008"
+md5_published = "1782f6bdf629dc1ea0046cb53293e7d1"
 md5_original = "e195ebaaa87168742940cc674019cdd2"

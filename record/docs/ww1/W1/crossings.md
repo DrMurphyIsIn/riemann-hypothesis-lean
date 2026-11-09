@@ -1,6 +1,6 @@
 # WW-1 / W1: where each fake's window Weil form first goes negative (crossings)
 
-2026-10-17. Round WW-1 (lead: session e4), track W1 as written in `ww1/PLAN.md` (md5 680e31ab at opening).
+2026-10-17. Round WW-1 (lead), track W1 as written in `ww1/PLAN.md` (md5 680e31ab at opening).
 One agent, one session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.** This memo measures
 and banks windows (PLAN steps 1 and 3); it proposes no inductive step and passes no kill test. KT-WW1 is not touched.
 CORE.md v2026-10-15.11 (md5 263fc7da) read; calibration paragraph :40-44 (md5 b4b316ff) is the one quoted in PLAN.
@@ -9,14 +9,14 @@ Labels: **CERTIFIED** (python-flint arb ball arithmetic, every operation enclose
 unenclosed; not a kernel check), **COMPUTED** (float64, script named; values below ~1e-12 are noise, below ~1e-10 at
 N = 320), **PROVED** (argued here, elementary), **CITED-READ** (file read this session), **FROM MEMORY**.
 
-Scripts (python3 3.9, numpy 1.23, scipy 1.13, python-flint 0.6.0; all under `W1/out/`, BLAS pinned to one thread):
+Scripts (python3 3.9, numpy 1.23, scipy 1.13, python-flint 0.6.0; all under `W1/out/`):
 
 | file | does | writes |
 |---|---|---|
 | `wobjects.py` | the seven objects: Gamma data, pole, prime side (EPQ2's semigroup, G's 3-adic weights), zero multisets | self-test |
 | `wf64.py` | float64 engine: Legendre class on [-L, L], same nodes and same E(u) matrices for every object; parity blocks | library |
 | `check_ef.py` | explicit-formula check, prime+arch side vs zero side, 6 objects x 5 L x 5 smooth tests | `check_ef.txt/json` |
-| `scan.py` | lambda_min(L; N) on L = 0.05(0.025)3.0, N = 64, 128, 192, 256, 320, all objects (595 jobs, 50 s on 14 cores) | `scan/*.npz`, `scan_summary.csv` |
+| `scan.py` | lambda_min(L; N) on L = 0.05(0.025)3.0, N = 64, 128, 192, 256, 320, all objects (595 jobs) | `scan/*.npz`, `scan_summary.csv` |
 | `crossings.py` | bisection in L for the first lambda_min < -1e-10; minimiser and decomposition past the crossing | `crossings.txt/json`, `witness_*.npy` |
 | `wcert2.py` (+`wcert.py`) | CERTIFIED Rayleigh quotients of explicit witnesses (exact rational polynomial, rigorous kernel moments) | `cert_*.json` |
 | `cert_all.py`, `cert_witnesses.py`, `cert_gate3_dh2.py` | the certification runs | `cert_all_*.json`, `cert_witnesses.json`, `cert2_DH_gate3_*.json` |
@@ -321,11 +321,11 @@ through a resolved frequency.
   2: -2.7474e-2, 3: -9.5e-6; at 0.70: 4 enters at -4.6e-13. Every prime term is negative at the minimiser (gate0 ✓).
 
 ## 6. For track W2 (the Hecke step): what to use
-1. **Engine.** `wf64.Window(L, N)` (float64, 0.1 s at N = 96, 3 s at N = 320): one call gives Q_L^F for every F from the same
+1. **Engine.** `wf64.Window(L, N)` (float64): one call gives Q_L^F for every F from the same
    nodes, with `parts()` returning const / kernel / pole / per-λ matrices (so a candidate operator, e.g. T_p compressed to
    the window, can be formed and its effect on each piece measured), `lam_min()` with parity blocks, `ghat()` and
    `zero_side()`. `wobjects.prime_list(name, 2L)` is the per-object prime side (EPQ2's semigroup included).
-2. **Certificates.** `wcert2.certify(name, L, c)` turns any float vector into a CERTIFIED Rayleigh quotient (≤ 3 s at
+2. **Certificates.** `wcert2.certify(name, L, c)` turns any float vector into a CERTIFIED Rayleigh quotient (at
    N ≤ 192, exact witness recorded in the JSON). A candidate step's "fails on the fake at the named step" witness (KT-WW1
    item 4) can be certified this way; so can "kills no theorem" checks against zeta's windows (item 5) at the class level.
 3. **Test pairs.** The informative comparisons are those where both forms are small and the fake is NOT yet negative:
@@ -361,11 +361,11 @@ through a resolved frequency.
 ## 8. Reproduce
 ```sh
 cd ww1/W1/out
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+[internal operating detail omitted from this copy]
 python3 wobjects.py                      # objects self-test, exact semigroup identity check
-python3 check_ef.py                      # explicit-formula check, 2 s
-NPROC=14 python3 scan.py                 # 595 (L, N) windows, 50 s on 14 cores -> scan/, scan_summary.csv
-python3 crossings.py                     # bisections + witnesses (several minutes)
+python3 check_ef.py                      # explicit-formula check
+python3 scan.py                          # 595 (L, N) windows -> scan/, scan_summary.csv
+python3 crossings.py                     # bisections + witnesses
 python3 cert_all.py TW EPQ2 Gdiv H EP5; python3 cert_witnesses.py; python3 cert_gate3_dh2.py odd 3072; python3 cert_gate3_dh2.py even 3072
 python3 zeta_zerosum.py; python3 zero_split.py
 ```
@@ -453,7 +453,7 @@ before the W1-6 fix: the "log 2 / 2" row relabelled 0.3466 and a certified row a
 `out/zeta_arb/L0.346573_N96_p768.json`, its JSON row the last entry of `cert_zeta.json`). Scripts `out/zeta_arbvec.py` (gate0's
 `weil_arb.WeilForm`, imported read-only, run at N = 96, 768 bits, on this memo's grid; the arb eigenvector is saved),
 `out/cert_zeta.py` (certification of those vectors and of this memo's float N = 256 minimisers with `wcert2`, 2048 bits);
-data `out/zeta_arb/*.json`, `out/cert_zeta.json`, `out/cert_zeta.txt`. BLAS pinned (shell-level) throughout.
+data `out/zeta_arb/*.json`, `out/cert_zeta.json`, `out/cert_zeta.txt`.
 
 **What is certified.** For each grid L, an explicit g (exact dyadic Legendre coefficients) with a CERTIFIED enclosure of
 Q_L^ζ(g)/‖g‖²; its upper end is a rigorous upper bound on lambda_min(L) = inf over all g supported in [-L, L], and hence on

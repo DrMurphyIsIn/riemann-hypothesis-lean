@@ -22,9 +22,8 @@ the diffraction peak height, the difference-set ratio and (on clean sets) the GA
 |d| >= 3 for AP-blocks versus generic-blocks; the Bragg mass fraction does not; the Farey test measures a different,
 arithmetic axis; and the answer depends on which null one compares against (section 2.1). Plain list in section 3.
 
-Scripts and outputs (all under mq1/M0/out/; md5 first 8 hex of the final versions; Python /usr/bin/python3 3.9.6,
-numpy 1.23.5, scipy 1.13.1; BLAS pinned to one thread in every script and in the launching shell; checked with `ps -M` on the
-workers: 2 threads per worker, as L1 reported):
+Scripts and outputs (all under mq1/M0/out/; md5 first 8 hex of the final versions; Python 3.9.6,
+numpy 1.23.5, scipy 1.13.1):
   lv_examples_l1copy.py 1403c6d2  read-only copy of L1's generator (identical md5 to lv1/L1/out/lv_examples.py)
   m0_lib.py             7fa8c0f2  evaluator, families, the five tests
   m0_run.py             98c3af92  driver (polynomial families, point-set families, random point-set null)
@@ -42,7 +41,7 @@ workers: 2 threads per worker, as L1 reported):
 ----------------------------------------------------------------------------------------------------------------------
 ## 0. Run history (so that bb can match the log)
 
-First pass (m0_run.py, 6 workers, 17:36-18:55 EDT): 432 polynomial tasks completed with no error; all 396 point-set tasks
+First pass (m0_run.py): 432 polynomial tasks completed with no error; all 396 point-set tasks
 crashed inside run_pts with `TypeError: dict() got multiple values for keyword argument 'T'` (the test dictionary returned by
 all_tests already carries the keys m and T, and the row constructor passed T again). Those 396 ERROR lines remain in
 m0_run.log. The two values of T are the same number, T = N^tau (checked: 0 mismatches over all 2160 poly rows and all 396 pts
@@ -54,8 +53,7 @@ Second addition (m0_nulls2.py, 18:59-19:1x, DONE_null2 marker): after the first 
 random coefficients included, separates from the random point-set null (section 2.3), a run-preserving shuffled null was
 computed from the saved sets for the 854 informative polynomial rows (tau >= 1.25, 20 <= |W| <= 12000), 3 shuffles each,
 0 errors. m0_analyze.py was then revised to report both nulls, with per-metric floors on the null standard deviation (a
-zero-variance null otherwise gives an infinite z), and to add the direct pairwise table (section G). Waiting was on DONE
-files, never on pgrep.
+zero-variance null otherwise gives an infinite z), and to add the direct pairwise table (section G).
 
 Revision v2 (after bb's review): m0_selftest.py rerun against the final m0_lib.py 7fa8c0f2 (deterministic seeds) -> m0_selftest.out
 99730b92; its GAP values agree with bb's independent rerun (REVIEW_M0 lists them). m0_analyze.py given an absolute sd floor of
@@ -70,7 +68,7 @@ per shortest period of D(t) e^{-it log N}). W_sigma = greedy left-to-right maxim
 exactly L1's definition. Cells: N in {512, 1024, 2048, 4096}, tau in {1, 1.25, 1.5, 1.75, 2} with N^tau <= 3e6 (18 cells),
 sigma in {0.60, 0.65, 0.70, 0.75, 0.80}. The evaluator is a block matrix-product rewrite of L1's (D(t0 + j/4) = sum_n
 (b_n n^{i t0}) (n^{i/4})^j, a fixed 1024 x N matrix times 32 vectors per gemm); parity with L1's eval_abs_D: max |difference|
-5e-11 on three test polynomials at N = 512 (m0_selftest.out); 1.0 s against L1's 67 s at N = 4096, tau = 1.5.
+5e-11 on three test polynomials at N = 512 (m0_selftest.out); about 67× faster than L1's at N = 4096, tau = 1.5.
 
 Families (polynomials; "d0.7" = design exponent of the blocks construction; seeds in brackets):
   random_signs [3], random_phase [3]           random coefficients +-1 / e(theta_n): the random-polynomial reference

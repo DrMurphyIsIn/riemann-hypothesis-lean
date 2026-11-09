@@ -95,7 +95,7 @@ Let S(s) := φ(s)(s−1)/s = ξ(2−2s)/ξ(2s), with w = 2s and ξ(w) = ½w(w−
   - The generic surface is the brief's calibration fake. It passes (i) and (ii) by self-adjointness (L2 §2.5; L5 p.16), with
     poles anywhere in Re s < ½ and N + M ~ (Area/4π)λ² (L1 (1.4)).
 
-**KT candidate (bb's test form, REVIEW_S4 §1.3; candidate, numbering is the user's call).**
+**KT candidate (bb's test form, REVIEW_S4 §1.3; candidate).**
 
 > **KT (unitary axis = Euler edge; DQ-1 S4).** A mechanism whose positivity comes from the self-adjoint or Lax–Phillips spectral
 > theory of Eisenstein series on a congruence surface must be run on two objects:
@@ -312,7 +312,7 @@ signs stable across precisions).
 | s4_ms_nearpole.py | b03ffdf72aa17db7ce28d4fe317db1f7 |
 | s4_ms_nearpole.out | 8033ac56cdaa0e6075d174d1e1271162 |
 
-- Total compute for rev 1: about 45 s on one core. The rev 2 files are in §8.
+- The rev 2 files are in §8.
 
 ---
 
@@ -508,7 +508,7 @@ What extra operator structure would constrain them, and what each version needs 
 
 **Gate.** Nothing here is progress until bb reviews and a gate passes. The direction's status is **OPEN, through R2.2**.
 
-## 7. Telperion statement layer (for the lead: leanlock build and Comparator; nothing built here)
+## 7. Telperion statement layer (for the lead's build and Comparator check; nothing built here)
 
 ```lean
 import Mathlib
@@ -566,7 +566,7 @@ kernel-shaped discharges for the core inequalities of `reflect_dist_lt` (4ac ≥
   - s4_ms_arb_witness.py was written to certify the rev-1 negative eigenvalues. It found them positive at 50-digit g1, which
     exposed the artifact.
   - s4_ms_recheck.py is the corrected Gram test.
-- Rev 2 compute: about 40 s on one core.
+- [internal operating detail omitted from this copy]
 
 ---
 
@@ -782,7 +782,7 @@ completeness or a lower-bound positivity is then required, and the construction 
 | s4_fjs_realizability.out | bdb5df478c56104db2021e02f90abb85 |
 
 - s4_bg_g.npy holds the cached density grid; it is regenerable.
-- Round-3 compute: about 5 minutes on one core. An earlier mpmath grid attempt was killed for being too slow and redone with
+- An earlier mpmath grid attempt was too slow and was redone with
   Arb.
 
 ---
@@ -1087,7 +1087,7 @@ that holds before the zeros' location is known.
 
 ## 12.3 Consolidated Telperion statement layer
 
-This merges §7, §9.6 and §11.4 for the lead: leanlock build, then Comparator. Nothing was built here, and the `sorry`s are
+This merges §7, §9.6 and §11.4 for the lead: build, then Comparator. Nothing was built here, and the `sorry`s are
 placeholders. One fix against §11.4: `arg_mem_of_im_nonpos` was **false** for negative reals (arg = π). It is replaced by the
 strict version `arg_mem_of_im_neg`. The real case, H₋ = J at on-line zeros, is handled separately in §10.2.
 
@@ -1198,4 +1198,4 @@ corrections, all applied in place:
 4. **Connes.** Thm 5 (p.42) is the positive-characteristic case. The number-field claim is cited as p.3 and p.47 together with
    Weil's criterion. Also updated: L3, the §6.5 table and §12.1.
 
-**KT candidate:** bb's §1.3 test form is adopted in §2, marked as a candidate, with numbering left to the user.
+**KT candidate:** bb's §1.3 test form is adopted in §2, marked as a candidate.

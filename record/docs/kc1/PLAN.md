@@ -1,8 +1,7 @@
 # KC-1: a kernel-checked proof of the analytic cutoff q < 548, conditional on stated explicit prime bounds (v1.3; **KT-KC1 v1.1 IN FORCE**: the user approved v1 and the v1.1 amendments (2026-10-26), after bb's review c9d23e3f; the user chose to PROVE Mertens' E in Lean, so there is no P7 hypothesis)
 
 Author: the lead, 2026-10-26. Status: a PROPOSAL. Nothing is built until bb has reviewed this plan and the user has approved
-KT-KC1. Agents are available after Wed 2026-10-28 16:00 ET. Lean only through `ARDA_LEAN_SLOTS=1 leanlock`, with
-`df -g /` checked first, and never `lake update`.
+KT-KC1.
 
 ## 0. Target and honest frame
 
@@ -85,7 +84,7 @@ arXiv v2), with the 7/8 theorem entering only through CN-1's kernel-checked d <=
 | L7 | **Band certificates.** All nine bands [548, 652] re-certified under ONE hypothesis set (the modern profile). The released [565, 652] bands are re-run under the modern profile, so the RS hypotheses are not needed. Emitted as Lean data plus kernel-checked inequalities. | cmp3/S2 code |
 | L8 | **Assembly and audit.** [548, 652] from L7, plus CN-1's analytic d <= 652, plus a closure audit with the deny-list (no CN1/HCN Finite modules, no class-number enumeration, no native_decide); Comparator with both kernels; tampered statements. | CN-1/ELEM audit scripts |
 | L9 | **[v1.2] Mertens' constant E in Lean** (the user's decision). Prove a TRUE enclosure of E, e.g. RS 1962 (2.11) p. 65's -1.332582275733221 +/- 1e-15, or a tighter one from the series (bb and the lead both computed E = -1.33258227573322088176582877607...; the earlier [..088, ..086]e-17 ball EXCLUDES it by 1.77e-18 and must not be used), as the pilot's precision budget requires, from E = -gamma - sum_p sum_{k>=2} log p/p^k: exact primes to about 1e5, a certified tail via P1/P2, and gamma to about 1e-9 (a new lemma if Mathlib's bounds on eulerMascheroniConstant are too weak). Priced in the pilot. | Mathlib eulerMascheroniConstant, ELEM Primes |
-| R | bb's independent replay (its own build, Comparator, controls); then the user's read-back; release only on the user's word. | -- |
+| R | bb's independent replay (its own build, Comparator, controls); then the user's read-back. | -- |
 
 ## 4. Kill test KT-KC1 v1 (PROPOSED)
 
@@ -118,7 +117,7 @@ A KC-1 claim counts only if every item holds:
 - **6. Independent replay.** bb builds in its own clone and sandbox, runs Comparator, the audit and the controls, and replays one
   band certificate from its own emitted data. [v1.1] L7 re-freezes all nine bands under one profile, so bb's numerical S5 covers
   all nine.
-- **7. Governance.** Nothing public without the user's word. The label is "kernel-checked, conditional on the stated published
+- **7. Label.** The label is "kernel-checked, conditional on the stated published
   prime bounds".
 
 **Stop rules:**
@@ -144,10 +143,10 @@ See schedule/WEDNESDAY_PLAN.md, decision 3.
 
 ## 5. Effort and order (rough)
 
-- L0: lead plus bb, about 1 day, before the gate (planning).
+- L0: lead plus bb, before the gate (planning).
 - The pilot first: L7 for one band plus L6 for one cell, to price the kernel numerics (K2).
 - Then L1-L5 in parallel, with L8 last.
-- Rough total: 20-30 agent-days, which is substantial. The largest risks are L5 (the outer analysis) and L7 (kernel numerics at
+- The largest risks are L5 (the outer analysis) and L7 (kernel numerics at
   this precision; the kernel coefficients cancel at about 1e45).
 
 [internal operating detail omitted from this copy]

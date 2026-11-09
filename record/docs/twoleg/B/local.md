@@ -22,7 +22,7 @@ Labels: PROVED (argument given here, or a standard elementary fact), COMPUTED (s
 
 ## 0. Inputs and the exact RR-□ hypothesis
 
-- **Lean, origin/main (read with `git show`; not edited).** `telperion/examples/weil_form_enclosure/lean/RRSquare.lean`
+- **Lean, origin/main (not edited).** `telperion/examples/weil_form_enclosure/lean/RRSquare.lean`
   (#711) defines:
   - `RRAxioms`: `deg`, `deg_ι : deg (ι v) = B v f`, `Prin`, `deg_prin`, `Eff`, `h0`, `h1 ≥ 0`, `K`, `a`, `χ`,
     `rr` (index identity with Serre duality substituted), `eff`, `compat`;
@@ -419,17 +419,15 @@ template that correlation is supplied by 𝒦 = F_q(C×C) through Riemann-Roch, 
 
 ## 5. Reproduce
 
-Everything runs with `[local engine dir]/venv/bin/python` in this directory. Every script pins its BLAS threads to 1 before
-importing numpy.
+[internal operating detail omitted from this copy]
 
-| script | task | runtime | output |
-|---|---|---|---|
-| `common_ff.py` | the objects: G2_F5, FK1-FK4 (gate6 / e9 definitions), FK5 (new); exact N_k and a_d | — | — |
-| `b1_ff_model.py` | §1: brute-force counts over F_{5^k}, the Γ_{a,b} Gram, local decomposition, the objects table, FF twists | < 1 s | `out/b1_ff_model.txt`, `out/b1_rows.json` |
-| `b2_q_local.py` | §2.1-2.2: local Grams over Q, the explicit-formula check against 60 zeros, twists, discrete labels | ~ 11 s | `out/b2_q_local.txt`, `out/b2_results.json` |
-| `b3_twist_labels.py` | §2.3: finite part alone versus labels, small-θ scaling | ~ 10 s | `out/b3_twist_labels.txt` |
-| `b4_unit_shell.py` | §2.2: the unit-shell Gram, with eigenvalues A − \|G\|f(χ) | < 1 s | `out/b4_unit_shell.txt` |
-| `b5_gate10_fold.py` | §6: the twist average versus the k = 0 mode (Q and FF), and the selection by the U(1) product formula | ~ 20 s | `out/b5_gate10_fold.txt` |
+| script | task | output |
+|---|---|---|
+| `common_ff.py` | the objects: G2_F5, FK1-FK4 (gate6 / e9 definitions), FK5 (new); exact N_k and a_d | — |
+| `b1_ff_model.py` | §1: brute-force counts over F_{5^k}, the Γ_{a,b} Gram, local decomposition, the objects table, FF twists | `out/b1_ff_model.txt`, `out/b1_rows.json` |
+| `b2_q_local.py` | §2.1-2.2: local Grams over Q, the explicit-formula check against 60 zeros, twists, discrete labels | `out/b2_q_local.txt`, `out/b2_results.json` |
+| `b3_twist_labels.py` | §2.3: finite part alone versus labels, small-θ scaling | `out/b3_twist_labels.txt` |
+| `b4_unit_shell.py` | §2.2: the unit-shell Gram, with eigenvalues A − \|G\|f(χ) | `out/b4_unit_shell.txt` |
+| `b5_gate10_fold.py` | §6: the twist average versus the k = 0 mode (Q and FF), and the selection by the U(1) product formula | `out/b5_gate10_fold.txt` |
 
-No Lean was run and no git operations were made: the Lean files were read with `git show` only. Nothing was written
-outside `twoleg/B/`.
+No Lean was run.

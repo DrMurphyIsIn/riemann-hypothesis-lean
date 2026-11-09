@@ -5,7 +5,7 @@ Target: Arda main, `RRSquare.lean` (`RRAxioms`, `RRAxiomsDomain`, `hodge_index_o
 `telperion/research/rr_square/RR_SQUARE_STATEMENT_2026-10-12.md`, all read from `origin/main` and not edited.
 Sources were read as arXiv PDF text in `gate8/ccsquare/`: 1405.4527, 1502.05580, 1507.05818, 1603.03191, 1509.05576,
 1703.02325, 1805.10501, 1910.14368, 2205.01391, 2306.00456. For 2602.15941, 2606.06604 and 2609.00299 I read the
-abstracts and introductions and grepped the full text. Toy code is in `gate8/ccsquare/toy_cp_square.py` (BLAS pinned to 1).
+abstracts and introductions and grepped the full text. Toy code is in `gate8/ccsquare/toy_cp_square.py`.
 
 Labels: PROVED (theorem cited), COMPUTED, CONJECTURED, SPECULATIVE, and FROM MEMORY for anything not read here.
 

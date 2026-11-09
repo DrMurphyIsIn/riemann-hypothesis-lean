@@ -52,7 +52,7 @@ text = """A phase-aware bound below 0.303·t^{−3/4} needs Gabcke's full analys
 source = "rsc0/PLAN.md §4"
 
 [[open_items]]
-text = """At the read-back, recording its result in the nodes and any grant needed the user's word; the Z-level bridge is not a registry node, so a public summary should not call these a bound on ζ unless it is registered too."""
+text = """At the read-back, recording its result in the nodes and any grant was pending; the Z-level bridge is not a registry node, so a public summary should not call these a bound on ζ unless it is registered too."""
 source = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md §Non-blocking nits"
 
 [[open_items]]
@@ -61,12 +61,12 @@ source = "rsc0/PLAN.md §16"
 
 [[evidence]]
 path = "rsc0/C0_CONSTANT_SCOPING_2026-10-15.md"
-md5_published = "29fdf193d121f10af1043e932ec42db0"
+md5_published = "9173a42ef891048132e7502bffcc97ae"
 md5_original = "4fbc095990eb671ba5ae18161e2979b0"
 
 [[evidence]]
 path = "rsc0/PLAN.md"
-md5_published = "9b30d2b42cb10bee79ab4047cb890d93"
+md5_published = "0fe7438237b5a0cbb528c94d650b4e47"
 md5_original = "828b5500657e97c1e39721fa8b41c5d6"
 
 [[evidence]]
@@ -76,7 +76,7 @@ md5_original = "ba29a800f9f34ec3bfddd84a4ce559dd"
 
 [[evidence]]
 path = "rsc0/TIER0_SKELETON_2026-10-15.md"
-md5_published = "378ce5698b98603987faf4533364d9d4"
+md5_published = "ead0be04b966926ce95874b4542b59eb"
 md5_original = "bde4937744dcf2d873fe53949ff159c2"
 
 [[evidence]]
@@ -86,5 +86,5 @@ md5_original = "b6142e4624cba7c4c28cde03f0d5fe5b"
 
 [[evidence]]
 path = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md"
-md5_published = "9cc55e200a5c773bdfcb99e4e021e27c"
+md5_published = "1cf3256ac06f7f417abc0cb5ac374c06"
 md5_original = "1d7ee4afa96979c62ef7d39507a358af"

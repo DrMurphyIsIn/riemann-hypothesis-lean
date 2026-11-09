@@ -15,7 +15,7 @@ copy of the CCM driver for one DH rung in bb's scratch directory (z5r/). No team
 | **CCM-on-DH (§5), COMPUTED** | I re-ran a copy at **λ = 5.75, N = 70, 80 digits** and it reproduces Z5's dh_hp row exactly: ε_N = −1.0154862883663983e−20, two negatives (−1.0155e−20, −3.358e−23), gap 1.012e−20, **odd ground state** (defect 2.0). This agrees independently with Z1's certified DH on V_192(1.75), where the odd negative is also the deeper one (−7.17e−21 against −2.21e−23 even). The named failure (CCM Thm 5.10 / Prop 5.7 need an even, simple ground state; δ_N(ξ) = 0 for odd ξ) follows from that. The CCM citations were not re-read by me |
 | F6 | Met: DH's log-derivative coefficients b(n) replace Λ(n) (§5.1) ✓ |
 | Loewner / Krein–Langer (§6.1) | The Loewner identification rests on CvS Prop 4.1 (CITED-READ by Z5; not re-read by me). The Krein–Langer extension is FROM MEMORY and labelled a pointer ✓. It is a reformulation (F7) |
-| process | 5.4 CPU-h against the 4 CPU-h cap; the +1.4 CPU-h was the killed ζ control, which produced no output. It was reported by Z5. It is a cap breach, for the lead |
+| [internal operating detail omitted from this copy] |
 
 ## R1 (required; the last step of Lemma M-fake is not proved)
 

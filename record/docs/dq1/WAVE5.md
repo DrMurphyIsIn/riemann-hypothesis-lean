@@ -63,14 +63,14 @@ Y_j blocker, i ≠ j). It must also name one NEW AVENUE: an idea, object or lite
 - **R-tail** (B3): a tail majorant must be integrable over the whole range claimed.
 - **R-split** (B4): a domain split must cover with no gap at the seams. Check the seam values explicitly.
 
-**Process rule:** before (re)starting any job, check for live copies with `ps -axo pid,command | grep <script name>`.
+[internal operating detail omitted from this copy]
 
 ## 3. Wave-5 targets (one agent each)
 
 - **Z0: matrix v3 and CORE-line drafts (bookkeeping, desk).**
   - Refresh Y0's matrix with every Y1–Y4 NEW ASSET and NEW BLOCKER and the FLINT ground-truth window.
   - Find THIRD-order combinations: a wave-4 asset meeting a wave-4 blocker from a different agent.
-  - Draft CORE-line candidates for O-I to O-XI (with bb's REVIEW_Y4 corrections applied) for bb's review. Do not edit CORE.
+  - Draft CORE-line candidates for O-I to O-XI (with bb's REVIEW_Y4 corrections applied) for bb's review.
   - Do Y0's Q7: the finite-resolution statement as a proved lemma with a Lean statement layer.
   - Rank a wave-6 top 6.
 - **Z1: the Hodge-index ladder (Y4 HI × Y1 class-Gram engine × Y0 Q1).**
@@ -115,18 +115,7 @@ Y_j blocker, i ≠ j). It must also name one NEW AVENUE: an idea, object or lite
   - Output: a precise statement of which part of a Hodge index over ℤ is missing, with each candidate's failure on a zoo fake.
     Or a candidate that passes the zoo.
 
-## 4. Rules (as earlier waves, plus this wave's compute envelope)
-- **Telperion:** `cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli <verb>`; pure-Python verbs or
-  imported pure-Python modules only. Never [Telperion checkout].
-- **Lean** goes to the lead. Never run lean or lake.
-- **Compute (the machine is shared):** REC-1 uses 16 cores and Y1 up to 6.
-  - Each Z agent: AT MOST 2 workers, BLAS pinned to 1, jobs ≤ 30 min, DONE files, foreground waits, no pgrep.
-  - A pilot first, then report the measured cost.
-  - Cap 4 CPU-h per agent; more goes to the lead, then the user.
-- **Scope:** read-only outside your own Z<k>/ directory. No git, no external code run, no subagents.
-- **NEVER edit anything under [local path] (memory included). Scratch goes in Z<k>/, never /tmp.
-- **Sources:** CITED-READ (alphaXiv, with page or section), PROVED or FROM MEMORY. Nothing FROM MEMORY may be load-bearing.
-- **Reporting:** your final message is your report. Z<k>/memo.md is your working file. The lead writes any report files.
+[internal operating detail omitted from this copy]
 
 ## Amendment 1 (lead, 2026-11-01, from bb REVIEW_WAVE5_BRIEF 2aa32112). It SUPERSEDES the text above where they conflict.
 - **F1 (§0, Z1).** The correct form of HI: RH ⇒ ν₋(R) = 1; ν₋(R) ≤ 1 ⇒ N_off ∈ {0, ∞}; ν₋ ≥ 1 unconditionally. The converse ⇐

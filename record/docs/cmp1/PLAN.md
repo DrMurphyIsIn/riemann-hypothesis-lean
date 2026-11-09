@@ -20,8 +20,7 @@ worth reporting". His 10-20 comment (698471) says the QRH routes are "using much
 interested in seeing what other approaches give".
 
 On the user's approval (2026-10-25), this became the next project. For each approach, extract the tenth-discriminant bound under
-our usual checks, and report negative results too. Agents start after the Wed 2026-10-28 16:00 ET reset; until then the lead
-plans and does step 0.
+our usual checks, and report negative results too.
 
 Framing:
 - There is no tenth discriminant. Heegner (1952), Baker (1966) and Stark (1967) proved it. We have two kernel-checked,
@@ -102,8 +101,7 @@ are in artifacts/ARTIFACTS.md (b5e0e888).
 **Finite-range tools (NOT D0):** Stark's q > exp(2.2*10^7) (snapshot); the split-prime and CRT sieves (twinheterodox 698456,
 michaelmross 698466, Rudolph 698480); MJ16's tabulation.
 
-**Discrepancies in others' work** go to the user first. Any contact with an author is the user's decision, in the user's own
-words, in the collaborative spirit. Nothing that corrects someone is posted without the user's word.
+[internal operating detail omitted from this copy]
 
 ## 4. The checks (KT-CMP1 v1, DRAFT)
 
@@ -132,8 +130,7 @@ A row counts only if it meets all of items 0-7.
   D0 is reported with the dominant term identified, i.e. what the bound would need to improve.
 - **6. Attribution.** Every prior value is checked in the raw HTML (WebFetch misses nested comments and drops formulas), with
   comment id and author. Where a row builds on someone's extraction, it says so.
-- **7. Governance.** Nothing leaves the team without the user's word. The user writes any comment in their own words (Tao asks
-  for a human-generated summary in the comment, with large outputs linked). AI reviews are not operator read-backs. No 7/8 enters
+- **7. Governance.** AI reviews are not operator read-backs. No 7/8 enters
   groups other than A (and B for 11/12), and GRH only in the GRH group, which is labelled CONDITIONAL throughout.
 
 Lean is not required (Tao "will not insist on formal verification"). Kernel-checking a row is a later option, for any row whose
@@ -143,9 +140,9 @@ D0 is small enough to finish (purpose 1).
 
 1. **Now, lead only:**
    - step 0: the thread inventory at source (raw HTML, alt-text formulas), pinned source md5s, the R-CS/R-inert module;
-   - this PLAN and KT to bb, then the user;
-   - REC-1 stays PAUSED (the user's decision, 2026-10-25), with its PIDs SIGSTOPped.
-2. **After 2026-10-28 16:00 ET**, one agent per group, within the < 10 guideline:
+   - this PLAN and KT to bb;
+   - REC-1 stays PAUSED (the user's decision, 2026-10-25).
+2. **Groups**, one track each:
    - cmp-C: Banks, 4 sub-rows;
    - cmp-D: Kerr;
    - cmp-EF: the Green Thm 1.1 and OpenAI Uniform-exclusion gaps;
@@ -155,7 +152,6 @@ D0 is small enough to finish (purpose 1).
 
    The lead does A, B and GRH (short Arb checks) and assembles. bb reviews every group memo.
 3. **Then:** COMPARISON.md is assembled and goes to bb. Our own posts (698572, 698576, 698632, 698692) are sub-rows under the same
-   checks. The user decides whether and where to publish (e.g. a fourth entry in
-   DrMurphyIsIn/tenth-discriminant, comparison/) and writes the comment.
-- **Constraints:** Arb for every claim; BLAS threads pinned to 1; waiters poll DONE files, never pgrep; no lake on the shared
-  packagesDir; md5s computed before quoting.
+   checks. One possible home is a fourth entry in
+   DrMurphyIsIn/tenth-discriminant, comparison/.
+- **Constraints:** Arb for every claim.

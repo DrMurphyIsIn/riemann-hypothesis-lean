@@ -1,6 +1,6 @@
 # WW-1 / W3: the margin's scaling law (2026-10-17)
 
-Agent `ww1-W3` (Fable 5.1), round WW-1, brief ww1/PLAN.md (md5 680e31ab). `conjecture1_proved = False`.
+Agent `ww1-W3`, round WW-1, brief ww1/PLAN.md (md5 680e31ab). `conjecture1_proved = False`.
 Nothing here is progress on RH. Labels: PROVED (argument written here), CERTIFIED (python-flint ball arithmetic, no Lean),
 COMPUTED (float64 / mpmath, converged in the basis, not enclosed), CITED-READ (I read the source this session),
 CITED-SECOND (cited through a memo that read it), CITED-ABS / FROM MEMORY, CONJECTURED. Every number comes from a script in
@@ -104,7 +104,7 @@ Euler product that is "perturbative": the residue 1 of -zeta'/zeta at s = 1 (Lam
 pole. Under RH, FLUCT_L(g) = (K + MFORM)(g) - sum_rho |g-hat(gamma_rho)|^2 by Weil's explicit formula; this generalises
 "the margin is the zero sum" ([an internal note]) to every L.
 
-**Engine validation** (`forms.py`, `scan.py`; float64, BLAS pinned). lambda_min(Q) against the ladder's arb values (N = 96):
+**Engine validation** (`forms.py`, `scan.py`; float64). lambda_min(Q) against the ladder's arb values (N = 96):
 L = 0.30: 7.57152e-3 vs 7.5715e-3; 0.36: 8.49583e-4 vs 8.4958e-4; 0.50: 9.34228e-7 vs 9.3423e-7; 0.55: 5.31157e-8 vs
 5.3116e-8 (relative 3e-6 to 5e-6). Closed forms on the constant function (exact): PR(1)/||1||^2 = sum Lambda(n) n^{-1/2}
 (2L - log n)/L, MEAN(1)/||1||^2 = (4e^L - 4L - 4)/L, POLE(1)/||1||^2 = 16 sinh^2(L/2)/L, all matched to 1e-6 at L = 0.5, 1.0, 1.5.
@@ -492,7 +492,7 @@ sum_{n<=x} b(n) = o(x) and the prime side of DH is pure fluctuation), which is w
 
 ## 8. Reproduction and labels
 
-    cd ww1/W3/out; PY=[local engine dir]/venv/bin/python
+    cd ww1/W3/out; PY=python3   # with the engine's Python dependencies
     $PY scan.py 80 1.5          # a_K, a_A (sectors), b, p(L), ||FLUCT||, lambda_min, pole-free class, minimiser decomposition -> scan_N80.json, scan_N80.log
     $PY cert_odd.py             # CERTIFIED C1 (a_A(0.377) < 0), C2 (a_A(0.347) < w2), control at 0.36 -> cert_odd.log
     crossings_pf.log            # bisections on the pole-free class (a_K|_H = w2 at 0.3668, = 0 at 0.5958; (K+MFORM)|_H = 0 at 0.6180)

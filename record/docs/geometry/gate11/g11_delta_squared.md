@@ -7,7 +7,7 @@
 At the archimedean place R*₊ has no compact open subgroup (cf. the gate-9 Haar lemma). So no test function isolates the identity term. Near u = 1 the archimedean kernel has density 1/(2|x|) + ¼ + O(x). The δ-mass at u = 1 is invisible to every correspondence Id_ε with ε ≠ 0, and it is fixed only by an extension convention (PROVED, elementary; COMPUTED below).
 
 Labels: PROVED, COMPUTED, CONJECTURED, SPECULATIVE. AI work; not reviewed.
-Script and log: `gate11/g11a/delta2_numerics.py` and `delta2_numerics.log` (mpmath, 30 digits, BLAS pinned to 1).
+Script and log: `gate11/g11a/delta2_numerics.py` and `delta2_numerics.log` (mpmath, 30 digits).
 
 ## 0. The constant, pinned down (task 3: "which derivative")
 

@@ -63,14 +63,12 @@ Targets. A = (0.69, 1.30): KT-MQ1 v2 section A's window, sigma just below 9/13 =
 above 9/13 to keep the curve below the target), same tau. At these sigma MVTexp = 1 + tau - 2 sigma = 0.92 / 0.90,
 Montgomery 0.62 / 0.60. Controls: C = (0.70, 1.00) (tau <= 1: Montgomery's bound IS the MVT, PROVED; here the adversary can only
 tune the constant) and D = (0.75, 1.50) (GM's range; MVTexp 1.0, GM (16) gives 0.90, Montgomery 0.5).
-N = 1024 (seeds 0, 1, 2; 6 min each), 2048 (seeds 0, 1; 15 min), 4096 (seed 0; 40 min); after bb's note (>= 3 octaves
-at fixed (sigma, tau)) also N = 512 (seeds 0, 1, 2; 3 min; all four targets) and N = 8192 (seed 0; 45 min for A, B;
-10 min for C; not D). 3 islands x 12; one evaluation (both grids) takes 0.04 / 0.13 / 0.5 / 2.5 s at N = 1024 / 2048
-/ 4096 / 8192, tau = 1.3 (2.1 s at D, N = 4096), so the generation counts differ: 330-380 at N = 512, 230-340 at 1024,
+N = 1024 (seeds 0, 1, 2), 2048 (seeds 0, 1), 4096 (seed 0); after bb's note (>= 3 octaves
+at fixed (sigma, tau)) also N = 512 (seeds 0, 1, 2; all four targets) and N = 8192 (seed 0; A, B and C; not D). 3 islands
+x 12; one evaluation costs more as N grows, so the generation counts differ: 330-380 at N = 512, 230-340 at 1024,
 190-400 at 2048, 140-400 at 4096 (D: 39), but only 41-43 at N = 8192 (1117-1146 evaluations): the N = 8192 champions
 are budget-limited and are read as lower bounds on what the adversary reaches, not as a trend. Drivers run_all.py /
-run_extra.py, 6 workers, BLAS pinned (verified with ps -M: 1 thread per worker). Python 3.9.6, numpy 1.23.5,
-/usr/bin/python3. No Lean, no git. Timeline 17:46-19:32 EDT (searches), 20:11-20:16 (validation, chirp check).
+run_extra.py. Python 3.9.6, numpy 1.23.5. No Lean.
 
 Scripts (mq1/M0b/out/): lv_evolve.py (search), run_all.py (driver), lv_validate.py (recounts on grid 1/4,
 shifted, refined 1/8; L1 baselines; N-transfer of parametric champions to N' in {1024, 2048, 4096, 8192}; M0.all_tests
@@ -223,7 +221,7 @@ larger than the variation of its count (section 1), so shape is not what the fit
 
 - No claim about LV(sigma, tau), (R1), (R2), Montgomery's conjecture or any exponent follows from these runs: they
   are finite-N counts at N <= 8192 with a search budget; "flat xMont" is an observation about the sets this
-  optimiser finds in 3-45 minutes, not a bound. A better adversary could have a larger constant; I did not try
+  optimiser finds within its search budget, not a bound. A better adversary could have a larger constant; I did not try
   gradient methods on the count itself, only on sum |D| over S.
 - The free champions are N-specific vectors; their N-scaling is across independent searches (different budgets at
   N = 8192), not a transfer of one object. Parametric families (blocks, chirp) were transferred and are flat.

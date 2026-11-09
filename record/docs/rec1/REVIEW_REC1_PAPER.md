@@ -6,7 +6,7 @@
   d2665af5, RANGE2_MJ16 25048c19, PLAN, STATEMENTS, r1check/R1CHECK_REPORT, p1/certify_p27.out.
 - I checked against the sources on disk: Kimura arXiv:2610.21511v2 text (4063498011…) and Jaswal's text (3d6cb3e8…).
 - I checked Tao's challenge against [an internal note], recorded on 10-20 from the blog.
-- No team file other than this one was written. Nothing leaves the team without the user's word.
+- [internal operating detail omitted from this copy]
 
 **Object.** paper/paper.tex **52efd52cccf1af324477f504cb82db46**, refs.bib 8f6c1ecc, paper.pdf e7368dd6.
 

@@ -91,7 +91,7 @@ wall7/R/refs/platt_grh_1305.3087.txt l.10–23.
 
 **Final: PASS (CONFIRMED).** The proposed CORE sentence is fit as written.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO a1eb458f (pre-edit copy MEMO_15c7b15b.md verified); PASS
 

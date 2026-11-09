@@ -1,7 +1,7 @@
-# WW-1 gate 0: Weil positivity window by window (lead, session e4, 2026-10-17) — DRAFT rev 1 (bb's REVIEW_GATE0 973b1e4d GW1–GW9 applied); rev 2 (2026-10-17, lead): W1 row moved to its new version of record dbdd71d9, item 5(a) scored; pre-edit copy gates/out/gate0_pre_rev2.md (e289bac7); rev 3: bb's delta-check fixes 1–2 (REVIEW_GATE0 76045c89), pre-edit copy gates/out/gate0_pre_rev3.md (cdbcb8e7). The verdict is unchanged
+# WW-1 gate 0: Weil positivity window by window (lead, 2026-10-17) — DRAFT rev 1 (bb's REVIEW_GATE0 973b1e4d GW1–GW9 applied); rev 2 (2026-10-17, lead): W1 row moved to its new version of record dbdd71d9, item 5(a) scored; pre-edit copy gates/out/gate0_pre_rev2.md (e289bac7); rev 3: bb's delta-check fixes 1–2 (REVIEW_GATE0 76045c89), pre-edit copy gates/out/gate0_pre_rev3.md (cdbcb8e7). The verdict is unchanged
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Reviews are AI reviews by bb (the Riemann
-Auditor), NOT operator read-backs, done by bb alone (account weekly agent limit) and scoped as each record states.
+Auditor), NOT operator read-backs, done by bb alone and scoped as each record states.
 
 ## Verdict
 
@@ -131,6 +131,6 @@ must still pass KT-WW1 v2 items 0–7 and the calibration set. None is on record
 ## Window extension (outside the kill test)
 
 W4 (certification engineering; by the recorded 2026-10-11 decision it carries no information about the zeros): a staged pipeline
-re-proves KWin2's L = 1/2 window at 9.3 GB instead of 19 GB, and reports a new kernel-checked full-class window 2L ≤ 1.05 (a
+re-proves KWin2's L = 1/2 window at well under the monolith's peak memory, and reports a new kernel-checked full-class window 2L ≤ 1.05 (a
 same-session claim, not reviewed, not granted); 2L ≤ 1.07 and 2L ≤ 1.098 are in progress. Local commits on lean/kwin3-window-log3. The
 governing decision is gates/kwin2_one_prime_decision.md (2026-10-11).

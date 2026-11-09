@@ -2,7 +2,7 @@
 
 2026-11-04, nip1-scope, on the user's approval; bb PASS REVIEW_NIP1_T3 48831a26, two wording fixes applied (pre-copies
 MEMO_pre_fix_11cead5f.md, t3a_dh_floor_arb_pre_fix_3903b030.py; the script's computation is unchanged). Script t3a_dh_floor_arb.py (md5 3903b030637c76465b334720ae5e6a39) → t3a_dh_floor_arb.out (md5 d685dff45545c4d3c4bd3df1842ef4ba);
-python-flint 0.6.0 (Arb), 300 bits, wall time 0.2 s, BLAS pinned to 1. Labels as in ../SCOPE.md.
+python-flint 0.6.0 (Arb), 300 bits. Labels as in ../SCOPE.md.
 
 ## 1. Proposition N3 (PROVED)
 

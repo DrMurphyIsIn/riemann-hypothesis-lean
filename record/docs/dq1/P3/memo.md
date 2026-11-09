@@ -15,10 +15,9 @@ appropriate.
 Labels: PROVED (argument written here) / CERTIFIED (Arb ball arithmetic: Telperion `arb_winding` segment-enclosure winding, or
 python-flint balls) / COMPUTED (float64, scipy/numpy, not rigorous) / CITED-READ (read at source this session, page or section given)
 / FROM MEMORY (never load-bearing) / CONJECTURED. Files: everything is under dq1/P3/out/ (scripts and their JSON output).
-Telperion: run only from [Telperion checkout] with PYTHONPATH=src. I used the `prove` verb (pure Python; it emits Lean text,
+Telperion: I used the `prove` verb (pure Python; it emits Lean text,
 nothing was built; on closed rational inputs it emits only `0 ≤ const`, see §2.4 and REVIEW_P3 R4) and the `telperion.arb_winding` module (`rigorous_winding`, the WindingBoxZero backend), which has no CLI verb. No
-Lean, no lake, no git, no island or mission writes. Nothing touched [Telperion checkout]. Compute: one core per job, BLAS pinned to 1, every
-job under 1 minute except the D-stability probe (about 15 minutes).
+Lean or lake was run.
 
 Sources read this session: Kurasov–Sarnak 2004.05678 (pp. 1–13: the stable-pair definition p. 2, (14)–(15) and the b_j > 1 setting
 p. 3–4, Theorem 1 p. 6, (27)/(29), Theorem 3 p. 13); Alon–Cohen–Vinzant 2303.03201 (all: Thm 1.1, Lemmas 2.1, 2.2, 2.4, 2.6, Cor 3.3);
@@ -407,7 +406,7 @@ conditions below? Mollified or smoothed coefficients are allowed; zeros are not.
 - It cannot by itself escape (a). It would however falsify the (log T)² ceiling I CONJECTURED in §2.2, and it is the only cell where O5
   and O14 are still open.
 - A "no", proved, would be a clean written negative: the D-stable class is GHK's P_X class.
-- **Next concrete step** (a cheap falsifier, about 1 hour, 1 core):
+- **Next concrete step** (a cheap falsifier):
   - Compute y_max(N), the largest prime content with ζ's Euler truncation still D-stable, for N = 10³…10⁸. Use the least-squares
     polydisc-zero search of out/dstab_boundary.py, with certified tails above the boundary.
   - Repeat with Levinson–Conrey mollified A (Q1's T3 weights) and with GHK's P_X coefficients b_X(n).
@@ -439,7 +438,7 @@ theorem tail_23_1e4 :
 
 ## 8. Question D: results (appended 2026-10-31 on the lead's go-ahead; pre-edit copy out/memo_pre_s8_feb4ac3b.md)
 
-All jobs ran in under 30 minutes on 1 core each, with BLAS pinned to 1. Labels as in the header.
+Labels as in the header.
 
 **Correction first.** The first run of out/dstab.py dropped the n^{−1/2} weights from the zero search, so it tested a different
 polynomial. I found this when the Arb check gave winding 0. That run's outputs were deleted. Everything below is from the fixed script
@@ -570,7 +569,7 @@ I ran the cheap test at once (out/dominance_ratio.json). **Bohr dominance is NOT
   used dominance, so it is only an upper heuristic. **The asymptotic ceiling is therefore genuinely open.**
 - On 10³–10⁸ the boundary is y_max ≈ log N. That is below (log N)², but the margin over dominance is growing.
 
-Concrete next step (under 30 minutes):
+Concrete next step:
 1. Find what actually produces the first polydisc zero. In the certificates most radii are > 0.97, so the zeros sit near the
    distinguished boundary, i.e. at σ slightly above 1/2 for a twist.
 2. Test whether the boundary is governed by the large values of the twisted truncation at σ = 1/2, rather than by its sup.

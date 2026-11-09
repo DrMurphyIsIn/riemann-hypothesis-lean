@@ -61,8 +61,7 @@ X̃_η(L) = S's floor (S §2.2), ε₁ := 1 − β₁, q the modulus.
    - FC-D: every constant is effective (McCurley 1/10; Bordignon B = 100 at ε = ½; Thorner–Zaman A = 3). BGTZ Cor. 1.2 and Siegel
      are not used.
    - The controls are vacuous as numerical exclusion tests (§5, disclosed).
-7. **Cost:** about 10 s CPU (3 runs of about 3.4 s each) of 2 CPU-h. One worker. Outputs 20 KB. Disk 45 GB free. No process left
-   running.
+7. **Cost:** far inside the registered budget (3 runs).
 
 ---
 
@@ -88,8 +87,8 @@ X̃_η(L) = S's floor (S §2.2), ε₁ := 1 − β₁, q the modulus.
     - The proof uses no individual value χ(p) and outputs only zero-free regions.
 - **[LZZ]** Lu–Zaman–Zhao, *Numerical computations concerning Landau–Siegel zeros*, arXiv:2602.03626v2. Read: pp. 1–5, 7, 9, 11,
   13, 17–21.
-  - **Thm 1.1.** For q ≤ 10¹⁰ and quadratic χ mod q, L(σ, χ) ≠ 0 for σ ≥ 1 − 1/(5 log q). It is a FLINT/Arb computation of about
-    150 000 core-h, not reproduced here.
+  - **Thm 1.1.** For q ≤ 10¹⁰ and quadratic χ mod q, L(σ, χ) ≠ 0 for σ ≥ 1 − 1/(5 log q). It is a large FLINT/Arb computation over all
+    q ≤ 10¹⁰, not reproduced here.
   - **As quoted on p. 2 (secondary):** Platt (L(σ, χ) ≠ 0 for σ > 0, q ≤ 4·10⁵) and Watkins (odd χ, q ≤ 3·10⁸, σ > 0).
   - **Cor. 1.3.** L(1, χ) ≥ 1/(8 log q) for q ≤ 10¹⁰.
 - **Abstracts only:** Kadiri math/0510570 (R = 5.60 for 3 ≤ q ≤ 400 000); Conrey–Iwaniec math/0111012 (small gaps ⇒ h ≫
@@ -303,7 +302,7 @@ CITED-RECORD Corollary O′).**
 | 4 Detection | Height 0, via rk2/A Theorem D/D′ and S's 𝒟_0. W1C Theorem A is not used. (Iso_K)/(F_h) remain HYPOTHESES (CONDITIONAL): DH-1(d) proves that the dichotomy does not discharge them |
 | 5 Calibration | FC-A to FC-D (§5). DH's off-line zeros and EP5 do not apply: complex zeros of non-Euler objects, outside class C at the Euler-product input (rk2/A §7, unchanged). The minimal pair: BGTZ's machinery fails EP5/E_Q at multiplicativity (§5), as clause (vi) proposes |
 | 6 Known limits | Consistent with Siegel (ineffective, unused), Landau–Page (reproduced, DH-6), Deuring–Heilbronn (BGTZ; reproduced, DH-1), GGZ and CI (nothing excluded) |
-| 7 Governance | bb PASS, CONFIRMED (REVIEW_RK3_DH e389dd5f; dh_arb.py re-run, exact match). Nothing leaves the team |
+| 7 Governance | bb PASS, CONFIRMED (REVIEW_RK3_DH e389dd5f; dh_arb.py re-run, exact match). |
 
 - **Gate (exclusion): NO.**
 - **Early stop (a) (a proved barrier) extended:** S's B0 barrier now covers the dichotomy-augmented detectors 𝒟_DH⁺ (DH-2), and
@@ -378,4 +377,4 @@ CITED-RECORD Corollary O′).**
   - **Run 3** (17:43:23–26), the run of record. It made Lemma D5's constant exact (it had been 9.66037, rounded the wrong way by
     1e−6). No number in (a)–(b) changed, and the certified bound 66.3411 was identical in runs 1–3.
 - out/dh_arb.out 778a6ec7; out/dh_arb.json 0a3c35d8; out/run.log 2b7733f3; out/DONE.
-- Environment: python-flint 0.9.0 ([local venv]), prec 128, BLAS threads 1, 1 worker.
+- Environment: python-flint 0.9.0 ([local venv]), prec 128.

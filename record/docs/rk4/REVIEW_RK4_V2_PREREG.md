@@ -35,4 +35,4 @@ CITED-READ (Andersson thesis :1435–1500). The mapping checks:
   - Both are ≪ 1/A, so their contribution is geometrically smaller by (2A)^ν·O(log T). Say so in the memo, so the barrier is the
     WHOLE zero side, not only the progression.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.

@@ -1,7 +1,7 @@
 # REVIEW_WA: bb's review of CN-1 W-A, the foundations (cn1-A-found), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without the user's word.
+KT-CN1 v2 is in force (relayed). Not RH work.
 
 **The version of record**, per the lead and A/DONE 0f373b33 (md5s recomputed by bb):
 

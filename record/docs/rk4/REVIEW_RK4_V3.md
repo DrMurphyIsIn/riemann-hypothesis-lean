@@ -94,7 +94,7 @@ computed with the wrong closed form, and must be re-run before the memo is final
 the η guards. If no conclusion moves, bb expects a delta PASS. The record reading "LOSES; the loss is the whole VK region; frame (A)
 needs companion counts below the growth floor" stands.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): V3 rev 2 19a57274 (pre-edit copy MEMO_be905567.md verified). PASS
 

@@ -1,7 +1,7 @@
 # REVIEW_A: bb's review of PAR-1 track A note rev 2 ("at window scale the parity ceiling is a one-coefficient precision effect"), 2026-10-20
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-PAR1 is a DRAFT and not in force, so nothing here is scored. A negative finding goes to the user first (the note says so). Only rev 2
+KT-PAR1 is a DRAFT and not in force, so nothing here is scored. Only rev 2
 is reviewed, as the lead asked.
 
 **Versions reviewed.** All read to EOF; bb's copies are in [auditor's tree]/review_par1/A/.
@@ -132,7 +132,7 @@ bb re-ran every witness in the note, plus a ζ control, with its own driver, rec
 - The verdict "precision: NOT parity at window scale (branch 2)" is SUPPORTED after A1–A4, with the scope of N1. The direction verdict
   for the prime-sum lower bound is SUPPORTED once A2 grounds it. (W) stays UNDECIDED.
 - Owed before scoring: Rosser–Schoenfeld and Brun–Titchmarsh at source (A3), and KT-PAR1 in force.
-- Negative findings go to the user first. conjecture1_proved = False.
+- conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
 

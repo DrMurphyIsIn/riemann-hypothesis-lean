@@ -17,7 +17,7 @@ last clause ("no candidate passes KT-MQ1 v2 on paper"). delta = 1/100 throughout
 
 Labels: PROVED (derivation here, exact arithmetic in out/farey.py, or a trivial consequence of a cited theorem) / CITED-READ (location
 in the text extraction lv1/L0/papers/2405.20552.txt = GM, or in the record memos) / COMPUTED (out/farey.py -> out/farey.out;
-Fractions only, no numpy, BLAS pins set and exported anyway; no numerics were run) / CONJECTURED / FROM MEMORY. Not read, not used:
+Fractions only, no numpy; no numerics were run) / CONJECTURED / FROM MEMORY. Not read, not used:
 the external Lewko repository (KT-MQ1 v2 Q1). No Lean, no git.
 
 ----------------------------------------------------------------------------------------------------------------------

@@ -65,7 +65,7 @@ and the truncation tail) still need a quadrature test. The lead has asked N for 
 **Final after B-1 and B-2:** record as Gate NO, early stop (a). V2-A gives necessity of L ≍ log T. V2-B gives a two-sided cost on the
 (0, 2πn) subclass. The density chain is trivial without growth, and the growth step is V3's. Keep OPEN 2, the long-range barrier.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): V2 rev 1b 82c0e4cc (pre-edit copies MEMO_a4e583a1.md and MEMO_83610f1b.md verified). PASS; the STOP is ruled not a candidate
 

@@ -1,6 +1,6 @@
 # C0 loss ledger: where the QRH exponent 7/8 comes from, and what could move it
 
-Date: 2026-10-07. Author: teammate C0 "exponent-reader" (read-only on all sources; no Lean builds; nothing pushed).
+Date: 2026-10-07. Author: teammate C0 "exponent-reader" (no Lean builds).
 
 `conjecture1_proved = False`. Nothing here is a theorem. Every "would give" below is conditional on a
 stated hypothesis and on my reconstruction of the paper's bookkeeping, which I validated against the

@@ -46,30 +46,30 @@ source = "ww1/gates/gate0.md §What the round established item 3"
 
 [[evidence]]
 path = "ww1/PLAN.md"
-md5_published = "227226be1b42abbc74bc741769d23604"
+md5_published = "107deff7cdaa1616df13914d968c0ee3"
 md5_original = "3ccd8fee501c28bfe4e220b6d816e5b2"
 
 [[evidence]]
 path = "ww1/W1/crossings.md"
-md5_published = "a70740a790893b7edfce5c988579cb6f"
+md5_published = "d19aed25a598d5276b9148ad0cdd77cc"
 md5_original = "dbdd71d9334a29ff4bda75734a715a4c"
 
 [[evidence]]
 path = "ww1/W2/hecke_step.md"
-md5_published = "863947e7f7d666ffc16a859cb37a14b8"
+md5_published = "1c43c69555c9641aec9207536cdb2134"
 md5_original = "5902abd89f8d3aa37fe119a35f51914c"
 
 [[evidence]]
 path = "ww1/W3/margin.md"
-md5_published = "1f0c1d25142d6a23eb227708f513c4b5"
+md5_published = "f5b0c594a974d7fecf09c26ebe65d81c"
 md5_original = "57e5a0df0351359152ecbaea6053e598"
 
 [[evidence]]
 path = "ww1/W4/window.md"
-md5_published = "30204ca433be968b45395e6072a971d8"
+md5_published = "ffb1d4193179af5b63bf49998e72a651"
 md5_original = "d0027e61dc0218b0038f4f8674b96e79"
 
 [[evidence]]
 path = "ww1/gates/gate0.md"
-md5_published = "bf5df92a574db8685a33d6a60b3b941d"
+md5_published = "37da9f20026905a70a573fd6016a953d"
 md5_original = "bf01c550da757454ac77ab08ae5a1c2a"

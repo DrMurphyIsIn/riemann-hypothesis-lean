@@ -3,14 +3,7 @@
 2026-11-03. **AI review by bb, NOT an operator read-back.**
 - **Access:** unauthenticated public reads only: the Zenodo REST API, the file downloads, doi.org and `git ls-remote`. No token
   was used.
-- **Local git:** read-only `git archive` / `show` / `rev-parse` on [local path].
-- **Writes:** the downloads, unpacked trees and the two compiles went to bb's scratch directory (pubrec/).
-
-**bb's own error, disclosed.**
-- bb's first `git -C [local path] archive -o bb_boc.zip v2.0.0` used a relative output path, so it wrote one untracked
-  file, bb_boc.zip (9,735,984 bytes), **into [local path], which is read-only for bb.
-- bb deleted it at once. `git status --porcelain` there is empty again, and nothing tracked was touched.
-- The comparison was redone with an absolute path into the scratch directory.
+- [internal operating detail omitted from this copy]
 
 ## Verdict: PASS. The public record is exactly the reviewed entries 5 and 6. One nit (N1)
 
@@ -22,7 +15,7 @@
 | files | four, all fetched and **md5-equal to the API**: boundaries-of-class-v2.0.0.zip **d5f8be74**; two-sided-bounds-paper.pdf **38b63fb6**; class-number-3500-paper.pdf **1e7d61b0**; imaginary_quadratic_fields_h_le_3500.txt.xz **4504507b** (142,984,540 bytes) |
 | zip | **byte-identical to bb's own `git archive --prefix=boundaries-of-class-v2.0.0/` of tag v2.0.0** |
 | PDFs | both byte-identical to the committed two-sided-bounds/paper/paper.pdf and class-number-3500/paper/paper.pdf at the tag |
-| GitHub | origin main = **1c17607e**; tag v2.0.0 (1d55f452) peels to 1c17607e ("Merge pull request #7: v2.0.0, entries 5 and 6"). The release commits carry Co-Authored-By only, with **no Claude-Session trailer** ✓ |
+| GitHub | origin main = **1c17607e**; tag v2.0.0 (1d55f452) peels to 1c17607e ("Merge pull request #7: v2.0.0, entries 5 and 6"). |
 | **entry 5 tree** | two-sided-bounds/formalization in the tag: **144 .lean = ad6e14c8** (the tree bb replayed in REVIEW_EHC1_RELEASE5 Add.1). comparator_config 5f7eeb86, lakefile 372d7c02, manifest a9016966 and the challenge **fc55db12** are equal to release5; numerics/ is **diff -r identical** to release5/numerics (MD5SUMS 1ec4f0bd) |
 | entry 5 paper | The tag's paper.tex (61123e9a), diffed against the last-passed f9a46921, has exactly two changes: the stock Comparator named "v4.34.0 build (57b65af9, without the patched hunk)" (bb's suggestion), and bb's proposed replay sentence, verbatim |
 | entry 6 paper | The tag's paper.tex (eb661aa0), diffed against the last-passed 63ccbaed, has exactly two changes: the DOI 10.5281/zenodo.23924566 in the date line and in the data paragraph |

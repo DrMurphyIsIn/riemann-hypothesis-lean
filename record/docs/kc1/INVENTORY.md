@@ -38,4 +38,4 @@ modern bands use that family (FREEZE_CMP3_v1), so they form ONE library of about
 
 **Where the effort sits.** The kernel cost of the library is modest (see PILOT_K2.md). The cost of KC-1 is the NEW LEMMAS in rows
 1-6, 12 and 13: higher-order Euler-Maclaurin for ζ and ζ', Stirling/Binet for log Γ and ψ, high-precision π, the K-Bessel mode bound,
-and K(1/9). That is formalization effort, measured in agent-days, not kernel hours.
+and K(1/9). That is formalization effort, not kernel computation.

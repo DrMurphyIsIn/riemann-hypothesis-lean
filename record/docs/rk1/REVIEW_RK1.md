@@ -66,7 +66,7 @@ the run files.
 ### Governance
 
 - **G-1 (6″-type log).** MEMO :16 says every amendment's md5 "was sent to the lead before the run it governs". PREREG_LOG.md has NO
-  amendment entries: its last line is the 09:49 handover.
+  amendment entries: its last line is the 09:49 entry.
   - The mtimes are consistent:
     - AMEND1 09:52 < the L = 1.0 re-runs (dirs 09:59);
     - AMEND2 10:03:56 < the first kernel log (10:29);
@@ -85,7 +85,7 @@ the run files.
 - MEMO :3 still says "NOT been reviewed by bb". Update it to this review.
 - §8 item 7 (EP5 above L*, e.g. L = 2.0) is a cheap implementation check worth doing before C (RK-2) packages a release.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Follow-up (2026-11-06): G-1 resolved as mtime-only
 

@@ -1,4 +1,4 @@
-# WW-1: Weil positivity window by window (lead, session e4, opened 2026-10-17)
+# WW-1: Weil positivity window by window (lead, opened 2026-10-17)
 
 Opened on the user's request (2026-10-17) for the next real step toward the crux of RH; the user then approved all
 four of the lead's steps:
@@ -24,7 +24,7 @@ certify; RH is POS(L) for all L.
   3cd7a0877; node MM_weil_positivity_prime_free_window proved).
 - **Past p = 2, full class**: `KWin2_BridgeHeavy.weil_positivity_window_half`, 2L ≤ 1 (fed5a6159; floors 4.5e−6 at L = 9/20,
   3.5e−7 at L = 1/2). Modules telperion/examples/rvm_bridge/lean/KWin2_*.lean.
-- **Pole-free class to L = 5493/10000** (HODGE-1 1b-B, PR #710; ~19 GB per sector).
+- **Pole-free class to L = 5493/10000** (HODGE-1 1b-B, PR #710).
 - **HODGE-1** (hodge1/, [an internal note]): a structural proof of FULL positivity is NO-GO; the pole
   Schur scalar margin decays like exp(−57 L²) (1.2e−3 → 4.3e−8); Sonin route reaches only 0.39–0.42 (‖P_S θ(2) P_S‖ = 1,
   PROVED); on ĝ(i/2) = 0, positivity past L = 0.3716 needs p = 2's cross-sector help; exact one-prime identity
@@ -68,7 +68,7 @@ Weil positivity to larger windows), PASSES KT-WW1 iff, in writing and before any
 
 PASS = all six, and the calibration set (below). PASS says nothing about correctness. **Stop rule:** if, at the first gate, no
 candidate step passes items 1–3 on paper, the round stops and writes up the barrier, with track W3's scaling law as its
-quantitative form. Changes to this section after 2026-10-17 are made only by a dated addendum, shown to the user first.
+quantitative form. Changes to this section after 2026-10-17 are made only by a dated addendum.
 
 ## Calibration (CORE.md :40–44, verbatim, v2026-10-15.11, md5 263fc7da)
 
@@ -104,20 +104,15 @@ quantitative form. Changes to this section after 2026-10-17 are made only by a d
   (Beurling–Landau densities, Kadets-type) about its decay, and what that implies for m(L). Deliverable W3/margin.md.
 - **W4 (bank the next window).** Extend the full-class kernel-checked window from 2L ≤ 1 (KWin2) toward 2L ≤ log 3 (the
   first window where p = 3 would enter; target a rational just below log 3, e.g. 2L ≤ 1098/1000), reusing KWin2's certificate
-  pipeline. First a feasibility plan (expected floor ~5e−8 at L ≈ 0.549; KWin2's L = 1/2 certificate cost 19 GB and 50
-  CPU-minutes); then the certificate generator and a small-scale build; the full build only when the Lean slot is free.
-  Worktree: create a fresh one off main for this (the lead does it; see the brief). Deliverable W4/window.md + local commits.
+  pipeline. First a feasibility plan (expected floor ~5e−8 at L ≈ 0.549); then the certificate generator and a small-scale build; then the full build.
+  Deliverable W4/window.md + local commits.
 
 ## Rules for every agent
 
 - conjecture1_proved = False. Label every claim PROVED / COMPUTED / CERTIFIED / CITED-READ / CITED-ABS / FROM MEMORY. Never
   present a conditional as proved. Numbers final before they go in a memo.
 - Read first: this file; CORE.md; the "Where we start" items your track names.
-- No pushes to any git remote. No edits outside ww1/<X>/ (W4: also its own worktree). Inherited files under
-  [Arda checkout] and [local path] auditor's tree (non-review_*) are read-only for agents.
-- Lean builds only via `ARDA_LEAN_SLOTS=1 leanlock`; `df -g /` before each, stop below 40 GB. Only W4 builds.
-- Revisions after submission: copy the memo to out/<memo>_pre_<edit>.md first and report the new md5.
-- Finish with a one-screen summary to the lead and stop.
+- [internal operating detail omitted from this copy]
 
 ## Closure
 
@@ -127,7 +122,7 @@ candidate step passes KT-WW1 and the calibration set. If the stop rule fires, th
 ## Addendum 1 (2026-10-17, lead): corrections to "Where we start"; prior results the tracks must use
 
 From the contrarian session (cloud [session id]), citations checked by the lead. The kill-test section
-is unchanged by this addendum; any change to it waits for bb's KT-WW1 review and the user.
+is unchanged by this addendum; any change to it waits for bb's KT-WW1 review.
 - **Correction.** The HODGE-1 line above says the pole-Schur margin "decays like exp(−57 L²)". Wrong transcription. ζ's floor
   decays like exp(−57.4 L) on [0.50, 0.549] and like exp(−69.6 L) once the prime 3 enters
   (telperion/research/weil_positivity/one_prime/ONE_PRIME_WINDOW_2026-10-11.md :134–137).

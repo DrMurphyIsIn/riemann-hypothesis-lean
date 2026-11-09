@@ -23,7 +23,7 @@ Schur bound λ ≥ λ_max(P_{L′}) (Y1's chain), W1's archimedean kernel for ζ
    |kernel|, and (C4), (C5), (C8) use only |comb_θ| ≤ A), so only the head changes, and the head is an **affine family** in
    (cos kθ_p − 1, sin kθ_p) built in one pass over Y1's Bessel tables (§1.2).
 2. **2L = 1.07, both ends zero-free and tighter than X2 (§3):** 3.5400000e−5 ≤ θ*(2L = 1.07) ≤ 3.6745001e−5 (ratio 1.038;
-   X2: [3.4499999e−5, 3.6785e−5], ratio 1.066, 5.8 CPU-h). Cost here: 39 CPU-s for the head plus 7 s per vertex. The lower end is
+   X2: [3.4499999e−5, 3.6785e−5], ratio 1.066). The lower end is
    X2's tangent-triangle argument on Y1's head (three verified Choleskys); the upper end is a certified negative Rayleigh
    quotient on V_160 of the exact twisted class Gram (Y1's A5 engine plus the antisymmetric atom).
    - Y1's chain re-parametrised (T = 400, T♯ = 440, N = 560) keeps 96 % / 97 % of the class margins at this window, against
@@ -166,10 +166,10 @@ is a full-class witness, so θ*_full ≤ θ.
 
 ## 3. 2L = 1.07: the bracket rebuilt zero-free, both ends tighter
 
-**Head (out/P0535c; z4_head.py, 1 worker, 39 CPU-s):** L = 0.535, ε = 0.84 (L′ = 0.955, λ = 1.7697243560608669, Y1's certified
+**Head (out/P0535c; z4_head.py):** L = 0.535, ε = 0.84 (L′ = 0.955, λ = 1.7697243560608669, Y1's certified
 string, schur_roundup_Y1.json), k = 30, T₁ = 19 (= T* = 2πe^{1.07} = 18.3, star mode), T = 400, T♯ = 440, N_cut = 560, 256 bits.
 Full class, zero-free, untwisted: even ≥ 1.45604364e−7, odd ≥ 2.96124798e−5 (class values on V_160: 1.5240e−7 / 3.0420e−5
-COMPUTED from the exact Gram, so the chain keeps 96 % / 97 %). Y1's own parametrisation (T = 114, T♯ = 131, N = 240, 6 CPU-s)
+COMPUTED from the exact Gram, so the chain keeps 96 % / 97 %). Y1's own parametrisation (T = 114, T♯ = 131, N = 240)
 keeps 64 % / 77 %; moving T out is what recovers the margin.
 
 **Lower end (CERTIFIED, zero-free; z4_cert.py cert_0 / cert1 / certxy / arc3):** at θ = 4865339/2⁴⁰ = 3.5400000343e−5,
@@ -195,7 +195,7 @@ certified here, upper ends the V_160 class values which bound λ* from above):
 
 ## 4. The four-prime twist spectrahedron at L = 1.15 (Y0 Q3), zero-free
 
-**Head (out/H115; 1 worker, 340 CPU-s, 9.0 + 8.6 GB):** Y1's Z3s parameters (L′ = 1.45, λ = 4.007545974988206, ε = 0.6, k = 40,
+**Head (out/H115):** Y1's Z3s parameters (L′ = 1.45, λ = 4.007545974988206, ε = 0.6, k = 40,
 T₁ = 62.7, T = 389, T♯ = 483, N_cut = 895, 320 bits), twist = {2, 3, 5, 7}: the eight atoms 2, 3, 4, 5, 7, 8, 9, 16 (log 16 = 2.77
 > 2L = 2.30 is invisible to the window form; 11, 13, 17 are untwisted). The untwisted certificate is Y1's (V1).
 
@@ -228,13 +228,13 @@ The regression re-run of cert_p2 with the final z4_cert.py (552f753f) reproduces
 
 ### 4.3 Upper ends: the exact Gram at L = 1.15
 
-**V_128 (LEGPREC 2048; out/gram/G_L1.15_N128.json, 83 CPU-s).** Untwisted, two-sided, zero-free: λ_min(V_128, even) ∈
+**V_128 (LEGPREC 2048; out/gram/G_L1.15_N128.json).** Untwisted, two-sided, zero-free: λ_min(V_128, even) ∈
 [3.04611003971868e−43, 3.07691562325244e−43] (verified Cholesky / certified Rayleigh). Since V_128 ⊂ C_c^∞, **λ*(1.15) ≤
 3.0770e−43** — a zero-free upper end below X1's 4.8118e−43 (X1 §17; RECORD), so the full-class bracket for λ*(1.15) is now
 [1.4208e−43 (Y1 Z3, zero-free), 3.0770e−43] (ratio 2.17 instead of 3.39).
 
-**V_256 (rebuilt with the lags at LEGPREC; §2 V6; out/gram/G_L1.15_N256.json efc9302cb6d4ad234baabe00c1eddc1b, 634 CPU-s
-build; atom radii 1e−97).** Untwisted, two-sided, zero-free: λ_min(V_256, even) ∈ [1.98565560693425e−43, 2.00571273427702e−43],
+**V_256 (rebuilt with the lags at LEGPREC; §2 V6; out/gram/G_L1.15_N256.json efc9302cb6d4ad234baabe00c1eddc1b;
+atom radii 1e−97).** Untwisted, two-sided, zero-free: λ_min(V_256, even) ∈ [1.98565560693425e−43, 2.00571273427702e−43],
 so **λ*(1.15) ≤ 2.0058e−43** and the full-class bracket for λ*(1.15) is [1.4208e−43, 2.0058e−43] (ratio 1.41; X1's was 3.39).
 Class brackets for θ*_p(V_256) by bisection with certified ends (floor > 0 at the lower end, negative Rayleigh at the upper end;
 exact dyadics at 2⁻²⁰⁰):
@@ -395,14 +395,14 @@ open question (named, not attempted).
 | obstruction | workaround | outcome | next |
 |---|---|---|---|
 | X2's twist brackets stop at 2L < log 3 (Liu comparison needs sup comb < Ω) | Y1's operator-bound chain; |K_θ| = |K| keeps the Schur bound | **WORKS**: full-class zero-free twist certificates at L = 1.15 | bb review of §1.1–1.3 and z4_head |
-| the twisted head is a new head per θ (Y1's head costs 100–340 CPU-s) | affine family in (cos kθ − 1, sin kθ), one pass, twist matrices at 128 bits | **WORKS**: 1 + 16 matrices in 340 CPU-s; a certificate per θ costs one Cholesky (30 s) | — |
+| the twisted head is a new head per θ (a full head per twist) | affine family in (cos kθ − 1, sin kθ), one pass, twist matrices at 128 bits | **WORKS**: 1 + 16 matrices in one pass; a certificate per θ costs one Cholesky | — |
 | a certificate at θ is not a certificate on [0, θ] | tangent triangle (one atom) / chord + deviation (many atoms) | **WORKS** (deviation 1e−80 at 1.15) | — |
-| Y1's parametrisation keeps only 64 % of the margin at 2L = 1.07 | move T out (T = 400, T♯ = 440) | **WORKS**: 96 %, 39 CPU-s, beats X2's 5.8 CPU-h plan A′ | re-parametrise Y1's rungs ≤ 1.2 the same way (cheap) |
+| Y1's parametrisation keeps only 64 % of the margin at 2L = 1.07 | move T out (T = 400, T♯ = 440) | **WORKS**: 96 %, cheaper than X2's plan A′ | re-parametrise Y1's rungs ≤ 1.2 the same way (cheap) |
 | upper ends need an exact value of the twisted form | exact class Gram with the antisymmetric atom; negative Rayleigh = full-class witness | **WORKS** at 0.535 (V_160) and 1.15 (V_256, after the lag fix) | — |
 | worker precision defect (53-bit sqrt) | fail-safe ladder caught it; fixed; VOID kept | **fixed** | — |
 | Zhu's law as one constant | ratio intervals R(L); refined R = 1 − cN^{−γ} | **located**: R rises 0.68 → 0.95; the refinement predicts 161 at 1.75 | certify an upper end at 1.495 and a lower end at 1.75 to pin R there |
 | Lemma B forbids band-local certificates | energy budget on the symbol's negative set via concentration theory | **PARTIAL**: measure-only budget fails (Abreu–Speckbacher); local-density budget (Gomez–Huber–Mayeli) is the right quantity; continuous constant not proved | derive the continuous Donoho–Logan constant for PW_L; run the criterion at 1.75 |
-| operator wall T_op | twisted low-frequency operator bound (A9) | **located**, no gain proved | compressed λ_max on the complement of P's top eigenvectors (pilot ≤ 1 CPU-h) |
+| operator wall T_op | twisted low-frequency operator bound (A9) | **located**, no gain proved | compressed λ_max on the complement of P's top eigenvectors (pilot) |
 
 ---
 
@@ -514,19 +514,7 @@ x2copy/twist_lib 2cdd7718, m2_cert 236fde74 (reference only, not run).
   out/gram/G_L1.15_N256_VOID_legprec2048.* (G_L1.15_N256_VOID.txt). Pilot variants out/P0535, P0535a, P0535b (parameter scan, valid
   but superseded by P0535c).
 
-**Cost (measured; every job 1 worker, BLAS pinned; at most 2 of my processes at any time; longest job 11.5 min).**
-
-| item | CPU-s |
-|---|---|
-| pilot heads at 2L = 1.07 (P0535, a, b, c, c_v1) | 112 |
-| H115 head (final) + VOID first run | 340 + 348 |
-| spectra, norms, models (both heads) | ≈ 330 |
-| certificates and arcs (both heads; 14 Choleskys) | ≈ 330 |
-| exact Grams: 0.535 (N = 64, 160), 1.15 (N = 128, N = 256 VOID ×2, N = 256 final + 8 bisections) | 8 + 147 + 83 + 689 + 1549 + 634 + ≈ 250 |
-| validation, diagnostics, fits, B3 pilot (unrecorded, float/short) | ≈ 300 |
-| **total** | **≈ 5100 CPU-s ≈ 1.4 CPU-h** (cap 4) |
-
-Peak memory: 9.0 GB (H115 main) + 8.6 GB (worker).
+[internal operating detail omitted from this copy]
 
 ## 12. bb REVIEW_Z4 (d69ebee9) T12: Y1's tail_bounds ported (2026-11-01)
 

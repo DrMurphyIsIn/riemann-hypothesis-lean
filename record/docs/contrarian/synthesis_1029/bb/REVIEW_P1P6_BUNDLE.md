@@ -4,14 +4,14 @@
 
 ## Inputs
 
-- **The bundle.** bb_bundle_1029.tgz, md5 1d90c710. It was decoded from the relay, and all 17 entries of its MD5SUMS check out.
+- **The bundle.** bb_bundle_1029.tgz, md5 1d90c710. All 17 entries of its MD5SUMS check out.
   - Its CTRatZeta.lean (50eae923) is the audited 20d8d72e minus the trailing `#print axioms` line.
-- **DHControl.lean**, md5 caa9e0c8 (gz bec09de2), decoded from a second relay.
+- **DHControl.lean**, md5 caa9e0c8 (gz bec09de2).
 - **The dBN island** at DrMurphyIsIn/qrh-debruijn-newman afd94c7, local clone, clean.
   - `lean/dbn` (19 files) and `lean/Lc` (2 files), plus the contrarian's two-line port (dbn_port.diff), re-applied by bb as
     exact one-occurrence string replacements.
   - DBNDefs.lean is unchanged by the port (afd94c7 md5 acfa852d).
-- **Build.** Mathlib 0493595e oleans from the lead's 10-12 build, Lean v4.35.0-rc3, plain `lean`, no lake, leanlock with 1 slot.
+- **Build.** Mathlib 0493595e oleans from the lead's 10-12 build, Lean v4.35.0-rc3, plain `lean`.
   - island/build.sh 6f956d2d. All 22 modules returned rc 0 with no `sorry` (log/build_progress.txt 5559e122).
 - **Sources read:**
   - arXiv 2610.27343v1 (Freire–González-Riquelme–Muñoz–Poblete–Salinas), via alphaXiv;

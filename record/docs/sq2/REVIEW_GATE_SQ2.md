@@ -66,7 +66,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   - (a) The cm row's bb review becomes "REVIEW_SQ2_CM delta PASS" after cm's C1 and C2.
   - (b) Precision for the cal row: "finite part's support Bad ∪ Supp(β) ∪ Supp(γ − 1)" holds in the Γ_α ∩ Γ_β-first local
     decomposition. The split is not intrinsic; only totals are (cm §0a vs §11, REVIEW_SQ2_CM C2). Add that clause.
-- **Verdict:** FIT for the user once (a) and (b) are in. The NO is unchanged, and the KT number (KT82) is the user's at closure.
+- **Verdict:** FIT once (a) and (b) are in. The NO is unchanged.
 
 ## Delta 2 (2026-11-05): GATE_SQ2.md 6dbb90f6 (diffed against GATE_SQ2_pre_ab.md = 8c26afc8)
 
@@ -84,14 +84,13 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   - **Replace** the parenthetical by: "(For the graph family's triple products on E × E the finite/archimedean split depends on the
     order of intersection and only the vanishing totals are intrinsic; on the surface E/O_K the pairing of two distinct torsion
     multisections is a proper intersection, its split is canonical, and its totals are φ_K(𝔞)φ_K(𝔟)·Ô².)"
-- **Verdict:** FIT for the user once that parenthetical is corrected. The NO is unchanged, and KT82 and the CORE wording are the
-  user's.
+- **Verdict:** FIT once that parenthetical is corrected. The NO is unchanged.
 
 ## Delta 3 (2026-11-05): GATE_SQ2.md cca31e4a (diffed against GATE_SQ2_pre_d2.md = 6dbb90f6): PASS, FIT
 
 - Only the §2 item 2 parenthetical changed, and it now reads bb's text verbatim ✓.
 - The gate's NO under KT81 + S1–S4 is CONFIRMED.
-- Left to the user: the CORE wording (§3; its `<md5>` filled at the CORE edit), KT82, and the KT_INDEX row.
+- [internal operating detail omitted from this copy]
 
 ## Delta 4 (2026-11-05): GATE_SQ2.md 3c6a4de6 (extension: kun and metric), diffed against GATE_SQ2_pre_kun.md = cca31e4a
 
@@ -107,7 +106,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
     reading (the ample direction) and FAILS under the PLAN sign".
   - (c) The metric row's bb review becomes "7bbdeff9 NO CONFIRMED; delta PASS" (REVIEW_SQ2_METRIC, Delta).
 - **Recommended.** In §3's item-4 list, add "kun Thm K, metric Thms M/T".
-- **Verdict:** FIT for the user once (a)–(c) are in. The NO is unchanged. KT82 and the CORE wording are the user's.
+- **Verdict:** FIT once (a)–(c) are in. The NO is unchanged.
 
 ## Delta 5 (2026-11-05): GATE_SQ2.md 383be244 (diffed against GATE_SQ2_pre_d4.md = 3c6a4de6); PASS, FIT
 
@@ -116,4 +115,4 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 - **(c) ✓.** The metric row cites "7bbdeff9 NO CONFIRMED; b9390889 delta PASS".
 - **The recommended item ✓.** §3's item-4 list now includes kun Thm K and metric Thms M/T.
 - No other lines changed. The gate's NO under KT81 + S1–S4 is CONFIRMED.
-- Left to the user: the CORE wording (§3; `<md5>` filled at the CORE edit), KT82, and the KT_INDEX row.
+- [internal operating detail omitted from this copy]

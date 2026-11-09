@@ -8,7 +8,7 @@
 - Exact dictionary: the eigenvalue count is (T/2π)(log(T/2π) − 1 + log(2/λ²)) + O(1). So log(2/λ²) is precisely an additive constant in the archimedean density: a δ-mass at u = 1, i.e. Connes's log Λ term with Λ = λ². CONJECTURED as an identification; the formula itself is COMPUTED (it converges at λ² = 2/5 against θ₅: D → 0.1250).
 
 Labels: PROVED (in a cited paper, or elementary here), COMPUTED, CONJECTURED, SPECULATIVE. AI work, not reviewed.
-Scripts and logs are in `gate12/prolate/` (BLAS pinned to 1, no orphan processes left):
+Scripts and logs are in `gate12/prolate/`:
 - `wsa.py`: Frobenius plus Prüfer solver for W_sa on (λ, ∞);
 - `validate.py`: replica check;
 - `spectrum.py`: negative spectra for λ = √2, 1, √(2/5);

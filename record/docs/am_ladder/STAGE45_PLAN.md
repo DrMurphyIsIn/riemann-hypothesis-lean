@@ -8,11 +8,9 @@ conjecture1_proved = False.
 - STAGE1_RULES.md (b52786a4), item L-3:
   - `bin/bmany2.py` (d4a46e71) with a PRED row for every module;
   - kill when CPU > 3 × pred, with a 30 s floor;
-  - df ≥ 41 GB;
-  - SLOTS ≤ 4, for the ladder only (user, 2026-11-07: "Allow 4 for ladder only");
+  - [internal operating detail omitted from this copy]
   - SEG ≤ 10000 for any newly emitted edge or slab;
-  - copies before edits.
-- Plain `lean -o` through `bin/blean.sh`, never lake.
+  - [internal operating detail omitted from this copy]
 - **Nothing runs until bb has checked this plan and the lead relays bb's OK verbatim.**
 
 **Pre-run disclosure (Python only, seconds).** To make the predictions below concrete, two untrusted planners ran. They wrote only
@@ -27,7 +25,7 @@ into `am_ladder/STAGE45/`: no Lean and no island write. Their outputs (md5s):
 | `plan_slab_L.out` | 51633ba8 |
 | `slab_L11004.pkl` | 13891d0f |
 
-They took 0.03 s and 0.51 s of user time.
+[internal operating detail omitted from this copy]
 
 **The inputs this plan relies on** (island md5s in `[Arda checkout]`):
 
@@ -122,7 +120,7 @@ keeps the compose closure clean (§3).
 - the d6 pins of `H11K.validBS` (H11K_Turing.lean:227-232);
 - the cap geometry of `CapGeom.of_sqrt`, `validBS` and `hs1`, all as exact Fractions.
 
-Cost: 0.03 s user. Its outputs (plan_band.out):
+Its outputs (plan_band.out):
 
 **Ends of the band.**
 - `G0 = gam_cert(11004)` equals the shipped `G_T11004 = ⟨Q.ofNat 11004, 25, 12, 25, 12, 1, 2, 1, 2⟩` (H11K_h11000.lean:37), so it
@@ -225,7 +223,7 @@ counterparts here (`nm1` and `np1` above) show that the *band* rejects n ± 1 in
 **Bit-level.** The certificate controls for the edge and slab chains are G0's M1-M8 (G0_G4.md §2). This stage makes no new
 certificate modules except L11004 (§1).
 
-### 2.4 The read-back numerics that bb still owes, folded into the run (untrusted, Python, < 5 CPU-min)
+### 2.4 The read-back numerics that bb still owes, folded into the run (untrusted, Python)
 
 `STAGE45/readback_numerics.py`, run after the builds. It is independent of every emitter: mpmath plus python-flint.
 - the gaps either side of T1 (G2: 0.521 and 0.533);
@@ -278,7 +276,7 @@ is not written.
   - **`ladder_h280000_of_groups`**, the same with `hL` replaced by the 45 group statements `H280K.Line.G<k>.zeros`' TYPES
     (`BandZeros a_k b_k K_k` with literal endpoints). Inside, they are glued exactly as Top.lean:60-105, which is pure
     `BandZeros.glue`/`mono` with no certificate.
-    - So the judge's parts are the 45 groups (32 chunks each; one ≈ 32 × 25 s to build, which suits the 300-min runner job)
+    - So the judge's parts are the 45 groups (32 chunks each, which suits the runner's job limit)
       instead of one 1,423-chunk closure (PLAN §3).
     - The text comes from `make_stage45.py` reading each `Group_G<k>.lean`'s `theorem zeros :` line. The script asserts the
       literals against GLUE_MANIFEST.md5 and windows.tsv.
@@ -375,9 +373,7 @@ The lead gets those md5s before any step.
 | 5 | `closure_scan.py`, then `readback_numerics.py` | – | – | Python |
 | 6 | Report to bb | – | – | – |
 
-- **Cost (PROJECTION):** < 0.2 CPU-h for Lean and < 0.1 CPU-h for Python.
-- **RAM:** ≤ 6 GB per process (Top imports at 5.4 GB, measured), so 4 slots need ~24 GB.
-- **Disk:** < 20 MB new.
+- [internal operating detail omitted from this copy]
 - **The watchdog** applies the 30 s floor to every one of these.
 
 **The controls list: 21 modules (20 controls plus the helper `S45_PartsHi`):**
@@ -401,7 +397,7 @@ need lake.
 
 1. **The G4 edge was built at SEG 20000**, plus one piece re-split at 10000 (G0_G4.md §3–4), before L-3.1 bound SEG ≤ 10000 for
    *later* emissions. The lead's instruction reuses it as is. It is a valid kernel certificate (standard axioms; X1 inside the
-   enclosure). Re-emitting it at SEG 10000 would cost ~1.1 CPU-h (COSTING addendum ac63134c), if bb prefers.
+   enclosure). Re-emitting it at SEG 10000 is possible, if bb prefers.
 2. **G0 is reused by value, not imported** (§2.2), so that the compose closure stays clean. The `rfl` against
    `H11K_h11000.G_T11004` is in the AxiomGuard.
 3. **δ0 = 3/1000 for the new lower slab**, against h11000's 30989/500000. Any δ0 ≥ 1.49e-5 satisfies CapGeom for this tall band;

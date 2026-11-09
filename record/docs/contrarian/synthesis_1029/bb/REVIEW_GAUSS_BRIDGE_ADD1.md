@@ -16,8 +16,8 @@ The conjunction of the two has the standard 3 axioms, and all five checkers repl
 
 ## 1. Input
 
-- **File.** GaussBridge.lean is 36 lines, md5 4f7460543cf4dc51909bacec1ae45b5b, which matches the contrarian's stated md5. It was
-  decoded from the relayed base64 (bbgaussbridge.b64 354ebe78), and bb read all of it.
+- **File.** GaussBridge.lean is 36 lines, md5 4f7460543cf4dc51909bacec1ae45b5b, which matches the contrarian's stated md5. bb read
+  all of it.
 - **Imports.** Only Mathlib and GaussSign.
 - **Static scan.** No `sorry`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `set_option`, `macro`,
   `elab` or `#eval`.
@@ -29,7 +29,7 @@ The conjunction of the two has the standard 3 axioms, and all five checkers repl
 
 ## 2. At the CT pin (Lean v4.35.0-rc3 / Mathlib 0493595e)
 
-- **Build:** rc 0 in 35 s. The only warnings are two `if_pos`/`if_neg` deprecations.
+- **Build:** rc 0. The only warnings are two `if_pos`/`if_neg` deprecations.
 - **Check** (gen/out/BbGaussBridgeCheck.lean 4634e1fe, out b6b03b17):
 
 ```
@@ -51,7 +51,7 @@ DBN.Gen.Hchi_bridge : ∀ {N : ℕ} [NeZero N] (χ : DirichletCharacter ℂ N), 
 
 ## 3. In OpenAI's environment (v4.34.1 / d13f23b, openai/math @ adc7f124)
 
-- **Build.** GaussBridge.lean compiled UNCHANGED, with the same md5 (build.sh: rc 0, 37 s). The port diff is still empty, now
+- **Build.** GaussBridge.lean compiled UNCHANGED, with the same md5 (build.sh: rc 0). The port diff is still empty, now
   27 modules.
 - **Conjunction** (BbOaiMeaning.lean 23ea25e9): rc 0.
 

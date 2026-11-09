@@ -81,7 +81,7 @@ lambda_min at L = log2/2, 0.36, 0.37, 0.40, 0.45, 0.47 and 0.4775:
 - **Route 1, Sonin: DROPPED.** Its reach is 0.389, or 0.420 with the -E surplus; it fails at 0.45. It is
   also never certificate-free.
 - **Route 2, certificate (KWin2 + penalty + strip block): 1b-A started.** Instance H45 at L = 9/20, with
-  floors 0.0375 even and 0.348 odd. Estimated cost: about 1 min and at most 5 GB per sector; about 2,300
+  floors 0.0375 even and 0.348 odd. Estimated size: about 2,300
   lines of Lean. It completes the Phase-1 chain end to end:
   weil_positivity_poleFree2_window45, plus the prime-free strip inequality as its own theorem.
 - **1b-B (direct pole-free certificate to L = 0.5493): HELD for the operator.** Even floor 6.3e-4, about 19
@@ -104,7 +104,7 @@ admit or native_decide. Hodge1_Window45 builds (8,809 jobs).
 **Negative controls, kernel-checked as false.** lam above the head eigenvalue in each sector, and the
 strip weight 1.3 w2.
 
-**Cost.** Cert45E is 127 s and 13.1 GB; Cert45O is 141 s and 12.5 GB (macOS RSS). Both are outside
+**Cost.** Cert45E and Cert45O are heavy modules, outside
 defaultTargets.
 
 **Value, stated honestly.** The positivity statement is not a new range: KWin2 covers the full class for
@@ -144,8 +144,8 @@ Memo: [auditor's tree]/q2_funcfield/FUNCFIELD_FILTER_2026-10-12.md. Verdict: NO-
   strip relaxation. Head eigenvalues: 6.307e-4 even, 0.01379 odd.
 - **Negative controls, kernel-checked false.** q = 2.1 gives -0.0716; weight 1.05·c2 gives -0.00684; and lam
   above the even head eigenvalue. So this positivity is specific to the prime 2 and its weight.
-- **Build.** All 36 guard lines are standard axioms. Every module is ≤ 10.4 GB on macOS; the monolithic
-  certificate needed 36 GB, so it was staged. CI uses its own job, rvm-bridge-hodge1-heavy.
+- **Build.** All 36 guard lines are standard axioms. The monolithic
+  certificate was too large for one module, so it was staged.
 
 ## Merged and composed (2026-10-13)
 - **#710 merged (5e7084cf0) on the operator's instruction.** The lakefile conflict with e9's PFConverseA/B/C

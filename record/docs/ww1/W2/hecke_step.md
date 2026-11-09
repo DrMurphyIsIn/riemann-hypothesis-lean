@@ -1,7 +1,7 @@
 # WW-1 track W2: the Hecke step (propagating Weil positivity from window L to window L + δ)
 
 Date 2026-10-17. Round WW-1 (brief ww1/PLAN.md, md5 680e31ab6d4c647b18ed7ed01b8bbf03, read to EOF; CORE.md
-v2026-10-15.11). Agent ww1-W2 (Fable 5.1). AI work, not reviewed. conjecture1_proved = False. Nothing here is progress on
+v2026-10-15.11). Agent ww1-W2. AI work, not reviewed. conjecture1_proved = False. Nothing here is progress on
 RH. Scripts and outputs: ww1/W2/out/ (w2_nested.py engine, w2_run.py driver, run_grid.sh / run_fakes.sh /
 run_rest.sh, make_tables.py, e_remainder.py; one nested_<tag>_<obj>_L<L>_d<δ>_g<γ>.json per point; grid_*.log). Read
 this session: PLAN.md; CORE.md; hodge1/{PLAN, gates/gate0, A, B, C, D}; PFSemibounded.lean (theorems); krein_filter memo;

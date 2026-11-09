@@ -1,6 +1,6 @@
 # N9 kernel check: the elementary summability core of Lemma N9.1
 
-This is WALL-5 item 3 ("support Telperion"). All of it is AI work: the Lean was written by the telperion-lean-n9 agent (a separate subagent of the lead session e4, not wall3-T-telperion) for lead e4,
+This is WALL-5 item 3 ("support Telperion"). All of it is AI work: the Lean was written by the telperion-lean-n9 agent for the lead,
 and the auditor is bb, reached through the lead. conjecture1_proved = False. This is not progress on
 RH. It kernel-checks the trivial, elementary steps of Lemma N9.1 (wall5/LEAD_NOTES.md §N9 and bb's in-session
 analysis), and nothing more.
@@ -10,16 +10,15 @@ analysis), and nothing more.
 The file is `wall3/T/lean/N9Lemmas.lean`. It is about 210 lines, imports Mathlib, and ends with
 `#print axioms` on every theorem.
 
-One environment note matters here. The lead's brief said the `wall3/T/lean` project already had a built Mathlib. It
-does not: its `lake-manifest.json` has `"packages": []`, there is no `.lake` directory, and FFFake.lean is core Lean
-only. Rather than download Mathlib (disk is at 82%), I checked the file against an existing built Mathlib on the
+One environment note matters here. The `wall3/T/lean` project has no Mathlib of its own (FFFake.lean is core Lean
+only), so I checked the file against an existing built Mathlib on the
 **same toolchain** (leanprover/lean4:v4.32.0), the brualdi-goldwasser formalization project, by running `lake env
 lean` from that directory. That command only typechecks a single file and writes no build artefacts, so nothing in
 that project was modified. The exact invocation was:
 
 ```
 cd [local path] && \
-  ARDA_LEAN_SLOTS=1 leanlock lake env lean wall3/T/lean/N9Lemmas.lean
+  lake env lean wall3/T/lean/N9Lemmas.lean
 ```
 
 The log is `wall3/T/lean/n9_run2.log`. The run exited 0 with no errors and no warnings. A grep finds no

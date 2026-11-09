@@ -13,13 +13,13 @@
 - Read to EOF: both code diffs, the plan, the report, and the relevant parts of `lean_replay.py` (axiom collection) and
   `missions/process.py` (statement files).
 
-## Verdict: the code is CORRECT; no code change is required. Two required DOC fixes (R-1 provenance, R-2 the sorry guard). It can stay on the local branch; any push or merge is the owner's word
+## Verdict: the code is CORRECT; no code change is required. Two required DOC fixes (R-1 provenance, R-2 the sorry guard). It can stay on the local branch
 
 ### The decision to scrutinise: every non-library theorem accepted by type ✓ (sound, with the premise now pinned)
 
 - **The premise.** Hashing a theorem constant as `(prf <type>)` is exact only if its type is a Prop: then, by proof irrelevance, any
   two proofs are defeq.
-- **bb's probe** (`scratch directory/telp2b/BbNonPropThm.lean`, core-only, through leanlock): `addDecl (.thmDecl …)` with type `Nat` is
+- **bb's probe** (`scratch directory/telp2b/BbNonPropThm.lean`, core-only): `addDecl (.thmDecl …)` with type `Nat` is
   rejected by the kernel on both **v4.34.1 and v4.35.0** with "(kernel) type of theorem 'bbNatThm' is not a proposition".
   - The replay re-adds every untrusted constant through that kernel. So any `thmInfo` that reaches `tpIsProof` has a Prop type,
     and the policy is exact.
@@ -41,7 +41,7 @@
   - But the plan committed in the SAME commit (3280fa18) still reads, at requirement 2, "Every other non-library theorem stays
     REFUSED".
   - No amendment record exists in the plan or in scratch_task2b.
-  - Either add a dated "Amendments" section to the plan with the owner's word, or reword the docstring to the actual decision
+  - Either add a dated "Amendments" section to the plan, or reword the docstring to the actual decision
     (e.g. "lead decision on bb's pre-flag option, 2026-11-0x; owner approval pending").
   - Plan and code must not contradict each other in one commit of a public repo.
 - **R-2 (which guard catches a sorry in a proof).** The docstring and the commit message say a sorry inside a proof "is reported by
@@ -106,7 +106,7 @@
   bb's to delete.
 - The commit message's sentence on the sorry guard needs the same precision as R-2 if the commit is amended.
 
-AI review by bb, NOT an operator read-back. Nothing leaves without the owner's word.
+AI review by bb, NOT an operator read-back.
 
 ## Follow-up (2026-11-05): commit d4ca981 (parent 3c49ed0; local, not pushed; Co-Authored-By only ✓); diff 998be88c = `git diff 3c49ed0 d4ca981` ✓; PASS
 
@@ -138,6 +138,6 @@ AI review by bb, NOT an operator read-back. Nothing leaves without the owner's w
     with level parameters.
   - bb did not verify the claim "same logic as upstream Lean/Replay.lean v4.35.0". The behaviour fails closed either way.
 - The leftover `[temp dir]` is gone ✓.
-- **Final:** the code and docs are FIT on the local branch. Any push, merge or release is the owner's word.
+- **Final:** the code and docs are FIT on the local branch.
 
 AI review by bb, NOT an operator read-back.

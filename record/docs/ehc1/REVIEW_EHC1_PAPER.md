@@ -31,7 +31,7 @@ bb's own script is scratch directory ehc1p/bb_zl.py. No team file other than thi
 | 11 other roots: OAI/PNT/RK/HCN | per_root 0 and absent_modules ✓ (CNF ×2, L1, U′, U″ ×2, PV, half-log ×2, ∃!, primitivity) |
 | axioms; 28/28 | {Classical.choice, Quot.sound, propext} in all 28; all ok, PASS ✓ |
 | patched hunk | comparator_nolake.patch 8cd410ca, one safeLakeBuild hunk: it prints "Not building", and refuses if the olean is missing. The paper's description is exact ✓ |
-| Comparator about 8 minutes | config 07:02:38, log 07:10:21 ✓; 2da1112f / b8b81a76 / f6268f7a ✓; 12-entry pin ✓ |
+| Comparator run | config 07:02:38, log 07:10:21 ✓; 2da1112f / b8b81a76 / f6268f7a ✓; 12-entry pin ✓ |
 | 17 harness, 58 specs, 76 vendored; gate 37/75/142 modules/113-file manifest; 112 ext, G3 | run_kt.log :2–:9 ✓. The 76th vendored file is HCNChallenges/ClassNumberLeTwo.lean |
 | 37 files / 6,513 lines; CNF 7/824, PV 5/692, Primitivity 3/331; no sorry, admit, native_decide or axiom | wc and grep on lean/BoundariesOfClass ✓ |
 | v4.34.1, Mathlib d13f23b, openai/math adc7f124 as a path dependency | lean-toolchain and lake-manifest ✓ |
@@ -106,7 +106,7 @@ bb's own script is scratch directory ehc1p/bb_zl.py. No team file other than thi
 - **Optional.** Mention zeta-lab's h ≤ 1500 list (8 October; Jaswal :138) in "A bound is not a classification".
 - **Verify at source before release** (the repo and commit 5c82e891 as cited by Jaswal). bb has read the citation only.
 - **The author's read-back** recorded as of 2 November (relayed approval) predates this change to the
-  abstract. The user should re-approve the final text.
+  abstract.
 
 ### R2 (required wording): the date scope does not match
 

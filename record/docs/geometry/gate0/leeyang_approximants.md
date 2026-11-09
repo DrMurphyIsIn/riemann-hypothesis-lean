@@ -1,7 +1,7 @@
 # Gate-0: theta-truncation / Lee-Yang approximants to Xi (P2)
 
 2026-10-11. conjecture1_proved = False. Every number below is numerical, not proved. Tools: mpmath 70 digits,
-argument principle plus sign changes, no rigorous error bounds. No lake, no Lean.
+argument principle plus sign changes, no rigorous error bounds. No Lean.
 
 ## Verdict: LITERATURE-CLOSED (and the DH control makes the leftover pattern DEAD)
 

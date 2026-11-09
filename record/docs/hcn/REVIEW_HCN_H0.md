@@ -14,7 +14,7 @@ read-back. conjecture1_proved = False; this is not RH work.
 For comparison, bb read CN-1 at 5238145 ([local path], read-only): `CN1.CS.CS_main` (MainTerm.lean:150), `B`
 (Remainder.lean:49) and `norm_E_seven_eighths_le` (Remainder.lean:320).
 
-**bb's Lean check** ran in hcn/lean under leanlock: [auditor's tree]/review_cn1/hcn_H0/BBHCNStatements.lean (93c81771), with
+**bb's Lean check** ran in hcn/lean: [auditor's tree]/review_cn1/hcn_H0/BBHCNStatements.lean (93c81771), with
 output 0e81bcff, exit 0. The "local changes" warnings it prints are the OAI environment's patched packages (the KT-5 caveat). They
 are expected.
 

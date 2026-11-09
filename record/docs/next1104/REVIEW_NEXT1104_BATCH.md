@@ -1,9 +1,9 @@
 # REVIEW_NEXT1104_BATCH: bb's review of the 4 Nov steps (CORE delta draft + five track memos)
 
-2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH. Nothing enters CORE without the
-user. No team file was written except this one; bb's computations ran in the scratch directory, with Lean read-only.
+2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH. bb's computations ran in
+the scratch directory, with Lean read-only.
 
-**Objects** (md5 -q, taken at review time):
+**Objects** (md5, taken at review time):
 
 | file | md5 |
 |---|---|
@@ -28,7 +28,7 @@ user. No team file was written except this one; bb's computations ran in the scr
 | CORE delta, Part D | ✓ | — |
 | xi (Theorem A, census) | **PASS** | bb confirmed the ξ*₂ zero independently; one display typo |
 | modp (emitter + W2) | **PASS** | bb confirmed W2's dimensions independently; nanoda's must-reject should exercise the type checker (M1) |
-| y1kc (costing + smoke rung) | **PASS** | the 40 GB ceiling breach is disclosed |
+| y1kc (costing + smoke rung) | **PASS** | the memory-ceiling breach is disclosed |
 
 ## 1. ESC-1 (GATE_ESC1.md 17d43f9f)
 
@@ -98,7 +98,7 @@ user. No team file was written except this one; bb's computations ran in the scr
   (Theorem T); none of (W1)–(W3) is supplied by any construction on record".
 - **(c) Remark (b).** "The only sign input is the product formula" → "the only non-trivial sign input" (h⁰_θ ≥ 0 and h¹ ≥ 0
   are the trivial positivity of theta sums).
-- **(d) Numbering.** The KT_INDEX "KT-HE" line is a calibration fact, not a kill test as worded. Numbering is the user's call.
+- **(d) Numbering.** The KT_INDEX "KT-HE" line is a calibration fact, not a kill test as worded.
 
 ## 3. CORE delta draft (64ba5ccb)
 
@@ -181,8 +181,7 @@ C1 is in §1.
 - **M1.** nanoda's must-reject is a sorryAx twin, which is refused at the axiom gate and never reaches nanoda's type checker.
   Add a planted-digit tamper of one matrix literal in the export, as y1kc and the kernel route do; the expected outcome is
   exit 101. The Lean-side forged-rank control is fine.
-- **Before any merge.** Run the example's hand-assembled lake-manifest once in a fresh build (the memo flags this). Merging into
-  public Telperion main is the user's call.
+- **Before any merge.** Run the example's hand-assembled lake-manifest once in a fresh build (the memo flags this).
 
 ## 6. y1kc (MEMO e92234f1): PASS
 
@@ -197,7 +196,7 @@ C1 is in §1.
 - **Costing.**
   - The cost table and verdict (head-only up to L ≈ 1.2; 1.495 out of reach on the Gram assembly) are reasonable ESTIMATEs
     from measured rates.
-  - The 47.9 GB run broke the 40 GB ceiling for 12 minutes. It is disclosed, and the follow-on runs were cancelled.
+  - One run broke the round's memory ceiling. It is disclosed, and the follow-on runs were cancelled.
   - The KW files' rounding defect is disclosed, and they are timing only.
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
@@ -360,8 +359,8 @@ bare line number with no version.
 
 ### Addendum to the Part B spot-check: the re-run of cal's certified DH x = 20 cell ✓
 
-bb ran a scratch directory copy of cal's scripts (pf_scan.py 276f6f33, lamderivs.py 2775b8c0, calzoo.py 878fe7a2) under flint 0.9.0,
-venv314: `pf_scan.py DH 45 20 1000 1000`. Run statistics: rc 0, 2783 s, 70 MB RSS.
+bb ran a scratch directory copy of cal's scripts (pf_scan.py 276f6f33, lamderivs.py 2775b8c0, calzoo.py 878fe7a2) under flint 0.9.0:
+`pf_scan.py DH 45 20 1000 1000`, rc 0.
 - **The status string** `+++++++++++++++++++++++++++++++++++++++++++-+` is identical to cal's.
 - **All 45 minor balls and Λ(20) are byte-identical strings** to cal's out/pf_DH.jsonl record:
   - M₄₃ = [1.09815e-15146 ± 2.25e-15152];

@@ -466,7 +466,7 @@ the first attempt; replaced by truncated SVD). Near-coincidences 2^a ≈ 3^b (2^
 the cause (that ratio is resolved at the 10^{−2} level); the cause is the density of the support in log-scale.
 This is bb's Baker-type obstruction in numerical form.
 
-### 6.1 float64 run (out/finite_rank_lsq.py → out/finite_rank_lsq.txt, .json; 118 s single-threaded)
+### 6.1 float64 run (out/finite_rank_lsq.py → out/finite_rank_lsq.txt, .json)
 
 Positive controls (full support, r at n₀ = 1; "known" = residual of the true truncated vector):
 
@@ -504,8 +504,8 @@ nothing. The extended support {2^a3^b ≥ 1 : a, b ≥ −3} (N = 78, 173, 295) 
 
 Method change: truncated-SVD least squares (mpmath's Householder QR declares these matrices "numerically singular"
 at 60 digits); tail levels e^{−120} ≈ 8e−53 (degree 1) and e^{−60} ≈ 9e−27 (degree 2); "cond" = σ_max/σ_min of the
-weighted matrix. Run times: 19 min (mp), 13 min (mp2), 8 min for the six mp3 rows reported (mp3 was stopped there;
-the remaining rows of its script were not run). The .json dumps of the mp scripts failed on mpf serialisation after
+weighted matrix. mp3 was stopped after the six rows reported;
+the remaining rows of its script were not run. The .json dumps of the mp scripts failed on mpf serialisation after
 the logs were written; the logs are the record (out/finite_rank_lsq_mp.txt is the mp log, the 69-byte .json is
 void).
 
@@ -687,8 +687,7 @@ Lemma H itself is a statement about a finite-dimensional vector space with an op
   The mp3 script was stopped after six instances; its remaining rows were not run.
 - Conjecture U is a conjecture.
 
-Reproduce: `python3 out/finite_rank_lsq.py` (float, 2 min, BLAS pinned in-script; outputs out/finite_rank_lsq.txt,
-.json, out/run2.log); `python3 out/finite_rank_lsq_mp.py` (100 digits, 19 min; out/run_mp.log = out/finite_rank_lsq_mp.txt);
-`python3 out/finite_rank_lsq_mp2.py` (120 digits, 13 min to the window-empty assertion at λ = 2π; out/run_mp2.log);
-`python3 out/finite_rank_lsq_mp3.py` (120 digits; out/run_mp3.log has the six rows used; the full script runs about
-an hour). The .json dumps of the mp scripts fail on mpf serialisation (not fixed; logs are the record).
+Reproduce: `python3 out/finite_rank_lsq.py` (float; outputs out/finite_rank_lsq.txt,
+.json, out/run2.log); `python3 out/finite_rank_lsq_mp.py` (100 digits; out/run_mp.log = out/finite_rank_lsq_mp.txt);
+`python3 out/finite_rank_lsq_mp2.py` (120 digits, to the window-empty assertion at λ = 2π; out/run_mp2.log);
+`python3 out/finite_rank_lsq_mp3.py` (120 digits; out/run_mp3.log has the six rows used). The .json dumps of the mp scripts fail on mpf serialisation (not fixed; logs are the record).

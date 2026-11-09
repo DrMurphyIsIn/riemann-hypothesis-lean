@@ -32,12 +32,12 @@ source = "core/KT_INDEX.md KT2"
 
 [[evidence]]
 path = "geometry/ASSESSMENT_RH_2026-10-12.md"
-md5_published = "f450708c0be74b450aa3ca5bb34a9f1a"
+md5_published = "ca295732eee7e30f73cb22559690b8dc"
 md5_original = "0a7b8d93302dd2d2583a588d17543c60"
 
 [[evidence]]
 path = "hodge1/gates/gate0.md"
-md5_published = "941c81574d6f566388ef56f00b6aaf60"
+md5_published = "2a24992a805b80ef8fcc495ec4fe3587"
 md5_original = "26b2d21388598f0fdf4c52b625f1871c"
 
 [[evidence]]

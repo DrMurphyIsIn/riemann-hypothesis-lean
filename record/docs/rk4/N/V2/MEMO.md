@@ -137,11 +137,11 @@ support is used. Notation: η = 1 − β; B(η) = A(1 − η); s₀ = 1 + κ + i
 6. **Controls.**
    - C-T PASS: 10⁴ random configurations, 0 violations; the 50 tightest Arb-checked; worst ratio 207.6 ≥ 10 (prediction HIT).
    - C-ζ PASS at T = 10⁴: 20 heights, ν ≤ 415, exact zero power sums from Arb ζ-series; log(|Z_ν|/far bound) ≤ −228. The T = 10⁶ row was not
-     completed within budget (killed after 45.8 CPU-min; §5).
+     completed within budget (killed at the cap; §5).
    - C-DH PASS: the Turán step is generic (no Euler product), and DH is refused at the MVT coefficient input (37 certified
      violations, n ≤ 100).
    - C-reg: reported.
-7. **Cost.** About 0.8 CPU-h in all (C-ζ 46 min of it; D1, D2, D3 and C-T under 1 min). Peak 3 workers. Outputs < 1 MB. No process is left running.
+7. **Cost.** Within the registered budget (C-ζ dominates).
 
 ---
 
@@ -275,7 +275,7 @@ support is used. Notation: η = 1 − β; B(η) = A(1 − η); s₀ = 1 + κ + i
 | control | result |
 |---|---|
 | C-T | **PASS.** 10⁴ configurations (n ≤ 8, m ∈ {n, 2n}), 0 float violations of Andersson (7). The 50 tightest were re-checked in Arb, and all hold. Minimum ratio max/F = 207.6 (prediction ≥ 10: HIT). out/ct.json 25e0201c |
-| C-ζ | **PASS at T = 10⁴** (20 heights γ₀ = 10⁴ + 0.37 + 2.5i; admissible design with HSW counts, R < ½ + κ, so RH-verified heights have no near zeros; ν + 1 ≤ 415; prec 3376). Exact Z_ν from Arb ζ- and lnΓ-series: max log(\|Z_ν\|/far bound) = −228.3, max log(\|Z_ν\|/Turán threshold) = −268.7. The bound is valid but very loose (by e^{228}). T = 10⁶: NOT COMPLETED. It ran 45.8 CPU-min without finishing (design ν + 1 > 415 at higher precision), and I killed it at the 1 CPU-h budget. czeta.json was not written (it is dumped at the end); the T = 10⁴ result is in czeta.out. Scored as NOT COMPLETED (bb). Registered as a MISS of coverage, not a FAIL. out/czeta.out |
+| C-ζ | **PASS at T = 10⁴** (20 heights γ₀ = 10⁴ + 0.37 + 2.5i; admissible design with HSW counts, R < ½ + κ, so RH-verified heights have no near zeros; ν + 1 ≤ 415; prec 3376). Exact Z_ν from Arb ζ- and lnΓ-series: max log(\|Z_ν\|/far bound) = −228.3, max log(\|Z_ν\|/Turán threshold) = −268.7. The bound is valid but very loose (by e^{228}). T = 10⁶: NOT COMPLETED. It did not finish (design ν + 1 > 415 at higher precision), and I killed it at the 1 CPU-h budget. czeta.json was not written (it is dumped at the end); the T = 10⁴ result is in czeta.out. Scored as NOT COMPLETED (bb). Registered as a MISS of coverage, not a FAIL. out/czeta.out |
 | C-DH | **PASS.** The Turán step holds for DH (power sums need no Euler product): named. DH is refused at the MVT coefficient input: c_DH not supported on prime powers and not ≤ Λ; 37 certified violations for n ≤ 100 (re-run of N/n_ctrl.py c1; out/cdh_c1.json 5589a216). FAIL condition (DH satisfies every input) not met |
 | C-reg | out/creg.out 70c72360. Local lemma vs HSW-based disc counts at T = 10²⁰, 10¹⁰⁰ and r ∈ {0.1, 0.2, 0.5, 1}. The lemma is tighter for r ≤ 0.2 (13.2 vs 63.7 at 10²⁰, r = 0.1); HSW is tighter for r ≥ 0.5 at 10¹⁰⁰. Both are upper bounds; consistency only |
 | Identity check | Z_j identity vs 300 zero pairs at s₀ = 1.5 + 20i: agreement to 1e−8 (j = 2, 3, 4) |
@@ -321,4 +321,4 @@ support is used. Notation: η = 1 − β; B(η) = A(1 − η); s₀ = 1 + κ + i
   .json 4ff1674d / run1.out 5ce3bfa7; admiss.json 9359dc01 / .out ef3bc830; rest.json 392ec5b5 / .out 38f8157c.
 - **Outputs (out/).** ct.json 25e0201c; d3.json 25fbd0c0 / d3.out 024bf982; d3w2.json fa8e3ceb / .out 005f1765; d1.json 77d2bae2 /
   .out bad49965; d2.json 689fcb6f / .out d6e808ed; czeta.out 7ea356c2 (the T = 10⁴ row only); cdh_c1.json 5589a216; creg.out 70c72360.
-- **Environment.** python-flint 0.9.0, ≤ 3 workers, BLAS threads 1. No git, no Lean, no subagents.
+- **Environment.** python-flint 0.9.0. No Lean.

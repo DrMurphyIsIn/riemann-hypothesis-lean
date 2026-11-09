@@ -65,4 +65,4 @@ pre-registered class; the open classes in §1 have no candidate on record (stab 
   a prime side, but its own (the point's elliptic-divisibility primes); ζ_K's prime side appears in these families only on torsion,
   where it is mirrored."
 - Round stop rule: no automatic next sweep. The lead offers Lane B (consolidation: promote SYNTHESIS note 2 after bb verifies its
-  witnesses; an internal barrier-map document) and Lane C (adjacent decidable targets) for the user's choice.
+  witnesses; an internal barrier-map document) and Lane C (adjacent decidable targets).

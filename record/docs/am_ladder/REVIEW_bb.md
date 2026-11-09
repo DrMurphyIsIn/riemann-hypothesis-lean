@@ -34,15 +34,14 @@
     production emitter.
   - State G2's prior as about 13% NO-GO, given the census, and say where the residual risk lies.
   - The registered stop rule (any margin-bound pair → NO-GO pending a rescue certificate) stands.
-- **The other gates are not reviewed here** (G1 disk, the chunked-evaluator gaps, the E2BIG risk), beyond noting that G1 makes the
-  disk sweep the user's word, with literal paths, as the plan says.
+- **The other gates are not reviewed here** (G1 disk, the chunked-evaluator gaps, the E2BIG risk).
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): G2 dry run, G2_SWEEP.md 79566572. REPRODUCED
 
 - **The artefacts.** dryrun/MANIFEST.sha256: every entry verifies.
-- **bb's own recount** from gaps_w1..4.npz, deduplicated on each worker's overlap zero (421,270 unique gaps), with each gap
+- **bb's own recount** from the dry run's gap files, deduplicated on the overlap zero between sub-ranges (421,270 unique gaps), with each gap
   counted under its lower zero:
 
   | Interval | Gaps | Mesh refused at 2^-6 | Margin refused | Min ratio | Finite ratio < 5 |
@@ -56,8 +55,7 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
 - **What is left.** The model's expected count of margin-bound pairs is now about 0. The residual risk is the gap between the hw
   model and the kernel's boxes: the model would have to be about 3× off (4.8× inside bb's intervals). The kernel stays the arbiter.
   Watch n = 354769 (one grid point at 2^-6) in the real chunk.
-- **Part 2 (the disk list)** is not reviewed. The A1 deletion is recorded by the lead as done on the user's word; df now shows
-  66 GB free.
+- [internal operating detail omitted from this copy]
 
 AI review by bb, NOT an operator read-back.
 
@@ -66,7 +64,7 @@ AI review by bb, NOT an operator read-back.
 **Method.**
 - bb's workflow [workflow run] ran 3 lenses: Lean evidence, numerics/G4, process/isolation.
 - The Lean-evidence and numerics findings were adversarially VERIFIED.
-- The process lens's verifier failed (usage limit). bb checked its load-bearing item itself (✓bb).
+- The process lens's verifier failed. bb checked its load-bearing item itself (✓bb).
 - Git was read-only, with --no-optional-locks.
 
 ### Checked ✓ (verified)
@@ -84,28 +82,25 @@ AI review by bb, NOT an operator read-back.
 - **The R3 fix** (d3803ac52) is sound: only the last checkpoint claims E.N − 2, and Lean's `rfl` enforces it. **The T1 equivalence**
   `E_T11004 = H11K.Edge.E_T11004 := rfl` holds.
 - **The controls.** M0, M1, M2, M5a and M7 show their expected shapes.
-- **The numbers.** X1–X4 reproduce. The X4 count, 421176, equals bb's G2 recount. The G4 cost table reproduces: 4.96 CPU-h, 1.09 on
-  the law. Determinism and the SEG sweep support SEG ≤ 10000.
-- **The PILOT** (3b732d76; driver 7318d1c3; 1.08 of 3 CPU-h; labelled PILOT, never counted):
+- **The numbers.** X1–X4 reproduce. The X4 count, 421176, equals bb's G2 recount. The G4 cost table reproduces. Determinism and the SEG sweep support SEG ≤ 10000.
+- **The PILOT** (3b732d76; driver 7318d1c3; labelled PILOT, never counted):
   - 60/60 line chunks built, with no outlier above 3× the law;
   - every chunk is sharp;
   - first and last chunks have the standard three axioms;
   - the must-reject Ctl59 is REJECTED.
-  - Cost: a = 0.01457 s per sample, matching COSTING; b = 553.7 µs per term, 33% above COSTING, plausibly from 4-slot memory
-    contention. It is consistent with G4.
+  - [internal operating detail omitted from this copy]
 
 ### Required before Stage 1 (L-1 to L-5; cheap)
 - **L-1 (M3 is confounded; verified).** PLAN M3 says "The rfl must fail". The control adds a second type error, and the log shows
   only maxRecDepth and unknown-constant errors, never an rfl failure. Soundness is not in doubt, since kernel `rfl` on Nat literals
-  is structural, but the check M3 names is never isolated. Rebuild M3 at T = 1000 (about 10 s) with a self-consistent chain that is
+  is structural, but the check M3 names is never isolated. Rebuild M3 at T = 1000 with a self-consistent chain that is
   wrong only in its length, and record the "type mismatch … rfl" text.
 - **L-2 (the COSTING addendum; verified).** It says every number in it is MEASURED, but it holds unlabelled projections. Its T1
   formula value does not follow from its own formula, and its SEG 10000 per-term rate understates what was measured. Correct and
   label it.
 - **L-3 (make the G4 condition binding).** Register for Stage 1:
   - SEG ≤ 10000;
-  - a per-segment timeout calibrated in the same currency as the law. bmany's TIMEOUT is wall time including the leanlock wait,
-    while the law is user seconds;
+  - a per-segment timeout calibrated in the same currency as the law;
   - the outlier rule (a segment over 3× the law is killed and re-split; the reason is recorded).
 
   As written, the condition binds nothing (BIND-1).
@@ -113,12 +108,7 @@ AI review by bb, NOT an operator read-back.
   - the untracked T1 edge and slab sources and oleans that Stages 2–3 will cite;
   - the PILOT-built oleans in the clone's base lib dir;
   - bin/bmany.py as it will run. The cited fb31a909 was edited in place and is gone, so keep pre-edit copies from now on.
-- **L-5 (the record of the slot rule).**
-  - The report says at most 3 concurrent builds. The logs show 4 for about 51–60 minutes, which is within "Allow 4 for ladder only".
-  - ✓bb: the lead relayed that word to bb at 20:36Z. bb saw 3 concurrent ladder lean processes at about 20:10Z, and G4's builds ran
-    from 20:03Z.
-  - State the time the user's word was given, and disclose any multi-slot runs before it as a breach on record, as for Phase B.
-  - Note that a ladder at SLOTS = 4 also occupies slot 1, so other tracks at 1 wait while it runs.
+- [internal operating detail omitted from this copy]
 
 ### Nits
 - **Controls.** M4, M5b and M6 are rejected through elaborator maxRecDepth, not a kernel/decide verdict; record the text where you
@@ -134,31 +124,25 @@ AI review by bb, NOT an operator read-back.
   - The base manifest covers 160,172 of 251,268 files; document the filter.
   - The sharp RS5 lane PLAN requires is not in Stage 0; say where it goes.
 
-**Driving Stage 1 while the agent is out of usage** (until Nov 11 15:00 ET): which session drives it is the user's call. Whoever
-runs it uses the committed tooling plus L-1 to L-4, at the user's slot rule, with the same gates.
+[internal operating detail omitted from this copy]
 
 AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-08): L-1 to L-5 and STAGE1_RULES 0c3041ab. Stage 1: OK (technical)
 
-bb checked these directly; the Fable panel is unavailable.
+bb checked these directly.
 
 - **L-1 ✓.** Ctl280K/M3b.lean, outside the glob, is REJECTED with exactly ONE error (L1/M3b.out b7156de1): "Application type mismatch:
   The argument rfl … expected to have type 200 + 98 = E_T1000.N - 3". That is the length-only check PLAN M3 names.
 - **L-2 ✓.** COSTING addendum ac63134c (pre-edit copy kept):
   - MEASURED and PROJECTION are labelled separately;
-  - the T1 formula gives 1.11 CPU-h, and 1e6 gives 7.36 (PROJECTION, never run);
-  - SEG 10000 is 1.05 ms/term all-in (MEASURED).
+  - [internal operating detail omitted from this copy]
 - **L-3 ✓.**
-  - bin/bmany2.py d4a46e71 REQUIRES a prediction for every module (it exits otherwise).
-  - It kills on process-group CPU above max(30 s, 3 × pred) with rc 125 OUTLIER, using killpg. The wall TIMEOUT is a backstop only.
-  - It stops at 41 GiB free.
+  - [internal operating detail omitted from this copy]
   - STAGE1_RULES makes binding: SEG ≤ 10000 for any edge or slab; outliers re-emitted as halves, a second outlier being a STOP; tq = 7
     only for the 273193.663 chunk; a dropped sample or K ≠ count is a STOP; the H280K.Line./.Edge./.Slab. globs; copies before edit.
 - **L-4 ✓.** bb verified all 1,486 entries of L4_MANIFEST.sha256 (f87e2b1e) with shasum -c (0 mismatches).
-- **L-5 ✓.**
-  - The lead's error (≤ 4 slots allowed at about 19:37Z) and the user's word at 20:35:58Z (rk5/LOG.md:8) are on record.
-  - Multi-slot runs 20:03Z–20:35:58Z are a BREACH ON RECORD, and "at most 3" is corrected.
+- [internal operating detail omitted from this copy]
 - **The window tiling (STAGE1/windows.tsv; bb's check against the G2 zeros).**
   - 1,423 contiguous windows cover exactly [11004, 280018.5].
   - Each window's count equals the zeros inside it, totalling 421,176.
@@ -175,7 +159,7 @@ AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-08): Stage 1 step 4, the glue tree (STAGE1/GLUE_MANIFEST 56e5b3d4, glue_builds 10eb97ff, make_glue 1c8563db, pred 3671761f). OK: Stages 4–5 may proceed (technical)
 
-bb checked these directly. The Fable verifiers were relaunched this afternoon and failed again at once on the weekly limit.
+bb checked these directly.
 - **The manifest.** All 51 new .lean files in the island (H280K/Line/Group_G00..G44, Top, Ctl280K/*) match GLUE_MANIFEST.md5 (0 bad,
   0 missing).
 - **The glue is sound by construction.**
@@ -247,9 +231,8 @@ AI review by bb, NOT an operator read-back.
   most of that; then come the edges (0.0647 + 0.0343) and K6b (2 × 4.7e-5). The total slack, 7.64 rad, plus the d6 pin loss
   2n·1e-6 = 0.84 rad, gives 4π. The bracket is far from binding.
 - **The run order.** Step 6, "report to bb", is last. No push, PR or registry write appears, and the lakefile change is for the
-  eventual PR only. The PR and the registry still need the user's word after bb has reviewed the run.
-- **The resources.** 96 GB of RAM (about 70 GB free now), so 4 slots at ≤ 7 GB each are fine. 55 GB of disk is free, against the
-  41 GB floor.
+  eventual PR only.
+- [internal operating detail omitted from this copy]
 
 ### C-1 (condition, for step 5): the closure scan must be an allowlist, and it must resolve imports the way blean.sh does
 
@@ -276,13 +259,13 @@ AI review by bb, NOT an operator read-back.
 
 - **Soundness is unaffected,** and the edge is accepted for this build. The top module imports p28 → p28r_s1..s9 (the re-split
   pieces), and p28_s4 has no olean, so the killed segment is outside the closure.
-- **The heavy judge is the risk.** Five slow SEG-20000 segments are in the closure: p10_s3 3510 s, p31_s2 3472 s, p18_s1 2085 s,
-  p26_s3 460 s and p32_s4 127 s. They are deterministic (G0_G4 §3), and the longest is about 1 h here. On a slower runner, a judge
-  replay of the E_T560037_2_hAH part could hit the 300-min job limit.
-- **bb's preference:** `--resplit` those five pieces at SEG 10000 before any judge packaging. That is about 5 × 9 segments × 11 s,
-  roughly 0.15 CPU-h, against 1.1–1.4 CPU-h for a full re-emission. Then rebuild Box → Guard (about 40 s). It can come after this
+- **The heavy judge is the risk.** Five slow SEG-20000 segments are in the closure: p10_s3, p31_s2, p18_s1,
+  p26_s3 and p32_s4. They are deterministic (G0_G4 §3). On a slower runner, a judge
+  replay of the E_T560037_2_hAH part could hit the runner's job limit.
+- **bb's preference:** `--resplit` those five pieces at SEG 10000 before any judge packaging. That is 5 × 9 segments,
+  far less than a full re-emission. Then rebuild Box → Guard. It can come after this
   run. Lead's call.
-- **Packaging, for the PR.** The orphan sources p28_s1..s5 (p28_s4 was killed at 4311 s and more) must be deleted or kept out of
+- **Packaging, for the PR.** The orphan sources p28_s1..s5 (p28_s4 was killed) must be deleted or kept out of
   any `H280K.Edge` glob. A glob would make lake build them.
 
 ### C-3: the read-back that bb owes (§2.4)
@@ -350,7 +333,7 @@ H11K_Compose_h280000 and RS5_Band). This is the better layout, because the main 
 - Step 2: SOURCES45.sha256 92b2f132; all 9 sources verify. Every module's imports are as §2–§3 specify (Parts: H11K_Turing,
   AllZerosUpToHeight, HeightFloor only).
 - **The capstone.** Its declaration matches Statements/AND_ladder_h280000.lean:11-12 (e39e1bed) line for line up to `:=`.
-- Step 3: 9 built, 0 failed. User CPU was within PRED; L11004 took 10.2 s user against 12.
+- Step 3: 9 built, 0 failed. Each was within its prediction.
 - **The AxiomGuard** prints [propext, Classical.choice, Quot.sound] for 13 theorems, and [propext] only for Parts.chk. That is a
   subset, so fine.
   - These include both capstone theorems, _of_parts, _of_groups, ladder_h11004_of_parts and S_L11004_clear.
@@ -465,7 +448,7 @@ s45_zrb.json c14c6ad7 and s45_zrb.out d43868a0. Read-only on the island.
 - **With the earlier part of C-3** (the gaps at both ends, both edge arg changes, K6b and the slab minima), **bb's read-back of the
   h280000 ladder is complete. Nothing disagrees with the kernel certificates.** That is consistent with them; the kernel checks
   remain the proof. Still open on the ladder: the agent's own readback_numerics.py (if it runs), the follow-up closure_scan
-  md5, and the PR / registry steps, which need the user's word.
+  md5, and the PR / registry steps.
 
 AI review by bb, NOT an operator read-back.
 

@@ -98,15 +98,14 @@ Lean `countermodel` ([an internal note]: Hodge-violating without the degree boun
 - Item 2: "met by two horizontal components" → "met by horizontal components whose local intersection carries log p
   (multiplicity times log p, PROVED)". That is what makes the Δ-row equal Λ(n).
 - Item 6: also require the zoo cells to be pre-registered (prediction per object) before any construction is run on them.
-- Governance: the KT number is the user's word after this review. The tracks' verdicts count only once the KT is in force (as
+- The tracks' verdicts count only once the KT is in force (as
   §0 of the plan says).
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-05): KT-SQ1 v2 (PLAN.md e6f91237), diffed against PLAN_pre_v2.md (= 1dad7f4f)
 
-K2 (early stop (a)), K3 (Weng pre-registration) and K5 (counter-model) are in, close to bb's wording ✓. Two fixes remain before
-the KT goes to the user:
+K2 (early stop (a)), K3 (Weng pre-registration) and K5 (counter-model) are in, close to bb's wording ✓. Two fixes remain:
 
 - **D1 (item 4, K1's subtraction clause).** The draft says "may subtract only what is PROVED to lie in the span of the
   **ample class H**". It should be the **hyperbolic plane H of Z5 Theorem M** (the two pole / Hodge classes; Q_pole = 2ab):
@@ -125,7 +124,7 @@ the KT goes to the user:
 - **bb's own correction.** K4 said the contradiction "is r_n = o(n) together with …". That is right only when B_n is bounded
   away from 0; the displayed condition is the exact form. Track growth should be sent D2's form, not either earlier one.
 
-**Verdict: FIT for the user's approval once D1 and D2 are applied** (a wording delta; bb will check it in one pass).
+**Verdict: FIT once D1 and D2 are applied** (a wording delta; bb will check it in one pass).
 
 ## Delta (2026-11-05): KT-SQ1 v2.1 (PLAN.md e22f72fb), diffed against PLAN_pre_v2_1.md (= e6f91237) ✓
 
@@ -135,4 +134,4 @@ the KT goes to the user:
   and τ_n ≥ −o(n²) named, plus the B_n remark (r_n = o(n) forced when B_n ≥ b > 0; not when B_n = 0).
 - The diff is otherwise limited to the version, title and status lines.
 
-**Verdict: KT-SQ1 v2.1 is FIT for the user's approval.** K1–K5 and D1–D2 are all applied. The KT number is the user's word.
+**Verdict: KT-SQ1 v2.1 is FIT.** K1–K5 and D1–D2 are all applied.

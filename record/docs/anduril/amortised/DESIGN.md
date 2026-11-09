@@ -1,26 +1,23 @@
 # Amortised kernel-checked zero certification: design and numerical prototype
 
-ANDURIL amortised-design agent, 2026-10-15/16. Lead: the "Riemann researcher" session. This pass is design plus an
-untrusted numerical prototype. There were no Lean builds, no repository edits and no pushes. Everything written is under
+ANDURIL amortised-design agent, 2026-10-15/16. This pass is design plus an
+untrusted numerical prototype. There were no Lean builds. Everything written is under
 `anduril/amortised/`. conjecture1_proved = False throughout. This is finite-height verification engineering
 and nothing here bears on RH.
 
 Labels used below:
-- **MEASURED** means a timing or size taken on this host (M3 Ultra, 32 cores). Prototype timings are Python
-  (`/usr/bin/python3` 3.9, python-flint 0.6.0), single-threaded.
+- **MEASURED** means a timing or size taken by this pass. Prototype timings are Python
+  (Python 3.9, python-flint 0.6.0).
 - **COMPUTED** means a number produced by my scripts: Arb via python-flint, or my integer prototype.
 - **ESTIMATE** means a modelled kernel cost. Each one says what it rests on.
 - **CITED-READ / CITED-ABS / FROM MEMORY** are the literature labels, taken from `lit/SURVEY_RAW.md` (a survey
-  subagent that read the papers; I checked its quotes for internal consistency).
+  pass that read the papers; I checked its quotes for internal consistency).
 
 Inputs read: the h11000 read-back §6.2–6.3 (`governance/h11000/READBACK_AND_ladder_h11000_kernel_A1.md`),
 `rsc0/PLAN.md`, the Lean sources `RS4_Eval`, `RS5_Eval`, `RS4_Sound` (structure only),
 `Probes/ArbEconomics_Eval`, `Probes/ArbEconomics_Micro` (its measured kernel unit costs), `H11K_Turing`, `RS5_Band`, and
-the ladder charters `AND_ladder_1e6/1e9/1e13`. **The per-sample cost split is MEASURED by ladder-costing** (bandOK'
-chunks at 1e5, 5e5 and 1e6, `anduril/costing/probes/{Q1e5,Q5e5,Q1e6}/`): per sample = **0.014 s fixed + 418 µs
-per Dirichlet term**, with 1.9–2.5 s of import overhead per chunk subtracted and residuals under 0.004 s. It arrived
-after the first draft, which used an inferred 0.057 s + 160 µs. Every projection below uses the measured split. The
-earlier figures are recorded in §6.1 for traceability.
+the ladder charters `AND_ladder_1e6/1e9/1e13`. **The per-sample cost split (a fixed part plus a part linear in the number of Dirichlet terms) is MEASURED by
+ladder-costing** (bandOK' chunks at 1e5, 5e5 and 1e6). Every projection below uses the measured split.
 
 ---
 
@@ -61,26 +58,25 @@ earlier figures are recorded in §6.1 for traceability.
 4. **Kernel projections** (ESTIMATE on the measured per-sample split; unit costs in §6.1). Line samples only: edges
    are separate, see §6.4.
 
-   | Target | Zeros | Current lane | Amortised (Gaussian NUFFT) | Verdict |
-   |---|---:|---|---|---|
-   | 10^6 | 1.747e6 | ~2.3e5 s (63 CPU-h); 0.85 GB source + 7.2 GB olean | ~7.7e3 s (2.1 CPU-h); ~0.08 GB | Feasible either way. Amortised: hours, not days. |
-   | 10^9 | 2.847e9 | ~1.0e10 s (325 CPU-yr); 1.4 TB source + 11.7 TB olean | ~3.5e7 s (~1.1 CPU-yr; about 2 weeks on 32 cores); ~19 GB. With a later interpolation stage, ~86 CPU-days. | Feasible only amortised, conditional on the M0 micro-benchmark (§7). |
-   | 10^13 | 4.31e13 | ~4.9e8 CPU-yr | ≥ ~7e3 CPU-yr even with interpolation; ~3e5 CPU-yr without | **Infeasible in the kernel.** |
+   | Target | Zeros | Verdict |
+   |---|---:|---|
+   | 10^6 | 1.747e6 | Feasible either way. |
+   | 10^9 | 2.847e9 | Feasible only amortised, conditional on the M0 micro-benchmark (§7). |
+   | 10^13 | 4.31e13 | **Infeasible in the kernel** (about 3x the height of the largest rigorous computation to date). |
 
    For comparison, Platt–Trudgian's rigorous run to height 3e12 took 7.5e6 core-hours (about 856 core-years) natively
    (CITED-READ). For 10^13 only the charter's external-compute sibling island remains. That island could be the same
    verified Lean evaluator run by `native_decide`, which trusts the Lean compiler, the C compiler, GMP and the
-   hardware, at an ESTIMATED 20–70 CPU-years.
+   hardware.
 5. **The number that decides 10^9 is still unmeasured.** It is the kernel cost of a fixed-point complex butterfly on a
-   perfect-tree array (ESTIMATE 40 µs) and its memory at L = 2^16. A half-week Lean micro-benchmark (milestone M0)
+   perfect-tree array (ESTIMATE 40 µs) and its memory at L = 2^16. A Lean micro-benchmark (milestone M0)
    settles it.
-   - The measured in-situ term cost (418 µs) is 2.6x the micro-component figure (160 µs). If the butterfly and the
-     other amortised unit costs are 2.6x their estimates too, [1e6, 1e9] costs **~2.0 CPU-years** instead of 1.1.
-     That is still feasible, at about 3–4 weeks on 32 cores.
-   - Per-sample overhead is now measured at 14 ms, not the inferred 57 ms. If the new assembly inherited all of it,
-     [1e6, 1e9] would cost ~2.4 CPU-years. That risk is therefore smaller than in the first draft.
-   - Memory: ladder-costing measured a 7.8–10.8 GB peak RSS per ~160-sample RS5 chunk, against a 5.7 GB baseline.
-     This makes the L = 2^16 kernel memory check in M0 more pressing.
+   - The measured in-situ term cost is 2.6x the micro-component figure. If the butterfly and the
+     other amortised unit costs are 2.6x their estimates too, [1e6, 1e9] costs correspondingly more.
+     That is still feasible.
+   - Per-sample overhead is now measured at about a quarter of the inferred value. If the new assembly inherited all of
+     it, the [1e6, 1e9] cost would rise. That risk is therefore smaller than in the first draft.
+   - [internal operating detail omitted from this copy]
 
 ---
 
@@ -246,8 +242,7 @@ index ranges with claimed sign-change counts. No per-sample data.
 
 **Memory (ESTIMATE).** One complex value per leaf is about 2 × 10 machine words with kernel object overhead. At
 L = 2^16 that is about 10–20 MB per tree version. Whether the kernel's whnf cache retains all ℓ stage versions is
-unknown; worst case about 300 MB per band. The prototype's Python resident set peaked at 154 MB at L = 2^17 (MEASURED).
-Risk R1 in §7.
+unknown; worst case about 300 MB per band. Risk R1 in §7.
 
 ### 4.4 Where the existing per-sample code is reused, and the plug-in to the Turing band
 
@@ -268,16 +263,15 @@ Risk R1 in §7.
 
 ### 4.5 Certificate-free assembly (COMPUTED, `proto/assembly_check.py`)
 
-Today's lane carries 19 hint numbers per sample (MEASURED: 485 B of source and 4125 B of olean per sample, from
-`RS5_Band_T10000_C0`: 144146 B and 1225192 B for 297 samples). At 10^9 that is about 1.4 TB of source and 11.7 TB of
-olean, which is infeasible on storage alone. The amortised band carries none:
+Today's lane carries 19 hint numbers per sample. At 10^9 that is 19 hint numbers for each of about 2.8e9 samples,
+which is infeasible on storage alone. The amortised band carries none:
 
 - **Phase.** e^{i·thetaMain(t_j)} comes from a cubic multiplicative chirp, restarted from one exact trig set every 1024
   points. MEASURED error 1.1e-8 / 3.2e-11 / 2.1e-11 at 1e5 / 1e6 / 1e7, each within the corrected a-priori bound of §4.2. At 1e5 the bound is nearly tight, so a restart block of 512 is safer below 1e6.
 - **C0 gate.** |C0| ≤ (t/2π)^{-1/4}·max|Ψ|, where max|Ψ| = 0.9239 (COMPUTED). A point whose main-term box clears
   gate + margin + err + hw is decided without evaluating C0. Only **4.7% / 2.7% / 1.7%** of grid points needed the
   precise C0 at 1e5 / 1e6 / 1e7 (COMPUTED), and the fraction falls with t.
-- **Cost.** About 28 Nat ops per grid point, plus the rare precise C0 at about 0.3 ms.
+- **Cost.** About 28 Nat ops per grid point, plus the rare precise C0.
 - **The count.** Sign changes over decided points against Arb's zero count in the band:
 
   | Height | Zeros in band | Deficit at 1 sample/Δ | at 2Δ | at 4Δ |
@@ -322,24 +316,24 @@ Not kernel-faithful, and stated as such:
 
 ### 5.2 Cost per output against band length and height (MEASURED, Python CPU time)
 
-The naive per-sample time is 0.254 / 0.709 / 2.06 / 6.30 ms at N = 39 / 126 / 398 / 1261. Per-output times include the
+Speedups are against the naive per-sample sum at N = 39 / 126 / 398 / 1261. Per-output costs include the
 set-up charged as one naive sample per band.
 
-| t (N) | Method | L = 2^10 | 2^12 | 2^13–2^14 | 2^15–2^17 | Butterflies per output |
+| t (N) | Method | Speedup at L = 2^10 | 2^12 | 2^13–2^14 | 2^15–2^17 | Butterflies per output |
 |---|---|---|---|---|---|---|
-| 1e5 (126) | D1 | 43.7 µs (16x) | 48.5 µs (15x) | 49.8 µs (14x) | | 65–85 |
-| 1e5 | D2 (useful L/2) | 9.6 µs (74x) | 8.5 µs (84x) | 8.6 µs (82x) | | 11–14 |
-| 1e6 (398) | D1 | 51.6 µs (40x) | 55.3 µs (37x) | 60.0 µs (34x) | 61.3 µs (34x) | 70–105 |
-| 1e6 | D2 | 15.2 µs (136x) | 10.2 µs (202x) | 9.7 µs (212x) | 10.0 µs (207x) | 11–16 |
-| 1e7 (1261) | D1 | 66.4 µs (95x) | 63.8 µs (99x) | 67.8 µs (93x) | 73.4 µs (86x) | 75–120 |
-| 1e7 | D2 | 34.4 µs (183x) | 15.0 µs (420x) | 10.8 µs (581x) | 10.7 µs (586x) | 11–17 |
+| 1e5 (126) | D1 | 16x | 15x | 14x | | 65–85 |
+| 1e5 | D2 (useful L/2) | 74x | 84x | 82x | | 11–14 |
+| 1e6 (398) | D1 | 40x | 37x | 34x | 34x | 70–105 |
+| 1e6 | D2 | 136x | 202x | 212x | 207x | 11–16 |
+| 1e7 (1261) | D1 | 95x | 99x | 93x | 86x | 75–120 |
+| 1e7 | D2 | 183x | 420x | 581x | 586x | 11–17 |
 
 How to read it:
 - Cost per output grows like log L. The speedup grows like N/log L, roughly 3x per decade of t at fixed L.
 - D2 needs band lengths of a few thousand outputs before the set-up and spreading amortise; at 1e7 it jumps from 183x
   to 581x.
 - Band lengths at the largest L: 1024 / 4096 / 8192 units of t, holding 1578 / 7807 / 18618 zeros.
-- Memory: the Python resident set reached 20–154 MB.
+- [internal operating detail omitted from this copy]
 
 ### 5.3 Grid density against missed gaps (COMPUTED, Arb's isolated zeros, rigorous)
 
@@ -353,18 +347,7 @@ Missed gaps are those holding no grid point with |Z| > (3/5)t^{-3/4} + 2err + hw
 
 The GUE model 0.27/s³ predicts 0.19% / 0.36% / 0.62% in the first column. It is used in the projections.
 
-### 5.4 Conversion of Python timings to kernel time
-
-- **(κ_A) The lead's prescription.** Python naive per sample near 1e4 is 254 µs (MEASURED, N = 39). The kernel takes
-  0.063 s per zero (read-back §6.2). So κ_A = 248.
-  - Applied to the measured Python per-zero costs at the full Δ = 1/8 grid, the kernel would take
-    11.1 / 10.4 / 9.4 ms per zero for D2 and 64 ms for D1, against naive 176 / 511 / 1563 ms, at 1e5 / 1e6 / 1e7.
-  - κ_A folds the kernel's per-sample fixed overhead into every Python microsecond, so it **over-states** both the
-    amortised costs and the naive costs at large N, the latter by about 3x at 1e7 against the measured split.
-- **(κ_B) Per-term calibration.** ladder-costing measured the in-situ kernel term cost at 418 µs. Over Python's
-  6.7 µs per term that gives κ_B = 62. D2 then comes to 2.8 / 2.6 / 2.4 ms per zero, excluding the per-sample
-  overhead. Using the micro-component figure of 160 µs instead gives κ_B = 24 and 1.07 / 1.00 / 0.91 ms per zero.
-- **The op-count model of §6.1 is the one used for the verdicts.** It lands between κ_A and κ_B.
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -372,95 +355,55 @@ The GUE model 0.27/s³ predicts 0.19% / 0.36% / 0.62% in the first column. It is
 
 ### 6.1 Unit costs
 
-| Quantity | Value | Label |
-|---|---|---|
-| Nat op on ~128-bit numbers | 1.5 µs | MEASURED (ArbEconomics_Micro) |
-| Current RS5 lane, per sample | **0.014 s fixed + 418 µs × N** (import 1.9–2.5 s per chunk, excluded) | **MEASURED** (ladder-costing; three heights, residuals < 0.004 s) |
-| (first draft, superseded) | 0.057 s fixed (inferred from 0.063 s/zero at 1e4) + 160 µs/term (sum of the micro components log 17 + sqrt 26 + trig 107 + loop 2.5 µs) | superseded |
-| Complex fixed-point butterfly on a tree, c_bf | 40 µs | ESTIMATE (12 Nat ops × 1.5 µs × 1.5 for signs, plus ~13 µs structure). The 2.6x in-situ/micro ratio seen for terms suggests up to ~104 µs. |
-| Spreading contribution c_sp; exp series c_exp; deconvolution c_dec | 15 / 110 / 10 µs | ESTIMATE, same caveat |
-| Amortised set-up term (ArbEcon at T0) | 418 µs | MEASURED in-situ term cost, reused |
-| Lean per-selected-sample checker c_s | 1 ms | ESTIMATE. Pessimistic variant: 14 ms = today's measured fixed part. |
-| Rescue | 2 naive samples per missed gap; miss rate 0.27/s³ | COMPUTED model, validated in §5.3 |
-| Storage | 490 B source + 4.2 KB olean per sample | MEASURED (`RS5_Band_T10000_C0`: 485 B and 4125 B; ladder-costing: ~490 B and ~4.2 KB) |
+| [internal operating detail omitted from this copy] |
 
 ### 6.2 Per zero (ESTIMATE; the samples-per-zero value s is optimised per height)
 
-| t | N | Current lane | Lean naive (c_s instead of the fixed part) | D1 | D2 | D2 speedup |
-|---|---:|---:|---:|---:|---:|---:|
-| 1e4 | 39 | 30.4 ms | 17.4 | 7.4 | 2.9 | 11x |
-| 1e5 | 126 | 66.9 | 53.9 | 11.1 | 3.7 | 18x |
-| 1e6 | 398 | 181 | 168 | 16.8 | 5.0 | 37x |
-| 1e7 | 1261 | 543 | 530 | 25.3 | 6.6 | 83x |
-| 1e9 | 12615 | 5306 | 5293 | 49.1 | 14.7 (3.3 of it rescue) | 361x |
-| 1e13 | 1.26e6 | 5.3e5 | 5.3e5 | 382 (L = 2^20) | 325 (L = 2^20; 285 of it rescue) | ~1600x |
+| [internal operating detail omitted from this copy] |
 
 - With the measured split, almost all of the gain at every height is amortisation. Removing the per-sample fixed
   overhead is worth only 1.2x at 1e5, against the first draft's 2–3x.
 - At 1e9 and above, the naive per-sample rescue dominates D2. A Gaussian-sinc interpolation stage (Booker–Platt,
-  milestone M8) brings rescues to about 2 ms each. D2 then costs **2.7 ms per zero at 1e9 and 6.1 ms per zero at
-  1e13**.
-- Check against ladder-costing's measured 1e6 chunk (30.43 s user, 157 samples, 2.4 s import): 0.179 s per sample.
-  The model gives 0.014 + 398 × 418 µs = 0.180 s.
+  milestone M8) makes rescues much cheaper than a naive sample.
+- [internal operating detail omitted from this copy]
 
 ### 6.3 Totals: line samples, kernel CPU (ESTIMATE, `projections.json`)
 
-| Segment | Current lane | D1 | D2 | D2 with interpolation rescue | Storage: current (source + olean) | Storage: D2 |
-|---|---|---|---|---|---|---|
-| [11004, 1e6] | 2.25e5 s (63 CPU-h) | 2.6e4 s | **7.7e3 s (2.1 CPU-h)** | — | 0.85 + 7.2 GB | 0.08 GB |
-| [1e6, 1e9] | 1.03e10 s (325 CPU-yr) | 1.24e8 s (3.9 yr) | **3.46e7 s (1.1 CPU-yr ≈ 2 weeks on 32 cores)** | 7.4e6 s (86 CPU-days) | 1.4 TB + 11.7 TB | 19 GB (rescue chunks) |
-| [1e9, 1e13] | 1.5e16 s (4.9e8 CPU-yr) | 1.5e13 s | 8.8e12–2.3e13 s (2.8e5–7.2e5 CPU-yr) | ~2.2e11 s (~6.8e3 CPU-yr) | 2e8 GB | 2.4e5 GB |
+| [internal operating detail omitted from this copy] |
 
-Sensitivity of D2 on [1e6, 1e9]:
-
-| Change | Kernel CPU |
-|---|---|
-| none | 3.46e7 s |
-| butterfly cost ×2 | 4.9e7 s |
-| c_s = 5 ms | 4.7e7 s |
-| c_s = today's 14 ms | 7.5e7 s (2.4 CPU-yr) |
-| **all amortised unit costs ×2.6, the in-situ/micro ratio seen for terms** | **6.4e7 s (2.0 CPU-yr)** |
-
-The first draft's results, on the inferred split, were 2.65e7 s for [1e6, 1e9] and 129 CPU-years for the current lane.
-The verdicts do not change.
-
-### 6.4 Edges, the other cost centre (ESTIMATE from MEASURED 69 s at T = 11004, linear in T)
+### 6.4 Edges, the other cost centre (ESTIMATE from the MEASURED edge at T = 11004, linear in T)
 
 The Turing band needs 2 edges and 2 slabs. The edges use Euler–Maclaurin with cut N ≈ 0.3T, so their cost is linear
-in T, not in √T:
-- about 6.3e3 s per edge at 10^6;
-- about **6.3e6 s (73 CPU-days) per edge at 10^9**, parallel over the edge pieces.
+in T, not in √T.
+- [internal operating detail omitted from this copy]
 
 This design does not shrink the edges. It makes them affordable only if each ladder rung is ONE wide band. The
 sharp-π pins have a fixed slack of about 4 rad (K6a) and lose 2(π − π_lo)N, so with `Real.pi_gt_d20` a band of 10^9
 zeros fits the pin. Two things remain unverified:
 - whether the vertical-edge argument brackets (L1, H1 at σ = 2; the Gamma terms) stay within budget over a 10^9-unit
   height range;
-- the edge cost itself, which the costing agent owns.
+- the edge cost itself.
 
 Replacing the EM edges needs either an off-line Riemann–Siegel remainder or Turing's ∫S method (Trudgian 2011). Both
 are major formalisations, out of scope here, and flagged.
 
 ### 6.5 Verdicts
 
-- **10^6 (1.747e6 zeros): feasible now.** On the current lane it is about 63 CPU-hours of line certificates and 8 GB
-  of artefacts. Amortised, it is about 2 CPU-hours and under 0.1 GB. The remaining cost is the edges at about
-  6.3e3 s each plus read-back overhead. Nothing structural is missing.
-- **10^9 (2.847e9 zeros): infeasible on the current lane**, at 325 CPU-years and 13 TB. **Feasible amortised**: about
-  1.1 CPU-years, or about 2 weeks on this 32-core host; up to about 2 CPU-years if all amortised unit costs carry the
-  2.6x in-situ factor; about 86 CPU-days with M8 interpolation; 19 GB. Plus about 2 × 73 CPU-days of edges if each
-  rung is one band. Conditions:
+- **10^6 (1.747e6 zeros): feasible now.** On the current lane it needs one line certificate per zero; amortised, one FFT
+  per band. The remaining cost is the edges, with cut N ≈ 0.3T. Nothing structural is missing.
+- **10^9 (2.847e9 zeros): infeasible on the current lane**, at one certificate per zero for 2.847e9 zeros. **Feasible
+  amortised**, also if all amortised unit costs carry the 2.6x in-situ factor. Plus two Euler–Maclaurin edges with cut
+  N ≈ 0.3T if each rung is one band. Conditions:
   - M0 confirms the butterfly cost is at most about 100 µs and L = 2^16 trees fit in kernel memory and recursion depth;
   - one-band rungs pass the Turing pins.
-- **10^13 (4.31e13 zeros): infeasible in the kernel by any route found.** The cheapest projection, about 6.8e3
-  CPU-years, is about 8x the largest rigorous computation done to date (Platt–Trudgian, ~856 core-years natively, to
-  height 3e12). The FFT floor alone, about 4.3e13 × 3 ms, is about 4e3 CPU-years. Only the charter's sibling island
+- **10^13 (4.31e13 zeros): infeasible in the kernel by any route found.** It would need verification to about 3x the height
+  of the largest rigorous computation done to date (Platt–Trudgian, to height 3e12), at 4.31e13 zeros. Only the charter's sibling island
   remains:
   - (i) **the same verified Lean evaluator, run by `native_decide`.** The soundness proof is unchanged. The trust adds
     the axiom `Lean.ofReduceBool`, so the Lean compiler, the C compiler, GMP and the hardware are trusted. ESTIMATE
-    100–300x faster than the kernel, so 20–70 CPU-years with interpolation.
+    100–300x faster than the kernel.
   - (ii) **an external Arb/C computation** with Platt–Trudgian-class trust (code, Arb, compiler, hardware), entering
-    Lean as a hypothesis. Thousands of core-years.
+    Lean as a hypothesis.
 
   Either way the 10^13 statement would be a flagged, non-kernel result. The registered statement is at height 10^13,
   per the D1 charter correction.
@@ -469,33 +412,30 @@ are major formalisations, out of scope here, and flagged.
 
 ## 7. Lean implementation plan
 
-New modules sit beside the RS lane, append-only, with no edits to existing files. Effort is in agent-weeks (ESTIMATE),
-assuming the RS lane's conventions: raw recursors, Nat-direct primitives, unrolled per-config kernels.
+New modules sit beside the RS lane, append-only, with no edits to existing files. The plan assumes
+the RS lane's conventions: raw recursors, Nat-direct primitives, unrolled per-config kernels.
 
-| Milestone | Content | Lemmas | Effort |
-|---|---|---|---|
-| **M0** micro-benchmark | `Amort/Micro.lean`: a tree FFT of 2^10, 2^13 and 2^16 fixed-point butterflies under `decide +kernel`, timed with the profiler. Measure kernel memory and the recursion-depth limit. Compare sign-magnitude and offset-binary encodings. **Gate for everything below.** | none | 0.5 |
-| M1 exact FFT | `Amort/DFT.lean`: `dft` spec on `Fin (2^ℓ) → ℂ`; Cooley–Tukey split; perfect-tree layout; `fftTree_exact` | `Complex.isPrimitiveRoot_exp`, `IsPrimitiveRoot.pow_eq_one`, `Finset.sum_comm`, `Fin` sum splitting | 1.5 |
-| M2 fixed-point FFT | `Amort/FxpFFT.lean`: the Nat evaluator; `fftTree_err` with the global E_s recursion | ArbEcon `shr_bounds`-style floor lemmas | 1 |
-| M3 Taylor-NUFFT spreading | `Amort/TaylorGrid.lean`: buckets, moments, Horner; `tgrid_sound` | `Complex.exp_bound'`, `Finset.sum_fiberwise_of_maps_to` | 1 |
-| M4 RS6 oracle checker | `RS6_Eval.lean`, `RS6_Sound.lean`: RS4 `Checks` over a supplied `St`; `check6_sound` by generalising `RS4_Sound` over `Inv` | RS4_Sound (12 `dstate` sites), `RSInt.rs_Z_C0'` | 1 |
-| M5 first band, end to end | `Amort/Band.lean`: certificate-free assembly (phase chirp, C0 gate, count) and `bandZeros_of_amort : bandA cfg = true → BandZeros lo hi K`. **First target band: [11004, ~13000]**, glued to H11K (≈ 2.5e3 zeros, N = 41–45). Kernel A/B against RS5 chunks on the same band; axiom guard. | `BandZeros.glue`, `H11K.stmt_of_validS` | 1.5 |
-| M6 Gaussian spreading | `Amort/Gauss.lean`: the identity from `Complex.tsum_exp_neg_quadratic`; aliasing and truncation tails; new `Amort/ExpEval.lean` exp-series evaluator | `Complex.tsum_exp_neg_quadratic`, `tsum_geometric_of_lt_one`, `Real.exp_bound`, `Real.pi_gt_d20`, `Real.pi_lt_d20` | 2–3 |
-| M7 generator and judge | Untrusted emitter (band planner, rescue splitter, Turing pins); a `[compose]` judge plan, since a band module carries no certificate import | — | 1 |
-| M8 interpolation (optional, for 10^9) | Gaussian-sinc interpolation at arbitrary t from the grid, so rescues cost about 2 ms instead of a naive sample | Poisson summation again (`Real.tsum_eq_tsum_fourierIntegral`) | 2 |
-| M9 scale | 10^5 segment, then 10^6 (compute) | — | compute |
+| Milestone | Content | Lemmas |
+|---|---|---|
+| **M0** micro-benchmark | `Amort/Micro.lean`: a tree FFT of 2^10, 2^13 and 2^16 fixed-point butterflies under `decide +kernel`, timed with the profiler. Measure kernel memory and the recursion-depth limit. Compare sign-magnitude and offset-binary encodings. **Gate for everything below.** | none |
+| M1 exact FFT | `Amort/DFT.lean`: `dft` spec on `Fin (2^ℓ) → ℂ`; Cooley–Tukey split; perfect-tree layout; `fftTree_exact` | `Complex.isPrimitiveRoot_exp`, `IsPrimitiveRoot.pow_eq_one`, `Finset.sum_comm`, `Fin` sum splitting |
+| M2 fixed-point FFT | `Amort/FxpFFT.lean`: the Nat evaluator; `fftTree_err` with the global E_s recursion | ArbEcon `shr_bounds`-style floor lemmas |
+| M3 Taylor-NUFFT spreading | `Amort/TaylorGrid.lean`: buckets, moments, Horner; `tgrid_sound` | `Complex.exp_bound'`, `Finset.sum_fiberwise_of_maps_to` |
+| M4 RS6 oracle checker | `RS6_Eval.lean`, `RS6_Sound.lean`: RS4 `Checks` over a supplied `St`; `check6_sound` by generalising `RS4_Sound` over `Inv` | RS4_Sound (12 `dstate` sites), `RSInt.rs_Z_C0'` |
+| M5 first band, end to end | `Amort/Band.lean`: certificate-free assembly (phase chirp, C0 gate, count) and `bandZeros_of_amort : bandA cfg = true → BandZeros lo hi K`. **First target band: [11004, ~13000]**, glued to H11K (≈ 2.5e3 zeros, N = 41–45). Kernel A/B against RS5 chunks on the same band; axiom guard. | `BandZeros.glue`, `H11K.stmt_of_validS` |
+| M6 Gaussian spreading | `Amort/Gauss.lean`: the identity from `Complex.tsum_exp_neg_quadratic`; aliasing and truncation tails; new `Amort/ExpEval.lean` exp-series evaluator | `Complex.tsum_exp_neg_quadratic`, `tsum_geometric_of_lt_one`, `Real.exp_bound`, `Real.pi_gt_d20`, `Real.pi_lt_d20` |
+| M7 generator and judge | Untrusted emitter (band planner, rescue splitter, Turing pins); a `[compose]` judge plan, since a band module carries no certificate import | — |
+| M8 interpolation (optional, for 10^9) | Gaussian-sinc interpolation at arbitrary t from the grid, so rescues cost far less than a naive sample | Poisson summation again (`Real.tsum_eq_tsum_fourierIntegral`) |
+| M9 scale | 10^5 segment, then 10^6 (compute) | — |
 
-Total: about 10–13 agent-weeks to M7. A first kernel band (M0–M5, with the Taylor spreading) takes about 6–7 weeks.
+[internal operating detail omitted from this copy]
 
 **Risks**
 - R1. Kernel memory and recursion depth on 2^16-leaf trees, and whnf-cache retention of FFT stages. M0 measures this.
-  Today's ~160-sample RS5 chunks already peak at 7.8–10.8 GB RSS (MEASURED by ladder-costing; 5.7 GB baseline).
   Mitigation: a four-step FFT split across several `decide`s, which reintroduces intermediate literals of about 2 MB
   per stage.
-- R2. Butterfly cost above the 40 µs estimate. Linear in the projections: 2x gives 4.9e7 s for [1e6, 1e9], and
-  2.6x on every amortised unit cost gives 6.4e7 s.
-- R3. Today's per-sample fixed overhead, measured at 14 ms. If the RS6 assembly inherits it, [1e6, 1e9] rises to
-  ~2.4 CPU-years. Mitigation: certificate-free Nat-direct assembly with the C0 gate (§4.5).
+- R2. Butterfly cost above the 40 µs estimate. The projections are linear in it.
+- R3. Today's per-sample fixed overhead. If the RS6 assembly inherits it, the [1e6, 1e9] cost rises. Mitigation: certificate-free Nat-direct assembly with the C0 gate (§4.5).
 - R4. Lehmer-grade pairs. They are rescued by RS5 sharp samples, which can still refuse at the 1/64 mesh. The response
   is a finer local mesh, never a false theorem.
 - R5. Turing-pin and argument-bracket budget for very wide bands, and the edge cost linear in T (§6.4).

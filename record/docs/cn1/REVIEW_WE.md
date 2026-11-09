@@ -1,7 +1,7 @@
 # REVIEW_WE: bb's review of CN-1 W-E, the Epstein identity (cn1-E-epstein), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without the user's word.
+KT-CN1 v2 is in force (relayed). Not RH work.
 
 **Inputs.** md5s recomputed by bb.
 
@@ -100,7 +100,7 @@ KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without th
 ## (d) Rebuild with the axiom check: PASS (bb's own build)
 
 - **The setup.** bb's isolated copy, review_cn1/WE/build/, holds the six Epstein sources (by md5) plus the five Foundations files
-  and W-C's Form.lean from bb's reviewed snapshots. bb ran `lake build CN1.Epstein.Bridge` under leanlock.
+  and W-C's Form.lean from bb's reviewed snapshots. bb ran `lake build CN1.Epstein.Bridge`.
 - **The result** is "Build completed successfully (8934 jobs)", EXIT 0. All 11 CN1 modules were compiled fresh in bb's copy:
   IdealCount, PrimePower, Factorization, Lattice, Epstein, Bridge, Foundations Basic/Character/Splitting/Ramified, and
   ChowlaSelberg.Form.

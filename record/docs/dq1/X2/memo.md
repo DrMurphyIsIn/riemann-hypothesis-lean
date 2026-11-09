@@ -31,10 +31,9 @@ progress on RH.** A workaround that partially works is recorded as OPEN, not as 
 - Raghunathan, arXiv 2005.11381v2: (P1)–(P4) on p. 2; Thm 4.3 on pp. 9–11; Thm 5.1 on p. 12; Thm 7.1 on p. 17.
 - Soundararajan, arXiv math/0306300: Axioms 1–4 on p. 1; the Theorem and its proof, including the Hadamard step, on pp. 2–4.
 
-**Compute.** Every job ran on one core with BLAS pinned to one thread. The longest single job was 3.6 min. No Lean, no lake, no git
-and no external code. Telperion ran only from `[Telperion checkout]` with `PYTHONPATH=src`, and only the pure-Python
+**Compute.** No Lean, no lake and no external code. Telperion ran only the pure-Python
 verb `psd`. It started no lean or lake. Team scripts were imported read-only: X1a's cstar_lib / xcert / xcert_matrix and W1's wf64 /
-wobjects / wcert / wcert2. Nothing was written outside dq1/X2/.
+wobjects / wcert / wcert2.
 
 ---
 
@@ -203,7 +202,7 @@ The envelope is loose by 10³ to 10⁶, and it decays far more slowly than λ_mi
    - Round the ball midpoints to M̃ = ⌊mid·2^160⌋/2^160 and set e = n·max|entry error| (rigorous, from the ball radii and the rounding).
    - psd(M̃ − eI) PSD ⇒ the true matrix is PD.
    - psd(M̃ + eI) NOT PSD ⇒ the true matrix is not PSD (Loewner order, since ‖M − M̃‖₂ ≤ e).
-   - Each call took 0.6–40 s.
+   - [internal operating detail omitted from this copy]
 
 | 2L | N | method | verdicts | certified |
 |---|---|---|---|---|
@@ -663,8 +662,8 @@ Then P ≡ 1. No Euler product is assumed: P may be non-multiplicative.
 
 ## 6. Telperion statement layer (for the lead; nothing built; no lean or lake run here)
 
-Telperion was used for `psd` only (§1.4), from research-main, pure Python: 33 calls, each 0.6–40 s, all returning PSD or NOT PSD as
-recorded. Candidate exact statements for the lead's leanlock build:
+Telperion was used for `psd` only (§1.4), from research-main, pure Python: 33 calls, all returning PSD or NOT PSD as
+recorded. Candidate exact statements for the lead's build:
 
 ```lean
 import Mathlib
@@ -747,13 +746,13 @@ of the transcendental entries (arch moments, Bessel) is the same trust base as X
 
 ## 9. Reproduce
 
-`cd dq1/X2/scripts`, with BLAS pinned to one thread (set in every script):
+`cd dq1/X2/scripts`:
 - `python3 test_lib.py`;
-- `python3 m2_scan.py 0.535,0.5493 32,64,96,128,160` (about 3 min);
+- `python3 m2_scan.py 0.535,0.5493 32,64,96,128,160`;
 - `python3 m2_law.py <L list> 96`;
 - `python3 m2_calib.py`;
-- `python3 m2_liouville.py` (about 15 min);
-- `python3 m2_cert.py 0.535 32 bisect 3.69e-5 3.72e-5 10` (25 s); `... 0.535 64 bisect 3.6815e-5 3.6830e-5 6` (3.6 min);
+- `python3 m2_liouville.py`;
+- `python3 m2_cert.py 0.535 32 bisect 3.69e-5 3.72e-5 10`; `... 0.535 64 bisect 3.6815e-5 3.6830e-5 6`;
   `... 0.5493 32 bisect 1.462e-5 1.465e-5 8`; `... <L> <N> pair <θ list> [telp]`.
 
 Script md5s:
@@ -791,8 +790,8 @@ Source read at source this session (alphaXiv): Liu, 2609.weil-positivity-riemann
 - p. 2, the statement of Zhu's v2 Thm 1.2 (8.9·10⁻¹⁸ at half-width 0.8). This is CITED-READ second-hand; X1 read Zhu directly
   (RECORD).
 
-New scripts in `X2/scripts/` and their outputs in `X2/out/`, listed in §10.9. Every job ran on at most 2 cores, the longest single job
-in 17 min (the atom build plus 2 psd calls); none was over 30 min. Telperion `psd` ran only from research-main, pure Python. It started
+New scripts in `X2/scripts/` and their outputs in `X2/out/`, listed in §10.9.
+Telperion `psd` ran only from research-main, pure Python. It started
 no lean or lake.
 
 ### 10.0 Summary
@@ -856,7 +855,7 @@ t ≈ 18.
 - Integrals use python-flint `acb.integral` (rigorous). The integrand declares itself non-analytic on boxes with Re(Lt) ≤ 0 (the
   branch of √(π/2z)J_{n+½}) or |Im t| ≥ ½ (digamma poles).
 - The interval [0, 10⁻²⁰] is padded with a crude ball.
-- Run at 128 bits: 6480 entries in 7 min total, max radius 2.4e-14 (`m2z_R1cert.py`).
+- Run at 128 bits: 6480 entries, max radius 2.4e-14 (`m2z_R1cert.py`).
 - Validation (COMPUTED): with β₀ = 0 the float compression tends to W1's matrix at the rate log Ω₀/Ω₀ (0.85, 0.23, 0.070 at
   Ω₀ = 200, 1000, 4000). The ball midpoints agree with the float R₁ to 7.5e-12.
 
@@ -911,11 +910,11 @@ Lemma T2 applied to §10.3 gives θ* ≥ 8.40e-7. That bound loses the factor 17
 
 **The run** (`m2z_twisted_cert.py`; atoms validated against the float engine to 2.5e-14; `out/m2z_twisted_fullclass_L0.535.txt`).
 
-| θ | vertex | λ_mid | certified ℓ (Telperion psd, 160×160, plus exact 768-bit ball recheck) | psd time |
-|---|---|---|---|---|
-| 1.4e-5 | v₁ | 4.1433e-9 | **3.728977e-9** (e = 3.86e-12) | 325 s |
-| 1.4e-5 | v₂ | 3.6721e-8 | 3.304876e-8 | 189 s |
-| — | v₀ (§10.3) | — | 4.28378e-8 | — |
+| θ | vertex | λ_mid | certified ℓ (Telperion psd, 160×160, plus exact 768-bit ball recheck) |
+|---|---|---|---|
+| 1.4e-5 | v₁ | 4.1433e-9 | **3.728977e-9** (e = 3.86e-12) |
+| 1.4e-5 | v₂ | 3.6721e-8 | 3.304876e-8 |
+| — | v₀ (§10.3) | — | 4.28378e-8 |
 
 ℓ(a − ρ) = 2.3301e-10 > (b₀ + ρ)² = 1.9591e-10. **So W_φ ⪰ 0 on the full class for all |φ| ≤ 1.4e-5.**
 
@@ -936,18 +935,17 @@ The gap has two sources:
 - R₁ keeps only 31% of λ_e at Ω₀ = 100;
 - the two-block step pays ρ²/a.
 
-| plan | Ω₀ | N needed (Taylor / Chebyshev) | R₁ entries | atoms (exact polys) | psd | expected full-class θ_lo |
-|---|---|---|---|---|---|---|
-| done | 100 | 160 / — | 6.5e3 (7 min) | 10 min | 160×160, ≈ 5 min each | 1.4e-5 |
-| A | 200 | 300 / ≈ 170 | ≈ 2.3e4 (≈ 1 CPU-h) | ≈ 1.2 h | 300×300: ≈ 35 min, 2.0 MB argument (over ARG_MAX) | ≈ 2.1e-5 |
-| B | 400 | 600 / ≈ 280 | ≈ 2–9e4 (2–8 CPU-h) | 1.6–30 h | over ARG_MAX | ≈ 2.6e-5 |
+| plan | Ω₀ | N needed (Taylor / Chebyshev) | R₁ entries | expected full-class θ_lo |
+|---|---|---|---|---|
+| done | 100 | 160 / — | 6.5e3 | 1.4e-5 |
+| A | 200 | 300 / ≈ 170 | ≈ 2.3e4 | ≈ 2.1e-5 |
+| B | 400 | 600 / ≈ 280 | ≈ 2–9e4 | ≈ 2.6e-5 |
 
 Notes:
 - The Chebyshev column needs Liu App. C's Bernstein-ellipse bound (CITED-READ p. 15, stated for its own L). It would have to be
   re-derived for ours.
-- Plans A and B need Telperion `psd` to read its matrix from a file. The CLI takes a literal, capped at ARG_MAX = 1 MB. That is a lead
-  or Telperion-owner change, not mine.
-- **The same pipeline at the second T1 window, 2L = log 3, costs the same as the done row (≈ 25 min).** It is the cheapest next
+- [internal operating detail omitted from this copy]
+- **The same pipeline at the second T1 window, 2L = log 3, costs the same as the done row.** It is the cheapest next
   certificate.
 
 ### 10.6 AC1's detection law in phase form (COMPUTED; a MODEL; `m2z_ac1.py`, `out/m2z_ac1_*.json`, `out/m2z_ac1_front.txt`)
@@ -995,8 +993,8 @@ Notes:
 ### 10.7 Redundant run at θ = 1.3e-5
 
 Finished.
-- v₁: certified ℓ ≥ 9.109191e-9 (psd 313 s).
-- v₂: certified ℓ ≥ 3.43968e-8 (psd 185 s).
+- v₁: certified ℓ ≥ 9.109191e-9.
+- v₂: certified ℓ ≥ 3.43968e-8.
 - ℓ(a − ρ) = 5.692e-10 > (b₀ + ρ)² = 1.694e-10.
 - So W_φ ⪰ 0 on the full class for all |φ| ≤ 1.3e-5.
 
@@ -1068,7 +1066,7 @@ Outputs, md5 after the runs:
   them.
 - acb.integral's rigour depends on the integrand correctly reporting non-analyticity on boxes. I wrote that check. It has not been
   independently reviewed.
-- The second T1 window (2L = log 3) is not done at full class (§10.5: about 25 min).
+- The second T1 window (2L = log 3) is not done at full class (§10.5).
 - The AC1 results (§10.6) are a model.
 
 conjecture1_proved = False.
@@ -1140,22 +1138,14 @@ conjecture1_proved = False.
 - Implemented as `X2BOUND=rod` in `m2z_fullclass.py`. Not yet used in a certificate.
 
 **Precision finding (COMPUTED).**
-- At Ω₀ = 200, 128-bit `acb.integral` fails for Legendre orders ≳ 100: entry (150, 198) came back with radius 8.6e81 after 16 s.
-- 256 bits fixes it: radius ≤ 3e-15, 0.05–0.5 s.
-- But the low rows cost 1.5–5.4 s per entry at 256 bits. Mixed precision (128 for low orders, 256 for high) is the efficient choice.
-- A first 128-bit attempt on parity 0 was **stopped at 20.5 CPU-min per process**. It had no progress output and risked the 30-min rule.
-  Nothing from it is used.
+- At Ω₀ = 200, 128-bit `acb.integral` fails for Legendre orders ≳ 100: entry (150, 198) came back with radius 8.6e81.
+- 256 bits fixes it: radius ≤ 3e-15.
+- But the low rows are expensive at 256 bits. Mixed precision (128 for low orders, 256 for high) is the efficient choice.
+- A first 128-bit attempt on parity 0 was **stopped**. Nothing from it is used.
 
-**Cost model** (N = 176, Ω₀ = 200, mixed precision):
+[internal operating detail omitted from this copy]
 
-| piece | count | per item | CPU |
-|---|---|---|---|
-| R₁ ball entries | 2 × 3916 | ≈ 0.5 s (low rows ≈ 0.7–5 s at 128/256; high rows ≈ 0.1–0.5 s) | ≈ 1.1–1.3 h |
-| atoms A₂, D (exact polynomials, 2048-bit Horner) | 176² | — | ≈ 15 min |
-| Telperion psd: R₁ blocks (88×88) ×2; twisted M(v₁), M(v₂) (176×176) ×2 per θ | 4 per θ | 10 s / ≈ 7 min | ≈ 15–30 min |
-| **total** | | | **≈ 1.8 CPU-h**, as about 8 jobs of ≤ 15 min each on 2 cores (≈ 1 h wall) |
-
-This is over the "large run" line in the lead's instruction, so it is **not run**. All scripts are ready and parametrized
+At N = 176 and Ω₀ = 200 (2 × 3916 R₁ ball entries) it is a large run, so it is **not run**. All scripts are ready and parametrized
 (`X2L`, `X2N`, `X2OM`, `X2PREC`, `X2BOUND`, `X2ROWS`, `X2PROGRESS`). The command sequence:
 
 ```
@@ -1180,7 +1170,7 @@ here is unreviewed by bb and is to be sent to bb as a delta.
 ### 13.1 The β₀ workaround, and the second T1 window certified (2L = 1.0986)
 
 **Obstruction (§12).** At this window Liu's comparison form with β₀ = 1/16 has a negative odd sector for Ω₀ ≤ 150. Ω₀ = 200 fixes
-it, but that costs about 1.8 CPU-h.
+it, but that is §12's large run (N = 176).
 
 **Way around (PROVED).** β₀ in R₁ is not forced to be small.
 - The comparison Q ≥ R₁ holds for every β₀ ≤ inf_{|t|>Ω₀} σ₁(t), since Q − R₁ = (1/2π)∫_{|t|>Ω₀}(σ₁ − β₀)|F|² ≥ 0.
@@ -1198,7 +1188,7 @@ The price is M_σ = sup_{|t|≤Ω₀}|σ₁ − β₀| ≤ 8.1025 (Arb value 8.1
 | 1.07 | ℓ_e = 4.76e-8 (31%), ℓ_o = 1.76e-5 (58%) | ℓ_e = 1.293e-7 (85%), ℓ_o = 2.763e-5 (91%) |
 | 1.0986 | ℓ_e = 2.9e-8, **ℓ_o = −3.3e-5** | ℓ_e = 4.84e-8 (87%), ℓ_o = 1.225e-5 (82%) |
 
-**Certificates** (same chain as §10.3–10.4: rigorous `acb.integral` entries, N = 128 with 2 × 2080 entries, ≈ 4 min on 2 cores, max
+**Certificates** (same chain as §10.3–10.4: rigorous `acb.integral` entries, N = 128 with 2 × 2080 entries, max
 radius 2.6e-14; Telperion `psd` plus an exact ball recheck; PROVED two-block step, with the Rodrigues bound; atoms at 2048 bits).
 
 | 2L | full-class even margin | full-class odd margin | twisted W_φ ⪰ 0 on the FULL class for \|φ\| ≤ | certified upper bound (§1.4) | bracket ratio |
@@ -1287,7 +1277,7 @@ The same pair (85.70, y) in ζ's frame (FLINT zeros, N = 160):
 | 3 | precision vs phase "pull opposite ways" (PAR-1) | the complex c(2)-set K_L is convex (PROVED), and nearly an ellipse | **WORKS**: log 2·θ* = κ√(up·down), κ ≈ 0.91 (COMPUTED) | certify κ via psd on 2×2 compressions |
 | 4 | no full-class lower bound on θ* (§8) | zero side (X1) + Liu comparison + rigorous quadrature + Telperion psd + two-block step (§10) | **WORKS**: 1.4e-5 (§10.4) | — |
 | 5 | Lemma T2 loses ≈ 17× through Cauchy–Schwarz in the coupling | certify the twisted form directly; concavity triangle (§10.4) | **WORKS** | — |
-| 6 | the β₀ = 1/16 comparison loses 69% of λ_e, and fails at log 3 | β₀ = 7/4 (admissible, PROVED) + the Rodrigues tail bound (PROVED) (§13.1) | **WORKS**: brackets within factors 1.19 / 1.21 at both T1 windows | Ω₀ = 200–400 to close the last 20% (HELD by the lead; 1–8 CPU-h) |
+| 6 | the β₀ = 1/16 comparison loses 69% of λ_e, and fails at log 3 | β₀ = 7/4 (admissible, PROVED) + the Rodrigues tail bound (PROVED) (§13.1) | **WORKS**: brackets within factors 1.19 / 1.21 at both T1 windows | Ω₀ = 200–400 to close the last 20% (HELD by the lead) |
 | 7 | 256-bit Horner on degree-320 polynomials destroyed every digit | 2048-bit evaluation plus a cached atom file | **fixed**; Telperion refused the garbage | — |
 | 8 | 128-bit integration fails for orders ≳ 100 at Ω₀ = 200 | 256 bits (§12) | fixed; avoided by §13.1 | — |
 | 9 | fraction reduction in θ (§13.1) | use the fraction's own p and q | **fixed**; unaffected runs verified | — |
@@ -1432,20 +1422,15 @@ covered memo e5bd4670; **§13 (the β₀ = 7/4 certificates) is not yet reviewed
 
 ### 14.1 The §12 second-window certificate: done by §13.1's route, not §12's plan
 
-The §12 plan (Ω₀ = 200, β₀ = 1/16, about 1.8 CPU-h) was **not run**. The β₀ = 7/4 workaround (§13.1) made it unnecessary, and was run
-before the gate under the lead's "cheap steps, ≤ 30 min" request, at Ω₀ = 100 with 128 bits.
+The §12 plan (Ω₀ = 200, β₀ = 1/16) was **not run**. The β₀ = 7/4 workaround (§13.1) made it unnecessary, and was run
+before the gate under the lead's "cheap steps" request, at Ω₀ = 100 with 128 bits.
 
 **Certified on the full class at 2L = 1.0986:**
 - Q ≥ 4.358e-8‖f‖² (even) and Q ≥ 1.102e-5‖f‖² (odd);
 - W_φ ⪰ 0 for all |φ| ≤ **1.2e-5**;
 - so **1.2e-5 ≤ θ*(2L = 1.0986) ≤ 1.4465e-5**.
 
-**Cost:**
-- R₁ entries: 2 × 4.0 min on 2 cores;
-- assembly: 13 s;
-- atoms: 3.5 min;
-- psd: 4 × 1.6–2.1 min;
-- total ≈ 0.4 CPU-h, plus the ≈ 0.2 CPU-h bugged-θ run (§13.1).
+[internal operating detail omitted from this copy]
 
 ### 14.2 Plan A′: Ω₀ = 200 with β₀ = 12/5 (feasibility; run below if completed)
 
@@ -1458,16 +1443,12 @@ Float feasibility (`out/m2z_twfeas_Om200.txt`; N = 192):
 | 1.07 | 1.426e-7 (94%) | 2.92e-5 (96%) | 3.4e-5 (ℓ(v₁) = 5.8e-9 against 4.6e-10 needed) | 3.6785/3.4 = **1.08** (now 1.19) |
 | 1.0986 | 5.28e-8 (95%) | 1.38e-5 (92%) | 1.3e-5 (ℓ(v₁) = 3.9e-9 against 6.8e-11 needed) | 1.4465/1.3 = **1.11** (now 1.21) |
 
-**Precision policy (COMPUTED timing, constants re-evaluated at the working precision).**
+**Precision policy (COMPUTED, constants re-evaluated at the working precision).**
 - 128/160 bits is fine when max(j, k) < 90.
-- At max(j, k) ≥ ~120, 160 and 192 bits give useless balls (radius up to 1e36). 256 bits gives radius ≤ 4e-15 in 0.06–0.7 s.
+- At max(j, k) ≥ ~120, 160 and 192 bits give useless balls (radius up to 1e36). 256 bits gives radius ≤ 4e-15.
 - So entries with max(j, k) < 90 run at 128 bits and the rest at 256. Any entry with radius > 1e-12 is redone at 384.
 
-**psd at N = 176.** The 176×176 integer matrix at 2^64 is about 680 KB, under ARG_MAX (1 MB). So the **Telperion CLI is used as
-before**: no Telperion change and no direct call needed at this size.
-
-Cost model: ≈ 2.5 CPU-h of entries, ≈ 0.5 h atoms, ≈ 1 h psd, so **≈ 4 CPU-h**. That is within the user-approved 1–8, at ≤ 4 workers
-with ≤ 15-min jobs, progress output and DONE files.
+[internal operating detail omitted from this copy]
 
 ### 14.3 Plan A′ run: Ω₀ = 200, β₀ = 12/5, N = 176 (RUN under the user's approval and bb's REVIEW_X2_S10 gate)
 
@@ -1479,20 +1460,9 @@ with ≤ 15-min jobs, progress output and DONE files.
 
 The 2L < log 3 assert is in every script.
 
-**psd route.** The Telperion CLI was used unchanged. The 176×176 integer matrices at 2^64 are about 680 KB, under ARG_MAX. **No direct
-Python call and no block split were needed**, and Telperion was not modified.
+**psd route.** The Telperion CLI was used unchanged, and Telperion was not modified.
 
-**Jobs.**
-- 26 R₁-entry jobs, 6 atom-chunk jobs, 8 single-vertex psd jobs, plus assembly and combine. At most 4 workers, BLAS pinned to 1.
-- Every job wrote progress lines to `out/logs/` and a DONE file in `out/done/`. Waits were foreground.
-- Job-length record:
-  - five entry jobs ran 16–18 min (over the 15-min target, under 30);
-  - one ran **28.1 min** (`R1_L0.5493_p0_A_0-12`: 143 retries from 128 to 384 bits; under the 30-min limit);
-  - its parity-1 twin was **stopped at 16.3 min** and re-split into six 2-row jobs at 256 bits (4–5 min each);
-  - all psd jobs ran ≤ 10 min.
-- Two process slips, with no effect on results:
-  - the kill also stopped xargs's queue, so the atom chunks were run in a second pool;
-  - a zsh word-splitting slip made the first vertex job list malformed, so no job ran; it was regenerated.
+[internal operating detail omitted from this copy]
 
 **Results** (CERTIFIED; Telperion psd PSD plus exact ball recheck on every matrix):
 
@@ -1503,8 +1473,7 @@ Python call and no block split were needed**, and Telperion was not modified.
 
 The float values θ* = 3.674e-5 and 1.4445e-5 sit inside, at the top of each bracket.
 
-**Cost:** R₁ entries 4.10 CPU-h, atoms 0.28 h, psd 1.17 h, plus about 0.2 h of overheads. **Total ≈ 5.8 CPU-h**, within the
-approved 1–8.
+[internal operating detail omitted from this copy]
 
 **Files (md5, 8 hex).**
 
@@ -1524,8 +1493,7 @@ approved 1–8.
 Plus the entry files `out/m2z_R1ball_*N176*_beta12o5_cls*_rows*.json`, the per-vertex results `out/twv/*beta12o5*`, the logs in
 `out/logs/` and the job lists `out/planA_jobs{,2,3}.txt`.
 
-**Plan B (Ω₀ = 400) is not run.** Remaining ratios are 1.066 and 1.096. Ω₀ = 400 needs N ≈ 340, i.e. psd past ARG_MAX (by the direct
-psd Python call, which the lead allows), at an estimated 8 CPU-h or more. The gain is a few percent. Not proposed.
+**Plan B (Ω₀ = 400) is not run.** Remaining ratios are 1.066 and 1.096. Ω₀ = 400 needs N ≈ 340. The gain is a few percent. Not proposed.
 
 **Updated final-table row 6 (§13.3):** "β₀ = 7/4 → 12/5 at Ω₀ = 200: brackets within factors **1.066 / 1.096** at both T1 windows
 (CERTIFIED)."
@@ -1540,7 +1508,7 @@ conjecture1_proved = False.
 Pre-edit copy: `X2/memo_pre_reviewD13_4f038a80.md`. bb's verdict: PASS, with R1 and notes N1–N4.
 
 **Timeline note.**
-- The lead's "skip plan A′; memo final" message reached me **after** plan A′ had run (§14.3, about 5.8 CPU-h, under the earlier
+- The lead's "skip plan A′; memo final" message reached me **after** plan A′ had run (§14.3, under the earlier
   approval and gate).
 - So this memo contains §14.3, which bb has not reviewed (bb's D13 covers ff5f582b).
 - The §14.3 certificates are restated below under the same R1 fix.

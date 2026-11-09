@@ -38,6 +38,6 @@ The user approved closing SQ-1 at NO, the CORE note and KT81 (relayed by the lea
 ### Optional nits (not required)
 
 - A line-map note in the v.18.2 history ("v.18.2 adds 4 lines after :84; lines ≥ 85 are +4") would match v.18.1's practice.
-- CORE_pre_v18_2.md and KT_INDEX_pre_v15.md are owned by root:staff; the rest of the team files are [owner]:staff.
+- [internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

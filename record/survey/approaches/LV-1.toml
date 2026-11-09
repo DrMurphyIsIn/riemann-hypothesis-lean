@@ -50,32 +50,32 @@ source = "lv1/gates/gate0.md §What the round established besides (a)"
 
 [[evidence]]
 path = "lv1/L0/baseline.md"
-md5_published = "107bf937e3e9c4889a22566ba577d799"
+md5_published = "285e5cfd9af27d9295622721de3bf67e"
 md5_original = "dd260879c50f6d09ffd57c478c4aae8e"
 
 [[evidence]]
 path = "lv1/L1/largevalues.md"
-md5_published = "bca00245a10c1b79ea6f21893940d6df"
+md5_published = "486d3f9602d3d599b280ed950f2406bf"
 md5_original = "cb4d6a98ef2785b8ad0b0eef75dcef05"
 
 [[evidence]]
 path = "lv1/PLAN.md"
-md5_published = "04f35da5bf458e1d6947c6357ab235ae"
+md5_published = "daee6c4450e6f2e6c96242369c23da8e"
 md5_original = "6fa6d28be09b48ac4726db8fa33c3594"
 
 [[evidence]]
 path = "lv1/T1/telperion.md"
-md5_published = "41acf1c4131c8d0a0c9b6fdbc19ad298"
+md5_published = "8f7cb9f8c3597cfe205e62560e73d1e9"
 md5_original = "2c6c934b9f9882f309ddf8e9dde20bfa"
 
 [[evidence]]
 path = "lv1/V0/build/verify.md"
-md5_published = "f20002c4e6cd3b13d491eab1c3dd7fdf"
+md5_published = "49f335cd043308ce137acb07d8253b6c"
 md5_original = "f0d9554986227e6398b2e832cad811a5"
 
 [[evidence]]
 path = "lv1/V0/l2test/l2test.md"
-md5_published = "3204ce9a568ce850bfbad1d3dafeb6e6"
+md5_published = "77e28a8909e3f635b6d2fd42ba1b4a94"
 md5_original = "6614cee3792918d9595e4d5d589b27d5"
 
 [[evidence]]
@@ -85,10 +85,10 @@ md5_original = "b32f3a49c5a4beba9680f6d5870de48e"
 
 [[evidence]]
 path = "lv1/V0/srcbuild/srcbuild.md"
-md5_published = "8aa4c2e09bee5ff64c471a4c551b25f0"
+md5_published = "6cf73b059c0fbeb3c2631a12f0a018f0"
 md5_original = "c4eb78e5cf110e7e2f958ef592498a3e"
 
 [[evidence]]
 path = "lv1/gates/gate0.md"
-md5_published = "f61493eda1ebb9c92879a4e7f92a7a3c"
+md5_published = "94a9f933ee60e66af4b1ad549a69c303"
 md5_original = "24b6058f4d488568cc0c13addfc5b6ba"

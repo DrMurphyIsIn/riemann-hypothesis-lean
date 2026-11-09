@@ -273,7 +273,7 @@ lemma's dyads is `max(0, (1 + 3 ell - 2M)/4, M + ell - 1)` at d = 0 (§2.2).
   - At ell = 0.2 its grid gives 0.873204 (published 0.87323), against an exact 0.867467 at M = 0.8.
 - **Re-running both models:** optimize_v3's own best_at_ell, on a fine ell grid with M = 1 - ell included, gives 0.866867;
   vertex_routes.refine gives 0.866850. The exact value is **6509/7509 = 0.8668265** at ell\* = 0.199361 (o1_exact.py).
-- **The re-run:** optimize_v3.py re-run unchanged reproduces its saved output **byte-identically** (md5 a02ea710; 45.8 s).
+- **The re-run:** optimize_v3.py re-run unchanged reproduces its saved output **byte-identically** (md5 a02ea710).
 - *Correction:* the ledger's "0.8690 at delta0 = 1/1000" and its scenario-D "0.8701 at delta0 = 1/50" are grid values.
   The exact values are 0.8668265 and 167/192 = 0.8697917.
 
@@ -418,9 +418,8 @@ The explorer and artifact wording is FROM MEMORY (scope §2.3); I did not locate
 - (a), (b) and (c) were answered by bb in REVIEW_WHY_7_8.md: consistent, reproduced, and confirmed, with the delta0 point
   now fixed in §4.2.
 
-**For the user:**
-- (e) Whether to apply the §5 correction to SEXTIC_BOTTLENECK and the explorer. It is a public-record change, so it is
-  your word.
+**Conclusions:**
+- [internal operating detail omitted from this copy]
 - (f) Nothing here suggests building anything. The "relax H1" route (the crowd's) is capped by the 13/15 low-side floor (O1-low) below both T-565 and the
   547 target, so KT-Q78 (8) bars it for this programme. Track B (L2 / H-DUAL) remains the only route in play.
 

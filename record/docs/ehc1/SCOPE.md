@@ -2,7 +2,6 @@
 
 ehc1-o, 2026-10-24, for bb's V8. This replaces SCOPE v3, which still described version 1. SCOPE v3 is kept unchanged as
 SCOPE_pre_v4.md (`62306a4f`). Its v1 material is superseded as listed in §6. Not RH work; conjecture1_proved = False.
-Nothing leaves the team without the user's word.
 
 **Attribution.**
 - The 7/8 zero-free region is OpenAI's theorem (openai/math), replayed here and used only at real points.

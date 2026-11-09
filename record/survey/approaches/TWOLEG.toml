@@ -64,27 +64,27 @@ md5_original = "99106862b18c2842e90553965f84182c"
 
 [[evidence]]
 path = "twoleg/B/local.md"
-md5_published = "d1877f89ec7bfb9d3b496ba1df2c2232"
+md5_published = "6a8887d4021df5a8b856dd2f0fff3636"
 md5_original = "7b9ad005a827a61545b0bda08d0f8640"
 
 [[evidence]]
 path = "twoleg/C/harness.md"
-md5_published = "6cf85dfd5fe713343d2ab31fe35b13f2"
+md5_published = "6843440c659f62e28d9925ebc0d248ee"
 md5_original = "e1f25f52651238e05b810dce7a49deed"
 
 [[evidence]]
 path = "twoleg/PLAN.md"
-md5_published = "008867572f4072d22e3099f44b953c3b"
+md5_published = "1e4f46e94bd6be10fa842a13fd92c1cd"
 md5_original = "6cdb7a75ecd5049e78c650bd24d17b82"
 
 [[evidence]]
 path = "twoleg/W1/witt_ff.md"
-md5_published = "c3ed945ed1f1381dac190cfadbf445e2"
+md5_published = "2cd4e062cffde491bc27806d3e29d0ef"
 md5_original = "bf968ad8c6fdf6ca9c2fb7b0d98fc55e"
 
 [[evidence]]
 path = "twoleg/W2/witt_surface.md"
-md5_published = "e7e595d5757a27b2bcbc1c1db86a3b5c"
+md5_published = "3c6a85eb9358e729dce771599b4094c2"
 md5_original = "53157e304d5a5057d2f42c1a18b40765"
 
 [[evidence]]

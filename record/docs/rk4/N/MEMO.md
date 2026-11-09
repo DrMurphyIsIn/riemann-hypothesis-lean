@@ -80,7 +80,7 @@ Frame (KT 0a): every inequality here is in frame (A), the window frame. No σ > 
    - C3 PASS, 6/6. No phantom counts of ζ below 3·10¹². Certified max D/V_det is 0.049–0.076, against the trivial bound
      Σ|b_n| = 2.3–53 × V_det, so the test has teeth.
    - C4 PASS: Λ̄(1) = 2.760366 and Λ̄(2) = 9.565463, as on record.
-8. **Cost.** About 0.06 CPU-h: C3 2.2 min on 3 workers, V1 6 s, the rest under 1 s. Outputs 112 KB. Disk 44 GB free.
+8. **Cost.** Far inside the registered budget.
    No process is left running.
 
 ---
@@ -278,7 +278,7 @@ The record below is unchanged from revision 0.
 | 5 Calibration | Closure rule: (i) DH, EP5 refused at the coefficient input (C1; EP5 per rk2/A §7, CITED-RECORD); TW, G, BDR/PT2 refused at the explicit formula (Ξ̄ uses ζ's FE and Dirichlet series). (ii) ζ_K: N/A (degree 1). (iii) Weng W: refused at the coefficient input; the conclusion (an upper bound on off-line zeros) is true for W vacuously, so no RH-type step fails. (iv) W_T: refused at the coefficient input. (v) No Weng lift. DH: C1, C2. Minimal pair (vi): N/A |
 | 5a / 5b | No zero-free region is derived, so the classical / Stechkin / Kadiri / VK benchmarks are not engaged. DMV (KT13, amendment item 2): no step from density zero to empty is made anywhere (every count → ∞). The counting itself uses one ingredient DMV systems lack in general: integer frequencies in the MVT (MR Lemma 7's T + N term rests on \|log m − log n\| ≥ 1/max(m, n)). That is where a transfer to Beurling systems would fail |
 | 6 / 6a Known limits | Consistent with dlVP, VK and the Ω-results (nothing excluded). AH: no correlation statistic is used. (Phase): P3-cap is (Phase) in window form. Density: Part I is weaker than Ingham, Huxley, GM and 39/17 (§4); stronger than H0 E_T's proved exponent |
-| 7 Governance | Unreviewed; bb to check, especially §6. Nothing leaves the team |
+| 7 Governance | Unreviewed; bb to check, especially §6. |
 
 - **Gate: NO.** Early stop (a), PROVED for Part I:
   - averaged detectors reduce to single-height ones (N1, N1b);
@@ -342,5 +342,4 @@ The record below is unchanged from revision 0.
   - c3_T10000_eta0.{3,4,5}.json: 1b417498, ed0a237f, 90f636f6;
   - c3_T1e+06_eta0.{3,4,5}.json: 44df6ede, 66d470cc, 0d4191e1;
   - c3.out de7c14c3.
-- **Environment.** python-flint 0.9.0 ([local venv]), prec 96–128, BLAS threads 1, ≤ 3 workers. No git, no Lean, no
-  subagents.
+- **Environment.** python-flint 0.9.0 ([local venv]), prec 96–128. No Lean.

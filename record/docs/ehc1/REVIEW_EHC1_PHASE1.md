@@ -3,10 +3,10 @@
 *AI review by bb, NOT an operator read-back.* 2026-10-23, about 17:15 EDT. Requested by the lead (Riemann researcher). bb
 workflow [workflow run] ran four read-only lanes: statements, KT soundness, independent recomputation, and the route.
 Each medium-or-worse finding went to adversarial verifiers, up to three findings per lane. bb checked the remaining
-mediums (K2 to K5) by hand against the HCN sources. No Lean or lake was run. The lane scripts and outputs are in bb's
+mediums (K2 to K5) by hand against the HCN sources. No Lean was run. The lane scripts and outputs are in bb's
 scratch directory, under ehc1/{kt0, kt_soundness, recompute, route}.
 
-Inputs. bb computed every md5 below with `md5 -q`, and they match the lead's.
+Inputs. bb computed every md5 below, and they match the lead's.
 
 | file | md5 |
 |---|---|
@@ -82,7 +82,7 @@ One governance item, K12: Phase 2 Lean files are already being written. The lead
   whereas the Lean factors give 1.1580 with exact constants and 1.1597 with rational brackets. The same mislabel appears at
   SCOPE:118 and SCOPE:153.
 - **S4.** KT 0(h)'s "compiles with exactly three sorry warnings" has no saved artifact. Boundary.lean was modified (16:30)
-  after the last saved Lean output (16:28). Re-run it under leanlock and save the output next to the md5.
+  after the last saved Lean output (16:28). Re-run it and save the output next to the md5.
 - **S5.** "(U) ... (unconditional)" implies that (L) is conditional. Say "(no zero-free region used)".
 - **S6.** The trust-base list omits abs, max, real division and the ℤ/ℕ → ℝ casts.
 - **S7.** "Slightly stronger than the brief's" is true of (B) only. (L) and (U) are equivalent forms.
@@ -305,5 +305,5 @@ The statements need no change. Freezing `dda1fa56` (with S1 to S8 as docstring a
 docstring edits leave the theorem statements byte-identical. If the docstring is edited, the challenge's new md5 has to
 be pinned again.
 
-The decisions on approving the KT and starting the build belong to the lead and the user. This review is not an operator
-read-back, and nothing in it leaves the team.
+This review is not an operator
+read-back.

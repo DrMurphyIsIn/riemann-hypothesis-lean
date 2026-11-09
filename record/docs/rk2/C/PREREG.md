@@ -85,16 +85,12 @@ enclosure.
   s/entry and RSS. Gate: extrapolated Lean + nanoda time for all L ≤ 2.0 heads ≤ 2.5 CPU-h and RSS ≤ 24 GB per declaration.
 - Stage 1: L = 1.0, 1.45, 1.493945 (14 heads). Stage 2: L = 2.0 in increasing m. Stage 3 (only if ≥ 1.5× its estimate remains):
   K-20 L = 2.25. Then assemblies, controls, export + nanoda, MANIFEST.
-- Budget: 4 CPU-h total (Python certificate generation + Lean + export + nanoda). Per-head cap: 45 min Lean kernel; over it, stop that
+- Per-head cap: 45 min Lean kernel; over it, stop that
   head and label it ARB.
-- Disk: free ≈ 47 GB, floor 40 GB. ONE APFS clone (`cp -cR` of next1104/cal/lean_build) at rk2/C/lean_env; plain `lean -o` with an
-  explicit LEAN_PATH, no lake command at all; every lean / lean4export / nanoda run via `ARDA_LEAN_SLOTS=1 leanlock`.
-  Before each build: estimate (source + olean + export ≈ 3× source); stop and report if it would cross 40 GB. Exports are deleted
-  after their nanoda run (md5 kept); the clone is deleted at the end.
-- No subagents, no git, nothing written outside rk2/C/. Telperion worktree read-only.
+- [internal operating detail omitted from this copy]
 
 ## 5. Output
 
 rk2/C/package/: Lean sources (PGC soundness, instances, assemblies, controls), MANIFEST.md (md5 of every file), a per-cell trust table
-(KERNEL / ARB / NAMED-HYP / PROVED; TPSD not used unless an emitter is), README draft (release candidate; publication = user's word),
+(KERNEL / ARB / NAMED-HYP / PROVED; TPSD not used unless an emitter is), README draft (release candidate),
 and the emitter-discharge list. MEMO.md in rk2/C/ with every number and log reference.

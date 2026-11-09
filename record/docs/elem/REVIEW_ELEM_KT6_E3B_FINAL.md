@@ -5,8 +5,7 @@ read-back. conjecture1_proved = False; this is not RH work.
 
 **Method.** bb ran a workflow (run [workflow run]) of four independent sub-reviewers and two adversarial verifiers of the
 medium findings.
-- **The rules.** All of them were read-only on the internal tree, ran Lean only through leanlock with `lake env lean` (no `lake build`), and
-  wrote only to [auditor's tree]/review_cn1/elem/final/.
+- **The rules.** All of them were read-only on the internal tree, ran Lean only with `lake env lean` (no `lake build`).
 - **What bb checked itself.** bb read every result and spot-checked the key outputs: the two assembly logs, the audit JSON, and
   the location of the scratch module.
 - **Evidence.** In [auditor's tree]/review_cn1/elem/final/{e3b, trust, assembly, e6, verify_0, verify_1}/. The key files, with md5s:
@@ -151,8 +150,8 @@ anyway.
   CN-1's, so leave them, and note in the write-up that ELEM's solution module is ELEM.Main.
 - **F11.** No E6 step covers KT (4), "decide only in the sieve and the endpoint comparison". A grep finds `decide +kernel` only in
   Sieve/Chunk0–7 and Range.lean:62, so this is satisfied; add the grep to the chain. KT (7), "CI green on our runners", has no
-  owner, and is the user's or lead's call.
-- **F13.** Root-owned files appeared during the chain. Run the final chown after chain.DONE.
+  owner.
+- [internal operating detail omitted from this copy]
 
 ## Record
 

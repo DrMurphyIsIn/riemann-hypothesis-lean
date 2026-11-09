@@ -1,8 +1,8 @@
 # Sandboxed Comparator run: Λ_χ ≤ 9/32 for every real primitive χ ≠ 1 (lead, 2026-10-29)
 
 At the user's request (2026-10-29), the lead set up the comparative run with the
-contrarian. This is the step that turns bb's five-checker local replays (unsandboxed, macOS) into a sandboxed,
-statement-identity-checked result. Nothing is public. Publication is the user's call after this run.
+contrarian. This is the step that turns bb's five-checker local replays (unsandboxed) into a sandboxed,
+statement-identity-checked result.
 
 ## Target
 `bb_real_primitive_meaning_oai`, the conjunction of:
@@ -22,7 +22,7 @@ contrarian/synthesis_1029/bb/. The OAI env is v4.34.1 / Mathlib d13f23b @ openai
   - (3) Write `config.json`: challenge/solution modules, theorem names, `permitted_axioms` = [propext, Quot.sound,
     Classical.choice], `enable_nanoda` = true.
   - (4) Write the tamper challenge: the same with 9/32 → 1/4, and with (1/8) → (1/4) in the bridge. Each must be REJECTED.
-  - (5) Send the contrarian the files inline, each with an md5 printed in the same command.
+  - [internal operating detail omitted from this copy]
 - **Contrarian (runner).** In its Linux container, inside a bwrap sandbox:
   - (1) Solution = the OAI env plus our chain (island, Gen, GaussSign, GaussBridge, BbOaiRealPrim, BbOaiMeaning) at the
     md5s in bb's records, building the solution module against bb's ChallengeDefs.
@@ -30,18 +30,17 @@ contrarian/synthesis_1029/bb/. The OAI env is v4.34.1 / Mathlib d13f23b @ openai
     checker it supports: Lean kernel, nanoda, and lean4lean if it can read v4.34.1 exports, else recorded N/A, plus
     con-leche, con-ron and leanchecker-paranoid.
   - (3) Run both tampers, which must be rejected.
-  - (4) Save the FULL logs, not tails: last time the head was lost to `tail`. Report md5s and the verdict lines, and put the
-    log files where bb can fetch them, or send them inline in chunks.
+  - (4) Save the FULL logs, not tails: last time the head was lost to `tail`. Report md5s and the verdict lines.
   - (5) Guard against the empty-export failure: assert that the export is non-empty, and report its declaration count.
 - **bb (verifier):** check the logs against the challenge md5s and the solution md5s. Confirm that the statement-match
   line, the axiom check and every checker verdict appear, and that the tampers fail. Write REVIEW_COMPARATOR_LAMBDA_CHI.md.
-- **Lead:** keep this spec, track it, and report to the user.
+- [internal operating detail omitted from this copy]
 
 ## Known constraints to record honestly
 - The trusted base is ChallengeDefs (our Hchi definition) plus Mathlib's definitions. The bridge conjunct (b) is what lets a
   reader check that Hchi means "the heat flow of Λ(s, χ)".
 - The result rests on OAI's kernel-checked Dirichlet 7/8. Their manuscript is unrefereed.
-- The bwrap sandbox runs on the contrarian's Linux container, not on this Mac.
+- The bwrap sandbox runs on the contrarian's Linux container.
 - The CT-based, OAI-free companion (Λ ≤ 225/512, Ingham) has its own Comparator run in progress (P2).
 
 [internal operating detail omitted from this copy]

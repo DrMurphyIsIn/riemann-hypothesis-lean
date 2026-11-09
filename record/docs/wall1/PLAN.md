@@ -46,10 +46,10 @@ in measure.**
 GO if the decomposition holds with cited sources and the amplification half has a concrete, testable form that is not a
 collapse. NO if density turns out not to be ζ-specific at the line, or if every amplification form is a collapse
 (record which). Either way the paper's B12 and kill test 13 get a proposed amendment, to be reviewed by bb before any
-revision. Publication is the user's call.
+revision.
 
 ## Rules
 - Labels: PROVED, COMPUTED (script path), CITED-READ (read in the source text), CITED-ABS, FROM MEMORY, CONJECTURED,
   SPECULATIVE.
 - No self-audit. Same-session results are unverified until bb or another session checks them.
-- Machine: OMP/OPENBLAS/MKL/VECLIB _NUM_THREADS=1. No heavy Lean builds. Stop if swap > 8 GB.
+- [internal operating detail omitted from this copy]

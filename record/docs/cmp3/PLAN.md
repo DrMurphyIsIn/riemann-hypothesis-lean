@@ -4,8 +4,8 @@
 rev 2 applies bb's REVIEW_CMP3_PLAN.md (d6d9c4c1): R1-R7. Pre-edit copy PLAN_v1_rev1_d5b14853.md.
 
 Author: the lead, 2026-10-26, at the user's request (2026-10-26). Status: a PROPOSAL. Nothing here is executed
-until bb has reviewed it and the user has approved it. Agents are available after Wed 2026-10-28 16:00 ET. Before then only short
-lead estimates are allowed (minutes, scratch directory, labelled EXPLORATORY).
+until bb has reviewed it and the user has approved it. Before agents are available, only short
+lead estimates are allowed (labelled EXPLORATORY).
 
 ## 0. Target and honest frame
 
@@ -118,7 +118,7 @@ ramified term alone, because the optimiser found no positive direction (Q78_SCOP
 | S3 | **Kernel search at high degree.** Run the eigenproblem at the precision P0(a) sets; round to an integer P (h stays >= 0 exactly); add (d, e, degree) scans and, optionally, Lukacs-type positive families. Only the certified gap counts. | S1 |
 | S4 | **Bands and schedule.** Bands [Q*, 565] with OUR rows (own_params.py: minimal kappa, sieve sizes, gamma = max beta/4 rounded up), each certified: gap at Q0 > 0 with X1-signed; section 8.1 on Taylor cells; the H-monotonicity criterion. Then the finite range below Q* by reduced forms. Q* is whatever certifies. | S1-S3 |
 | S5 | **Independent replay** by bb with its own code (high-precision floating point, plus its own signed-mode evaluation), band by band, after our numbers are frozen and md5-sent. | S4 |
-| R | **Release** (only on the user's word): a new version of tenth-discriminant, comparison/ updated or a new directory, labelled NOT kernel-checked like v1.3.0. | S5, the user |
+| R | **Release**: a new version of tenth-discriminant, comparison/ updated or a new directory, labelled NOT kernel-checked like v1.3.0. | S5 |
 
 ## 3. Kill test KT-CMP3 v1 (PROPOSED)
 
@@ -155,9 +155,9 @@ KT-CMP2 v1 items 0-7 apply unchanged unless amended here. A claimed cutoff Q* < 
   band by section 8.1 and by the Taylor model in v for M(v). Explicit tail bounds.
 - **5. Independent replay** (S5). bb reproduces each band's gap to its stated tolerance with its own code, including M(v).
 - **6. Kernel check.** NOT claimed. Any release says "NOT kernel-checked" first, as v1.3.0 does.
-- **7. Governance.** Nothing leaves the team without the user's word. The user writes any public comment. AI use is disclosed.
-  Attribution is checked at source. A new cutoff goes to the user before anything else.
-- **8. Size rule (proposed; the user's call).** A release needs Q* <= 560, a gain of at least 5. A smaller certified gain is
+- **7. Governance.** AI use is disclosed.
+  Attribution is checked at source.
+- **8. Size rule.** A release needs Q* <= 560, a gain of at least 5. A smaller certified gain is
   recorded in the memo and not released, to avoid version churn.
 
 **Stop rules:**
@@ -171,17 +171,16 @@ KT-CMP2 v1 items 0-7 apply unchanged unless amended here. A claimed cutoff Q* < 
   certified gaps, and the method's measured reach. This is still a useful number for the challenge's comparison.
 - **T5, budget.** 6 agent-days without a certified band below 565: stop and report.
 
-## 4. Effort and order
+## 4. Order
 
-- **P0:** the lead, before the gate, short jobs (about 1-2 hours of compute). It may move the plan.
+- **P0:** the lead, before the gate, short jobs. It may move the plan.
 - **After the gate (revised order: lever (ii) first):**
-  - S2 plus S2b: about 2 agent-days, including reading at source, transcription, the truth test and the computed prime data. This
+  - S2 plus S2b, including reading at source, transcription, the truth test and the computed prime data. This
     is now the core.
-  - S1: about 2 agent-days, only if S2/S2b leave the cutoff above the target, or to stack degree on top.
-  - S3 and S4: about 1.5 agent-days.
+  - S1, only if S2/S2b leave the cutoff above the target, or to stack degree on top.
+  - S3 and S4.
   - S5: bb.
-- **Total:** about 5-6 agent-days. Q78-1 Tracks A and B start at the same time; the user sets the priority if capacity is short.
-- **Resources:** Arb via python-flint; at most 8 workers, with BLAS threads pinned to 1. No Lean.
+- **Resources:** Arb via python-flint. No Lean.
 
 ## 5. Decisions (2026-10-26)
 
@@ -190,7 +189,7 @@ and the priority.
 1. **Modern prime inputs at the larger scale: ACCEPTED.** They are labelled in any release with the full chain of sources: "RS
    1962, which uses Lehmer 1956's 25,000 zeros"; BKLNW 2021 (computation only); Büthe 2018 (zeros to height 1e11).
 2. **Size rule KT-CMP3 (8): ACCEPTED.** A release needs Q* <= 560.
-3. **Priority: CMP-3's prime-input work (S2/S2b) runs FIRST** when agents are available (Wed 2026-10-28 16:00 ET), ahead of
+3. **Priority: CMP-3's prime-input work (S2/S2b) runs FIRST** when agents are available, ahead of
    Q78-1's tracks.
 
 The original options follow, for the record.
@@ -204,4 +203,4 @@ The original options follow, for the record.
    - Recommendation: accept it, labelled, and name the chain in any release ("RS 1962, which uses Lehmer 1956's 25,000 zeros";
      "Büthe-type bounds, which use verification to height T").
 2. **The size rule KT-CMP3 (8)** (Q* <= 560 to release): accept, or change the threshold.
-3. **Priority against Q78-1** if agent capacity is short. Recommendation: P0 now, then S1 beside Q78 Track A.
+3. [internal operating detail omitted from this copy]

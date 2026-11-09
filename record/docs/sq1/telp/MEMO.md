@@ -1,9 +1,7 @@
 # SQ-1 track telp: the baseline negative, kernel-checked; and the scope of a positive window-Gram certificate
 
 Round SQ-1 (2026-11-05), track telp. AI work, same session; reviewed by bb, REVIEW_SQ1_TELP 6a194b94 (status updated by the lead). RULES.md 22f84669 and PLAN.md 1dad7f4f
-followed: everything written is under sq1/telp/ (plus the APFS clone kr_sq1 of rec1/kr_build, which
-was not modified); Lean only through `ARDA_LEAN_SLOTS=1 leanlock.sh`; research-main not modified; no git anywhere; no
-subagents. PREREG.md md5 759a5e83, written before any computation, unchanged (section 6 scores it).
+followed. PREREG.md md5 759a5e83, written before any computation, unchanged (section 6 scores it).
 conjecture1_proved = False. **Nothing here is progress on RH**: section 2 kernel-checks that a particular finite form is
 NOT positive (a negative), and section 5 costs what a positive would take.
 
@@ -34,18 +32,16 @@ KERNEL-CHECKED (Lean v4.34.1 kernel + nanoda 37cb87b7, standard axioms only), ME
    that is 10¹¹ times every enclosure radius. Any later "repair" (track habiro) is measured against this: its window
    Gram G′ on the same labels must have vᵀ G′ v ≥ 0 for THIS v before anything else (out/t3_instance.json holds v).
 3. **Scope of a positive (section 5).** Two different objects hide under "positive window Gram": (A) PSD of the Gram on a
-   FINITE label family (what W2's tables show for Weil) — a dual of this track's shape, seconds of kernel time at any K
-   the harness used, one emitter (`chol_residual_floor`, y1kc's prototype) a day away; it says nothing beyond that
-   subspace. (B) A FULL window floor (every test function supported in [−L, L]) — Y1's design, whose kernel costs y1kc
-   measured: at L = 0.5, 0.02 CPU-h (head PSD, MEASURED) + 2–20 CPU-h (Gram assembly, ESTIMATE); at L = 1.0, 0.5–3 +
-   1e2–1e3 CPU-h; and before any of it, months of new Lean (Bessel tables, quadrature remainders, kernel tails). For a
+   FINITE label family (what W2's tables show for Weil) — a dual of this track's shape, cheap in the kernel at any K
+   the harness used, one emitter (`chol_residual_floor`, y1kc's prototype) away; it says nothing beyond that
+   subspace. (B) A FULL window floor (every test function supported in [−L, L]) — Y1's design, whose kernel cost y1kc
+   measured grows from a head of m = 116 at L = 0.5 (6.5e7 multiply-adds of Gram assembly) to m = 375 and 2.6e9
+   multiply-adds at L = 1.0 (section 5.3); and before any of it, substantial new Lean (Bessel tables, quadrature remainders, kernel tails). For a
    square construction the prime side is a one-line change (the multiplicities r(m,k)), the archimedean term is the
    construction's own and is, in every design on record, a named hypothesis (the Arb seam), and the KT-SQ1 item-4
    requirement (entries DEFINED from Euler-product data) is met on the prime side by `enclosure_tree` atoms (exp, log)
    once that emitter is extended to exp at large negative arguments.
-4. **Cost used.** Arb 15 s; Lean (user CPU, this clone) ≈ 2 min across all runs, dominated by the Mathlib import
-   (3.3 s user per file; the 144-term certificate adds 0.2 s, the 576-term one 0.95 s, the bridge 0.8 s); nanoda 1.9 s; peak RSS 6.0 GB; the clone shares
-   blocks (new oleans 2.8 MB). Well under the 6 CPU-h budget.
+4. [internal operating detail omitted from this copy]
 
 ## 1. Inputs read (RECORD, md5 checked this session)
 
@@ -77,7 +73,7 @@ Labels n ∈ {1, …, 12}, s = 1/25, c_i = log n_i, D_ij = c_i − c_j, F_ij(x) 
 The record computes arch by composite Gauss–Legendre on [0, T], T = max|D| + 14s + 1, with the exact tail
 −F(0) log(1 − e^{−2T}), and cuts the prime sum at log k ≤ max|D| + 12 s (COMPUTED).
 
-### 2.2 The enclosure (scripts/t1_arb_habiro_gram.py 0ac3b731; venv314, flint 0.9.0, 256 bits; 1.5 s per rule)
+### 2.2 The enclosure (scripts/t1_arb_habiro_gram.py 0ac3b731; flint 0.9.0, 256 bits)
 
 Every entry is a ball with both endpoints rigorous:
 - the integral on [δ, T], δ = 2⁻⁴⁰, T = 65/16 (≥ the record's 4.045; exact dyadic panel edges of width 1/64, Arb's
@@ -144,15 +140,14 @@ certificate is load-bearing, not decorative); `habiro_w12_box_negative (A) (hA :
 which makes vᵀMv positive): the emitter refuses (`rayleigh_gram REFUSED: cᵀJc − θ·cᵀIc = −2847853745072854603 ≤ 0`),
 and `SQ1TelpControl.tampered_is_false : ¬(tampered statement) := by norm_num` is kernel-proved (imported by nothing).
 
-**Run of record (scripts/run_kernel.sh 0aa51aab; one leanlock slot; 11:37–11:39 EST).**
-- `lake build SQ1Telp.Instance SQ1Telp.Control`: rc 0, "Build completed successfully (8927 jobs)" (build.log 0a73d485;
-  first build: Bridge 33 s, RG 33 s, Control 33 s, Instance 5.2 s wall, in parallel).
+**Run of record (scripts/run_kernel.sh 0aa51aab; 11:37–11:39 EST).**
+- `lake build SQ1Telp.Instance SQ1Telp.Control`: rc 0, "Build completed successfully (8927 jobs)" (build.log 0a73d485).
 - `#print axioms` (axioms.out 47e6922e): all six — `SQ1TelpRG.habiro_w12_s004_negative_witness`, `SQ1Telp.sq_sum_abs_le`,
   `SQ1Telp.neg_form_of_box`, `SQ1Telp.hker`, `SQ1Telp.habiro_w12_box_negative`, `SQ1TelpControl.tampered_is_false` —
   depend on exactly [propext, Classical.choice, Quot.sound]; no `native` anywhere.
 - lean4export 3.1.0 (the comparator binary) of those six: rc 0, **62 265 554 bytes, 1 174 755 lines, 820 Nat literals**
   (export.ndjson 373f7fce); the six names present.
-- nanoda 37cb87b7 (nat + string extensions, permitted = the three axioms, hard error): **rc 0**, 1.9 s user, 171 MB
+- nanoda 37cb87b7 (nat + string extensions, permitted = the three axioms, hard error): **rc 0**
   (nanoda.out 5d2b3615; this build prints nothing on success — the size check and the must-reject are what make the
   pass non-vacuous).
 - Must-reject: the natVal line of 22 941 627 140 (= |Mint[0][1]|, the certificate's own data) occurs ONCE in the export
@@ -184,18 +179,15 @@ and the `emit_window_form_floor` discipline. Nothing about zeros; no RH content.
 | piece | shape | status |
 |---|---|---|
 | entries as balls | the section-2.2 code with the construction's r(m,k) and archimedean term | poles and prime side: closed-form Arb, trivial; archimedean: one 1-D integral per pair if the construction's term is an integral of elementary functions (as Weil's), to be rebuilt otherwise |
-| PSD floor of the box | `chol_residual_floor` = y1kc's `Y1KC.Residual` (`certOK`, `floor_of_certOK`: for all A within ρ of M/S, xᵀAx ≥ (c − n(W/S² + ρ))‖x‖²) — the exact dual of this track's bridge; prototype + y1kc_emit.py exist, not yet a Telperion kind (y1kc §6 L10) | one day of emitter work |
+| PSD floor of the box | `chol_residual_floor` = y1kc's `Y1KC.Residual` (`certOK`, `floor_of_certOK`: for all A within ρ of M/S, xᵀAx ≥ (c − n(W/S² + ρ))‖x‖²) — the exact dual of this track's bridge; prototype + y1kc_emit.py exist, not yet a Telperion kind (y1kc §6 L10) | one emitter to build |
 | negative direction (the sign test) | `rayleigh_gram` + `SQ1Telp.neg_form_of_box` (this track) | built; reusable for any K ≤ 25 (the emitter's cap; `chol_residual_floor` has none) |
 
-MEASURED sizes and times: K = 12: 78 distinct entries, 11-digit integers, 144 literal terms, Arb 1.5 s, Lean
-elaboration 0.2 s user above the 3.3 s import (RG.lean alone: 40 s wall, 3.49 s user, 32.6 s sys — the sys time is the
-olean mmap of the 24 GB clone; import-only probe 3.31 s user; out/timing/timing.log); K = 24 (W2 row 3, s = 1/40, record λ_min −0.33, inertia (22,0,2)): 300 entries, 576
-terms, Arb 5.1 s, λ_min −0.334091 reproduced, witness certified (vᵀMv = −15822894.6934 ± 5e-14; out/t5_instance.json
-7eb14366, lean24/SQ1TelpRG24.lean 8737ffbb), Lean elaboration 0.95 s user above the import (4.26 s total; MEASURED).
+MEASURED sizes: K = 12: 78 distinct entries, 11-digit integers, 144 literal terms (out/timing/timing.log); K = 24 (W2 row 3, s = 1/40, record λ_min −0.33, inertia (22,0,2)): 300 entries, 576
+terms, λ_min −0.334091 reproduced, witness certified (vᵀMv = −15822894.6934 ± 5e-14; out/t5_instance.json
+7eb14366, lean24/SQ1TelpRG24.lean 8737ffbb).
 **The K = 24 probe is Lean-elaborated only (no nanoda, no export, no must-reject, no bridge instance): a timing probe,
-not a kernel-checked result.** y1kc's residual checker: m = 116 at 14
-digits, 39 s kernel (1.3e4 multiply-adds/s). So shape (A) at any K the W2 harness used (≤ 200, §4.5) is seconds to
-minutes of kernel time, at 12–20 digits (the subspace margins are 1e-4…1e-5 of the norm, so 12 digits leave 7 to
+not a kernel-checked result.** y1kc's residual checker ran at m = 116 and 14
+digits. So shape (A) at any K the W2 harness used (≤ 200, §4.5) is cheap in the kernel, at 12–20 digits (the subspace margins are 1e-4…1e-5 of the norm, so 12 digits leave 7 to
 spare). It is cheap because the subspace is small, not because the problem is.
 
 ### 5.3 Shape (B): what Y1's design costs for a square construction (ESTIMATE from y1kc §5, MEASURED where it says)
@@ -205,8 +197,8 @@ multiplicities, which do not change the operation counts at a given (m, digits):
 
 | window | head m per parity | digits | head PSD check | Gram assembly (nodes × m²) | new Lean before any of it |
 |---|---|---|---|---|---|
-| L = 0.5 | 116 | 14 | **0.02 CPU-h MEASURED** (78 s + nanoda 81 s) | 6.5e7 multiply-adds at 50 digits: 2–20 CPU-h | Bessel tables, Gauss–Legendre with Bernstein-ellipse remainder, kernel tails, rectangle bounds, Schur bound: months (y1kc §2 rows 5–10, 12, 14) |
-| L = 1.0 | 375 | 35 | 0.5–3 CPU-h | 9251 × 2 × 375² = 2.6e9: 1e2–1e3 CPU-h | same |
+| L = 0.5 | 116 | 14 | MEASURED (y1kc) | 6.5e7 multiply-adds at 50 digits | Bessel tables, Gauss–Legendre with Bernstein-ellipse remainder, kernel tails, rectangle bounds, Schur bound: substantial (y1kc §2 rows 5–10, 12, 14) |
+| L = 1.0 | 375 | 35 | ESTIMATE | 9251 × 2 × 375² = 2.6e9 multiply-adds | same |
 
 Beyond the table, a square construction adds:
 - its own archimedean term in place of Re ψ(¼ + it/2) − log π: Y1's envelope lemmas (island `ZhuEnvelope`, `psiR_mono`)
@@ -218,14 +210,12 @@ Beyond the table, a square construction adds:
   k^{−1/2} log p · r · s√π exp(−(log k − D)²/4s²), i.e. `enclosure_tree` atoms (log of rationals by Taylor/factorisation,
   exp by `Real.exp_bound`) — except that `node_exp` refuses |x| > 1 and `node_pow` caps the exponent at 8, so exp(−39)
   (the (1,2) entry at k = 2) needs an extension (exp(x) = exp(x/2ʲ)^(2ʲ) by repeated squaring, or a Taylor box at the
-  reduced argument); ≈ 3 600 atoms for K = 12. Sizes: K² × #{k ≤ K₀} atoms, each a few hundred bytes of Lean; kernel
-  cost of `norm_num`/`linarith` closes per atom ≈ 0.1–1 s (ESTIMATE from the enclosure_tree audits): ≈ 1 CPU-h at
-  K = 12. The archimedean integral has no kernel primitive in either shape (y1kc rows 6, 9): it stays a hypothesis.
+  reduced argument); ≈ 3 600 atoms for K = 12. Sizes: K² × #{k ≤ K₀} atoms, each a few hundred bytes of Lean and one `norm_num`/`linarith` close in the kernel. The archimedean integral has no kernel primitive in either shape (y1kc rows 6, 9): it stays a hypothesis.
 - the Landau–Widom collapse of the margin (Y1 §; y1kc §6 L5): if the construction's Gram converges to R on windows (the
   tower track's limit theorem), its full-window floor collapses at R's rate and the digit counts above are the floor of
   the cost, not a ceiling; a construction whose archimedean term differs from Weil's has its own λ*(L), unknown until
-  computed — the first thing to compute for any candidate is λ_min of shape (A) at K = 12 and 24 (seconds) and then
-  the floor of shape (B) at L = 0.5 in Arb (Y1's smoke rung, 3 s), before any kernel work.
+  computed — the first thing to compute for any candidate is λ_min of shape (A) at K = 12 and 24 and then
+  the floor of shape (B) at L = 0.5 in Arb (Y1's smoke rung), before any kernel work.
 
 ### 5.4 The hand-off
 
@@ -244,7 +234,7 @@ time as this negative did.
 | P3 | integer v, max 10⁴, vᵀMv certified < 0, relative radius < 1e-8 | HELD: radius 3.3e-14 on 1.1e7 (3e-21 relative) |
 | P4 | radii < 1e-20; ρ set by S; kernel margin ≥ 0.9 of −S·vᵀMv | HELD: 4.6e-24; ρ = 5.01e-13; ratio 1.000000 |
 | P5 | build 0; standard axioms; export > 1 MB; nanoda 0; must-reject tc.rs | HELD: 62 MB; tc.rs:981 def_eq |
-| P6 | < 0.5 CPU-h Lean | HELD: ≈ 2 min user |
+| P6 | < 0.5 CPU-h Lean | HELD |
 | P7 | scope estimate | unfalsifiable by this track; stated with y1kc's bands (5.3) |
 
 No PREREG_AMEND.md was needed.

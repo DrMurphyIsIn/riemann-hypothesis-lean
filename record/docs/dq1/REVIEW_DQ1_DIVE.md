@@ -253,7 +253,7 @@ This is Planat 2610.18214 Lemma 2.1 (an exact identity) and 2609.37164 Thm 2.1 (
 - the closed form (§7);
 - L2, which can be a cross-reference ("see also R1 L2, fixed-N perturbation").
 
-KT_INDEX v.2026-10-19.8.2, line 231, says KT74 and above are unassigned. Adding the row is the lead's edit on the user's word, with the usual pre-edit copy.
+KT_INDEX v.2026-10-19.8.2, line 231, says KT74 and above are unassigned. Adding the row is the lead's edit.
 
 ## 7. Erratum: output 6 (bb's closed form)
 

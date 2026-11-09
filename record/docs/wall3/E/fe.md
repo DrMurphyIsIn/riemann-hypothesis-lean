@@ -1,6 +1,6 @@
 # WALL-3 / E: the functional equation as a lower-bound source
 
-2026-10-14 (round dated 2026-10-15 in PLAN). Track E of WALL-3 (lead: session e4). AI work by one agent. **Reviewed** by session
+2026-10-14 (round dated 2026-10-15 in PLAN). Track E of WALL-3 (lead). AI work by one agent. **Reviewed** by session
 bb (`[auditor's tree]/review_wall3_E/REVIEW_wall3_E_2026-10-14.md`); corrections applied, see "Review
 applied" items 6–12. Pre-review copy: `out/fe_prereview_2026-10-14.md` (md5 72db60d36312c7e08cb147578e17584d). **conjecture1_proved = False.** This is not progress on RH.
 
@@ -510,20 +510,20 @@ coordinates, and that is equivalent to RH.
 - The Selberg-zeta row of the ingredient table, which is FROM MEMORY and confounded.
 - Anything about the weak T^κ target beyond the factorised attempt; DH and the FF fake satisfy it.
 
-Reviewed by bb (corrections applied below); promotion is the lead's and the user's call.
+Reviewed by bb (corrections applied below).
 
 ## 5. Reproduce
 
 ```sh
 cd wall3/E
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-python3 e1_dominance.py > out/e1_dominance.txt          # ~3 min
-python3 e2_zero_sites.py > out/e2_zero_sites.txt        # ~2 min
-python3 e3_ff_fake.py > out/e3_ff_fake.txt              # ~2 min
+[internal operating detail omitted from this copy]
+python3 e1_dominance.py > out/e1_dominance.txt
+python3 e2_zero_sites.py > out/e2_zero_sites.txt
+python3 e3_ff_fake.py > out/e3_ff_fake.txt
 python3 e5_meansquare.py > out/e5_meansquare.txt        # needs e1's output
-python3 e6_small_values.py > out/e6_small_values.txt    # ~3 min
+python3 e6_small_values.py > out/e6_small_values.txt
 python3 e7_chi_phase.py > out/e7_chi_phase.txt
-wall2/T/venv/bin/python e4_arb.py > out/e4_arb.txt   # Arb; arb_fakes, Arda main 2dfc6eeee
+python3 e4_arb.py > out/e4_arb.txt   # Arb; arb_fakes, Arda main 2dfc6eeee
 ```
 
 ## Review applied (2026-10-15)

@@ -257,16 +257,7 @@ bb R2; T's scatter-calibrated values are in §0 and T_tier0_check.md §8): ~0.07
 
 * Toolchain `leanprover/lean4:v4.32.0` (installed in elan). Mathlib pin v4.32.0 = 81a5d257c8e410db227a6665ed08f64fea08e997; path
   dependency `zzl_core` (sibling island) with `ZeroFreeBridge`. Not changed.
-* The working copy `[Arda checkout]` has NO `.lake` for the island. `[Arda checkout]` has a complete Mathlib build at the same
-  pin (6.5 GB packages, `Mathlib.olean` present) and 38 island oleans (incl. ThetaConverge, ZeroSignDecomp_t14) but no `RS_*` olean.
-  Plan: copy `.lake/packages` (6.9 GB) into the new worktree instead of `lake exe cache get`; then build.
-* Modules that compile for `RS_B3Sharp`: RS_Strip (337 lines), RS_Kernel (940), RS_Mellin (594), RS_Fold (247), RS_Entire (377),
-  RS_B2 (472), RS_C0 (512), RS_B3 (304), RS_B3Bound (826): 4609 lines of Mathlib-heavy analysis, estimated 20-45 min wall on this
-  machine under one leanlock slot (FROM MEMORY of comparable island builds; the RS lane note records 8678 jobs for a full rebuild).
-  For `RS_BridgeSharp`: additionally RSSeam_B3Bound, RSTheta (+ ThetaConverge, ThetaValue, ArctanTaylor, DlvpTheta),
-  ZeroSignDecomp_t14 (+ XiLineZeros from zzl_core), RS_Bridge, RSSeam_Bridge: unknown, estimate 30-90 min more.
-* Disk: 150 GB free now; +7 GB packages copy, +1-2 GB build. Stop rule: free < 40 GB.
-* Each edit-compile cycle of a new file importing RS_B3Bound: 1-3 min (`lake env lean`).
+* [internal operating detail omitted from this copy]
 
 ## 8. Risks
 
@@ -274,7 +265,7 @@ bb R2; T's scatter-calibrated values are in §0 and T_tier0_check.md §8): ~0.07
    copying the patterns at RS_B3Bound.lean:47-79 and :469-480.
 2. Numeric headroom: 0.0679 vs 0.07 (3%) and 0.0882 vs 0.09 (2%). The Lean numerics use pi > 3.14 and pi < 3.1416, sqrt2 <= 1.4143,
    e^{1/10000} <= 10000/9999: each costs < 0.5%. Fallback for the seam: 19/200 -> 11/50 a-form -> 22/25 t-form.
-3. Build time of the bridge closure (RSTheta, ZeroSignDecomp_t14, zzl_core) may exceed the session; the analytic file lands first,
+3. Build time of the bridge closure (RSTheta, ZeroSignDecomp_t14, zzl_core) is long; the analytic file lands first,
    the bridge file is the second commit.
 4. The far-zone lemma is reused verbatim, but its integral must be re-bounded to 1/1000 (not 1/100). The needed inequality is
    5 sqrt2 e^{-pi a^2/162} <= (1/1000)/a at a >= 39, i.e. <= 2.56e-5; the majorant e^{-x} <= 720/x^6 at x = pi a^2/162 >= 29 gives
@@ -345,7 +336,7 @@ with the section-3 remainder pieces, Gabcke-level (0.127 from t >= 200) with a f
 
 Phase 2 decision: GO (section 3 gives 3/5 and 21/25 with no new mathematics; both thresholds met).
 
-## 12. Phase 2 as built (RSC0 engineering agent, Opus replacement, 2026-10-15; PROVED = kernel-checked in [Arda checkout])
+## 12. Phase 2 as built (RSC0 engineering agent, 2026-10-15; PROVED = kernel-checked in [Arda checkout])
 
 Pre-edit copy of this file: `out/PLAN_pre_phase2.md` (md5 d2f6549ff9789153b38ba121f3ea2f9c, the version bb passed). This edit applies
 bb's R1-R4 (§0, §2.1, §2.3, §3.2, §5, §8, §10, §11, each marked "bb R<n>") and adds this section. conjecture1_proved = False.
@@ -355,11 +346,11 @@ bb's R1-R4 (§0, §2.1, §2.3, §3.2, §5, §8, §10, §11, each marked "bb R<n>
 (90). `git diff 7e8b70fbc --stat` touches no existing file; lakefile.toml unchanged. Landing follow-up: append-only `[[lean_lib]]`
 entries for RS_B3Sharp and RS_BridgeSharp (default targets) and RS_AxiomGuardSharp (guard, not a default target).
 
-**Build (all under `ARDA_LEAN_SLOTS=1 leanlock`).** Baseline closure `lake build RS_Bridge RSSeam_Bridge`: 8678 jobs,
+**Build.** Baseline closure `lake build RS_Bridge RSSeam_Bridge`: 8678 jobs,
 exit 0 (`out/phase2/build_bridge.log`). New modules via `lake env lean -o .lake/rsc0_side/<M>.olean` (side directory on LEAN_PATH, not
 lake's build dir): RS_B3Sharp exit 0, RS_BridgeSharp exit 0, no warnings (`out/phase2/compile_*.log`). `#print axioms` of all 71 new
 theorems (`out/phase2/axioms_phase2.log`): every line `[propext, Classical.choice, Quot.sound]`; no sorry, no native_decide.
-Disk: 141 GiB free before and after.
+[internal operating detail omitted from this copy]
 
 **Constants and thresholds achieved (PROVED).**
 
@@ -441,7 +432,7 @@ proved but NOT wired into the lane. Doing so is the same mechanics with no heigh
   by `write_band.chunk_file(sharp=True)`, are accepted by the kernel and give `BandZeros ... 296`
   (`out/phase3/RS5_Band_T10000Sharp_C0.lean`, log `sharp_chunk_T10000_C0.log`, exit 0).
 * The knife certificate came from `out/phase3/certgen.py`, an UNTRUSTED generator rebuilt from the RS4_Eval check list, because the
-  lane-B4 emitter `emit5h.py` imports no longer exists (another session's scratch directory, gone; not in git history). The kernel re-checks
+  lane-B4 emitter `emit5h.py` imports no longer exists (it is not in git history). The kernel re-checks
   every field.
 
 **Emitter.** `emit5h.py`: `SHARP_T = 4250`; `sharp = tn0 >= SHARP_T * 2^tq` (the whole band lies at t >= 4250). The pre-check at the old
@@ -455,9 +446,9 @@ new band (the emitter needs the missing lane-B4 module).
 RS4_*, RS5_* including every band chunk T510/T1000 C0-C31/T10000 C0-C3/T8000, RS5_Band_Joint, the guards): exit 0. Guards, all lines
 within {propext, Classical.choice, Quot.sound}, counts = the files' `#print axioms` counts, unchanged since no guard file changed:
 RS_AxiomGuard 186, RS_AxiomGuardB3 47, RSSeam_AxiomGuard 8, RS4_AxiomGuard 78, RS5_AxiomGuard 213. H11K_Line (imports only RS5 band chunks): `lake build H11K_Line`, 8786 jobs, exit 0 (`out/phase3/regression3.log`).
-H11K_AxiomGuard was NOT rebuilt. Its closure is the Arb4/AND h11000 ladder (H1000-H8000 Lines/Edges, about 20 min per job), and no file
+H11K_AxiomGuard was NOT rebuilt. Its closure is the Arb4/AND h11000 ladder (H1000-H8000 Lines/Edges), and no file
 of that closure changed. A combined `lake build H11K_Line H11K_AxiomGuard` was started, reached 9069/9190 jobs with no error, and was
-stopped by this agent to free the lock and the disk (`out/phase3/regression2.log`). Disk: 119-132 GiB free throughout.
+stopped (`out/phase3/regression2.log`).
 
 ## 14. Phase 3b: the enclosure half-width hw at t ≈ 7·10^4, measured (2026-10-15; COMPUTED, untrusted; recorded Phase 3 control)
 
@@ -516,7 +507,7 @@ Lean change, not an emitter change; cost: one Stirling term in RSTheta plus a va
 variant. (iii) More bits, a smaller forge margin: no effect. None of these is required for the Tier-1 claim at these pairs.
 
 **Follow-ups noted, not fixed in 3b:** emit5h.py :14-15 imports the lost lane-B4 module (`sys.path` into the vanished ef083c48 scratch directory),
-and :19 hardcodes that scratch directory's leanlock.sh. Both are addressed in Phase 3c. No per-band refusal probability is quoted here as a point
+and :19 hardcodes a path in that scratch directory. Both are addressed in Phase 3c. No per-band refusal probability is quoted here as a point
 value (GUE-model, margin-mode, ≈ x2 uncertain, unvalidated; bb).
 
 ## 15. Phase 3c: emitter repair, an RS4 certificate generator in git, bb's Phase 3 nits (2026-10-15)
@@ -531,8 +522,8 @@ F are then computed in Python. `cert(tn, tq) -> (cert, info)` is the lost lane-B
 showed hw is certificate-independent (it is 2(|Re S|+|Im S|)/t), so no "tighter configuration" exists to select. Against the lost emitter
 (committed T8000Hi), rs4_certgen's F (Psi) bracket is about 2e3 ulps against 2^25, i.e. tighter, and hw agrees to 7 digits.
 
-**Repairs.** emit5h.py :14-15 now imports rs4_certgen from its own directory, and :19 is
-`LOCK = os.environ.get('ARDA_LEANLOCK', os.path.expanduser('leanlock'))`. rs_b5/emit5.py gets the same repair (bb nit 6;
+**Repairs.** emit5h.py :14-15 now imports rs4_certgen from its own directory, and :19 no longer
+hardcodes a scratch path. rs_b5/emit5.py gets the same repair (bb nit 6;
 its `../b4` import never existed in git). Also: `--out DIR` and `--margin auto|13/5|3/5` for emit5h; write_chunk `--json-dir` / `--out`;
 batched certificates. Other `[scratch directory]` paths under telperion/research/ belong to unrelated lanes and are NOT touched:
 li_face_numerics.py :49, weil_positivity/one_prime :38 and prony :49, heat_flow_diffraction :62.
@@ -561,19 +552,19 @@ identical. F1 - F0 is 2018-2158 ulps (rs4_certgen) against 36893489-36893490 ≈
 ## 16. Phase 4: the result through Telperion's own pipeline (2026-10-15; all LOCAL on lean/rs-c0-sharper, nothing pushed, no grant)
 
 Pre-edit copy: `out/PLAN_pre_phase4.md`. Logs and scratch: `out/phase4/`. The registry was parsed with Python 3.9 + tomli 2.2.1, and the judge and
-verify runs used a Python 3.12 scratch venv (`out/phase4/venv312`; the judge needs `tomllib`). conjecture1_proved = False.
+verify runs used Python 3.12 (the judge needs `tomllib`). conjecture1_proved = False.
 
 **(a) CI coverage.** Nine append-only `[[lean_lib]]` entries at the end of the island lakefile: RS_B3Sharp, RS_BridgeSharp, RS_AxiomGuardSharp,
 RS5_EvalSharp, RS5_ZSharp, RS5_BandSharp, RS5_DemoSharp, RS5_HardPairsSharp, RS5_AxiomGuardSharp. No existing line or target changed;
-`defaultTargets` is untouched (pre-edit copy `out/lakefile_pre_phase4.toml`). `lake build` under the lock: the first eight, 8788 jobs, exit 0
+`defaultTargets` is untouched (pre-edit copy `out/lakefile_pre_phase4.toml`). `lake build`: the first eight, 8788 jobs, exit 0
 (`out/phase4/lake_build_sharp.log`); RS5_HardPairsSharp with the guard, exit 0 (`build_hardpairs.log`); all nine again in the local CI-step
 run, exit 0 (`ci_step_local.log`). Guards as lake targets: RS_AxiomGuardSharp 71 lines and RS5_AxiomGuardSharp 49 lines, every axiom within
 the standard three. The CI job that would see these files is `telperion-zeta-reflection.yml:zeta-reflection-compiles`. Its path gate fires on
 the island, but it builds a NAMED target list, so it would NOT have compiled the new modules. A new, purely additive step
 ("Build and axiom-guard the RSC0 sharpened modules") builds the nine targets and runs both guards with the same three checks. Those checks are:
 lean exit / no error / no sorryAx; floors 71 and 49; every axiom in the standard three; anchors rs_remainder_C0', rs_remainder_C0_seam',
-rs_Z_C0', rs_Z_C0_seam', band_sound', sampleOK'_sign, knife_sign, p87761_sign, p95248_sign. The step above it is byte-unchanged. Run locally
-through a lock shim: exit 0; with one anchor name corrupted: exit 1 ("anchor ... was not printed").
+rs_Z_C0', rs_Z_C0_seam', band_sound', sampleOK'_sign, knife_sign, p87761_sign, p95248_sign. The step above it is byte-unchanged. Run locally:
+exit 0; with one anchor name corrupted: exit 1 ("anchor ... was not printed").
 
 **(b) Registry: two DRAFT nodes** (`mission add` + `mission link`, author dr.murphy.is.in@[Arda checkout].com, session [session id];
 status draft, no [readback], no [grant], depends_on = [], since the remainder bound uses no registry node; a Z-level node for rs_Z_C0' would
@@ -594,8 +585,7 @@ the expected `sorry` warning). Results:
 
 **(c) Second kernel: Comparator v4.32.0 + nanoda.** Toolchain: comparator tag v4.32.0 (07bc4ea), cloned and built locally, with
 lean-toolchain v4.32.0 and lean4export from its manifest (`out/phase4/tools/`; the v4.34.0-tag build in [local path] was NOT used). nanoda_lib
-3a24072 ([local path]). The landrun pass-through shim preserves `--` (identical to the workflow's). Stack limit 65520 KB: macOS kills the process
-under `ulimit -s unlimited` (first attempt exit 137).
+3a24072 ([local path]). The landrun pass-through shim preserves `--` (identical to the workflow's).
 - The judge's exact bridge (variant A) imports the 14 island AxiomGuard modules. Its closure has 209 local modules, 168 of them unbuilt here,
   including the h1000 edge/slab certificates. Per the lead it was NOT built: "not rebuilt: closure unchanged by this branch" (this branch
   touches no module in it).
@@ -604,10 +594,10 @@ under `ulimit -s unlimited` (first attempt exit 137).
   Shadowing coverage is therefore the RS closure, not the whole island. Bridge build: 8830 jobs, exit 0, so the artifact theorem's type is
   definitionally the registered statement.
 
-| node | theorem | Comparator (nanoda ON) | time / peak RSS |
-|---|---|---|---|
-| AND_rs_remainder_c0_sharp | MissionJudge.AND_rs_remainder_c0_sharp := RSInt.rs_remainder_C0' | PASS: "Nanoda kernel accepts", "Lean default kernel accepts", exit 0 | 111 s / 5.8 GB |
-| AND_rs_remainder_c0_seam_sharp | ... := RSInt.rs_remainder_C0_seam' | PASS (both kernels), exit 0 | 127 s / 5.8 GB |
+| node | theorem | Comparator (nanoda ON) |
+|---|---|---|
+| AND_rs_remainder_c0_sharp | MissionJudge.AND_rs_remainder_c0_sharp := RSInt.rs_remainder_C0' | PASS: "Nanoda kernel accepts", "Lean default kernel accepts", exit 0 |
+| AND_rs_remainder_c0_seam_sharp | ... := RSInt.rs_remainder_C0_seam' | PASS (both kernels), exit 0 |
 
 Negative controls (all fail as they must):
 - Whitelist without Classical.choice: Comparator exit 1, "Illegal axiom detected: 'Classical.choice'".
@@ -673,8 +663,7 @@ root to cover every file under Statements/).
 - No clash: no other statement module uses any of the nine names. The whole Statements tree (ANDDefs, ANDDefsRS, all 19 node files) and the
   root, which imports both defs files, elaborate against Mathlib v4.32.0, exit 0 each.
 - Re-run checks: `mission verify --strict-provenance` exit 0 OK; canonical statement_matches True for both, markers []; `judge --check` exit 0
-  (bundle unchanged); `judge --pending` bridges are body-identical to before. The two nodes stay DRAFT: no [readback], no [grant]. Any audit or
-  grant is a registry write that needs the user's word.
+  (bundle unchanged); `judge --pending` bridges are body-identical to before. The two nodes stay DRAFT: no [readback], no [grant].
 
 **Tooling follow-up (NOT this branch).** A statement's meaning depends on the local defs files it imports, but its hash does not cover them, so
 drift in a shared defs file (e.g. ANDDefs.lean) changes what granted statements say without any hash noticing. Options: include a statement

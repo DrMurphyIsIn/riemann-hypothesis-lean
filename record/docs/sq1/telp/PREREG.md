@@ -19,7 +19,7 @@ The record says (COMPUTED): inertia of (M, G) = (11, 0, 1), lambda_min = -2.243e
 
 ## What will be done, in order
 
-1. Arb (python-flint 0.9.0, venv314): enclose every entry of M and G as a ball (integral by acb.integral on [delta, T]
+1. Arb (python-flint 0.9.0): enclose every entry of M and G as a ball (integral by acb.integral on [delta, T]
    with a mean-value bound on [0, delta] and a closed-form tail beyond T; prime sum truncated at K0 with an explicit
    tail bound). CERTIFIED label.
 2. From the Arb midpoints: the generalised eigenvector of the negative eigenvalue, rounded to an integer vector v
@@ -29,7 +29,7 @@ The record says (COMPUTED): inertia of (M, G) = (11, 0, 1), lambda_min = -2.243e
    c^T J c - theta c^T I c > 0 by norm_num. One bridge lemma of my own (Lean, Mathlib only): for every real symmetric A
    with |A_ij - Mint_ij / S| <= rho, sum_ij v_i v_j A_ij < 0 (Cauchy-Schwarz: (sum |v_i|)^2 <= 12 sum v_i^2), and the
    instance theorem that applies it to the emitted certificate.
-4. Lean v4.34.1 in an APFS clone of rec1/kr_build (`cp -cR`), only via `ARDA_LEAN_SLOTS=1 leanlock.sh`;
+4. Lean v4.34.1;
    `#print axioms` must be a subset of [propext, Classical.choice, Quot.sound]; lean4export; export size recorded;
    nanoda 37cb87b7 clean run; must-reject: one literal of Mint (occurs once in the export) changed to an ABSENT value;
    the failure must be in src/tc.rs (def_eq), not src/parser.rs.
@@ -61,5 +61,5 @@ P7. Scope (ESTIMATE, from y1kc section 5): a label-family (finite subspace) Gram
 
 ## Not done, by design
 
-No subagents. No edits outside sq1/telp/ and the clone. No change to this file after it is written
+No change to this file after it is written
 (amendments, if any, in PREREG_AMEND.md).

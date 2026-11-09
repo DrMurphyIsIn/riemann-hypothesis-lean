@@ -70,5 +70,4 @@ remain OPEN.
 - Every certified quotient: Arb balls, both ends; float Ritz only proposes witnesses.
 
 ## 4. Budget and rules
-≤ 4 CPU-h, ≤ 4 workers, OPENBLAS_NUM_THREADS=1, Arb = [local venv] (flint 0.9.0). Disk floor 40 GB (44 GB at
-start: outputs kept < 200 MB). Writes only in rk3/S. No git, no Lean, no subagents. Any amendment goes in PREREG_AMEND.md.
+Arb (flint 0.9.0) within a registered CPU budget. No Lean. Any amendment goes in PREREG_AMEND.md.

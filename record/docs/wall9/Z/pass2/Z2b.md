@@ -319,7 +319,7 @@ Everything was written under `wall9/Z/pass2/`; nothing else was touched.
 - `out/Z2b_pre_z2a_lemma153.md`: pre-edit copy of revision 1 (md5 ef8b451b…), before revision 2 recorded Z2a's Lemma 15.3/16.2 finding.
 - `out/img/pg-0{49,50,51,52,71,72,73,86,96,99,107,108}.png`: page images (pdftoppm −r 110).
 
-Run with `python3 out/<script>.py` (mpmath 1.3.0, numpy); BLAS threads pinned to 1 in each script; total run time under 10 s.
+Run with `python3 out/<script>.py` (mpmath 1.3.0, numpy).
 
 ## I. What is not established
 

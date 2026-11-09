@@ -350,4 +350,4 @@ Current text kept verbatim up to "(KT65, KT67)"; append:
 - scripts/lorscheid_local.py d9073592 (v2) → out/lorscheid_local.out 65b1479e; out/lorscheid_level_{1..5}.json 6b682e69,
   5fbf6ed4, 894301df, fdc4a529, a0608099 (finite_decide shape).
 - v1 run kept: scripts/lorscheid_local_v1.py 064ba6df → out/lorscheid_local_v1.out eb04879a, out/lorscheid_level_{1..5}_v1.json.
-- Runtime < 2 s total, one process, BLAS pinned. No Lean, no git, nothing written outside this directory.
+- No Lean.

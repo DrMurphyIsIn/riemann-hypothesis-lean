@@ -74,7 +74,7 @@ wrapper and an in-sandbox probe logged per run.
   > it used the same toolchain-provided sandbox as the P2 and Ingham runs below (\lean{bwrap} as uid 0 without a capability
   > drop), so the same caveat applies
 - **No separate re-run of CT `main` is needed.** CT's `main` and its whole proof closure sit inside the P2 and Ingham solution
-  exports (3.3 GB). The approved P2 and Ingham re-runs therefore replay CT's proof under the fixed sandbox. Our use of CT's
+  exports. The approved P2 and Ingham re-runs therefore replay CT's proof under the fixed sandbox. Our use of CT's
   *statement* is through the bridge audited in REVIEW_CTQ, not through CT's own challenge.
 - I'll ask the contrarian to confirm D3's mechanism in one line, so the record carries its own words.
 

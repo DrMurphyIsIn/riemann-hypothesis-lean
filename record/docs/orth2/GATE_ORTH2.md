@@ -41,13 +41,13 @@ Nit recorded (no re-check): qab MEMO §3(c) says "four" imprimitive complex inst
 4. **On the 𝔾_m-torsion family (class Q0, H1–H3), ℚ^ab defect forms are special values or posited:** log|cyclotomic unit|
    integrals (complex L(1, χ) values) against a chosen measure, vanishing exactly on infinitely many pairs while R ≠ 0, so
    "R ≥ c·Q with Q ≥ 0 PROVED" is never met. Non-torsion points (O-Q1), non-𝔾_m B (O-Q2) and O-Q3 are OPEN.
-5. **Governance.**
+5. **Pre-registration record.**
    - Two of three tracks missed the pre-run md5 log, because the lead amendment reached them after they had finished; bb accepted
      the mtime evidence for both.
    - Post-registration corrections: tensor's (L2′), disclosed in AMEND2, does not close anything; qab's complex L(1, χ) check was
      re-certified after bb Q-2.
    - Tensor's registered k → ∞ test was unpassable by a success, a 6′(a) defect caught by bb.
-   - Lesson: send lead amendments BEFORE launching agents, and have bb pre-check each PREREG test for passability.
+   - [internal operating detail omitted from this copy]
 
 ## 3. Proposed gate verdict
 

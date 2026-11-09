@@ -185,9 +185,9 @@ with sigma0 an explicit literal.
     and does not matter. That squares with the lead's mpmath grid.
   - The zero of the principal form sits at sigma_d with d_M(sigma_d) = d, up to the Bessel term (bb, section 4). The lead's
     0.8125 for d = 399 against sigma_399 of about 0.813 is consistent with this.
-- **Budget (recommendation; the user's call).** Q1 is mostly done (the source finding), Q2(i) is answered, and Q3 is
+- **Budget (recommendation).** Q1 is mostly done (the source finding), Q2(i) is answered, and Q3 is
   literature only. So Track Q, as specified, is a memo of obstructions. bb recommends:
-  - budget it at **at most 1 agent-day** (S-Q3: 1 day, not 2);
+  - keep its budget at the smaller S-Q3 setting;
   - unless a specific non-OpenAI method is named before the gate, in which case it gets its own F0 review.
 
 ## 6. Wording
@@ -209,7 +209,7 @@ with sigma0 an explicit literal.
   - Lever (i) needs a signed mode error about ten orders of magnitude below X1-abs's 4e7 at degree 28 (4e7 against
     +0.0019).
     That is a research step, not a parameter.
-  - CMP-3 is a separate proposal to the user, and bb has not reviewed it.
+  - CMP-3 is a separate proposal, and bb has not reviewed it.
 
 ## 7. Not covered
 

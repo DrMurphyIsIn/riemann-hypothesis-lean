@@ -2,15 +2,14 @@
 
 2026-11-02. **AI review by bb, NOT an operator read-back.** I read the scope to EOF (918 lines). I hand-checked the class
 statement, the target statements and the boxes. I checked the pins against what has changed since 10-23: memory notes, the dhz1
-scope worktree, and the standalone Telperion repo (read-only). No Lean or lake was run, and no team file other than this one was
-written.
+scope worktree, and the standalone Telperion repo (read-only). No Lean was run.
 
 **Object.** dhz1/DHZ1_SCOPE.md **486d551a434d3bc0fef5d2396285185e** (v1; v0 is b3474a9f).
 
 ## Verdict
 - **(a) The statements are SOUND.** ζ is admitted and there is no vacuity. One witness subtlety goes to the F0 review.
 - **(b) The estimate is plausible, but its range is optimistic.** R2 (the Gauss sums) could double. Keep K-1 at 10 days.
-- **(c) KT-DHZ1 v1 is FIT to put to the user, after four updates (U1–U4 below).** Three come from pin and governance changes
+- **(c) KT-DHZ1 v1 is FIT, after four updates (U1–U4 below).** Three come from pin and governance changes
   since 10-23, and one from a stale status line.
 - **(d) The pins have changed.** See U1–U3.
 
@@ -63,10 +62,7 @@ The about 14.5 agent-days, range 12–17.5, is plausible, given the existing 9,0
 - Record that P0-b's port is the vendored EM island's first check by a *fixed* Lean kernel. It was proved in Arda CI at v4.32.0;
   h11000 got a nanoda second kernel on 10-28.
 
-**U2: never run lake on the shared packagesDir (since 10-24).** §3.3 says "share [local path]'s package directory, as HCN does".
-Since the 10-24 incident ([an internal note]), **no lake command of any kind** may run in a project whose
-packagesDir is [local path] Build with plain `lean` and an explicit LEAN_PATH (boclean.sh). Add this to KT (8)
-beside "never `lake update`".
+[internal operating detail omitted from this copy]
 
 **U3: pin the second kernel and the Comparator.** KT (1) says "Comparator … with nanoda on" but pins neither.
 - Name the Comparator: [local path] leanprover/comparator at tag v4.34.0 with lean-toolchain bumped to v4.34.1 (no v4.34.1 tag
@@ -75,7 +71,7 @@ beside "never `lake update`".
 - Require the sandboxed shim with `--cap-drop ALL` ([an internal note]).
 
 **U4: status and vendoring source.**
-- The "Round status: PLANS ONLY until 2026-10-28 16:00 ET" line is stale. Restate it: the user selected DHZ-1 on 11-02, and a
+- The "Round status: PLANS ONLY until 2026-10-28" line is stale. Restate it: the user selected DHZ-1 on 11-02, and a
   build needs the user's approval of KT-DHZ1.
 - The 18 EM files live in Arda (telperion/examples/zeta_reflection/lean). They are not in the standalone Telperion repo
   (checked: absent at f90d983). So keep the vendoring pinned to Arda af4fde89 with md5s, or re-verify a later Arda main

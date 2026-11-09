@@ -66,8 +66,8 @@ arithmetic checks in the scratch directory and one read-only grep of Telperion's
   - **7.8e-17** for the twisted vertices (n = 128).
 - Every §13.1 statement survives with large slack: 9.49e-10 against 1.38e-10, and floors around 1e-8.
 - But the printed 7-digit floors (for example "≥ 4.357965e-8") are formally over-stated in about the 10th digit.
-- **Fix:** use the docstring's constant in `entry()` and recompute the four β₀ = 7/4 entry files (about 16 CPU-min). Or, cheaper,
-  add n·a₀(|A(0)| + c₂ + β₀ − 7.42)·max c_jk/π to e in both assemblies and re-run them (about 15 min). The §10 β₀ = 1/16 runs are
+- **Fix:** use the docstring's constant in `entry()` and recompute the four β₀ = 7/4 entry files. Or, cheaper,
+  add n·a₀(|A(0)| + c₂ + β₀ − 7.42)·max c_jk/π to e in both assemblies and re-run them. The §10 β₀ = 1/16 runs are
   unaffected.
 
 **N1.** The certified θ is p/q from round(θ·2⁴⁰)/2⁴⁰.

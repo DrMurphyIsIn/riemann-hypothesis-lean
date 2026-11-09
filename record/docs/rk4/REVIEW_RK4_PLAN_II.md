@@ -61,7 +61,7 @@
 - **6b and 6c ✓.** The presumptive-errors bullet ✓. Resources and order ✓: no PREREG before this check, then md5 to the lead before
   any deciding run.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): PLAN_II v1.1 e1bdfd13 (pre-edit copy PLAN_II_v1b_151c8556.md verified). PASS
 

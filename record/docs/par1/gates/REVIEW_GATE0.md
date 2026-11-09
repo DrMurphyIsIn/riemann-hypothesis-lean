@@ -1,7 +1,7 @@
 # REVIEW_GATE0: bb's review of the PAR-1 gate 0 DRAFT rev 2 (gates/gate0.md 940c743b), 2026-10-20
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-The gate's verdict is the user's to approve. This review is not that approval. Negative findings go to the user first.
+This review is not an approval of the gate's verdict.
 
 **Versions reviewed.**
 - par1/gates/gate0.md 940c743bcf694f1c12a07c7c2f3ba00e (DRAFT rev 2), read to EOF. bb's copy: gates/gate0_DRAFT_rev2_940c743b.md.
@@ -43,8 +43,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
   - "No face is SUPPORTED" is right.
 - **Calibration objects.** The D3 rough twin is the twin of record and is NOT CERTIFIED, and it was used in no verdict. The window
   combs are CERTIFIED as window-form failures, not as parity twins. Correct and important; keep it.
-- **KT74.** KT_INDEX v.8.2 runs KT1–KT73, so KT-PAR1 v3 would be KT74 if recorded, by the dated-version procedure. That is the user's
-  decision.
+- **KT74.** KT_INDEX v.8.2 runs KT1–KT73, so KT-PAR1 v3 would be KT74 if recorded, by the dated-version procedure.
 
 ## Binding
 
@@ -52,8 +51,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
   - Question (b), quoted verbatim, says "the chain behind 39/17". The answer's last bullet says "a sufficient input to move 39/17".
   - Following B1c's C1, 39/17 is LV-1's external claim: "kernel-checked, not refereed" (lv1 gate0 :8–11). Its new input is
     coefficient-agnostic (gate :35–41).
-  - Add one clause at the first answer use, and note that LV-1 §D applies: nothing about the V0 artefact leaves the team without the
-    user's word.
+  - Add one clause at the first answer use, and note that LV-1 §D applies.
 - **G2. "Settled faces" (§"What the round leaves").** The phase face is formally UNDECIDED. Write "the two faces with findings", as in
   REVIEW_B3 Addendum 1, which notes the same wording in B3 §3.
 - **G3. Update the review md5s to the current files** (table above). Two have changed since the draft:
@@ -74,10 +72,10 @@ The gate's verdict is the user's to approve. This review is not that approval. N
 - **N2. The candidate hypothesis's two pointers pull opposite ways on prime data.**
   - The precision face needs the prime coefficients *exactly*, beyond parity.
   - The phase face's sufficient condition needs *no* prime data.
-  - "ζ's own analytic data" covers both only loosely. Say so in one line, so the user does not read a single common direction into it.
+  - "ζ's own analytic data" covers both only loosely. Say so in one line, so no reader takes a single common direction from it.
     It is labelled as a candidate only, which is right.
 - **N3. The in-force PLAN's "Lewko's (R)"** (PLAN :76) conflicts with LV-1 §D's "never about its author". As the lead proposes, leave
-  the in-force text, which is the user's to change, and add a one-line note at the gate. The draft does not have that note yet.
+  the in-force text, which changes only by dated amendment, and add a one-line note at the gate. The draft does not have that note yet.
 - **N4.** The owed list ("Ingham at source; Rosser–Schoenfeld 1962 and Montgomery–Vaughan at primary source") is complete for what the
   verdicts touch. MT24 (Lemma 40's primary) could be added as "unread, not load-bearing", since the phase verdict uses Lemma 40 only for
   a finding.
@@ -87,7 +85,7 @@ The gate's verdict is the user's to approve. This review is not that approval. N
 - PAR-1 gate 0 DRAFT rev 2 (940c743b): ACCURATE. The verbatim quotes are VERIFIED, and the face verdicts match the reviewed record.
   G1–G3 are binding text fixes; N1–N4 are notes.
 - The verdict NO, with face verdicts (precision REFUTED at window scale; prime-sum direction REFUTED at window scale; phase UNDECIDED,
-  finding not parity-shaped; sign UNDECIDED, leaning not; (W) UNDECIDED), is supported. It goes to the user, whose word makes it final.
+  finding not parity-shaped; sign UNDECIDED, leaning not; (W) UNDECIDED), is supported.
 - conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
@@ -105,16 +103,16 @@ AI review by bb, NOT an operator read-back.
 - **N1 applied.** Precision REFUTED is citation-free via A2; A1 strengthens it, with citations owed for A1 only. This is in both the
   verdict and the table.
 - **N2 applied.** The two pointers pull opposite ways on prime data.
-- **N3 applied.** There is a PLAN :76 naming note for the user, and the in-force text is left unedited.
+- **N3 applied.** There is a PLAN :76 naming note, and the in-force text is left unedited.
 - **N4 applied.** MT24 is on the owed list, marked not load-bearing.
 - **Note (does not block).** The gate cites "B3_reduction.md rev 2 4bb76d14 (rev 3 changes one phrase only)" and lists B3 rev 3 as
   owed. bb has now passed B3 rev 3 (d01250b3; REVIEW_B3 625bf89ad7157470f06f13fea058b1e1, Addendum 2). At finalisation, cite d01250b3 as B3's version of
   record and drop it from the owed list.
-- **Verdict.** PAR-1 gate 0 DRAFT rev 3 is ACCURATE and ready for the user's word.
+- **Verdict.** PAR-1 gate 0 DRAFT rev 3 is ACCURATE.
   - Verdict NO (closure rule).
   - Faces: precision REFUTED at window scale (citation-free via A2); prime-sum direction REFUTED at window scale; phase UNDECIDED, with
     the finding not parity-shaped; sign UNDECIDED, leaning not; (W) UNDECIDED. No face is SUPPORTED.
-  - Making it FINAL is the user's decision. This is not it. conjecture1_proved = False.
+  - This review does not make it FINAL. conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
 
@@ -185,7 +183,7 @@ AI review by bb, NOT an operator read-back.
   - The RELATIVE Frobenius route is CITED-READ (Banks Lemma 6.1, Green Lemma 5.1).
   - The ABSOLUTE route that ζ needs is missing.
   - On ζ the method gives only a Chebyshev-direction bound, labelled PROPOSED.
-- **G1 (required, one parenthesis).** The gate goes to the user, and it says parity is broken "in the Siegel-zero proof" without
+- **G1 (required, one parenthesis).** The gate says parity is broken "in the Siegel-zero proof" without
   saying the proof is unrefereed. Write "in the Siegel-zero proof (unrefereed preprints: OpenAI; Banks 2610.15483, Green
   2610.00311)". This is the record's practice (cf. REVIEW_B1c C1 on 39/17) and matches the addendum's §6.
 - **Verdict.** Gate DRAFT rev 6 is ACCURATE once G1 is applied. It remains held open by the user. conjecture1_proved = False.

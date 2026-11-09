@@ -556,7 +556,7 @@ and it has no feature at Λ".
 3. bb review of Theorem M, Lemma D and M3 (SKETCH) before anything is called new.
 
 ## 6. Telperion statement layer
-Runs were from [Telperion checkout] with PYTHONPATH=src. No lean or lake was run. Lean is for the lead.
+No lean or lake was run.
 
 - **6.1 Arb winding (CERTIFIED, `telperion.arb_winding.rigorous_winding`, segment enclosure, prec 128; imported as a
   library; no CLI verb exists for custom functions).** Results are listed in §3, O9. JSON in `out/c4b_arb_certs_*.json`.
@@ -622,9 +622,8 @@ All under dq1/P2/.
 | `c6_thresholds.py` | small-theorem heights |
 | `c7_pole_break.py` | X ≈ t⁴ break |
 
-Outputs are in `out/`. Compute: ≤ 2 processes, each < 30 min, BLAS pinned to 1 thread.
-- Exception noted: the first c2 attempt imported scipy before pinning and ran multithreaded for 0.6 s before it crashed.
-  It was fixed and rerun.
+Outputs are in `out/`.
+- [internal operating detail omitted from this copy]
 
 ---
 
@@ -913,8 +912,7 @@ Im ρ₀ = c and β₀ − ½ ≥ η* such that every other zero within R of it 
   - A certificate at X ≥ 10⁷ over a window of width ≥ 1000 would exclude isolated zeros with β − ½ ≥ 0.458 at 10¹³. That
     beats the classical zero-free region (0.494) for isolated zeros only. It is of a different shape (local and
     isolation-conditional) and does not beat Vinogradov–Korobov in its own sense, since VK's region is unconditional.
-  - Cost of the X = 10⁷, W = 1000 certificate: about 79 000 s (≈ 22 h on one core; ~44 jobs of 30 minutes). It is
-    feasible as a batch, but not run.
+  - The X = 10⁷, W = 1000 certificate is feasible as a batch, but not run.
 - **Relation to MTY §10** (CITED-READ, pp. 25–26). MTY note that "if a new method was developed to exclude zeros in small
   finite regions at known locations within the critical strip, then immediate improvements to Theorem 1.1 are possible".
   Their regions sit at t ≈ exp(4·10⁴)–exp(5·10⁷), far beyond any slice certificate of this type. The connection is recorded,
@@ -953,7 +951,7 @@ Im ρ₀ = c and β₀ − ½ ≥ η* such that every other zero within R of it 
 | Cluster-proof M3 | OPEN; obstruction = (Reach) in local form | §10.3, §10.5 |
 
 **Most promising open workaround (updated).**
-1. Certify the slice at X = 10⁷ on a window of width ≥ 1000 above 3·10¹² (a ~22 h batch). Combine it with X1's all-g window
+1. Certify the slice at X = 10⁷ on a window of width ≥ 1000 above 3·10¹². Combine it with X1's all-g window
    at small L to attack the cluster clause. The isolated-zero exclusion then becomes an unconditional, local, Arb-certified
    statement that beats the classical region for isolated zeros.
 2. bb review order: Theorem M → Lemma D → M3-iso (§10.2) → §9.2 ladder.
@@ -1052,11 +1050,10 @@ The comparison is MTY's classical region at T₀: η ≤ 0.4940 (CITED-READ, Thm
 
 **Batch plan (ready: `c12_batch.py`, smoke-tested on X = 10⁴).**
 - X = 10⁷ on [10¹³, 10¹³ + 1000], in 67 chunks of 15 units.
-- Each chunk is about 1200 s against a budget of 1700 s, so every job stays under 30 minutes. At most 4 workers.
-- BLAS/OMP threads are pinned in the environment, and only flint is imported.
-- Each job writes a DONE file. The runner keeps `coverage_ledger.jsonl` and a merged `coverage_summary.json` with exact
+- [internal operating detail omitted from this copy]
+- The runner keeps `coverage_ledger.jsonl` and a merged `coverage_summary.json` with exact
   rational endpoints. Partial chunks are re-queued from their certified end.
-- Expected about 22 CPU-hours, about 6 h wall.
+- [internal operating detail omitted from this copy]
 
 ### 13.1 Post-review (bb, REVIEW_P2.md md5 af9bf132): fixes applied, and the run precondition met
 - **Fixes.**
@@ -1076,9 +1073,8 @@ The comparison is MTY's classical region at T₀: η ≤ 0.4940 (CITED-READ, Thm
 
 **Certificate (CERTIFIED, Arb; Telperion trust class, not Lean).** m_{10⁷}(t) > 0 for all t ∈ [10¹³, 10¹³ + 1000].
 - Method: §9.3, run by `c12_batch.py` → `c9_window_cert.py`.
-- 67 jobs of 15 units each, all CERTIFIED. Each job wrote a DONE file; the largest job took 1141 s (< 30 min). At most 4
-  workers ran at once.
-- 79 648 rigorous Taylor steps. 73 285 CPU-s in total (20.4 CPU-h). Wall time 19:26–00:38 EDT.
+- 67 jobs of 15 units each, all CERTIFIED.
+- 79 648 rigorous Taylor steps.
 - Certified floor min over all chunks: m ≥ 0.426 (the floor is 0.1 × the smallest grid lower bound).
 - Coverage ledger: `out/batch_X10000000_T1e+13/coverage_ledger.jsonl` (md5 ef58bcfb). Merged summary:
   `coverage_summary.json` (md5 d584eded), interval [10000000000000, 10000000001000] exact, complete = True.

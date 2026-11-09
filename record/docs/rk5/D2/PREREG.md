@@ -101,5 +101,4 @@ substitute, stated). FAILS must be 0, or nothing is CERTIFIED.
 the χ-analogues (LLS, Graham–Ringrose, Montgomery) are conditional or realisation results too (FROM MEMORY, not load-bearing).
 
 ## 4. Budget and rules
-≤ 0.5 CPU-h, ≤ 4 workers, OPENBLAS/OMP/MKL threads = 1, venv314 python-flint. Write only in rk5/D2/. No git, no Lean, no
-subagents. Pre-edit copies of any memo revised after a report. (Derived sign lost) statement in the memo.
+≤ 0.5 CPU-h. No Lean. Pre-edit copies of any memo revised after a report. (Derived sign lost) statement in the memo.

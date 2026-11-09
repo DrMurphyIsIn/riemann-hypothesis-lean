@@ -57,30 +57,30 @@ source = "hodge1/gates/gate0.md §Value of the GO target (C's caveat, accepted)"
 
 [[evidence]]
 path = "hodge1/A/literature_map.md"
-md5_published = "9e4d69947c7c8c78f89ddbd86b6217d7"
+md5_published = "8a6dc7535bc3d6c43ced557694c7c5fc"
 md5_original = "a130004d495136a93b09ea8ecb1c0228"
 
 [[evidence]]
 path = "hodge1/B/structure.md"
-md5_published = "015853e7f41bf92c281de78f22e2c503"
+md5_published = "fb73bba8cc62a93099464502b73e7528"
 md5_original = "20920b098bd9dfbf6ae5b58e2ce30ec9"
 
 [[evidence]]
 path = "hodge1/C/verdicts.md"
-md5_published = "1c337e5b988d7bb2fb93a6a405b3fe83"
+md5_published = "a1401358ed173707bb769ced2edfc065"
 md5_original = "2a68bf24aa5820e819c9bb76a410e9d5"
 
 [[evidence]]
 path = "hodge1/D/design.md"
-md5_published = "758e63ecb1b0bfd9b0e219e6c9c12d23"
+md5_published = "b96faac6613bd9a6be924475fead1663"
 md5_original = "c9789cd9eb33ce110b5620a8053d951e"
 
 [[evidence]]
 path = "hodge1/PLAN.md"
-md5_published = "58e479a8d002bdf273664b55d2b343e5"
+md5_published = "b52177563897d593509a5e5de6de71bc"
 md5_original = "5e8ddc03f9e56bd044299e8efdfbe12a"
 
 [[evidence]]
 path = "hodge1/gates/gate0.md"
-md5_published = "941c81574d6f566388ef56f00b6aaf60"
+md5_published = "2a24992a805b80ef8fcc495ec4fe3587"
 md5_original = "26b2d21388598f0fdf4c52b625f1871c"

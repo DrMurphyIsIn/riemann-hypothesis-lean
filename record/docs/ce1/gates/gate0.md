@@ -4,7 +4,7 @@ conjecture1_proved = False. All the work is AI work. The results were produced i
 (the "Riemann contrarian session"), relayed by the user (RELAY_RECORD_2026-10-19.md 467e8b15, with Notes 1-3: ce1_text.tgz 536e45a8, ce1_relay.tgz
 138deb2b, both confirmed by the user against that session's transcript; nothing pushed, confirmed by the user); bb did not see them
 produced. Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs. Nothing here disproves or proves RH, and
-finding no counterexample is not evidence for RH beyond what is certified. Nothing in CE-1 leaves the team without the user's word.
+finding no counterexample is not evidence for RH beyond what is certified.
 
 ## Verdict
 
@@ -22,7 +22,7 @@ KT-CE1 v2 = CE-1 PLAN.md §3 as amended by Addendum 1 (in force by Addendum 2, u
 **Stop rule (KT-CE1 §3, verbatim):**
 
 > **Stop rule.** The round stops at its gate when A1 has stated B (or what blocked it), A2 has certified its production window or
-> located the failure, and A3 has filled its table — or earlier, at a claimed C1/C2, which stops everything and goes to the user.
+> located the failure, and A3 has filled its table — or earlier, at a claimed C1/C2, which stops everything.
 
 **Clause that fired:** the first: A1 stated B, A2 certified its production window (reproduced by bb, item 5), A3 filled its table. No C1/C2.
 
@@ -123,7 +123,7 @@ For C3 (the window) and C4 (B); no C1 or C2 was claimed, so items 4 and 7's esca
   bb's own harness certifies cal_odl, and bb's own exact comparison against zeros6 fetched from Odlyzko's site AGREES). This is a
   calibration, not a second certificate; Odlyzko's ±4e-9 accuracy is his own statement. Odlyzko's '10^12' table (zeros3) sits at
   t ≈ 2.68·10^11, so no published table could calibrate the 10^12 window.
-- **F4 (to the user first; not to leave the team):** in arXiv v2 of Yang's paper the proof of Cor. 1.2 does not cover
+- **F4:** in arXiv v2 of Yang's paper the proof of Cor. 1.2 does not cover
   log γ ∈ (45.594, 50.132), where (1.6) is wider than (1.3) and (1.4) but the proof says it "follows from (1.4)". On that sub-range
   B's δ is taken as max(classical, Korobov–Vinogradov), both refereed; since K < C there, δ is the classical width, giving up at most 2.42% relative against Yang's (at
   log γ ≈ 50.1325; 0.79% at 47, 2.36% at 50; bb's Arb arithmetic), and nothing at H0

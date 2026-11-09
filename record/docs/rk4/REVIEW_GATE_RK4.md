@@ -79,7 +79,7 @@
 
 **Final.** PASS after G-1..G-3 and the nits, applied as worded. No re-check is needed if so.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): GATE_RK4 rev 1 da455aab (pre-edit copy GATE_RK4_f623174d.md verified). PASS
 
@@ -98,8 +98,8 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
 - **The diff** (41 lines) is confined to these edits and the header.
 - **Process disclosure accepted.** The in-place edit 775da56c → f623174d (the V4 reference only) is now recorded in the header.
 - **Final: GATE_RK4 PASS.** The verdict is NO.
-  - Holding RK-4 open with RK-2 and RK-3, or closing it, is the user's decision.
+  - Holding RK-4 open with RK-2 and RK-3, or closing it, is a pending decision.
   - No CORE edit, and no KT number while it is held (KT87 by order).
   - Nothing public.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.

@@ -11,4 +11,4 @@ Change (planning only; Theorem RK holds for every design satisfying (H1)-(H3), s
 the member designs in decreasing N_cut and keeps the first for which rk_fz prep accepts beta > 0 with the common lambda and A; if none
 does, both members are reported FAIL at "C4 beta <= 0" (label INCOMPLETE-ON-K), never PASS. Completed jobs are re-used from their
 directories (identical design choice, lambda and A). Also recorded (planning only): from the third job on, the design grid was reduced
-from eps {0.15, 0.2, 0.3, 0.4} x bk {10, 15, 20, 30} to {0.2, 0.4} x {10, 20} for wall time (each full-grid design took ~2 min).
+from eps {0.15, 0.2, 0.3, 0.4} x bk {10, 15, 20, 30} to {0.2, 0.4} x {10, 20} to save time.

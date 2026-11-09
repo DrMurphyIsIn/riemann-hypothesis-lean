@@ -39,7 +39,7 @@ positive. Conditions:
 
 - Folding in H_lead with p_ni (least NON-inert prime, bb's pre-flag) before T2 runs is right. Register it in the same AMEND, before
   any T2 run.
-- **A STOP was triggered by a registered rule.** Resuming is the lead's authorisation. The user should see the STOP and its diagnosis
+- **A STOP was triggered by a registered rule.** Resuming is the lead's authorisation. The STOP and its diagnosis belong
   in the round report, whatever the rerun's outcome.
 
 AI review by bb, NOT an operator read-back.

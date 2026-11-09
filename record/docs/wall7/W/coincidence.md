@@ -610,6 +610,5 @@ near-coincidence input gives the Λ ≥ 0 direction, which is proved and is not 
 | project nodes 0 ≤ Λ ≤ 0.2811857 | KERNEL per the project's memory index; not re-verified in this track |
 
 Scripts: `W/w_gue_thresholds.py` (numpy only; Gaudin via Bornemann quadrature re-implemented, independent of
-Q3's q3lib and of T's gaudin.py), `W/w_lehmer_csv.py` (python-flint 0.6.0 acb.zeta_zeros, 14000 zeros, 53 s;
-BLAS pinned to one thread). No Lean was written or built. No git operations. No edits outside `wall7/W/`.
+Q3's q3lib and of T's gaudin.py), `W/w_lehmer_csv.py` (python-flint 0.6.0 acb.zeta_zeros, 14000 zeros). No Lean was written or built.
 Sources with URLs: `W/SOURCES.md`.

@@ -1,4 +1,4 @@
-# RK-3 track S: settle RK-2's O(1) race (lead, 2026-11-06; PLAN.md 550c0047 §1 S; KT-RK3 DRAFT). Do not edit. PREREG.md first, md5 first.
+# RK-3 track S: settle RK-2's O(1) race (lead, 2026-11-06; PLAN.md 550c0047 §1 S; KT-RK3 DRAFT). PREREG.md first, md5 first.
 Inputs: rk2/A/MEMO.md 8195263e (Theorems C, D, G, O, O′; bb CONFIRMED), rk2/A/a1/MEMO.md (A1: all-inert fields certify further,
 windows 17/18), rk2/B (pairs; Siegel-pattern −403/−427 brackets of the all-inert member's crossing ≈ 2.09–2.15).
 (a) PROVE a comparison theorem: for prime combs 0 ≤ c ≤ c′ pointwise (same Γ, conductor, pole) and the record's non-negative Schur

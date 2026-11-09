@@ -43,4 +43,4 @@ For every file, the paper (v2.31, main.tex fceeffe1) and the Zenodo record match
 
 Not part of this check:
 - verify.yml's first run (manual-only; the paper says it "had not been run at the time of this version");
-- the Telperion island replays (assignment #16, not relayed; it waits on the user).
+- the Telperion island replays (assignment #16, not relayed; pending).

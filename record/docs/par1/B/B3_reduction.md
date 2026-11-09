@@ -2,7 +2,7 @@
 
 conjecture1_proved = False. AI work. bb's REVIEW_B3 (fc9fd7d6): the mathematics is RIGHT; PASS after E1–E4 and N1, applied in this
 rev 2 (pre-edit copy B3_reduction_pre_rev2_3b24673c.md). Nothing here is progress on RH. KT-PAR1 v3 IN FORCE with Clarifications 1 and
-1a (PLAN 98048aba). This is the lead's B3 draft, written before the subagent reset. Labels: CITED-READ (TTY = arXiv:2501.16779,
+1a (PLAN 98048aba). This is the lead's B3 draft, written by the lead. Labels: CITED-READ (TTY = arXiv:2501.16779,
 lv1/L0/papers/2501.16779.txt, line numbers), PROVED (short derivations here, from the cited statements), RECORDED (M1 target), PROPOSED.
 
 ## 1. The reduction

@@ -29,7 +29,7 @@ NOT read or used: lv1/V0/, the Lewko repository.
 Scripts and outputs (all under lv1/L1/out/; md5 first 8 hex):
   lv_map.py 54b36f85 -> lv_map.out cf44e7a3   (exact rational map; Fractions only)
   lv_extra.py 60a443c0 -> lv_extra.out ae028874 (exact side facts F1-F3)
-  lv_examples.py 1403c6d2 -> lv_examples.jsonl 10431926 (3150 rows; 450 tasks; BLAS pinned to 1 thread, verified with ps -M: 2 threads per worker)
+  lv_examples.py 1403c6d2 -> lv_examples.jsonl 10431926 (3150 rows; 450 tasks)
   lv_analyze.py a1112476 -> lv_analyze.out d676adc9 (N-scaling and energy tables); lv_tail.out b6b4426b (value-distribution tails)
 Python: /usr/bin/python3 3.9.6, numpy 1.23.5. No Lean, no git.
 

@@ -271,5 +271,5 @@ non-existent curve), 3 (curve pair), 4, 5a, 5b-curve pass — recorded on paper;
 ## 9. Files
 
 E/lemma_z.md (rev. 3); E/out/lemma_z_pre_rev3.md (rev. 2, cd54ea27); E/out/lemma_z_pre_rev2.md (rev. 1, 9b52f4a0);
-E/out/lemma_z_checks.py → .txt, .json (§7a exact enumeration and §8 Chebyshev added in rev. 3; ~1 s);
+E/out/lemma_z_checks.py → .txt, .json (§7a exact enumeration and §8 Chebyshev added in rev. 3);
 E/out/sources/bombieri_430.pdf (Numdam SB_1972-1973__15__234_0), bombieri_430.txt (OCR, formulas lost), bomb-2..8.png.

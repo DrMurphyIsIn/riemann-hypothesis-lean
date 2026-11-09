@@ -255,7 +255,7 @@ of F_m, and says nothing about poles.
 ### Q-B result (COMPUTED, `position_twist.py` → `out/pt_*X1e+09.json`, `out/pt_lane*.log`)
 
 Sieve to 10^9. The generalized integers n′ = n·e^{Δ(n)} are computed exactly, sorted, and counted for
-x ≤ X·e^{min Δ} (≈ 5.6–8.5·10^8). A is the exact residue with the closed-form tail. BLAS is pinned, two lanes, swap 0.
+x ≤ X·e^{min Δ} (≈ 5.6–8.5·10^8). A is the exact residue with the closed-form tail.
 
 | object | γ0 | sup\|N−Ax\|/x^{1/2}, blocks 2^15…2^29 | RMS / sup slope (2^22+) | M_P slope | reading |
 |---|---|---|---|---|---|

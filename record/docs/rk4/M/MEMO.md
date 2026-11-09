@@ -83,7 +83,7 @@ COMPUTED · FROM MEMORY (never load-bearing). Frames (KT 0a): **(A)** window fra
    - Degree-1 no-go **PASS**: P = 1 + cos θ excludes nothing.
    - P3 (Liouville member sharp to 1/16) **MISS** (§4).
 7. **Live gain for M1 (amendment item 6): NONE unconditional.** The STOPPED H-D item is bb's to check first.
-8. **Cost:** all runs < 10 CPU-s (Arb). Outputs 1.7 MB. No process left running. 44 GB free.
+8. **Cost:** far inside the registered budget (Arb).
 
 ---
 
@@ -363,7 +363,7 @@ a_1/(σ − β) ≤ a_0/(σ − 1) + (A/2)log T + O(1).
 | 4b | §7 |
 | 5 / 5a / 5b | Closure (i): DH fails by name (FC-DH). EP5/EPQ2 fail Λ ≥ 0 / prime-power support (as H0 §8). TW, G, BDR/PT2 fail at the explicit formula. Weng W has no Euler product, so out of class. (iv)/(v) n/a. 5a: §6 table. 5b: frame (B) DMV-capped |
 | 6 / 6a | Consistent with classical and VK: nothing unconditional. Ω: GS refs/math_0501232.txt :11–12 (Levinson, improving Littlewood: \|ζ(1+it)\| ≥ e^γ log₂t + O(1) i.o., unconditional) is consistent with everything here, and no claim is drawn from it (bb K-6). AH: no correlation statistic. (Phase): M-S is analogous. (Reach): no exclusion is claimed, so not used |
-| 7 Governance | Unreviewed. bb to check, and to check the STOPPED H-D item before anything is written as a finding. Nothing leaves the team |
+| 7 Governance | Unreviewed. bb to check, and to check the STOPPED H-D item before anything is written as a finding. |
 
 **Gate (M0): NO.**
 - Early stop (a) REACHED in both frames:
@@ -428,8 +428,7 @@ a_1/(σ − β) ≤ a_0/(σ − 1) + (A/2)log T + O(1).
   - DONE files for each stage.
 - **Sources (refs/):** 1410.3926 (MT), 2212.06867 (MTY), math_0501232 (GS), as PDF + pdftotext. Bellotti and BDV were read from
   wall3/P/refs and wall9/P/out/refs.
-- **Environment:** python-flint 0.9.0 ([local venv]), prec 160, BLAS/OMP/MKL threads 1, ≤ 3 concurrent workers. Total
-  under 10 CPU-s. No process left running.
+- **Environment:** python-flint 0.9.0 ([local venv]), prec 160.
 
 ## 12a. I_s correction: every number that moved (rev 3)
 

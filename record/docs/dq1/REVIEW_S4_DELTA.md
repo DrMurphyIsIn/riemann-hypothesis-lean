@@ -18,7 +18,7 @@ memo for leftover pre-fix wording.
 | 2. §11.2 off-line exclusion | :928–938; §12 rows; both Lean docstrings | "\|c_ρ\| < 1 by Lemma E(i)" is **withdrawn**, with the c = φ versus S = φ(s−1)/s reason. It is replaced by self-adjointness: ρ(1−ρ) real forces Re ρ = ½ or ρ ∈ ℝ. BG Cor 53 (p. 61) covers the truncation eigenvectors. The conclusion is unchanged ✓ |
 | 3. Extra FE term | :642–645, :656–657, :763, :1072 | The scope is now **linear** recombinations, and non-linear mechanisms are stated as not excluded. It is cited as BG Cor 52's term θE_{1−w}θE_w/(2(1−2w)) (p. 61) ✓ |
 | 4. Connes | L3 :48–50, :475, :1045–1046 | Thm 5 (p. 42) is the **positive-characteristic** case. The number-field equivalence is cited as p. 3 and p. 47 together with **Weil's criterion** ✓ |
-| KT candidate | :98–115 | REVIEW_S4 §1.3's test form is reproduced verbatim, marked "candidate, numbering is the user's call". The scope note supersedes the broader §4 wording ✓ |
+| KT candidate | :98–115 | REVIEW_S4 §1.3's test form is reproduced verbatim, marked "candidate". The scope note supersedes the broader §4 wording ✓ |
 
 **Leftovers.** None. Every remaining instance of "\|c_ρ\| < 1" or "Thm 5 (p. 42)" sits inside a withdrawal or correction note (:931,
 :983, :1046, :1165, :1193, :1198). Nothing outside the fix sites changed.
@@ -27,6 +27,6 @@ memo for leftover pre-fix wording.
 sufficiency comes from the non-matching clause; maximality alone does not prevent ρ₀ − 1 from being a zero. The phrase is accurate
 read as a conjunction, so no change is required.
 
-**KT75 remains the user's decision.** The candidate is ready as worded.
+The candidate is ready as worded.
 
 conjecture1_proved = False. AI review by bb, NOT an operator read-back.

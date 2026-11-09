@@ -66,4 +66,4 @@ in track habiro's harness, not here. The track's deliverable is structural (latt
 
 python-flint 0.9.0 (venv314), exact fmpz/fmpq for Grams, resultants and discriminants; Arb (acb/arb) for theta sums with a
 rigorous tail bound; eigenvalue computations for P5 are COMPUTED (mpmath/numpy), the sign of the witness in P5 is CERTIFIED
-(exact integer combination of log 2, log 3 evaluated in Arb). Single process, < 1 CPU-h.
+(exact integer combination of log 2, log 3 evaluated in Arb). < 1 CPU-h.

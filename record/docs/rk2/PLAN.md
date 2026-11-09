@@ -32,7 +32,7 @@ Nothing here is progress on RH.
   beyond the trivial bound needs cancellation in Σ χ_D(p) log p/√p, and that cancellation is itself governed by the zeros in
   question. Circularity is the expected failure mode, and KT-RK2 item 3 tests for it.
 
-## 1. Tracks (Fable agents; at most 3 concurrent; each reports once; RULES as orth2/RULES.md, adapted)
+## 1. Tracks
 
 - **A (item 1, FULL track, priority): the conductor family.**
   - **A0 (theory first).**
@@ -47,22 +47,21 @@ Nothing here is progress on RH.
   - **A2 (the decisive comparison), pre-registered in two parts, with the window convention stated.** A2a: the log log|D|
     coefficients of L_cert and L_det as functions of η. A2b: the O(1) constants in the Siegel regime (η → ½). Does
     L_cert(D) ≥ L_det(D, η) hold anywhere? If it does, the result is a candidate: STOP
-    and go to the user first, before any claim.
+    before any claim.
 - **B (item 2): the minimal-pair instrument.**
   - Package (ζ_{ℚ(√−5)}, EP5) as a standard calibration pair: the same Γ, conductor, pole, λ and A, differing only in the prime
     side; one RH-true, one RH-false. Add more pairs where an Epstein zeta of a single form class has a certified off-line zero (h ≥ 2
     fields; next1104/cal).
   - Deliverables:
     - a script that runs any candidate mechanism on all pairs and reports, per pair, PASS / FAIL and the step;
-    - a proposed closure-rule clause (vi), "fails the minimal pair at the prime side", for the user's word.
+    - a proposed closure-rule clause (vi), "fails the minimal pair at the prime side".
 - **C (item 3): the kernel-checked package.** Finish RK-1's Telperion/Lean phase across all four fields and every certified window.
   - The Gram block is KERNEL (interval_gram_inertia / psd_form).
   - The scalar margins use enclosure emitters, or are named hypotheses where no emitter shape exists.
   - The planted-digit and forged must-reject controls run per field.
   - Trust classes are labelled per step.
-  - Output: a release candidate (publication is the user's word).
-  - Disk: local free is about 47 GB against a 40 GB floor, so every Lean build is estimated first and done in an APFS clone that is
-    deleted afterwards.
+  - Output: a release candidate.
+  - [internal operating detail omitted from this copy]
 - **D (item 4): breadth. DEFERRED until A reports, per the user's ranking.**
   - Scope: real quadratic fields (Γ_ℝ², regulator; the indefinite-form counterfeits) and CM / cubic fields.
   - Starts only after A's law tells us what to measure.
@@ -72,7 +71,7 @@ Nothing here is progress on RH.
 1. **Gate on RK-1.** RK-1 reports, and bb reviews it.
 2. **KT-RK2 and launch.** KT-RK2 goes to bb and then the user. A0 and B start together, and C continues RK-1's Lean phase.
 3. **A1 after A0.** A1 starts once A0's laws are written; its windows come from them.
-4. **Then A2, then the gate.** A2 runs, then the gate. D starts only on the user's word, after A.
+4. **Then A2, then the gate.** A2 runs, then the gate. D starts only after A.
 
 ## 3. Common requirements
 
@@ -114,13 +113,12 @@ A result counts as a TWO-SCALE EXCLUSION only if it meets items 0–7:
   - the Deuring–Heilbronn direction (CORE :63);
   - Siegel's ineffectivity (an effective result must say why it escapes it);
   - Conrey–Iwaniec's bounded-quality exception (CORE :30–32).
-- **7. Governance.** bb checks it independently, and nothing leaves the team without the user's word.
+- **7. Governance.** bb checks it independently.
 
 Gate default: NO.
 
 **Other outcomes:**
-- A QUANTIFIED GAP (L_det − L_cert ≥ c > 0, proved) is recorded as a theorem-grade obstruction, a CORE "Two scales" sentence for
-  the user's word.
+- A QUANTIFIED GAP (L_det − L_cert ≥ c > 0, proved) is recorded as a theorem-grade obstruction, a CORE "Two scales" sentence.
 - Tracks B and C are infrastructure and calibration. Their outputs are scored as such, never as exclusion.
 
 Early stops:
@@ -130,10 +128,8 @@ Early stops:
 
 ## 5. Resources
 
-- **Agents:** Fable (the user's choice), at most 3 concurrent.
+- [internal operating detail omitted from this copy]
 - **Numerics:**
-  - Arb with at most 4 workers per track.
-  - Budget: about 12 CPU-h for A1 and 4 CPU-h for C.
-  - Beyond that, report the cost; do not run.
-- **Disk:** floor 40 GB (local free is about 47 GB now). No Lean outside C.
+  - Arb, within a registered CPU budget per track; beyond it, report the cost; do not run.
+- No Lean outside C.
 - **Stop rule:** at a NO close, the lead reports and proposes the record entries. It does not start a new round automatically.

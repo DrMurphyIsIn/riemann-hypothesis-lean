@@ -49,4 +49,4 @@ N3. Scope wording: the node statements bound the contour-integral remainder rsRe
 N4. Mirror drift: ANDDefsRS duplicates island definitions; a cheap CI check (whitespace-normalised compare) would catch drift earlier.
 
 Not checked (no toolchain): kernel replay; Comparator second-kernel runs on the draft nodes; the Phase 3b hw measurement data.
-Recording this read-back into the nodes' [readback] blocks needs the user's word in the lead's session.
+[internal operating detail omitted from this copy]

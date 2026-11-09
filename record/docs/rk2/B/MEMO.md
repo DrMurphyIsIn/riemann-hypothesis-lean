@@ -9,7 +9,7 @@ Binding files (md5): PREREG_LEAD c16a03e2 (lead); PREREG 62a6aadd (13:43:49, bef
 AMEND1 447770f8 (certifier method; before any deciding run); AMEND2 ca6f2e95 (real-zero extension; post-observation, disclosed);
 AMEND3 2ed254b5 (witness precision; post-observation of uncertified balls, nothing decided); AMEND4 770eabf3 (window implementation
 and cost rule; before any WINDOW run); AMEND5 ada39445 (design fallback after one crash; planning only). Every md5 was sent to the
-lead by SendMessage; PREREG, AMEND1, AMEND2 and AMEND4 before the runs they govern, AMEND3 and AMEND5 seconds after launching the
+lead; PREREG, AMEND1, AMEND2 and AMEND4 before the runs they govern, AMEND3 and AMEND5 seconds after launching the
 re-runs (their mtimes precede the runs). Timing evidence is file mtime.
 
 Labels: PROVED (argued here, unaudited); CITED-RECORD (file:line, md5); COMPUTED (float, uncertified); CERTIFIED (python-flint 0.9.0
@@ -47,8 +47,8 @@ Arb balls, both sides of every inequality); FROM MEMORY (never load-bearing). No
    403/427 must stop below those upper ends. These are certified TWO-SIDED brackets for the crossing of ONE pattern member (all-inert)
    at ℓ = log|D| ≈ 6, not the pattern-min ceiling: A0's all-split witness is already indefinite by L ≈ 1.75 at ℓ ≈ 6 (bb
    REVIEW_RK2_B R-1), so the pattern-min L_cert(403) ≲ 1.75 (§5).
-5. **Proposed clause (vi)** for the user's word: §6.
-6. **Cost:** about 2.4 CPU-h of the 4 (§8). No track-B process left running; outputs about 7 MB.
+5. **Proposed clause (vi):** §6.
+6. **Cost:** within the registered budget (§8).
 
 ---
 
@@ -253,10 +253,8 @@ no sign, so (i)/(ii) do not apply to it; EULER is the (i)-type object (a multipl
 
 ## 8. Cost
 
-D1 zeros ≈ 0.1 CPU-h; D2 witnesses ≈ 0.26 CPU-h (incl. the failed prec-512 pass); ZERO 0.25 CPU-h (896 s); WINDOW ≈ 1.7 CPU-h
-(three passes: ~0.15 h killed for the design grid, 3824 s, 1733 s user; designs and the AMEND5 re-preparation dominate); replay and
-development checks ≈ 0.05 CPU-h. Total ≈ 2.4 CPU-h of 4 (from /usr/bin/time in out/*.log and job logs). Peak 4 worker processes. Disk: out/ ≈ 7 MB
-(heads deleted after each run); free 47 GB at start and end.
+All stages, including the failed prec-512 pass and the killed design-grid pass, stayed within the registered budget
+(from out/*.log and job logs); WINDOW's designs and the AMEND5 re-preparation dominate.
 
 ## 9. OPEN
 
@@ -268,7 +266,7 @@ development checks ≈ 0.05 CPU-h. Total ≈ 2.4 CPU-h of 4 (from /usr/bin/time 
    serve instead — for A to decide.
 5. The pattern-min L_cert curve itself (A's (3b) optimisation): §5 gives two certified brackets for the all-inert member only; the
    class ceiling is set by the all-split pattern (A0, L ≲ 1.75 at ℓ ≈ 6).
-6. bb review done (20617d61); nothing leaves the team without the user's word.
+6. bb review done (20617d61).
 
 ## 10. Files
 

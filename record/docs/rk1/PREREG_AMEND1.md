@@ -1,4 +1,4 @@
-# RK-1 PREREG_AMEND1 (track agent, successor to the stalled agent; 2026-11-06, written before any run it governs)
+# RK-1 PREREG_AMEND1 (track agent; 2026-11-06, written before any run it governs)
 
 conjecture1_proved = False. PREREG_LEAD.md (31ff233c) and PREREG.md (c475c357) are unchanged and binding. This file adds one
 design-rule change, two clarifications and two disclosures. Nothing below changes a prediction.

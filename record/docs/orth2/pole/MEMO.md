@@ -198,7 +198,7 @@ COMPUTED scans (non-deciding except C5):
 - θ-dependence at β = 1/2: negative for θ ∈ {0.1, 0.25, 0.5} (from x ≈ 0.62–1.03), positive for θ ≥ 1, as Lemma S predicts.
 - **DH's P4 kernel** (record definition, calzoo.py:10–11): positive on (0, 9) for θ = 1, 2, 3, even though λ_DH(3) < 0.
 
-Cost: about 0.15 CPU-h of the 8 CPU-h budget (Arb run 115 s wall × 4 workers; scans a few CPU-min). Peak disk use under 10 MB; free disk 41 GB.
+[internal operating detail omitted from this copy]
 
 Files (md5, first 8): PREREG.md 2e5fead0; scan.py 8f1a673f; scan_ext.py 3fa36f4c; scan_dh.py dc9cc621; certify.py af56f538; certify_c2b.py 94210751; certify_closed.py f35edcd5; certify_closed2.py 9403b0c6; certify_out.json 1b34107d; certify_c2b_out.json b0ad6a12; certify_closed_out.json 79855800; certify_closed2_out.json 4bc64f50; certify_run.log ede593d1; scan_ext.log 55c96726; scan_dh9.log 0187e671; scan_C5.npy 90750342.
 

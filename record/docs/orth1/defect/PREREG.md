@@ -35,7 +35,7 @@ conjecture1_proved = False. Nothing here is progress on RH. Mode: theory first; 
   Λ(e/d)(e/d)^{−1/2}·[e/d = p^{±k}]. Both will be used; the verdict is stated for both.
 - "Forced" vs "posited": a defect is FORCED if the structure (geometry: a polarisation, a Green's function, a model) determines
   the measure and the defect follows; POSITED if the measure or weights are free (KT1).
-- Labels per RULES. Arb = python-flint 0.9.0 ([local venv]), 1 process, OPENBLAS/OMP/MKL threads = 1.
+- Labels per RULES. Arb = python-flint 0.9.0.
 
 ## 1. Predictions (theory; each with its falsifier)
 

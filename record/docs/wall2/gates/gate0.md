@@ -1,4 +1,4 @@
-# WALL-2 Gate 0 (lead, session e4), 2026-10-14. Reviewed by bb (fixes G1–G4 applied); all seven tracks reviewed
+# WALL-2 Gate 0 (lead), 2026-10-14. Reviewed by bb (fixes G1–G4 applied); all seven tracks reviewed
 
 conjecture1_proved = False. All the work is AI work.
 - Every track was independently reviewed by session bb, and its corrections are applied.
@@ -63,10 +63,10 @@ strength. (The earlier inference "Selberg zeta ⇒ integrality" is withdrawn as 
 - **PR #739 (8a278b28b).** The old Báez-Duarte family is not an RH criterion (d² ≥ 1/2 − (ln 2)²). It now uses
   Bagchi's g_k.
 - **Open:**
-  - Zenodo: the Newman/QRH deposits are NOT affected (newman-v1.x and qrh-liu-v1.1.0 are Arda git tags only). The affected deposits are riemann-hypothesis-lean v1.0.0 and v1.0.1 (concept 10.5281/zenodo.23352050); a v1.0.2 sync, with a CHANGELOG note and any staged arXiv build moved to v1.0.2, is the user's call;
+  - Zenodo: the Newman/QRH deposits are NOT affected (newman-v1.x and qrh-liu-v1.1.0 are Arda git tags only). The affected deposits are riemann-hypothesis-lean v1.0.0 and v1.0.1 (concept 10.5281/zenodo.23352050); a v1.0.2 sync, with a CHANGELOG note and any staged arXiv build moved to v1.0.2, is open;
   - the TELPERION_REQUIRE_FLINT CI hardening;
   - li_rung_certificate's provenance gap;
   - wall2/telperion-fakes is unpushed.
 
 ## Paper v1.2 change list
-See obstruction/V1.2_CHANGES.md. Releasing it is the user's call.
+See obstruction/V1.2_CHANGES.md.

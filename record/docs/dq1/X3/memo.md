@@ -314,7 +314,7 @@ At h = 1, identity (1) gives NC_{z_d} = Λ_K − CT_y **exactly**. Put g(s) := �
 and |NC| < |CT| ⇔ |g| < 1. For EP5 (y = √5), g = EP5(s)/(2ζ(2s)(1 + R)) − 1.
 
 Certificate (`x3_a1_rouche.py` defines g and the segment test; `x3_a1_edges.py` and `x3_a1_left.py` run it for d = 163 split
-into jobs under 30 minutes; `x3_a1_rouche.py EP5` runs EP5):
+into jobs; `x3_a1_rouche.py EP5` runs EP5):
 - For each axis-aligned boundary segment (midpoint m, half-length r, an Arb ball B covering it), the centred form
   sup_seg |g| ≤ |g(m)|⁺ + r·sup_B|g′| is computed from one `acb_series` jet on B. It uses `telperion.arb_winding.from_series`
   and the same ζ, Hurwitz-ζ and Γ series as §3.1.
@@ -637,7 +637,7 @@ KT17 row :144, RECORD, md5 5f218d29): X3 folded into (c), not numbered, with KT7
 
 What ran: Arb winding boxes through `telperion.arb_winding` (imported from `src`, pure Python +
 python-flint; it has no CLI verb, so it was imported exactly as S4's `s4_winding*.py` do), and one `telperion.cli prove`
-(`x3_prove_reduced.out`). No process named lean or lake was started (checked with pgrep after the `prove` run).
+(`x3_prove_reduced.out`). No lean or lake was started.
 
 ```lean
 import Mathlib
@@ -689,7 +689,7 @@ Arb-trust certificates produced here (python-flint, NOT Lean kernel): `x3_cert16
 CT_{√163/2} boxes and sign changes), `x3_cert_ep5.out` (EP5 against ℚ(√−19)), and `x3_a1_edge012.out`, `x3_a1_left_a.out`,
 `x3_a1_left_b.out` (d = 163) and `x3_a1_rouche_ep5.out` (EP5) (A1 boundary inequality and CT count; reruns printing the
 margin 1 − worst: `*_margin.out`, §3.2). bb checked all six rev-1 statements as TRUE as written; rev 2
-restates the two that encoded R1's slip, and makes no_offline_pairs carry its sign-change hypothesis explicitly. They are inputs to a leanlock build only through the existing
+restates the two that encoded R1's slip, and makes no_offline_pairs carry its sign-change hypothesis explicitly. They are inputs to a Lean build only through the existing
 WindingBoxZero emitter, which is the lead's call.
 
 ---
@@ -774,7 +774,6 @@ WindingBoxZero emitter, which is the lead's call.
 | **rev 2.1 (N-d):** x3_a1_left.py, x3_a1_edges.py, x3_a1_rouche.py now print 1 − worst | 6cf7cdc1dd8fcdf6afa569c130c7425b, 7093068b81a551900701cc5ce148f868, 7b7af3fd1ac501c42fdc237aa44a41aa |
 | x3_a1_left_a_margin.out, x3_a1_left_b_margin.out, x3_a1_edge012_margin.out, x3_a1_rouche_ep5_margin.out (reruns; same segment counts as the rev-2 runs) | 8c55ebee1e0ee0c5b3a6438577145bad, 7fda00a83918d19346d7a28807999459, 0cafbd082e97574101dfbbae8d5640a7, 6d41606448ad06afd56883064829e305 |
 
-Compute: every job on one core, with at most 2 concurrent, each under 30 minutes (perl alarm 1780 s). Nothing ran lean or lake.
-No git. Nothing was written outside X3/.
+Nothing ran lean or lake.
 
 conjecture1_proved = False. AI work; bb's review is an AI review, not an operator read-back.

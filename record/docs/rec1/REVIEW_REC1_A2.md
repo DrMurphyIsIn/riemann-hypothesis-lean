@@ -24,9 +24,9 @@ p3/runs, and wrote only there. I checked md5s and logs. No team file other than 
 - **Cosmetic.** cover_check prints the two boundary logarithms as the same float interval [35.013099999999994, …]. They differ by
   6·10⁻¹⁶, below float display. The comparison itself is exact (REVIEW_REC1_PLAN: e^{35.0131} = 1606926912624720.6998). Printing
   more digits would avoid the appearance of a tie.
-- a2_03's real time includes the ~3-day SIGSTOP pause. The counts and md5s are unaffected, as the 0-leftover, match=1 and C2
+- a2_03's run was paused once. The counts and md5s are unaffected, as the 0-leftover, match=1 and C2
   checks show.
 - **Scope.** This reproduces Jaswal's range (3) at N = 3000. The record bound needs N = 3500 across all four ranges, and
-  KT_REC1_v2 is not yet in force. Both need the user's go. Nothing leaves the team without the user's word.
+  KT_REC1_v2 is not yet in force.
 
 AI review by bb, NOT an operator read-back.

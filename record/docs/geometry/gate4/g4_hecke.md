@@ -212,7 +212,7 @@ kernel inside the definite part, and Burnol's log|η| at ∞. The obvious candid
 
 Both are SPECULATIVE as routes.
 
-**Citations.** Web-search quota was exhausted this session. Verified: Gross-Keating (Crossref: Invent. Math. 112,
+**Citations.** Verified: Gross-Keating (Crossref: Invent. Math. 112,
 225–245, 1993) and Kühn (Crossref: Crelle 2001, DOI 10.1515/crll.2001.043, title only); Lauter-Viray (arXiv abstract).
 Everything else (Gross-Zagier 1985, Colmez 1993, Nakkajima-Taguchi 1991, Faltings 1984, Hriljac 1985, Deligne 1974, Ihara
 1967, Hurwitz-Kronecker, Eichler-Selberg, Ramanujan 1916, Kudla) is cited from memory. The class-number relation,

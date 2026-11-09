@@ -233,7 +233,7 @@ Source: `review_obstruction/coauthor_check_rev3.md`. This is an accuracy check b
 
 ## Revision log, revision 5 (e9 independent review)
 
-Source: `[auditor's tree]/review_obstruction/REVIEW_obstruction_paper_2026-10-14.md`. This is an independent AI review by the formalization session (cross-session). Items touching Lean that session authored are marked [e9-authored] and are not independent of it. It is not human review. Lean names were re-verified on Arda origin/main 9d1c7afe6 after `git fetch` (in [Arda checkout]). The PDF rebuilt at 28 pages with no overfull boxes.
+Source: `[auditor's tree]/review_obstruction/REVIEW_obstruction_paper_2026-10-14.md`. This is an independent AI review by the formalization session (cross-session). Items touching Lean that session authored are marked [e9-authored] and are not independent of it. It is not human review. Lean names were re-verified on Arda origin/main 9d1c7afe6. The PDF rebuilt at 28 pages with no overfull boxes.
 
 | review item | change |
 |---|---|

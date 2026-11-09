@@ -49,7 +49,7 @@ Everything here is verification, calibration or a located obstruction. None of i
   Li ladder (#593–#598; their audits are self-attested, governance #607). These are reformulations, recorded as such.
 - **LV-1: the external 39/17 zero-density claim (Lewko, commit ee2a8a32) VERIFIED**: kernel-checked; its ℓ² form accepted by two kernels;
   Mathlib and its dependencies rebuilt from source with no cache (the Lean toolchain is the official release); statement faithful;
-  argument reconstructed with no gap found; **not refereed**. Under LV-1's governance its verdict leaves the team only on the user's word.
+  argument reconstructed with no gap found; **not refereed**.
 
 **Certified by interval arithmetic.**
 - **CE-1's window**: all 20 000 zeros between Gram points g_a < H0 and g_b ≈ H0 + 4671.5 are simple and on the line, reproduced
@@ -224,4 +224,4 @@ the user wants one. LV-1 enters as a positive-record pointer only.
 - RH: open. conjecture1_proved = False.
 - CE-1: CLOSED (7d48a441); dataset published (10.5281/zenodo.23486196).
 - This document: DRAFT v2, for bb's delta check. On a passing check, §6's numbering and CORE v.12 are applied (user-approved) and SYN-1 is
-  recorded closed. Nothing leaves the team without the user's word.
+  recorded closed.

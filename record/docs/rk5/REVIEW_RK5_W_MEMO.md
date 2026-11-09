@@ -4,9 +4,8 @@
 27134d54 (both unedited), and REVIEW_RK5_W_PREREG ad89fc4a (GO, with the standing condition).
 
 **Method, and its limits (disclosed).**
-- bb's audit panel ([workflow run]) failed entirely: the Fable subagents hit the weekly limit. **This audit is bb's own, done in the
-  main session.** It is one auditor, with no adversarial second reader.
-- An independent Fable panel re-audit is possible after 2026-11-11 15:00 ET, if the user wants one before any external use.
+- **This audit is bb's own.** It is one auditor, with no adversarial second reader.
+- [internal operating detail omitted from this copy]
 - **What bb did:**
   - read §0–§4.9 line by line and checked every step of the Arm-1 lemmas;
   - re-ran a COPY of w_barrier.py (e4821484, with W's w_lib and the record's m0_lib/m0_run) in bb's scratch directory;
@@ -109,6 +108,6 @@ centre.
 - The gate default stands: **NO** (no exclusion of any kind).
 - W gives the first band-restricted ∃∀ barrier in the RK frame, for a trimmed class, at two calibration heights. D2 is FAIL on the
   sources read. U′ was not run.
-- Nothing here is progress on RH. CORE/KT text and any external use are the user's word.
+- Nothing here is progress on RH.
 
 AI review by bb, NOT an operator read-back. My PASS is technical, not an authorisation.

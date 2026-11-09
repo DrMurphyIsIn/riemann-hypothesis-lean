@@ -114,4 +114,4 @@ My estimate is that a Viazovska-type certificate is **implausible in the interpo
 
 ## Files
 
-Code, data and logs are in `gate1/interp/`: `rv_basis.py`, `rv_weil.py`, the `t_*.py` validators, `brs_offline.py`, `out/rv_weil_N60_q4800.json`, `logs/`, and `lit/` (both papers). Reproduce with `rv_weil.py 60 2400 <c-list>`, `t_identity.py` and `brs_offline.py` under `[local engine dir]/venv/bin/python`, about 6 minutes, BLAS pinned to 1 thread. No Lean was run and no repository was modified.
+Code, data and logs are in `gate1/interp/`: `rv_basis.py`, `rv_weil.py`, the `t_*.py` validators, `brs_offline.py`, `out/rv_weil_N60_q4800.json`, `logs/`, and `lit/` (both papers). Reproduce with `rv_weil.py 60 2400 <c-list>`, `t_identity.py` and `brs_offline.py`. No Lean was run.

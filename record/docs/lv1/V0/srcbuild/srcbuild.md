@@ -28,7 +28,7 @@ copy made before section 9).
 
 OUTCOMES MATCH V0b, with the Mathlib cache removed from the trust base. Mathlib 065356127b1d and its seven
 built dependencies were compiled from git-fetched source by Lean v4.35.0-rc2 in a network-denied sandbox with every
-Lake and Mathlib cache mechanism disabled and checked (8930 jobs, 23 min); the repository at ee2a8a32 was then built
+Lake and Mathlib cache mechanism disabled and checked (8930 jobs); the repository at ee2a8a32 was then built
 against that tree (9762 jobs, 826 modules, 0 errors, the same four `sorry` stubs in its own Challenge.lean); V0b's
 bridge projects were rebuilt on it unchanged; and leanprover/comparator v4.35.0-rc2 with the Lean kernel AND nanoda
 accepted both blind challenges (blind 1 = the 39/17 bound, two variants; blind 2 = the DH lemma on (3/4, 1), two
@@ -99,7 +99,7 @@ How the three caches are excluded, each by a mechanism that is checked rather th
    `lake build` issued by this track's scripts passes --no-cache. (Comparator's internal `lake build` children and the
    `lake env lean` probe runs do not carry the flag; they inherit env.sh's variables because run_comparator.sh and the
    probe commands source env.sh, run network-denied, and operate on already-built trees.) Independently of the settings, the default LAKE_CACHE_DIR
-   ([local path]) does not exist on this machine (COMPUTED:
+   ([local path]) does not exist here (COMPUTED:
    `ls` fails), and [local path] does not exist, so there was nothing to consult.
 3. Reservoir / GitHub release downloads by lake (`--try-cache`, proofwidgets' release fetch). Network is denied
    by the sandbox for every lake command on the Lean sources (section 2).
@@ -130,7 +130,7 @@ Self-test, before any lake command [COMPUTED, logs/sandbox_selftest.log, 18:19:0
     curl https://github.com      -> (6) Could not resolve host, exit 6      curl http://1.1.1.1 -> (7) Failed to connect, exit 7
     control outside the sandbox  -> http 200
     write denied ("Operation not permitted", file absent afterwards) at: ~, [local path], lv1/V0/build,
-      L0's clone, [scratch directory] /private/tmp, [local path], and the default DARWIN_USER_TEMP_DIR
+      L0's clone, [scratch directory], the system temporary directory, [local path], and the default user temporary directory
     write allowed: srcbuild/sandbox_probe_ok ("ok"), [temp dir] ("ok")
     sandbox_net.sb: curl https://registry.npmjs.org/ -> http 200; write to ~ denied
     lake --version / lean --version run inside the profile; landrun-sbx passes --env, keeps `-- b`, curl inside exits 6
@@ -148,7 +148,7 @@ all equal to V0b's: BlindChallenge.lean 4cab7cec (= lv1/V0/blind/BlindChallenge.
 4b110d87, BridgeSolution.lean 9e244e88, BlindChallengeDH.lean 67c8df9d (= lv1/V0/blind2/BlindChallengeDH.lean),
 BlindChallengeDHTampered.lean b838a031, BridgeSolutionDH.lean 605e32ea, cfg_blind.json 40cf35f6,
 cfg_blind_tampered.json 01f51854, cfg_dh.json fe2573eb, cfg_dh_tampered.json acb87990, lakefile.toml 7a505431,
-lake-manifest.json 2664cf3d, lean-toolchain 1a78339d. The lakefile's `packagesDir = "../repo/lean/.lake/packages"`
+lake-manifest.json 2664cf3d, lean-toolchain 1a78339d. The lakefile's package directory setting
 and `[[require]] name = "math_collab" path = "../repo/lean"` are relative, so with bridge/ beside repo/ under
 srcbuild/ they resolve to the from-source tree without any edit (checked: `ls -d srcbuild/bridge/../repo/lean`).
 (The blind2 bridge was copied while V0b's own blind2 Comparator run was still in flight; its md5 is re-checked
@@ -164,8 +164,8 @@ bundle to be present. In V0b's tree the bundle came with the Mathlib cache. To f
 would need npm, I first ran, as the single step allowed network, from repo/lean/.lake/packages/proofwidgets
 (where proofwidgets is the root package, so errorOnBuild is unset):
 
-    ARDA_LEAN_SLOTS=1 leanlock.sh /usr/bin/time -l sandbox-exec -f sandbox_net.sb lake build --no-cache -v widgetJsAll
-    (network allowed, writes confined; npm_config_cache=srcbuild/npmcache)   18:21:55 UTC, queued ~14 min on leanlock
+    sandbox-exec -f sandbox_net.sb lake build --no-cache -v widgetJsAll
+    (network allowed, writes confined; npm_config_cache=srcbuild/npmcache)   18:21:55 UTC
 
 Result: `[5/6] Replayed proofwidgets/widgetPackageLock`, `[6/6] Replayed proofwidgets/widgetJsAll`. "Replayed"
 is Lake's word for "up to date; printing the stored log": the `trace:` lines that follow ("[third-party build path]>
@@ -183,34 +183,26 @@ proofwidgets/.lake/config/0/lakefile.olean (Lake's elaborated lakefile, the "ole
 ### 4.2 Stage 1, Mathlib from source [COMPUTED, logs/build_all.log lines 1-8955]
 
 build_all.sh, from repo/lean, env.sh in force (LAKE_CACHE_DIR= LAKE_NO_CACHE=true LAKE_ARTIFACT_CACHE=false
-LAKE_RESTORE_ARTIFACTS=false MATHLIB_CACHE_DIR=srcbuild/mathlibcache TMPDIR=[temp dir] LEAN_NUM_THREADS=16),
-guards passed (78 GB free, 1.5 GB swap):
+LAKE_RESTORE_ARTIFACTS=false MATHLIB_CACHE_DIR=srcbuild/mathlibcache TMPDIR=[temp dir]):
 
-    ARDA_LEAN_SLOTS=1 leanlock.sh /usr/bin/time -l sandbox-exec -f sandbox.sb lake build --no-cache @mathlib/Mathlib
+    sandbox-exec -f sandbox.sb lake build --no-cache @mathlib/Mathlib
 
-    START 18:40:56 UTC   END 19:04:13 UTC      Build completed successfully (8930 jobs).   EXIT=0
-    1396.55 real  18596.37 user  13592.87 sys  (wall 23 min 17 s)
-    maximum resident set size 2 828 058 624 (2.83 GB, largest child)   peak memory footprint 453 913 872
-    Mathlib .olean files produced: 8537;  .lake/packages/mathlib/.lake = 13 GB;  free disk after 65 GB; swap 1.5 GB
+    Build completed successfully (8930 jobs).   EXIT=0
+    Mathlib .olean files produced: 8537
 
-(A first launch at 18:39:12 failed in 0.03 s with "unknown short option '-j'": Lake 5.0 has no -j; the log is kept
-as logs/build_all_attempt1_badflag.log, nothing was built. Concurrency was then bounded with LEAN_NUM_THREADS=16,
-which the Lean runtime reads (the string is in libleanshared.dylib); the monitor saw 15 concurrent `lean` workers
-at 18:42, 18:52 and 19:02 and swap flat at 1517 MB throughout.) The 8930 jobs are Mathlib's 8537 modules plus the
+(A first launch at 18:39:12 failed with "unknown short option '-j'": Lake 5.0 has no -j; the log is kept
+as logs/build_all_attempt1_badflag.log, nothing was built.) The 8930 jobs are Mathlib's 8537 modules plus the
 dependencies batteries (192), aesop (132), Qq (14), proofwidgets (13), plausible (13), importGraph (10),
 LeanSearchClient (4) and their facets; every one printed `Built`, none `Replayed`, none fetched: `grep -c Replayed`
 = 0 over the whole log, no "download" line, 0 `error:` lines. Network was denied for the whole stage.
 
 ### 4.3 Stage 2, the repository against the from-source tree [COMPUTED, logs/build_all.log lines 8956-11081]
 
-    ARDA_LEAN_SLOTS=1 leanlock.sh /usr/bin/time -l sandbox-exec -f sandbox.sb lake build --no-cache \
+    sandbox-exec -f sandbox.sb lake build --no-cache \
         MathCollab GuthMaynard WeylPort Solution VerificationStatements Challenge     (V0b's six targets)
 
-    START 19:04:15 UTC   END 19:10:33 UTC      Build completed successfully (9762 jobs).   EXIT=0
-    378.63 real  3169.91 user  2199.28 sys     (wall 6 min 19 s;  V0b: 9762 jobs, 407.86 s)
-    maximum resident set size 4 932 567 040 (4.93 GB; V0b: 4 931 403 776)
-    project .olean files: 826 (= V0b's 826 = VERIFICATION.json project_modules);  repo/lean/.lake total 17 GB
-    free disk after 62 GB; swap 1.5 GB
+    Build completed successfully (9762 jobs).   EXIT=0
+    project .olean files: 826 (= V0b's 826 = VERIFICATION.json project_modules)
 
 Warnings: the same deprecated-import warnings in the vendored NativeSource files as V0b saw, and exactly four
 `declaration uses sorry`, at Challenge.lean:36, :42, :49, :57 (the repository's own challenge stubs; V0b: the same
@@ -229,7 +221,7 @@ Byte comparison (`cmp`) of every .olean under srcbuild/ with the file of the sam
 
 So all 8915 module oleans that V0b downloaded (its cache_get.log: "Decompressed 8915 file(s)"; = 8537 Mathlib + 378
 dependency modules, the files compared above) are, module for module, byte-identical to what Lean v4.35.0-rc2 produces
-from the pinned sources on this machine (Mathlib declares `platformIndependent := true`; here that is observed, not
+from the pinned sources here (Mathlib declares `platformIndependent := true`; here that is observed, not
 assumed). Inventory of V0b's downloads, corrected per bb's REVIEW_V0c (0bf720b7) item 2, which examined V0b's tree:
 8537 Mathlib + 186 dependency oleans (aesop, Qq, proofwidgets, plausible, importGraph, LeanSearchClient) came from
 cache.mathlib.org; batteries' 192 module oleans (plus runLinter.olean) came from a reservoir.lean-lang.org build.barrel
@@ -251,10 +243,10 @@ occurrences); `diff` output in the shell log.
 
 ### 6.1 Bridge build
 
-    cd srcbuild/bridge; ARDA_LEAN_SLOTS=1 leanlock.sh /usr/bin/time -l sandbox-exec -f sandbox.sb \
+    cd srcbuild/bridge; sandbox-exec -f sandbox.sb \
         lake build --no-cache BlindChallenge BlindChallengeTampered BridgeSolution BlindChallengeDH BlindChallengeDHTampered BridgeSolutionDH
 
-    19:14:46-19:16:06 UTC, Build completed successfully (9465 jobs), BRIDGE_BUILD_EXIT=0; oleans in bridge/ before: 0.
+    Build completed successfully (9465 jobs), BRIDGE_BUILD_EXIT=0; oleans in bridge/ before: 0.
     (This build's log has 229 `Replayed` lines: Lake re-printing the stored logs of repository modules built in stage 2 of
     this same tree, which the bridge imports. They are local, not cache; the "zero Replayed" of 4.2/4.3 and 9 Q1(d) refers
     to the stage 1 and stage 2 logs, where everything was compiled.)
@@ -263,32 +255,32 @@ occurrences); `diff` output in the shell log.
     'riemannZeta_zero_density_39_17_with_multiplicity' / '..._distinct' / 'riemannZeta_density_hypothesis_with_multiplicity' /
     '..._distinct' depends on axioms: [propext, Classical.choice, Quot.sound].
 
-### 6.2 Four Comparator runs (run_comparator.sh: COMPARATOR_LANDRUN = srcbuild/bin/landrun-sbx, lean4export and nanoda of 1.3,
-one leanlock slot each; the shim prints a `[landrun-sbx] sandbox-exec ...` line before each wrapped child: 5 per positive
+### 6.2 Four Comparator runs (run_comparator.sh: COMPARATOR_LANDRUN = srcbuild/bin/landrun-sbx, lean4export and nanoda of 1.3;
+the shim prints a `[landrun-sbx] sandbox-exec ...` line before each wrapped child: 5 per positive
 run (lake build challenge, lean4export challenge, lake build solution, lean4export solution, nanoda) and 4 per tampered run,
 which stops at the statement mismatch before nanoda. The Lean default-kernel replay runs inside Comparator's own process,
 which is not sandboxed, as in V0b.)
 
     blind 1 positive  cfg_blind.json     Building BlindChallenge (8932 jobs); Building BridgeSolution (9455 jobs);
                                          "nanoda kernel accepts the solution"; "Lean default kernel accepts the solution";
-                                         "Your solution is okay!"           227.44 s, 7.31 GB RSS, EXIT=0   19:16:07-19:19:55 UTC
-                                         (V0b: 244.17 s, 7.33 GB, EXIT=0)
+                                         "Your solution is okay!"           EXIT=0
+                                         (V0b: EXIT=0)
     blind 1 tampered  cfg_blind_tampered "uncaught exception: Challenge and solution theorem statement do not match:
-                                         'riemannZeta_zero_density_39_17_with_multiplicity'"   141.03 s, EXIT=1   19:19:55-19:22:17
-                                         (V0b: 135.20 s, EXIT=1)
+                                         'riemannZeta_zero_density_39_17_with_multiplicity'"   EXIT=1
+                                         (V0b: EXIT=1)
     blind 2 positive  cfg_dh.json        Building BlindChallengeDH (8932 jobs); Building BridgeSolutionDH (9065 jobs);
                                          nanoda accepts; Lean kernel accepts; "Your solution is okay!"
-                                                                            142.85 s, 6.31 GB RSS, EXIT=0   19:22:17-19:24:40
-                                         (V0b: 134.51 s, 6.31 GB, EXIT=0)
+                                                                            EXIT=0
+                                         (V0b: EXIT=0)
     blind 2 tampered  cfg_dh_tampered    "... statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'"
-                                                                            108.04 s, EXIT=1               19:24:40-19:26:29
-                                         (V0b: 87.57 s, EXIT=1)
+                                                                            EXIT=1
+                                         (V0b: EXIT=1)
 
 Job counts (8932 / 9455 / 9065) equal V0b's. The exported constant lists ("Exporting #[Quot, ..., the two theorem
 names, propext, Classical.choice, Quot.sound, Nat.add, ...]") are V0b's. Comparator deletes its temp exports; no
 export was kept here (the kept-export evidence of verify.md 9.6 is unaffected, since the oleans are identical,
 section 5). After the four runs [temp dir] holds only my probe file and an empty node-compile-cache/
-directory (created 18:21 UTC by `node`/`npm --version` in build_pw_js.sh, under TMPDIR); free disk 59 GB; srcbuild/ is 17 GB.
+directory (created 18:21 UTC by `node`/`npm --version` in build_pw_js.sh, under TMPDIR).
 
 ## 7. Cross-tree comparison of the olean-independent facts (task item 4) [COMPUTED, logs/compare_cached_tree.log, logs/compare_srcbuild_tree.log]
 
@@ -340,13 +332,13 @@ Evidence, in ten lines:
 2. Nine deps git-fetched at the manifest revs, all HEAD = rev, all clean; Mathlib fsck exit 0, lakefile.lean md5 = V0b's.
 3. Caches excluded by setting AND by check: LAKE_CACHE_DIR= / LAKE_NO_CACHE / LAKE_ARTIFACT_CACHE / --no-cache; the default
    Lake cache dir does not exist; MATHLIB_CACHE_DIR -> empty dir and `lake exe cache` never run; [local path] write-denied.
-4. Sandbox self-test: network denied (DNS + IP); writes to ~, [local path], V0/build, L0, /private/tmp(/claude-0), [local path] denied.
+4. Sandbox self-test: network denied (DNS + IP); writes to ~, [local path], V0/build, L0, the system temporary directory, [local path] denied.
 5. No npm fetch: the JS bundle is git-tracked in ProofWidgets 4c70ac05; Lake "Replayed" it; node_modules and npm cache absent.
-6. Stage 1 Mathlib: 8930 jobs, EXIT=0, 1396.6 s, 2.83 GB RSS, 0 Replayed, 0 errors. Stage 2 repo: 9762 jobs, EXIT=0, 378.6 s, 4.93 GB.
+6. Stage 1 Mathlib: 8930 jobs, EXIT=0, 0 Replayed, 0 errors. Stage 2 repo: 9762 jobs, EXIT=0.
 7. 8537 Mathlib + 378 dependency + 826 project oleans: ALL byte-identical to V0b's cache-based tree.
-8. Bridges rebuilt unchanged (md5s = V0b's); Comparator + nanoda: blind 1 okay (227 s), blind 2 okay (143 s); both tampers rejected.
+8. Bridges rebuilt unchanged (md5s = V0b's); Comparator + nanoda: blind 1 okay, blind 2 okay; both tampers rejected.
 9. Probe outputs on the two trees identical (64 lines each); the three theorems on [propext, Classical.choice, Quot.sound].
-10. Resource guards never near the stop rules: free disk 92 -> 59 GB (floor 40), swap 1.5 GB flat (ceiling 8 GB).
+10. [internal operating detail omitted from this copy]
 
 Not established here, said plainly:
 - Nothing about the TRUTH of the mathematics beyond what two kernels certify; V0b's flag (verify.md 7.2: the two
@@ -379,14 +371,14 @@ builds first, do not exist in srcbuild/ (section 5: they are among the 18 files 
 (b) The build's environment, printed at the top of logs/build_all.log: MATHLIB_CACHE_DIR=srcbuild/mathlibcache, an
 empty directory (still empty); LAKE_CACHE_DIR= (empty string = Lake "noSystemCache", Env.lean:47-48); LAKE_NO_CACHE=true;
 LAKE_ARTIFACT_CACHE=false; LAKE_RESTORE_ARTIFACTS=false; and every `lake build` carries --no-cache. The default Lake
-cache directory does not exist on this machine. [local path] (3.9 GB, V0b's download) exists but is write-denied
+cache directory does not exist here. [local path] (V0b's download) exists but is write-denied
 and is read only by the cache tool, which did not run; Lake itself never reads it.
 (c) Zero .olean files existed under srcbuild/repo before stage 1 (`find` count 0 after the git fetches; the "1" in
 build_all.log is proofwidgets' lakefile.olean, Lake's elaborated config from 4.1, not a module).
 (d) Stage 1 compiled all of Mathlib from source: `lake build --no-cache @mathlib/Mathlib`, 8930 jobs (8537 Mathlib
 modules + 378 dependency modules + facets), every module line reads `Built`, zero `Replayed` lines in the whole
-11081-line log, zero `error:`, wall 1396.55 s = 23 min 17 s, 18596 s user, max RSS 2.83 GB; 8537 oleans produced,
-13 GB. Stage 2 then built the repository's 826 modules against it: 9762 jobs, 378.63 s, 4.93 GB.
+11081-line log, zero `error:`; 8537 oleans produced.
+Stage 2 then built the repository's 826 modules against it: 9762 jobs.
 (e) Network was denied for both stages (sandbox.sb; self-test logs/sandbox_selftest.log: DNS and direct-IP curl both
 fail), so neither cache.mathlib.org, Reservoir nor GitHub releases could have supplied anything.
 
@@ -399,7 +391,7 @@ fail), so neither cache.mathlib.org, Reservoir nor GitHub releases could have su
   happened to be (Mathlib declares `platformIndependent := true`, and the cache is built with the same release
   toolchain). Had they differed, this track's conclusion would have been unchanged; the comparison is a bonus fact,
   not a premise. That they did NOT differ is what makes the following statement true: V0b's two kernels replayed
-  exactly the bytes Lean v4.35.0-rc2 produces from the pinned sources on this machine.
+  exactly the bytes Lean v4.35.0-rc2 produces from the pinned sources here.
 - logs/compare_cached_tree.log vs logs/compare_srcbuild_tree.log: the same probe file (scratch/Compare.lean, md5
   bc5ee6c1) run with `lake env lean` on each tree, printing `#check` with pp.explicit on and off and `#print axioms`
   for global_density_uniform, zeta_density_bound and middle_range_large_values. These are environment-level facts
@@ -420,7 +412,7 @@ fail), so neither cache.mathlib.org, Reservoir nor GitHub releases could have su
   invocation and sandbox profile; it never touched Mathlib or the repository.
 - Lake printed `Replayed proofwidgets/widgetPackageLock` and `Replayed proofwidgets/widgetJsAll`. "Replayed" is Lake's
   status for an up-to-date target whose stored log is being re-printed. The `trace:` lines beneath ("[third-party build path]>
-  npm clean-install ... added 363 packages, and audited 364 packages in 11s ...") are that stored log, written on the
+  npm clean-install ... added 363 packages, and audited 364 packages ...") are that stored log, written on the
   maintainer's machine and committed in widget/js/lake.trace; they describe the maintainer's npm run, not one here.
 - Checks: `git ls-files widget/js` lists the 24 bundle files including lake.trace, and widget/package-lock.json.trace is
   tracked too (ProofWidgets 4c70ac05 ships its built bundle); all have mtime 18:20:30 UTC = the git checkout, git status
@@ -432,8 +424,8 @@ fail), so neither cache.mathlib.org, Reservoir nor GitHub releases could have su
   proofwidgets/.lake/config/0/lakefile.olean (Lake's elaborated lakefile), widget/package-lock.json.hash (16 bytes,
   gitignored, Lake's input hash of the lockfile, mtime 18:36:42 UTC) and an empty node-compile-cache/ under TMPDIR
   from `npm --version`.
-- Confirmation it was outside the repository build: the step was launched at 18:21:55 UTC, waited about 14 min on
-  leanlock, and ended at 18:36:42 UTC (its log's END line and mtime); stage 1 began at 18:40:56 UTC, about 4 min
+- Confirmation it was outside the repository build: the step was launched at 18:21:55 UTC and ended at
+  18:36:42 UTC (its log's END line and mtime); stage 1 began at 18:40:56 UTC, about 4 min
   later, in a separate process under sandbox.sb with network denied (self-test). There was no overlap in either
   direction. The stage 1/2 log contains no npm, download or fetch line; the sandbox_net.sb profile was used exactly
   once, for the step above.

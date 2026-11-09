@@ -4,7 +4,7 @@
 **conjecture1_proved = False. Nothing here is progress on RH.** Every proportion below is a FINITE-HEIGHT CALIBRATION
 number: it says nothing about the asymptotic counting hypothesis of Conrey–Iwaniec (track W), for or against. The
 Arda worktree `[Arda checkout]` (commit 2e897286c; `arb_fakes.py` at 0a67be246, no local diff) was used read-only.
-No Lean was built, nothing was pushed.
+No Lean was built.
 
 Labels: **PROVED** (kernel-checked Lean artefact in the checkout, cited, not re-run); **ARB** (python-flint interval
 arithmetic through `telperion.arb_fakes` / Q4's `q4lib`, NOT kernel); **FLINT** (Arb balls from `acb_dirichlet_zeta_zeros`;
@@ -107,7 +107,7 @@ rough.
 
 ### 2.1 Provenance: FLINT, cross-checked; the ladders carry no ordinates
 - Ordinates γ_1..γ_100000 (T ≤ 74920.83) from python-flint 0.9.0 `acb.zeta_zeros` (FLINT `acb_dirichlet_zeta_zeros`,
-  Platt's method, Arb balls; max radius 7.3e-15; 458 s). Label FLINT.
+  Platt's method, Arb balls; max radius 7.3e-15). Label FLINT.
 - Cross-checks (COMPUTED): against `research/zeros2000.json` (mpmath) max |Δ| = 2.3e-13; against
   `research/weil_positivity/zeros20000.json` (mpmath.zetazero, dps 25) 3.6e-12; against
   `research/weil_positivity/prony/zeros_1e4.npy` (Riemann–Siegel, index-checked there) 9.1e-13.
@@ -853,7 +853,7 @@ sentence corrected here. COMPUTED throughout.
 - `tier1_check.py` → `tier1_check.json`, `tier1_check.txt` (Tier-1 constants 21/25 and 3/5; §6.1 second addendum; revised
   for the third, the Tier-1 review addendum: band-weighted sharp threshold, non-double-counted "either", margin-vs-mesh
   scan, height-resolved c, calibration with ζ's empirical density, Z on the 1/64 grid for all 2,109 close pairs and hw
-  thresholds; runs in ≈ 11 s with python-flint 0.9.0, numpy 2.5.4). `tier1_check_pre_t1review.{py,json,txt}`: the
+  thresholds; with python-flint 0.9.0, numpy 2.5.4). `tier1_check_pre_t1review.{py,json,txt}`: the
   version before bb's review.
 - `gaps_pre_tier1.md`, `gaps_pre_t1review.md`: pre-edit copies before the Tier-1 addendum and before its review corrections.
 - `gaps_pre_tn4.md`, `gaps_pre_tier0.md`: pre-edit copies before the T-N4 fix and before the Tier-0 addendum.
@@ -862,4 +862,4 @@ sentence corrected here. COMPUTED throughout.
 - Sources fetched for §6.1 (scratch directory, not kept): arXiv:1507.01261v4 (Hiary) and arXiv:1607.00709v1 (Bober–Hiary).
 - Inputs read only: `wall2/H/` (harness and lists), `wall6/Q3/out/q3e_zeta_gaps.npz`,
   `wall6/Q4/{q4lib.py,certs/}`, `external/berzai_dh/certs/`, the Arda worktree as cited.
-- Run time: ζ zeros 458 s; DH scan 681 s + 90 s second pass; collars a few minutes (not timed); the rest under a minute each.
+- [internal operating detail omitted from this copy]

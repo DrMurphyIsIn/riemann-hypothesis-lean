@@ -34,7 +34,7 @@ source = "ff1/gates/gate0.md §What the round established item 3"
 
 [[evidence]]
 path = "ff1/A/anatomy.md"
-md5_published = "bf508450bf8d48ac3410a5bf22c378c6"
+md5_published = "6a2eb75e9d66c582be6d75b0bb8ecff9"
 md5_original = "e80a62f246a88086dba28beae7d239ee"
 
 [[evidence]]
@@ -44,7 +44,7 @@ md5_original = "870b074aff5b14211e5ecc764598cb9d"
 
 [[evidence]]
 path = "ff1/C/harness.md"
-md5_published = "430fea6fddfa2a9b7b578de8124d53ff"
+md5_published = "7bed3a4e09b8445f1988645e0e43c077"
 md5_original = "4216a609b915bf224942a151719deae1"
 
 [[evidence]]
@@ -59,15 +59,15 @@ md5_original = "1ef30aef446e20ae27fa0512a9bffe27"
 
 [[evidence]]
 path = "ff1/E/lemma_z.md"
-md5_published = "ef1239cc4ee785c1247b116f73a292c8"
+md5_published = "82bbda7fc5a70c4c126cd08bd59d1413"
 md5_original = "526ecad6b290b277b79b9070be3d5c2b"
 
 [[evidence]]
 path = "ff1/PLAN.md"
-md5_published = "2228d26512cd23ed1302cc87d95dd895"
+md5_published = "ddb6150d763d0451487b77c9b02ed437"
 md5_original = "5dfdcdbca360d7705115e439185d2ff6"
 
 [[evidence]]
 path = "ff1/gates/gate0.md"
-md5_published = "e4c9d50aa3c26e569f8aca4c89025012"
+md5_published = "9ed7622add4386cfb1f3debf06997ca9"
 md5_original = "fba0a8b6035b9fddd94a17237bc14978"

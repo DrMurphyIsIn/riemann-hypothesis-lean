@@ -26,7 +26,7 @@ Scripts and outputs are in this directory:
   `arb_fakes`);
 - `out/strip_05_06.out`: the post-review count in the omitted strip 1/2 < σ < 0.6.
 
-The harness H was not ready when I started, so the numerics here are self-contained (numpy and mpmath, single thread).
+The harness H was not ready when I started, so the numerics here are self-contained (numpy and mpmath).
 
 ---
 
@@ -147,7 +147,7 @@ uniformity in N or P. [FROM MEMORY on the shape of the bounds]
 | same, X = 200 | 96 | 0.048 |
 
 - **Trust class: arb.** Every entry at T = 250 and T = 2000 was re-counted with Telperion's rigorous
-  segment-enclosure winding (`telperion.arb_fakes.count_offline`, track T's venv, branch `wall2/telperion-fakes`), with
+  segment-enclosure winding (`telperion.arb_fakes.count_offline`, track T's environment, branch `wall2/telperion-fakes`), with
   10-unit strips at prec 96. The script is `arb_recount.py`; sidecars are `arb_recount_T250.cert.json` and
   `arb_recount_T2000.cert.json`, and the log is `arb_recount_T2000.out`. All 14 Arb counts agree exactly with the double
   precision counts.

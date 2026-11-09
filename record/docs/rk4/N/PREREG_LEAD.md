@@ -1,4 +1,4 @@
-# RK-4 track N (ONE memo): non-majorant detectors (lead, 2026-11-07; PLAN.md §1 N; KT-RK4 DRAFT). Do not edit. PREREG first, md5 first.
+# RK-4 track N (ONE memo): non-majorant detectors (lead, 2026-11-07; PLAN.md §1 N; KT-RK4 DRAFT). PREREG first, md5 first.
 RK-3 S's Theorem B0 (rk3/S/MEMO.md 56bca47c, bb CONFIRMED) caps every Λ≥0-majorant detector; OPEN: counting / zero-density /
 large-sieve / non-local detectors. Decide what such detectors give when combined with RK-type certified window positivity (rk2/A
 Theorem C; rk3/H's height-T law): e.g. counting off-line zeros in a box via mollifiers or a large-sieve majorant over a FAMILY

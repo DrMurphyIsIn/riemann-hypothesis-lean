@@ -277,8 +277,7 @@ the Arb certificate, as for the others.
   both on exact fmpq: l1_i = l0_{i+1}, and l1_313 = 10000.
 - **N3.** rcs_zero is imported through sys.path '.', so the result depends on the working directory, and its md5 is not
   pinned. Import it by absolute path and assert `5046bbdb`.
-- **N4.** rcs_kimura_grid.py is owned by root:staff, and refs/kimura_grid/ by root, with lean_grid.txt root:wheel. Chown
-  them to [owner]:staff.
+- [internal operating detail omitted from this copy]
 
 **Wording.** The bisection's D is a certified bound, not the least one: D − 1 also passes in bb's check, and the step of
 10⁻⁴ in log D is about 6,500 in D. "h = 1 ⇒ d < 64,671,603" is right as stated. Call it the "certified bound", not
@@ -311,7 +310,7 @@ The diff against 08218295 is exactly:
 - **The wording:** "CERTIFIED BOUND (not the least)".
 - **chain(i) and D0_normal_form,** for R1 and R2.
 
-**N4.** cmp1/reduction and refs/kimura_grid are now owned by [owner]:staff.
+[internal operating detail omitted from this copy]
 
 ### D0_normal_form, read and checked
 

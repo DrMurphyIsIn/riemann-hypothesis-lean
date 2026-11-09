@@ -26,8 +26,7 @@ bandOK159 and glued by rs_Z_C0_alpha. Negative: same sample with E decremented m
 must be refused by the hypothesis 10000 <= t. Regression: every existing chunk builds unchanged, AxiomGuard counts unchanged plus
 the new lemmas at the standard axioms.
 
-[Lead's governance note: Tier 0 changes the margin new bands are certified with; it is executed only on bb's read-back and the
-user's word landing in the lead's session by name. Nothing here is built.]
+[Lead's governance note: Tier 0 changes the margin new bands are certified with; it is executed only on bb's read-back. Nothing here is built.]
 
 ## Addendum (contrarian, same day): the exact kernel site, line numbers against origin/main 3444b6114
 The constant lives one level below bandOK. RS5_Eval.lean :114 `def PosOK (c : Cfg) (z : Cert) (E : Nat) : Prop := 13 * (E : Int) *
@@ -47,7 +46,7 @@ bandOK at :154. The RSC0 agent must resolve which file holds the definitions ver
 RS_Bridge.rs_Z_C0 at :46 has no user outside RS_Bridge.lean, and endorses the read-back controls listed above.]
 
 ## Additions after T's validation (contrarian, same day; COMPUTED; T's calibrated-scatter figures supersede where they exist)
-1. Payoff in the unit the user decides on: per-band refusal probability (3540-zero band, GUE small-gap CDF (pi^2/9) s^3, sharp
+1. Payoff in the deciding unit: per-band refusal probability (3540-zero band, GUE small-gap CDF (pi^2/9) s^3, sharp
    threshold, delta* = 0.053 (t/1e4)^{-3/8} sqrt(const/2.6)):
    tier / height:                  1e4     1.2e4   5e4
    as emitted (13/5)               0.44    0.38    0.09     (T with scatter: 0.51 at H11K height)

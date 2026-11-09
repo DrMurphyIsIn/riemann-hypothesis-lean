@@ -19,7 +19,7 @@ were a copy of c2_domain.py in bb's scratch directory (p5d/) and mpmath spot che
 | # | Item | Verdict |
 |---|---|---|
 | 1 | **R1 patch** (lgre_box) | **PASS.** The complex centre c_m = Re_mid + i·Im_mid, with r = √(rad_re² + (rad_x/2)²) and the bound r(|½ψ(c_m)| + r·sup¼\|ψ′\|), is the correct centred form. All four call sites pass wim_rad = rad(x)/2 and \|Im\|_lo = \|x\|_lo/2. psi_a_box already carried the x-radius. The 18/18 validation is consistent |
-| 2 | **R2 hard-corner pilot** (a = 0) | **PASS.** The region is as specified: L ∈ [log(10⁸/π), log(10^{8.5}/π)], t ∈ [10⁻⁴, 0.05], x ∈ [0, 5]. Complete, frontier 0, 0 failures, 3 155 leaves, 0.0104 s per evaluation. The breadth-first driver tiles exactly (shared float split points) |
+| 2 | **R2 hard-corner pilot** (a = 0) | **PASS.** The region is as specified: L ∈ [log(10⁸/π), log(10^{8.5}/π)], t ∈ [10⁻⁴, 0.05], x ∈ [0, 5]. Complete, frontier 0, 0 failures, 3 155 leaves. The breadth-first driver tiles exactly (shared float split points) |
 | 3 | LX never calls lgre_box | **CONFIRMED** from the code. lx_cover imports only tl_big2.big2 and c2_domain; tl_big2 imports only tl_big. Neither imports tl_arb_cert |
 | 4 | **LX** (x ≥ 10⁴) | **PASS in method, with one coverage gap (R-x below; an 18-s fix).** Inequality (a) was spot-checked (margin ≈ γ on a grid). Steps (b)–(g) were read but not fully re-derived |
 | 5 | **STL** (τ ≤ 0.0175, R ≥ 2.618) | **PASS.** Constants reproduced (mpmath): ½ψ(1.309) = −0.07952, Z(2.618) = 0.25096, Z(2.44) = 0.31081, Z₂(2.44) = 0.38600, M = 0.37288 ≤ 0.373. Nit N-c |
@@ -42,7 +42,7 @@ were a copy of c2_domain.py in bb's scratch directory (p5d/) and mpmath spot che
   (R_hi(0.0175) = 7.6924).
 - The points there have L ≈ 3.9·10⁴ ≤ 4·10⁴ and t ≤ T(L), so they are in the C2 domain.
 - **Fix:** add τ* as a τ breakpoint (R_hi is monotone on each side, so endpoint evaluation is then valid), or compute the τ-box sup
-  directly. Then re-run lx_cover, about 18 s.
+  directly. Then re-run lx_cover.
 - **The same rule must be used for the (R, τ, x) part of the sweep** (C3). "LX on the whole compact domain" (:1011) holds only after
   this fix.
 
@@ -66,8 +66,8 @@ were a copy of c2_domain.py in bb's scratch directory (p5d/) and mpmath spot che
   - Record the corner and remainder ledgers separately, and the union argument in the memo.
 - **C5 (order and cost).**
   - First run P5's two cheap measurements: the a = 1 corner pilot, and one (R, τ, x) remainder job with C1–C3 in place.
-  - Then re-estimate. Keep the stated limits: ≤ 6 workers, ≤ 30-min jobs, DONE files, a running ledger.
-  - The earlier 3–8 CPU-h figure came from a void (pre-R1) run and is only indicative.
+  - Then re-estimate.
+  - [internal operating detail omitted from this copy]
 - **C6 (status after a complete sweep).** C2 becomes complete only when **all** of the following hold:
   - the sweep covers the compact domain for both parities;
   - LX is re-run with the R-x fix;

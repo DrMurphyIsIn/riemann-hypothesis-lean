@@ -1,6 +1,6 @@
 # WALL-2 track F1: effective self-approximation, and where it fails
 
-2026-10-14. Track F1 of WALL-2 (lead: session e4). AI work by one agent, same-session, unreviewed. Not progress on RH.
+2026-10-14. Track F1 of WALL-2 (lead). AI work by one agent, same-session, unreviewed. Not progress on RH.
 conjecture1_proved = False.
 
 Labels: PROVED (argued here; standard; same-session, so unverified), COMPUTED (script path), CITED-READ (read in the
@@ -624,7 +624,7 @@ which is analytic (Arb), not polynomial. Prop. A and Lemma 1 are general theorem
 `hunt`/`probe` run was meaningful here. None was attempted, and none is claimed.
 
 - `F1/f1_arb_rouche.py` → `F1/out/f1_arb_rouche.txt`: Arb continuous-circle Rouché certificates and base winding for
-  EP5 (python-flint 0.9, T's venv).
+  EP5 (python-flint 0.9, track T's environment).
 - `F1/f1_tel_winding.py` → `F1/out/f1_tel_winding.txt`: cross-check via `telperion.arb_fakes.rigorous_winding`.
 - `F1/f1_bz_scan.py` → `F1/out/f1_bz_scan.txt`: Lemma 1 check on H's BZ (float).
 
@@ -633,7 +633,7 @@ which is analytic (Arb), not polynomial. Prop. A and Lemma 1 are general theorem
 - `F1/f1_lstar.py` → `F1/out/f1_lstar.txt`: the L* vs L_max table, by grid interpolation of I_σ.
 - `F1/f1_ep5_frozen.py` → `F1/out/f1_ep5_frozen.txt`: EP5 frozen-prime model recurrence probabilities (N = 2·10⁵ per
   row).
-- Both single-threaded (BLAS pinned to 1 thread); at most 2 processes; swap 0.
+- [internal operating detail omitted from this copy]
 - `F1/refs/`: arXiv 2407.12746 (Pintz–Révész), 2012.09045 (Révész), 2101.04638 (Endo), 2110.03288 (Dong).
 
 ## Review applied (2026-10-14)

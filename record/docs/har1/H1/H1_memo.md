@@ -326,6 +326,6 @@ reached.
 - notes_T3_base.md, notes_T1.md: working notes behind §§2–3 and §6.
 - scripts/t3_classical_targets.py → out/t3_classical_targets.txt: the classical
   Castelnuovo–Severi numbers for P^1/F_5, F_7 and four elliptic curves (exact
-  integer arithmetic; BLAS pinned to 1, runtime < 1 s).
+  integer arithmetic).
 - No other computation was run: every other claim is PROVED, CITED-READ or
   CONJECTURED as labelled.

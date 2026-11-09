@@ -12,7 +12,7 @@ I also ran my own code:
 - Bessel tables against Arb's bessel_j;
 - ε_C and DD with corrected remainders.
 
-No team file other than this one was written. CPU used is about 1.7 CPU-h.
+No team file other than this one was written.
 
 **Object.**
 - Y1/memo.md **a38e27f0f021e09fef47a76412db2291** (§13 and §0 item 0). The delta since my review 0438fab0 is
@@ -105,7 +105,7 @@ So **x up to 8367 needs no validation for rigour.** The validation to 8300 is a 
 | **assembly from Y1's partials** (v3 copy) | head_par0.pkl **93a397f5** and head_par1.pkl **a6a78999**: **byte-identical** to Y1's |
 | **independent residual** (bb_resid.py 7bb1b792, my own code: full symmetric A from the upper blocks, concatenated L block-rows, explicit Frobenius over both triangles) | even: ‖R‖_F ≤ **2.5290620e−189**, giving **λ_A ≥ 1.82668338106374e−167**, identical to Y1. Odd: ‖R‖_F ≤ **2.5288814e−189**, giving **λ_A ≥ 1.25344308242508e−162**, identical to Y1 (res0.out e52ce5d4, res1.out 48ccbfd5) |
 | **head entries, sampled** (bb_prodcheck.py; my own summation over all 31 184 nodes from prep.pkl) | **56/56 overlap** Y1's stored head (orders 0–3, 1000/1001, 4000/4001, 8366/8367, 11 806–11 809, both parities). Max \|mid diff\| 1.0e−198, against stored radii of 1e−196 to 1e−192 |
-| **head entries, one per block pair** (bb_prodcheck2.py ff30a5a2, seed 20261102) | **156/156 overlap**: one random entry in EVERY upper block pair, 78 per parity, so all 12 × 13 / 2 blocks are touched. Max \|mid diff\| 7.0e−201, at most 1.2e−7 of the stored radius (prodcheck2.out 739c22d7). With the byte-identical assembly, this covers the 4 product jobs; I judge a full products rerun (≈ 5.6 CPU-h) unnecessary |
+| **head entries, one per block pair** (bb_prodcheck2.py ff30a5a2, seed 20261102) | **156/156 overlap**: one random entry in EVERY upper block pair, 78 per parity, so all 12 × 13 / 2 blocks are touched. Max \|mid diff\| 7.0e−201, at most 1.2e−7 of the stored radius (prodcheck2.out 739c22d7). With the byte-identical assembly, this covers the 4 product jobs; I judge a full products rerun unnecessary |
 | **Bessel tables vs Arb bessel_j** (j_n = √(π/2x)·J_{n+½}; exact midpoint + rad; references required finite with rad < 2⁻⁶⁰⁰) | 8 nodes: the **3 largest (x = 8366.73–8366.75)** and 5 seeded random (x = 15 … 6278). 10 orders each, including n ≈ x, n ≈ ex/2 and n = N − 1. **80/80 overlap, \|mid diff\| = 0.** My first pass let non-finite references through, which made some comparisons vacuous; the rerun requires tight references (bes/bes2.out 05dc7a09 for the 3 top nodes; bes/bes3.out for the 5 random nodes, from the final bb_bes_check2.py 4b3237e4 with precision retries) |
 | **KB tails, independent** (tails/bb_tails.py: N_f via Arb bessel_i; tail by DIRECT integration from x outward, sinh/sin closed form, chunked, plus the far bound (2σ′/b)log((σ′X_f + b)/(σ′X_f − b)); no ½ − G cancellation) | tail(T − T₁) ∈ [5.4732, 5.4979]·10⁻⁹⁵ ∋ Y1's ψ_top/2 = 5.48555e−95. tail(T♯ − T) = 0.0068501709183279 gives **β = 0.0527218536994 exactly**. Y1's η = 3.0947e−187 lies inside my bracket |
 | A_{L′} | Σ_{log n ≤ 3.62} 2Λ(n)/√n = 19.306310619744097871, recomputed from scratch ✓ |
@@ -136,6 +136,6 @@ cause (DH also differs in Γ-factor and conductor). It is not RH, and it uses no
 **CONFIRMED.** T1, T2, D1 and P1 are for Y1 to apply (wording and asserts; no recompute needed). The 1.75 rung now supersedes:
 - Z0's held Z-2;
 - B94, B113 and B114 (at X ≤ 8367);
-- the "≈ 200 CPU-h as built" text.
+- the earlier as-built cost estimate.
 
 No RH-facing claim. conjecture1_proved = False. AI review by bb, NOT an operator read-back.

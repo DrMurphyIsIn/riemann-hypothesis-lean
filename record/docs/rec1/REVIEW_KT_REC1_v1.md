@@ -116,7 +116,7 @@ v3 = v2 equality on (a-i) is the calibration that carries over.
   - §4's leftover rule (K3) and pinned v4 calibration (K2);
   - §5b (K5, K6) and §5c (K1).
 
-  The gp pin `/opt/homebrew/Cellar/pari/2.17.4/bin/gp` = `f04d7971` is verified.
+  The gp pin (PARI 2.17.4) = `f04d7971` is verified.
 - **cover_check.py: CORRECT,** with two additions (C1 and C2).
 
 **cover_check, read to EOF and run by bb.** The run gives COVER CHECK PASS, with the five base checks passing:

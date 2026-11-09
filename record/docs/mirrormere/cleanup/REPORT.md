@@ -2,11 +2,11 @@
 
 conjecture1_proved = False. Nothing here proves, advances, or bears on RH.
 
-Author: agent mm-cleanup-2 (lead session e4). Filed by the lead, because the harness blocks report files written by subagents.
+Author: agent mm-cleanup-2. Filed by the lead.
 The lead re-ran the axiom guard independently and diffed the statement against the registry; see "Lead's checks" at the end.
 
-Branch mirrormere/cleanup-2026-10-15 in [Arda checkout], local only, never pushed. Three commits on top of main 7e8b70fbc:
-d2bbff1cc (Core + lakefile), 1b4bfa7a3 (generator + generated Box), 427c0a93d (axiom guard). Working tree clean.
+Branch mirrormere/cleanup-2026-10-15 in [Arda checkout]. Three commits on top of main 7e8b70fbc:
+d2bbff1cc (Core + lakefile), 1b4bfa7a3 (generator + generated Box), 427c0a93d (axiom guard).
 
 ## 1. Exact statement and checks
 
@@ -40,16 +40,16 @@ that cancels M'(0) (`check0_corrupt`). The Python mirror asserts the same before
 model_err, em_remainder_region0, derivTest_sound, cell_deriv_ne_zero, check0, check0_neg, check0_corrupt, disc0, disc7,
 speiser_box_probe. There is no sorry, axiom, native_decide or unsafe in the new files, and no emoji.
 
-## 4. Build cost (`ARDA_LEAN_SLOTS=1 leanlock lake build <lib>`, `/usr/bin/time -l`)
+## 4. Build
 
-| target | wall | user / sys | peak RSS | note |
-|---|---|---|---|---|
-| SpeiserDerivCore | 22.11 s | 13.06 / 6.00 | 3.20 GB | 3222 upstream jobs replayed; module itself 16 s |
-| SpeiserDerivBox (attempt 1) | 18.76 s | 7.60 / 8.19 | 3.56 GB | FAILED: 7 type mismatches in the assembly; all 43 `decide +kernel` had passed |
-| SpeiserDerivBox (after fix) | 18.03 s | 8.21 / 7.83 | 3.64 GB | module 15 s; 20 linter warnings, 0 errors |
-| AxiomGuardSpeiserDeriv | 3.50 s | 2.28 / 2.27 | 2.88 GB | module 1.6 s |
+| target | note |
+|---|---|
+| SpeiserDerivCore | 3222 upstream jobs replayed |
+| SpeiserDerivBox (attempt 1) | FAILED: 7 type mismatches in the assembly; all 43 `decide +kernel` had passed |
+| SpeiserDerivBox (after fix) | 20 linter warnings, 0 errors |
+| AxiomGuardSpeiserDeriv | |
 
-Disk had 129 GB free before every build (floor 40 GB). The kernel load is small because the evaluator runs only N = 10 terms at
+The kernel load is small because the evaluator runs only N = 10 terms at
 t ≤ 10; nothing here is a heavy certificate.
 
 The one fix was in the generator, not the generated file. For each row split it emitted `exact disc_i s (dist_le_of_row s tc h1 h2
@@ -92,11 +92,7 @@ still pass. The fix is to raise the floor toward 264 or compute it from the file
 
 ## 8. Housekeeping notes
 
-- The agent ran as root. Build artefacts under zeta_reflection/lean/.lake/build were chowned back to [owner]:staff. 28 git
-  objects/refs from the three commits under [the shared Arda checkout]/.git are still root-owned (lead's count, 2026-10-17); the chown was denied
-  as a shared resource. Fix with `sudo chown -R [owner]:staff [the shared Arda checkout]/.git`, or let the ownership hook handle it.
-- The branch is 6 commits behind origin/main (#751, the sharper RS C0). Both sides append [[lean_lib]] blocks at the tail of the
-  same lakefile.toml, so a rebase hits one trivial keep-both conflict there. There is no other overlap under zeta_reflection/.
+- [internal operating detail omitted from this copy]
 - **CI (corrected by the lead).** The agent reported that no CI job builds zeta_reflection/lean. That is wrong:
   .github/workflows/telperion-zeta-reflection.yml on origin/main builds the island and axiom-guards it, but from explicit target
   lists (the anduril step, and #751's additive RSC0 step with per-guard anchor floors). SpeiserDerivCore, SpeiserDerivBox and
@@ -109,12 +105,11 @@ still pass. The fix is to raise the floor toward 264 or compute it from the file
 2. A read-back and grant of the new artifact.
 3. A CI step for the guard (additive, floor 11).
 4. The AxiomGuardLiPositivity floor, 146 vs 264.
-5. The root-owned git objects.
-6. A rebase onto origin/main, with the one lakefile keep-both conflict.
+5. [internal operating detail omitted from this copy]
 
 ## Lead's checks (2026-10-17)
 
-- Re-ran `ARDA_LEAN_SLOTS=1 leanlock lake env lean AxiomGuardSpeiserDeriv.lean` independently: the same 11 lines,
+- Re-ran `lake env lean AxiomGuardSpeiserDeriv.lean` independently: the same 11 lines,
   all [propext, Classical.choice, Quot.sound].
 - grep-diffed the theorem against the registry statement: identical lines 288-290 vs 9-11.
 - Scanned the three commits (1573 insertions, five files) for sorry / native_decide / axiom / unsafe / implemented_by / extern: none.

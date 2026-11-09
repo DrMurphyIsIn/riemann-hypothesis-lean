@@ -45,4 +45,4 @@ version needs a certified LOWER bound on λ_min, i.e. positivity, available only
 - X4: if CX-1 ends in the obstruction, R1–R3 give its positive content ("positivity pins the primes to τ(L)"), stated with the
   scope sentence of KT-CX1 v2 §C.
 - A possible track X5 (not launched; after X1a reports): compute S_L's local shape near w^ζ (both signs, coordinate and identity
-  directions) and test R1's minimiser condition numerically. Launch only with the user's word.
+  directions) and test R1's minimiser condition numerically.

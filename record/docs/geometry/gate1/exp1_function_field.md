@@ -126,7 +126,7 @@ For genus 1 the second column is ℓ(2 − |a|/√q).
 
 ## Reproduce
 
-Run these with `[local engine dir]/venv/bin/python` in `gate1/funcfield`; plots use system `python3`.
+Run these in `gate1/funcfield`.
 
 ```
 curves.py; dh_search.py; dh_select.py; ff_theory.py; t_zerosum.py

@@ -557,7 +557,7 @@ Source: CC 2606.06604, CITED-READ: Prop 4.1, Cor 4.3, §4.3 Thm 5, Prop 4.4, §5
   - Connes S-locality of the global cutoff (§14);
   - here, the explicit-count failure of finite-S Sonin compression past log q.
   No new positivity. Not progress on RH.
-- **Next options (lead's ranking; the user's choice):**
+- **Next options (lead's ranking):**
   - (i) Close M1's Connes branch and fold it into W0's matrix v4.
   - (ii) Attack (C3) quantitatively. Does the Λ → ∞ limit of the semilocal Sonin trace, with S = {∞, p ≤ e^L}, converge
     uniformly on windows? This is the only branch with RH content, and it is a large undertaking.
@@ -652,7 +652,7 @@ Setting: S = {∞, q} (q prime, or any fake q > 1), with §16's model and CC (84
     log singularities at the prime powers.
   - With 20.5 (conditional on one remainder estimate), their finite-conditioning mechanism cannot be transported verbatim
     past their own window.
-  - A route-map theorem, not progress on RH. Nothing leaves the team without the user's word, and no contact with external
+  - A route-map theorem, not progress on RH. No contact with external
     authors.
 
 ## 21. The global object, built directly (no Euler truncation). Script gl/gl_symbol.py a2edaccf → .out 3ee5d4cc

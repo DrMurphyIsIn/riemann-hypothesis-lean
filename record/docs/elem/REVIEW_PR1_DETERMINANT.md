@@ -22,7 +22,7 @@ be fixed before the merge:
   credits.
 
 None of them touches a Lean module, so the equivalence of section 1 stands. After the fixes, bb will check the new head as a
-small delta. The merge, the tag and the Zenodo deposit are the user's decisions.
+small delta.
 
 **Method.**
 - bb's own work:
@@ -37,8 +37,8 @@ small delta. The merge, the tag and the Zenodo deposit are the user's decisions.
 
 ## 1. Equivalence (item 1): PASS, confirmed independently by bb
 
-**bb's two builds** (run_equiv.sh `4445c5173ada6d035b6852cdb36b9ca0`, Lean only under leanlock):
-- **The published files:** `git archive 413d3b14 determinant/formalization`, unmodified, with APFS copy-on-write clones of the
+**bb's two builds** (run_equiv.sh `4445c5173ada6d035b6852cdb36b9ca0`):
+- **The published files:** `git archive 413d3b14 determinant/formalization`, unmodified, with copies of the
   nine pinned packages. Revs and URLs were first checked against the public manifest, and the shared package directory was
   never written.
   - `lake build ELEM CN1`: EXIT 0, all 57 ELEM and CN1 modules from source, no package rebuilt.
@@ -130,7 +130,7 @@ wrapped list and the `#evil[` regression) and scripts/test_checks.sh, and run it
 
 | head | push run | pull_request run |
 |---|---|---|
-| 413d3b14 | 39820561684 success (4 m 13 s) | 39820562159 success (3 m 05 s) |
+| 413d3b14 | 39820561684 success | 39820562159 success |
 | 6574ce59 | 39821762223 success | 39821768375 success |
 
 Both 413d3b14 runs printed the standard three and `OK`, and the build had exactly one sorry warning, the challenge's at
@@ -160,12 +160,12 @@ AxiomCheck.lean imports only ELEM.Main.
 - The lib globs match the files present.
 - The documented commands match the lakefile and the CI.
 
-The fresh build's numbers come from the author's logs (8,908 cache files in 149.9 s; 8,980 jobs in 52.5 s, exit 0). bb did
+The fresh build's numbers come from the author's logs (8,908 cache files; 8,980 jobs, exit 0). bb did
 not repeat the network download. The Linux build is CI.
 
 **Low:**
 - **B3.** .gitignore should cover AxiomCheck.lean, axioms.out, build.log and hashes.txt in determinant/formalization.
-- **B6.** The build time is given as "about three and a half minutes" in two places and "3.4 minutes" in four; use one
+- **B6.** The build time is given in two different forms in six places; use one
   figure.
 - **INFO-2.** VERIFICATION.md says "one line added" to the manifest; the line was changed.
 
@@ -173,10 +173,10 @@ not repeat the network download. The Linux build is CI.
 
 The diff is 89 files. The lane grepped every text file, the PDF's text and metadata, and all commit messages and trailers
 for the internal list. Nothing internal is newly published.
-- Every commit carries `Co-Authored-By: Claude Opus 5.5` only, with no session trailer or URL.
+- Every commit carries a Co-Authored-By trailer only, with no session trailer or URL.
 - The author identity (`dr.murphy.is.in@[Arda checkout].com`), the telperion/ tree and the DrMurphyIsIn/Arda link are those of the
   already-published first entry.
-- No reviewer handle, track code, the internal tree or private path, session id, leanlock, Pant or BG material appears.
+- No reviewer handle, track code, the internal tree or private path, session id or other internal material appears.
 - bb's own scan of the 6574ce59 delta added lines and PDF found nothing internal either. The PDF's one "PENDING" hit is the
   word "depending".
 
@@ -186,7 +186,7 @@ for the internal list. Nothing internal is newly published.
   so this is not a leak. If changed, it is comment-only.
 - **B2, scrub-3, DOCS-10.** VERIFICATION.md:23 names the unpublished control's file (`ELEMNegControls/FakeBound.lean`). The
   READMEs and the paper describe it without the name. Drop the parenthetical, for uniformity.
-- **scrub-4.** The machine model is disclosed; that is the user's choice.
+- [internal operating detail omitted from this copy]
 
 ## 5. READMEs, SURFACE.md and the paper (item 5): R2 required, the rest low
 
@@ -229,12 +229,12 @@ from v1.0.1 and are not part of this PR.
   lean4export.
 
 **The delta 413d3b14..6574ce59.** bb read every hunk.
-- The CI claims match gh: runs, conclusions and durations of about four and three minutes.
+- The CI claims match gh: runs and conclusions.
 - The PENDING placeholders and the `\pending` macro are gone, with 0 left. A stale LaTeX comment line remains:
   "% Results that do not exist yet …" at paper.tex:72 (cosmetic).
 - One sentence speaks for the author: "The author read back the final paper and the verification record on 22 October 2026
   and approved them" (README.md, determinant/README.md, paper/README.md and paper §7.7). The lead relayed it as the user's
-  decision. bb cannot verify it, so the user should confirm the wording, since it is in their name (DOCS-2).
+  decision. bb cannot verify it (DOCS-2).
 - As noted in section 2, §7.8's description of the axiom check is true only after R1.
 
 ## 6. CITATION.cff and .zenodo.json (item 6): R3 and R4 required, the rest low
@@ -290,7 +290,7 @@ Then CI must be green at the new head (the R1 change runs under the path filter)
 user should also confirm the author-approval sentence (DOCS-2). Everything else is low and can follow at any time. No Lean
 module changes, so section 1 stands.
 
-## 8. Evidence (md5 -q)
+## 8. Evidence (md5)
 
 | file (under [auditor's tree]/review_cn1/pr1/) | md5 |
 |---|---|
@@ -338,7 +338,7 @@ AI review by bb, NOT an operator read-back.
 The range touches 64 files, 52 of them new fixtures, and **no .lean file**, so section 1's equivalence stands unchanged.
 
 **Verdict: PASS. R1 to R4 are all fixed, and CI is green at 80354fa2.** For 5e4b003, see the last item below. bb's merge
-gate is met. Merging, the tag and the Zenodo deposit are the user's decisions.
+gate is met.
 
 - **R1, fixed.** check_axioms.sh (`83d53a62368dd04ed4ad0e37268ea252`) is bb's tested whole-output script, code line for
   line. Only the header comment is longer.
@@ -388,13 +388,13 @@ gate is met. Merging, the tag and the Zenodo deposit are the user's decisions.
   - META-3: "beyond Mathlib and its dependencies";
   - META-4: van Dijk linked as v1;
   - META-5: the title is "Two kernel-checked Lean 4 proofs …" (5e4b003);
-  - B6: "3.4 minutes (202 s)";
+  - B6: one build-time figure;
   - INFO-2: the manifest line is described as "changed";
   - B2/DOCS-10: the FakeBound file name is dropped;
   - B3: .gitignore covers the recipe outputs;
   - NOTICE.md names lean4export.
 - **Scrub of the delta.** Every changed file was grepped for the internal list. The only hits are names the first entry
-  already published (Telperion, the Arda PR links) and the machine model (scrub-4, the user's choice).
+  already published (Telperion, the Arda PR links).
 - **Still open (low, at any time or at tag time):**
   - **P2, paper §7.8.** The sentence "which the workflow accepts only if the whole list, however Lean wraps it, consists of
     these three axioms" is true of the workflow as merged. But the runs it cites (39820561684 and 39820562159, at 413d3b14)
@@ -406,14 +406,13 @@ gate is met. Merging, the tag and the Zenodo deposit are the user's decisions.
     Comparator export".
   - **DOCS-8.** paper.tex:156 still says "will live".
   - **DOCS-4.** paper/README.md:17 still says "The three new ones".
-  - **META-6.** At tag time, drop "(reserved, not yet published)" (paper/README.md:11).
-  - **META-10.** Confirm the GitHub-Zenodo webhook is off before any GitHub release.
+  - [internal operating detail omitted from this copy]
   - **The rest:** DOCS-5, DOCS-9, META-7, scrub-1, CI-12, and optionally a `git grep warn.sorry` guard.
 - **About 5e4b003.** If it is pushed, it changes only the two title lines. It falls outside the workflow's path filter, so no
   CI run is triggered, and the last CI run covering the formalization stays the green one at 80354fa2. bb has read it, and it
   is covered by this PASS.
 
-**Evidence** (under [auditor's tree]/review_cn1/pr1/delta2/, md5 -q):
+**Evidence** (under [auditor's tree]/review_cn1/pr1/delta2/, md5):
 
 | file | md5 |
 |---|---|
@@ -473,13 +472,10 @@ and no fixture changed**, so Add.1's checks and the equivalence stand.
   - "ALL 54 CASES OK" is there, broken across a line;
   - "will live", "re-checked through the Comparator export" and "PENDING" are absent.
 - **Scrub:** the added lines and the PDF text are clean of the internal list.
-- **Info:**
-  - The lead reports META-10 checked (no webhooks); bb did not query the repository settings.
-  - 0152ae6's commit message, "the paper's DOI is published", anticipates the Zenodo Publish, which the user does.
-- **CI at 0152ae6:** runs 39831293800 (push) and 39831297122 (pull_request) were in progress when this was written. Merge on
-  green, as planned.
+- [internal operating detail omitted from this copy]
+- **CI at 0152ae6:** runs 39831293800 (push) and 39831297122 (pull_request) were in progress when this was written.
 
-Merging, the tag, the GitHub release and the Zenodo Publish are the user's decisions.
+[internal operating detail omitted from this copy]
 
 | evidence (under [auditor's tree]/review_cn1/pr1/delta3/) | md5 |
 |---|---|

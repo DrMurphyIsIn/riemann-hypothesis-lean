@@ -59,12 +59,12 @@ source = "next/gates/gate0.md §Track 2, absolute point (sphere spectrum): NO."
 
 [[evidence]]
 path = "next/PLAN.md"
-md5_published = "93e7a49a83874ccaafc33d1d01564dd6"
+md5_published = "fb0f6fe7a1e00a415fbc2b5936382ec4"
 md5_original = "c21c026261ba6feb449418c9da9b7909"
 
 [[evidence]]
 path = "next/abs/sphere.md"
-md5_published = "406cfa7ee62e5417bff2cff8045f3227"
+md5_published = "627fb34fcd5677bdc93a46f9aaf8c824"
 md5_original = "3c486a91d270105d60495787f35ddfce"
 
 [[evidence]]
@@ -74,11 +74,11 @@ md5_original = "ab782cd99bc905ce9795fb6510ad7332"
 
 [[evidence]]
 path = "next/hodge2/hodge2.md"
-md5_published = "35f4f85b33293ece7e36484037a26dfb"
+md5_published = "215a076b7a9db2e116343755ea11c191"
 md5_original = "59d6122b71d7c95f87ea7ffcc80b1767"
 
 [[evidence]]
 path = "next/semi/semilocal.md"
-md5_published = "4ff6897974c97535e89fb496c4e57b28"
+md5_published = "4d948ed501dded9410169be83c6bb711"
 md5_original = "c466bab4b5bb468d541b286772d9e4fd"
 earlier_md5 = ["ad4fec4e25e499bd7a8fd06d1179a81f"]

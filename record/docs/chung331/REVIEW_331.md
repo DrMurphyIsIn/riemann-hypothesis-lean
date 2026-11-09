@@ -30,7 +30,6 @@ COMPUTED (a bb script and its md5) or INFERRED. "Their claim" and "bb checked" a
   - L_norm over roughly 1e7-4e7 primitive norm representatives;
   - the Meixner/Schur spectral bounds over (N_t, N_z, N_m) = (128, 256, 512) meshes.
 
-  bb estimates 3-5 agent-days.
 - **The inherited D ≤ 498 (the whole 498 paper).** It was not reviewed here.
 
 So "D ≤ 331" remains THEIR CLAIM: AI-checked by them, and not independently reproduced. No gap was found in what bb read.
@@ -73,7 +72,7 @@ bb checked each step:
 
 ### (b) The hypotheses in primes.tex: all reproduced (COMPUTED)
 
-bb_ch331_rank_windows.py (4d74b6cb), output 79fcb04e, 1.8 s, exact integers:
+bb_ch331_rank_windows.py (4d74b6cb), output 79fcb04e, exact integers:
 
 | Family | Parameters (S, R, J, M) | θ | q_cap | Window: π(B) − π(A) | Split bound E_D | 2ρ_n | min nμ_e − B_e |
 |---|---|---|---|---|---|---|---|
@@ -141,11 +140,11 @@ an approximate re-derivation could not confirm its sign. Only an exact reimpleme
 | **Exact rank / fewer points** | **Not by itself** | Our S19 (van Dijk) is already necessary AND sufficient at θ = 1, because our auxiliary prime IS the z-degree R: rows z^{r+Rs} mod R fill 0..RS−1 exactly (PROVED, bb's KC-1a review). Their theorem is needed only because their p ≈ 2e5 is much smaller than their R ≈ 4e8. Its real value for us comes **with the triangle, as a decoupling device** (rank 1 below) | — |
 | **Norm representations vs our R1-R3 sieve** | No | Their window count is our sieve with n = h = 0 (ours is stronger). Their L_norm (lattice count + unique factorization) is the combinatorial counterpart of our analytic U_q (Chowla-Selberg). Under h = 1 both use the same fact, (R3) | — |
 | **D prime, D ≡ 3 (mod 8)** | Already ours | S4 and S5 of the KC-1a F0 (PROVED) | 0 |
-| **Spectral size estimate** (negative-binomial row weights, Fischer by node blocks, Meixner/affine-composition and Schur-Cauchy bounds; metric.tex) vs our entrywise ψ/K(j) | Plausibly | Their own diagnosis (metric.tex:2): entrywise bounds "lose too much" at small D, because the derivative columns at one node "are far from orthogonal". Ours is entrywise | Probe 1-2 agent-days; adoption 3-5 (certificate); Lean very heavy (Fischer, Cauchy-Binet, Meixner, Schur) |
+| **Spectral size estimate** (negative-binomial row weights, Fischer by node blocks, Meixner/affine-composition and Schur-Cauchy bounds; metric.tex) vs our entrywise ψ/K(j) | Plausibly | Their own diagnosis (metric.tex:2): entrywise bounds "lose too much" at small D, because the derivative columns at one node "are far from orthogonal". Ours is entrywise | Probe cheap; adoption moderate (certificate); Lean very heavy (Fischer, Cauchy-Binet, Meixner, Schur) |
 | **Correlated derivatives at disk nodes** | Same device as the row above | — | — |
 | **Divided Frobenius** (rescaling rows by p^{−m} and columns by p^l) | Only inside the rank-1 package | It is a nonvanishing tool | — |
 | **The triangle r + Ks < R** | **Yes, in principle** | Full Frobenius credit ⌊r/p⌋ for every p ≥ K, where ours is truncated at min(⌊r/p⌋, S−1−s) (our rowA) | See rank 1 |
-| **The higher w-tower** T_a(w), all a (arithmetic.tex:26-56), and the w^q − z / z^{q²} − z small-prime combination (arithmetic.tex:70) | Yes | We use only ⌊s/p²⌋ (a = 1) and ⌊c/p⌋. The extra levels matter only for p = 2, 3; a small gain, ≲ 1e-3 | 0.5-1 agent-day |
+| **The higher w-tower** T_a(w), all a (arithmetic.tex:26-56), and the w^q − z / z^{q²} − z small-prime combination (arithmetic.tex:70) | Yes | We use only ⌊s/p²⌋ (a = 1) and ⌊c/p⌋. The extra levels matter only for p = 2, 3; a small gain, ≲ 1e-3 | cheap |
 
 ## Q3. Where the two methods sit
 
@@ -193,20 +192,18 @@ also need "all primes < D/4 inert", which an exceptional zero supplies only appr
 ## Q5. KC-1 pricing: a 331-style kernel check is NOT cheaper (INFERRED)
 
 What it would need:
-- **(i) The exact-rank theorem in Lean:** a char-p derivation and Wronskian argument; moderate, about 3-6 agent-days.
+- **(i) The exact-rank theorem in Lean:** a char-p derivation and Wronskian argument; moderate.
 - **(ii) In-kernel arithmetic at P = 3e8-7.6e8:** every prime and about 1e7-4e7 norm representatives with composite lists. The
-  pilot's kernel θ by trial division took 8.8 s at 1e4 and timed out at 1e5 (PILOT_K2). Int fixed point gives about 21×, which
+  pilot's kernel θ by trial division ran at 1e4 but did not complete at 1e5 (PILOT_K2). Int fixed point gives about 21×, which
   does not bridge 4-5 orders of magnitude in count. The alternative is to restate this arithmetic via explicit prime bounds,
   which would make it "conditional on prime bounds" like ours.
 - **(iii) The spectral bounds:** Fischer's inequality, Cauchy-Binet, Meixner moments and the Schur-Cauchy identity. This is
   heavy new Lean.
 - **(iv) The whole 498 proof:** the D ≥ 875 uniform estimate, 101 interval comparisons, 15 fixed comparisons and D = 499.
 
-**A governance point (the user's call).** Their six comparisons use D-SPECIFIC norm enumeration under h = 1, so they are not
+**A governance point.** Their six comparisons use D-SPECIFIC norm enumeration under h = 1, so they are not
 field-free in KT-KC1's A1 sense. A kernel check of them would need its own audit design. It does not compute h(−D), but it is
 per-D field data.
-
-Any formalisation would be an independent reimplementation, with credit, and needs the user's go.
 
 ## Ideas worth a probe, ranked
 
@@ -219,16 +216,16 @@ Any formalisation would be an independent reimplementation, with credit, and nee
    - **The catch.** The rectangle is not closed under z^p ↦ w, so the package needs the TRIANGLE, and v7's L1/L2 (R0_NOTES'
      (V1)-(V3), the entry and size bounds, t/C/τ) must be re-derived for it. The net gain is unknown until the size side is
      redone.
-   - **Cost.** Probe 2-3 agent-days (derive, then evaluate one band, e.g. [540, 543]); adoption 3-5 agent-days. Any KC use
+   - **Cost.** A probe derives, then evaluates one band, e.g. [540, 543]; adoption is larger. Any KC use
      needs a NEW F0. **Do not let it delay the KC-1a read-back**, which certifies the existing 548.
 2. **The spectral size estimate.**
    - **Probe:** at one v7 shape (rectangle, t = 3/64, J = R/9, disk nodes, moderate R), compare the Fischer/Gram bound per node
      with our entrywise ψ/K(j) bound.
-   - **Cost.** 1-2 agent-days; adoption is heavy, and very heavy in Lean.
+   - **Cost.** A probe is modest; adoption is heavy, and very heavy in Lean.
    - **Gain:** unknown. It is their stated key to small D.
-3. **The higher w-tower levels and the w^q − z small-prime factors.** Cheap (0.5-1 agent-day), small (≲ 1e-3, INFERRED). That
+3. **The higher w-tower levels and the w^q − z small-prime factors.** Cheap, small (≲ 1e-3, INFERRED). That
    is not negligible at [540, 548), where margins are about 1e-3.
-4. **Exact θ on our sieve windows** (Python certificate only; infeasible in the kernel at these sizes). Cheap (0.5 agent-day),
+4. **Exact θ on our sieve windows** (Python certificate only; infeasible in the kernel at these sizes). Cheap,
    but probably small, since the outer X1 term, not the sieve, binds below 548 (REVIEW_P547).
 
 **Not worth a probe:**

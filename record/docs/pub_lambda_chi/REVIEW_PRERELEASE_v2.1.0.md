@@ -88,7 +88,7 @@ All of the following were run from a scratch copy of the **shipped** directory.
   (87e26183 / 55c37c93). bb's own bb_land gives 0.2807225 / 0.2808811.
 - **Positivity:** w2b3_phi.py --selftest passes (refuses (5/2, 0)). bb's own bb_phi reproduces all 78 rows' min coefficients exactly
   (asserted equal).
-- **Full re-sweep from the shipped code:** all 78 slabs, 2 workers, Y3_P = 7/2, the ledgers' own arguments: 6 078 / 8 076
+- **Full re-sweep from the shipped code:** all 78 slabs, Y3_P = 7/2, the ledgers' own arguments: 6 078 / 8 076
   evaluations, 0 failures. **Every ledger field equal** to the shipped cov2 ledgers except `sec` and the `certifier_md5` stamp. The
   stamp is the shipped copies' md5s (cert 83236164, big2 fe2d4f45, sweep d7fed12a), as the README says it would be.
 
@@ -118,7 +118,7 @@ main_v200_8135804d.tex equals the v2.0.0 main.tex. Remark U2's statement, ledger
   - Ship **REVIEW_W2B3.md e195ebaa** (Addenda 1 and 2; Add.2 corrects bb's even-parity figure to 3.07·10⁻³, matching the paper) in
     place of 9355f2db. Update provenance/MD5SUMS.txt and the md5 in Appendix B.
 
-Release date, DOI and tagging are the user's. Pushing to the public repository is on the user's word.
+[internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 

@@ -117,7 +117,7 @@ The paper's region lies strictly inside both half-planes at every height. What i
 - a **small trust base**: Mathlib only, against 757k lines (CT) or 487k lines (OAI DirichletL);
 - a self-contained proof with an explicit constant.
 
-Suggested edits. These are wording only, for the operator to place; this session pushes nothing.
+Suggested edits. These are wording only.
 1. **Title / abstract / 01-intro l.40 / 09-conclusion l.8.** Re-scope "an effective zero-free region" to "a Mathlib-only effective de la Vallée-Poussin region". Add one sentence: *"Stronger fixed half-planes are now machine-checked by others—Re s > 7/8 (OpenAI) and, with an import closure free of OpenAI's code, Re s > 31/32 (Cureton–Thorner at K = ℚ)—and strictly contain this region; ours is retained for its trust base."*
 2. **05-rh.tex §"The honest comparison"** (l.56–103). Add a third register after "Vinogradov–Korobov is stronger still": the fixed half-planes, with the table above.
 3. **05-rh.tex §"Directions"** (l.851). The axis "a zero-free half-strip reaching Re = ½" now has machine-checked rungs at 7/8, 0.874957 and 31/32, and a documented ceiling for OpenAI's method (explorer: 7/8 is a two-sided vertex; Liu's 0.874957 is the optimum at κ = ¾). Say so, and keep the honesty theorem intact: the rungs do not change the cardinality of the quantifier.

@@ -26,7 +26,7 @@ Not read, not used: the external Lewko repository (KT-MQ1 v2 Q1: target only). I
 transcribed on the record by L0 (baseline.md dd260879, section 8.2: LV <= max(2 - 2s, 18/7 + 6t/7 - 4s) for 6/5 <= t <= 5/3) and
 cross-checked by bb (REVIEW_L1 f5abcfef, quoted in L1 2.3), labelled "kernel-checked at ee2a8a32, not refereed".
 
-Scripts: out/target.py (Fractions only, no numpy, no BLAS) -> out/target.out. Python /usr/bin/python3 3.9.6. No Lean, no git.
+Scripts: out/target.py (Fractions only, no numpy, no BLAS) -> out/target.out. Python 3.9.6. No Lean.
 
 Inputs on the record used throughout (all CITED-READ unless stated):
   TTY = Tao-Trudgian-Yang arXiv 2501.16779 (papers/2501.16779.txt): Def. 27 (LV), Thm 31 (MVT: LV <= max(2-2s, 1+t-2s), l.922),

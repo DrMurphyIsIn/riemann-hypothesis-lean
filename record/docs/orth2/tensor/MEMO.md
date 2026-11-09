@@ -224,5 +224,4 @@ at fitted t = γ/τ_i, which (T3) allows. Route not carried out: by (T2) for all
 have τ = 0 and a positive exponent, since an oscillating dominant term n^{−α}cos(τt log n) goes negative. Its pole 1 − α_min would then
 dominate every shifted zero β − α_i ≤ β − α_min. Negative or complex exponents, the G_k terms and the twists need care. Not proved.
 Calibration of this memo: the verdict rests on PROVED Theorems A, B (given the standard (H0)/(H1)/(Hχ)) and B′ (given DMV via
-the record) and on the input-independent k-cap; the source reading is CITED-READ; nothing FROM MEMORY is load-bearing. Cost: < 0.01 CPU-h (numerics 0.05 s), no Lean,
-no subagents, no interactive processes left running.
+the record) and on the input-independent k-cap; the source reading is CITED-READ; nothing FROM MEMORY is load-bearing. No Lean.

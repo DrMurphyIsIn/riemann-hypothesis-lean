@@ -39,14 +39,14 @@ throughout). Margin / 1.64, delta* / 1.28. Consequences: at t = 4-8e4, delta*(13
 Prediction for T to check with its harness: the n = 95248 pair (delta 0.0219, t ~ 7.5e4, raw gap 0.0147 < 1/64) moves from
 "unfixable" to "mesh-fixable" (needs local 1/128 or finer). At H11K height (1e4) tier 0 leaves delta* = 0.041 vs floor 0.018: still
 margin-bound. Work: an emitter switch on t >= 10000 plus using RS_Bridge.rs_Z_C0 instead of the seam glue for bands above 10000.
-Mechanical; hours. [Lead's remit note: Tier 0 changes the emitter's margin for NEW bands; it is written up by the RSC0 agent as a
-separate one-page proposal, validated by T in its harness, and executed only on the auditor's read-back and the user's word.]
+Mechanical. [Lead's remit note: Tier 0 changes the emitter's margin for NEW bands; it is written up by the RSC0 agent as a
+separate one-page proposal, validated by T in its harness, and executed only on the auditor's read-back.]
 
 TIER 1, CHEAP (rewrite one lemma chain, same architecture). Sharpen norm_rsPhi_sub_one_le with the exact Taylor coefficients and a
 bounded e^X on |v| <= a/9, keep e^{-4 pi v^2}, tighten the prefactor, and make the phase budget a-dependent (1.27/a^2). Estimated
 budget ~0.10/a + 0.013/a -> ~0.12/a a-form -> ~0.5 t^{-3/4} (5x below 13/5, 3x below 1.585). delta* / 2.3 from the seam value: at
 1e4, 0.053 -> 0.023 (floor 0.018: nearly mesh-bound); above ~2e4 mesh-bound. Work: a few hundred Lean lines in RS_B3Bound (and the
-seam copy), one leanlock slot per build; days of agent time, not weeks. No new mathematics. [Lead: this is the RSC0 Phase 2 target.]
+seam copy). No new mathematics. [Lead: this is the RSC0 Phase 2 target.]
 
 TIER 2, GABCKE-LEVEL (new analytic module). Exploit the odd-cubic cancellation (second-order saddle expansion): constant <= 0.127
 t^{-3/4} (Gabcke's K = 0), possibly toward the measured 0.02. delta* / 4.5 from the seam value at every height: 0.053 -> 0.012 at

@@ -94,7 +94,7 @@ verified.
 - **DH control.** State its test input precisely. DH does not meet a literal |a(n)| ≤ Λ(n), since |c_DH(4)| = 1.442. The score
   stays FAIL (scope).
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): rev 1 8de692c1 (pre-edit copy MEMO_5a938989.md). PASS
 

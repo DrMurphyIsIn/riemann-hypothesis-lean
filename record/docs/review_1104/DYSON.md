@@ -5,7 +5,7 @@ Sources read at source this session (alphaXiv): Kozitsky–Holovatch 2607.16958;
 Alon–Kummer–Kurasov–Vinzant 2407.11184; Borcea–Brändén II 0809.3087; Rodgers–Tao 1801.05914; Schumayer–Hutchinson 1101.3116;
 Sra 2611.02944 (2 Nov 2026); Liu–Mao 2610.04972; Nguyen–Vishnyakova 2212.05692; Liu–Sinclair–Srivastava 1807.06577.
 Labels: CITED-READ (location given), CITED-RECORD (file:§), FROM MEMORY (not load-bearing), PROVED (elementary, written here,
-unaudited), COMPUTED (scratch directory script `dyson/turan_emn.py`, mpmath 40 digits, single thread, uncertified).
+unaudited), COMPUTED (scratch directory script `dyson/turan_emn.py`, mpmath 40 digits, uncertified).
 
 ## 0. The walls, and what the record already closes in these directions
 
@@ -275,7 +275,7 @@ if anyone wants it kernel-checked. **Honest verdict.** Dead as a sign source; a 
 ## 4. Files and computation
 
 - This memo: review_1104/DYSON.md (md5 in the report).
-- Script: scratch directory `dyson/turan_emn.py` (mpmath 40 digits, OMP_NUM_THREADS=1, < 2 min): Turán ratios r_k of c_k = m_{2k}/(2k)!
+- Script: scratch directory `dyson/turan_emn.py` (mpmath 40 digits): Turán ratios r_k of c_k = m_{2k}/(2k)!
   for k ≤ 24 (2.1497 → 1.0585, monotone decreasing) and V‴ for V = −log Φ on [0, 1.2] (≥ 0 on the grid). Uncertified; no Lean,
   no git, no external code run.
 - Nothing leaves the team.

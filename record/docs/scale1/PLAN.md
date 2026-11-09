@@ -55,8 +55,8 @@ conjecture1_proved = False.
 - **Otherwise**, record the obstruction precisely.
 
 ## Rules
-- No Lean builds, no git commits or pushes. Write only under scale1/.
-- Pin BLAS threads; use mpmath for small quantities.
+- [internal operating detail omitted from this copy]
+- Use mpmath for small quantities.
 - Mark each claim PROVED (with argument), COMPUTED (with script), CITED (with arXiv id and theorem) or CONJECTURED.
   Mark citations not read in full as UNVERIFIED.
 - Never present a reformulation of RH as progress.

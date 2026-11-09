@@ -52,7 +52,7 @@ KT-PAR1 v3 is IN FORCE, with Clarifications 1 and 1a (PLAN 98048aba; the user's 
   - Restate: "the chain behind 39/17 (LV-1's external claim, kernel-checked, not refereed): TTY's Lemma 39 / Cor. 43 (B1b), GM's
     Theorem 1.1 and MP Lemma 24 (B1c), and component 2 with (R) (coefficient-agnostic, lv1 gate0 :35–41). In the steps read, it uses only
     parity-blind premises in the sense of Clarifications 1 and 1a."
-  - LV-1 §D still applies: nothing about V0 leaves the team without the user's word.
+  - [internal operating detail omitted from this copy]
 
 ## Notes (do not block)
 

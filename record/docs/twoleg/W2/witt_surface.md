@@ -10,7 +10,7 @@
 
 AI work, not reviewed; no Lean, no git; written only under `twoleg/W2/`. Labels: PROVED (argument here or a standard theorem), COMPUTED (script + output named), CITED (read in the primary text, location given), CITED-ABS (abstract only), UNVERIFIED (from memory), CONJECTURED. No message from tl-witt-ff arrived during this run.
 
-Scripts (`W2/scripts/`, BLAS pinned to 1 thread, run with `[local engine dir]/venv/bin/python`, each takes a few seconds):
+Scripts (`W2/scripts/`):
 - `lattice.py`: exact integer lattices.
 - `w2_1_cyclotomic_model.py` → `out/w2_1_cyclotomic_model.txt`: §1 and §2.
 - `w2_2_harness_witt.py` → `out/w2_2_harness_witt.{txt,json}`: §4, using C's harness.

@@ -14,7 +14,7 @@
 2026-11-07 11:05:16 bb V1 PREREG review 0e278396: no blocking issue; V-1..V-4 relayed to M0 (V-3 replaces lead comparator with Bellotti Lemma 2.1 local count)
 2026-11-07 11:05:31 V2 PREREG_AMEND 1c3edf5e2636bf76b880034df295664d (mtime 11:05:15) logged, before any deciding run; adds D3 (∃∀ barrier, Andersson Prop. 2 vertical progression)
 2026-11-07 11:06:56 bb V2 AMEND review b36d852d: sound; D-1..D-3 relayed to N
-2026-11-07 11:18:51 V3 agent launched (Fable; PREREG first). PLAN_II §5 V4 addendum DRAFT appended (pre-edit PLAN_II_v11_e1bdfd13.md), sent to bb
+2026-11-07 11:18:51 V3 agent launched (PREREG first). PLAN_II §5 V4 addendum DRAFT appended (pre-edit PLAN_II_v11_e1bdfd13.md), sent to bb
 2026-11-07 11:20:24 PLAN_II §5 V4 FIT after W-1..W-4 (87943a75), applied -> 9b85e185813299bcc1b8ced35f90afb3 (pre-edit PLAN_II_v12_e7a2e363.md)
 2026-11-07 11:21:03 bb PLAN_II 9b85e185 delta PASS (d27804d7). Observation logged: V1 companions (u≈(1.2-2.0)/L) and V2 progression (±A≍1/loglogT) both lie within ≍1/loglogT of γ0, so height separation may have no room; cross-terms (a) decide; failed separated superposition = OPEN
 2026-11-07 11:32:58 V3 PREREG 65fb603eb045fa45e3c2a6e632097a44 (mtime 11:32:39) logged by lead on receipt, before any run; DISCLOSED: PV1 leading constant and PV5 band estimated while reading (not blind)
@@ -39,14 +39,14 @@
 2026-11-07 12:03:06 V2 rev1b 82c0e4cc (B-1/B-2 wording; pre-edit MEMO_a4e583a1.md); supersedes a4e583a1 for review
 2026-11-07 12:04:49 V3 MEMO rev2 19a57274 (I_s reruns on race.json b9361788; (a)-(d) applied; verdict LOSES unchanged; rev1 outputs in out/rev1 VOID)
 2026-11-07 12:06:24 bb: M rev3 PASS after M3-1 (b836c2b8; M-C was at non-firing target eta=0.486 -> restate at eta=0.49, Arb); V2 rev1b PASS (cdbe056e; STOP not a candidate; Turán+growth also classical route); V3 rev2 PASS (1e818009)
-2026-11-07 12:17:00 V1 STOP_NOTE 56d4bdae (fixed code; clustering law k_D<=6 vs local count 12-3300, k_D/n<=0.17 -> no unconditional consequence; 6c: classical width >> 1/((k+1)loglog) dominates 4^-k -> not candidate (Littlewood FROM MEMORY); barrier COMPUTED: dlVP subclass k=1 eps>=0.009; none found vs all 4 P with k<=2 (OPEN per W-1)); M0 budget reached (4.0 CPU-h, 2.2 on VOID runs); M3-1 rev4 not yet done
+2026-11-07 12:17:00 V1 STOP_NOTE 56d4bdae (fixed code; clustering law k_D<=6 vs local count 12-3300, k_D/n<=0.17 -> no unconditional consequence; 6c: classical width >> 1/((k+1)loglog) dominates 4^-k -> not candidate (Littlewood FROM MEMORY); barrier COMPUTED: dlVP subclass k=1 eps>=0.009; none found vs all 4 P with k<=2 (OPEN per W-1)); M0 budget reached (much of it on VOID runs); M3-1 rev4 not yet done
 2026-11-07 12:18:41 PLAN_II §5.1 V4 scaled to (a1) decided (bb) + (a2) one computed sup by N; PLAN_II 72579e6889895f9705c96e0a4c629997 (pre-edit PLAN_II_v13_9b85e185.md)
 2026-11-07 12:18:57 M MEMO rev4 16b8de49 (M-C at firing target eta=0.49, Arb: F +2374.606 -> -30937.140; mc.out f412e5f8); V1 STOP_NOTE rev d00227ca (V-5 (2)-(4) confirmed; gap in (1): local route gives (log t)^o(1) only, loglog needs global (Iso_k); 6c still not candidate; "less than H_mid" not established); void outputs moved to V1/out_void_sinh/
 2026-11-07 12:20:42 bb V-7 (aaddadf4): M rev4 PASS, Phase I recordable; V-5(1) O(1)-locality withdrawn, replaced by Gamma-weighted explicit-formula locality U~loglog t (SKETCH); 6c NOT candidate either wording; STOP_NOTE d00227ca accepted as V1 record doc
 2026-11-07 12:21:29 V4(a2) PREREG 2193bca7f3b0f018df19f735881f9fb3 logged before any run; predicts progression does NOT cap D (P=0.75) -> OPEN. GATE_RK4 draft rev0 806a229f4207777966bfa7c17ceed177 written (V4 pending)
 2026-11-07 12:21:58 V1 MEMO e8534e33 + test_v1_closed_forms.py 0eec94af (lead re-run FAILS 0); 32 void files moved (MOVED_LIST 36b29e3e); GATE draft updated 7c21af86a2c1e0f1a8bb799c6c0fd30f
 2026-11-07 12:22:47 bb V-8 (0f56b340): V1 MEMO e8534e33 + test 0eec94af PASS; nit (check (1) re-types phihat2; OPEN 3 may cite V-7) not load-bearing, recorded in gate, not actioned (M0 budget spent)
-2026-11-07 12:33:50 V4(a2) MEMO 995b1561: NO cap of D by Andersson progression (sup F>0 all completed cells) -> V4 OPEN with (a1); prediction HIT; one cell killed at budget (0.45 CPU-h vs 0.3). GATE_RK4 draft rev0 complete -> 775da56c6709758ead66f7303b613a92, sent to bb
+2026-11-07 12:33:50 V4(a2) MEMO 995b1561: NO cap of D by Andersson progression (sup F>0 all completed cells) -> V4 OPEN with (a1); prediction HIT; one cell killed at budget. GATE_RK4 draft rev0 complete -> 775da56c6709758ead66f7303b613a92, sent to bb
 2026-11-07 12:34:22 V4 MEMO rev1 80eaa746 (caps wording; pre-edit MEMO_995b1561.md); GATE ref updated f623174daa8524a9f45adc48c0737e6d
 2026-11-07 12:36:29 GATE_RK4 rev1 da455aab (bb ce54c7b4 G-1..G-3 + nits applied; pre-edit GATE_RK4_f623174d.md; rev0->f623174d in-place edit disclosed)
 2026-11-07 12:37:09 GATE_RK4 FINAL (bb delta PASS 3323537d) -> 9c989bce4dbcfac5f90d2927bb39d0ea; hold/close = user

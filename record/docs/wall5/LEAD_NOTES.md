@@ -1,4 +1,4 @@
-# WALL-5 lead's notes: structure seen in WALL-3 B's twist (session e4, 2026-10-15)
+# WALL-5 lead's notes: structure seen in WALL-3 B's twist (2026-10-15)
 
 These are the lead's own derivations, offered as targets for WALL-5. Each is HEURISTIC until a track checks it and bb
 reviews it. conjecture1_proved = False. Nothing here is progress on RH.
@@ -229,9 +229,8 @@ zero of ζ.
 ### N9.1 KERNEL-CHECKED (2026-10-15, telperion-lean-n9)
 - **File and check.** wall3/T/lean/N9Lemmas.lean: 16 theorems in namespace N9, with no sorry, admit or axiom.
   `#print axioms` gives [propext, Classical.choice, Quot.sound] for every theorem.
-- **How it was checked.** Against the Mathlib in [local path] (v4.32.0), via leanlock, with
-  `lake env lean`; log n9_run2.log. That project was not modified. The wall3/T/lean project has NO Mathlib of its own
-  (the lead's brief was wrong).
+- **How it was checked.** Against the Mathlib in [local path] (v4.32.0), with
+  `lake env lean`; log n9_run2.log. That project was not modified. The wall3/T/lean project has NO Mathlib of its own.
 - **Covered.**
   - (b) N91b and N91b_contra: general index ν injective with ν ≥ 1, which covers primes and prime powers.
   - (c) N91c and N91c_contra.
@@ -313,8 +312,7 @@ general conjecture and what a proof would need beyond N9.1(c) (KERNEL) + the Pla
 - Premise: Liu Thm 21.1 = our kernel-checked `liu_zeta_zero_free`. Target: Mori's Props 3.1 (κ-extension, κ* =
   37495707/50000000) and 4.1 (row count), and the terminal inequality E < −1/(5·10⁹), giving θ = 43747851/50000000.
 - Outcome either way: a kernel-checked improvement to the best QRH constant, or a located error in Mori.
-- Full governance: read-back, grant, Comparator, as for the Liu nodes. Start when Q4, D1 and h11000 have landed, so the
-  machine is not oversubscribed. bb's comparison: [auditor's tree]/review_mori_qrh/.
+- Full governance: read-back, grant, Comparator, as for the Liu nodes. bb's comparison: [auditor's tree]/review_mori_qrh/.
 
 ### N10 Q-B resolved (2026-10-15, D1; COMPUTED to 10^9; Arb request R3 pending): position twists give θ ≈ 1/2
 - Construction: the EXACT position twist, a monotone transport of du/log u onto N8's density, q_p = T(p), every prime
@@ -344,6 +342,6 @@ general conjecture and what a proof would need beyond N9.1(c) (KERNEL) + the Pla
 ### R3 status (2026-10-15, lead): Arb box for the exact position twist's zero NOT produced
 - D1 requested it (position_twist.md "See T_REQUEST R3"); T never picked it up; wall5/T/ holds only D1_R2_continuous and
   N8_continuous certs. Not a routine box: the tail R − R_Y needs a prime-irregularity (Lemma-L-type) remainder, i.e. an explicit
-  ψ(x) − x bound wired into arb_fakes. Not started (nothing new starts without the user's word).
+  ψ(x) − x bound wired into arb_fakes. Not started.
 - bb closes N10 Q-B as "COMPUTED (float, 1e9 sieve, winding 1.0000 on |s − ρ0| = 0.05; θ ≈ 1/2), NOT certified; R3 unfilled".
-  Reopen if the user commissions R3. conjecture1_proved = False.
+  Reopen if R3 is commissioned. conjecture1_proved = False.

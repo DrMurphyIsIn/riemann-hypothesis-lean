@@ -1,7 +1,6 @@
 # REC-1 range (1) verification (KT_REC1_v2 §5, §5b; IN FORCE 2026-11-01): brief (lead)
 
-**Context.** The user approved the attempt on the record at N = 3500 under the kill test (2026-11-01). Range (3) is running at N = 3500 (lead; p3/p35_*;
-do not touch). Your job is range (1), 3 ≤ n < 19,800,000,000: the §5 and §5b checks of rec1/KT_REC1_v2.md (md5
+**Context.** The user approved the attempt on the record at N = 3500 under the kill test (2026-11-01). Range (3) is run at N = 3500 by the lead (p3/p35_*). This brief covers range (1), 3 ≤ n < 19,800,000,000: the §5 and §5b checks of rec1/KT_REC1_v2.md (md5
 6eaae52f). Read the KT in full first, and STATEMENTS.md, PLAN.md and REVIEW_KT_REC1_v1.md (with its Add.2 and Add.3).
 
 ## Inputs (already computed; read-only)
@@ -36,16 +35,13 @@ do not touch). Your job is range (1), 3 ≤ n < 19,800,000,000: the §5 and §5b
 
 ## Outputs
 Write everything to rec1/r1check/ only:
-- the normalised lists, or their sha256s if they are too large to keep twice (note the disk: ~140 GB free; keep it under 10 GB);
+- the normalised lists, or their sha256s if they are too large to keep twice;
 - range1_per_h.txt;
 - a script you wrote, plus its md5.
 
-Your final message is your report: every check PASS/FAIL with md5s, and anything unexpected.
+[internal operating detail omitted from this copy]
 
 ## Rules
-- Read-only outside r1check/. No git. No Lean or lake. No editing [local path].
+- No Lean.
 - Do not run any external party's code (Jaswal's or Kimura's code). Their DATA files are fine to read.
-- No subagents. At most 4 cores, BLAS pinned to 1. Single jobs under 30 min (split if needed).
-- No pgrep waiters: use DONE files and foreground waits.
-- Scratch goes in r1check/, never /tmp.
-- Do NOT touch p3/ or any running process.
+- [internal operating detail omitted from this copy]

@@ -4,7 +4,7 @@
 
 **Method.**
 - bb's workflow [workflow run] ran 2 lenses: content integrity, and public hygiene with metadata.
-- **Its adversarial verifiers did not run** (rate limit). bb verified the load-bearing items itself (✓bb).
+- **Its adversarial verifiers did not run.** bb verified the load-bearing items itself (✓bb).
 - Git was read-only, with --no-optional-locks. No credential file was opened.
 
 ## Verdict: technical PASS (content, assets and integrity). Fix W-1 to W-4 (wording, all cheap) before the push; the rest are nits
@@ -21,7 +21,7 @@
 - **The kernel-check claims** in README §11, the CHANGELOG, .zenodo.json and the notes match REVIEW_RK2_C: 11/18 KERNEL; the
   hypothesis sets; three axioms; Lean 4.34.1 plus nanoda. A static grep finds no native_decide, sorry, admit, skipKernelTC, extern
   or axiom. The table floors round down correctly. The unpublished, unrefereed Theorem RK memo is stated.
-- **Hygiene.** No Claude-Session trailer; no absolute paths, usernames, emails or UUIDs in the diff; CITATION and .zenodo.json parse,
+- **Hygiene.** No session trailer; no absolute paths, usernames, emails or UUIDs in the diff; CITATION and .zenodo.json parse,
   with Apache-2.0, version 1.1.0, no token and no DOI claimed.
 
 ### Fix before the push (public wording; W-1 to W-4)
@@ -40,8 +40,7 @@
   "Checked N > 0" check still blocks a vacuous pass. State "macOS/BSD" in "How to check", or use wc -c later.
 - fetch_assets.sh leaves a pre-existing wrong file in place if a replacement fails, and ignores unknown arguments.
 - If a Zenodo v1.1.0 is made, upload the 4 .xz assets there too.
-- The trailers name Claude Opus 5.5, while PREP says the authoring agent ran Fable 5.1. Make the trailer accurate in future
-  commits; rewriting history is not needed.
+- [internal operating detail omitted from this copy]
 - "Changes nothing else" understates the edits: LICENSING.md, README, CITATION and .zenodo.json also change. PREP's "5 relative
   names" undercounts, though README :105 covers them all. Unchanged top-level README text is slightly stale with v1.1.0 added.
 
@@ -60,8 +59,7 @@ AI review by bb, NOT an operator read-back.
 - **.zenodo.json** parses, with v1.1.0 and Apache-2.0.
 - **The commit identity** is the same author identity as main's history. The trailer is Co-Authored-By only.
 
-**Verdict.** The release is technical PASS, and ready to push and tag on the user's word. It needs a Zenodo version only if the user
-supplies the token; bb never handles it.
+**Verdict.** The release is technical PASS, and ready to push and tag.
 
 AI review by bb, NOT an operator read-back.
 

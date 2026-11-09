@@ -21,7 +21,7 @@ Already closed and to be avoided: state-type / covariance / entropy sources (NIP
 scope), Hecke algebras (Lemma H/H′), finite-rank approximations read off R (Lemma W, KT1); SYNTHESIS note 2's two failure modes
 (trivialised by multiplicativity; destroyed at the archimedean place).
 
-## 1. Tracks (each reports once; RULES.md binds; agents run on Fable; at most 3 concurrent)
+## 1. Tracks (each reports once; RULES.md binds)
 
 - **defect (FULL track, priority).** The one direction aimed at Theorem M's hypothesis, the product formula. Objects: Chen–Moriwaki
   adelic curves (proper vs non-proper; their Hilbert–Samuel and Hodge-index-type results), Gubler's M-fields, approximate-product-
@@ -36,7 +36,7 @@ scope), Hecke algebras (Lemma H/H′), finite-rank approximations read off R (Le
   FUNCTION; on a finite-rank lattice it gives a finite-rank form (Lemma W), and BSD-type readings give special values (item 3). The
   gate decides whether some construction yields a quadratic form of INFINITE rank, not read off R, built from ζ's data. The track
   continues only on such an object.
-- **stab: DEFERRED.** Starts only if defect or a gate leaves a live object needing a central charge, or on the user's word. If it
+- **stab: DEFERRED.** Starts only if defect or a gate leaves a live object needing a central charge. If it
   starts, its central charge Z AND Bridgeland's support-property quadratic form must both be derived (item 2).
 
 ## 2. Common requirements for every track
@@ -75,7 +75,7 @@ A candidate passes only if it meets items 0–8:
 - 6. Pre-registration: the PREREG.md decidable first test was written before the computation or proof it decides (md5 in the
   report), and its outcome is reported as registered.
 - 7. No collapse (KT1, KT39, KT73).
-- 8. Independent check by bb; governance (nothing leaves the team without the user's word).
+- 8. Independent check by bb.
 Gate default: NO.
 
 Early stops:
@@ -85,10 +85,8 @@ Early stops:
   the stated hypotheses are reported as open, not closed (precedent: SQ-1 growth, "the Theorem-T route for type S closes").
 - (b) A candidate's form is shown to be R (or R_K) by definition, or after a fitted choice (KT1): that candidate closes.
 
-Round stop rule (the user's reassessment, 2026-11-05): at a NO close the lead reports, proposes the CORE note and KT number for the
-user's word, and does NOT launch another sweep automatically.
+Round stop rule (the user's reassessment, 2026-11-05): at a NO close the lead reports, proposes the CORE note and KT number, and does NOT launch another sweep automatically.
 
 ## 4. Resources
 
-Theory-first; numerics with Arb at most 4 workers per track; about 30 CPU-h for the round. At most 3 agents concurrent (defect
-full; convex and heightpos one memo each). All agents run on Fable (the user's choice, 2026-11-05).
+Theory-first; numerics with Arb (defect full; convex and heightpos one memo each).

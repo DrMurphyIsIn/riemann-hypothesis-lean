@@ -26,7 +26,7 @@ Nothing was run from the bundle. No team file other than this one was written.
 | axioms | Classical.choice, Quot.sound, propext, sorryAx. The sorryAx comes from the challenge file's statement stubs, which is expected for a Comparator challenge module (as in #16) |
 | **fingerprint** | Exit 2, JSON {"error": …} with no olean_sha256, so "all five share one olean_sha256" is **not met**. The refusal matches f90d983's documented fail-closed rule (checks/fingerprint.py, "WHAT IS REFUSED"): a non-library constant left after unfolding would be hashed by NAME alone, and **local inductives/structures and theorems are refused**. Here that is the structure IsDedekindZetaContinuation (targets 1–2) and the auxiliary theorems riemannXi._proof_1 and nonrealRootCount._proof_1 inside the defs (targets 3–4). The docstring says hashing an inductive's full declaration closure "is a later extension". Correct behaviour, not a malfunction |
 
-**Consequence (for the lead and owner).**
+**Consequence.**
 - The riemann-jensen island can be ingested with the spec log (#16) and these four probes.
 - Telperion `verified` status needs the fingerprint. That in turn needs a Telperion library extension (hashing a local structure's declaration closure, and unfolding or hashing auxiliary `_proof_n` theorems by type) and a re-run. Neither is authorised by #18.
 - Do not treat PROBE_ONLY as evidence beyond "no counterexample was searched for".

@@ -42,7 +42,7 @@ in the team tree.
 
 **After G-1 (and ideally G-2 and G-3):** the M-N re-run, M rev 3, V1 from scratch, then V3 rev 2, as planned.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07): G-1 to G-3 applied. PASS, with one nit
 

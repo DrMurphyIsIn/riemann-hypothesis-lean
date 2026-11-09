@@ -33,7 +33,7 @@ COPIED into rk2/A/a1/; rk1/ is never edited. Window convention (KT-RK2 Q1): L = 
    for fixed-L and T1 cells (so the floor is not capped by λ_D ≈ β and c_K is readable), 0.05 for scan/probe cells. T♯ search
    starts at g > 0 (bb's rk1 diagnosis; already in rk_design). margin_plan: 1e−3 if ℓ ≥ 7.6; else exp(−0.85·2L·T*_K),
    T*_K = 2πe^L/√|D| (rk1's κ ≤ 0.82). One retry per failed cell with margin_plan from the COMPUTED est × 1e−3 (and κ + 0.3).
-3. Driver: head pickles deleted after the Cholesky of each cell (disk); OPENBLAS/OMP = 1; ≤ 4 workers total.
+3. Driver: head pickles deleted after the Cholesky of each cell.
 
 ## 2. Family (selection rule fixed here; list in a1_family.json)
 
@@ -106,5 +106,5 @@ Prediction for the STOP regime: NO hit; min over fields of L_det(D, η) − L_K 
 ## 7. Scoring and outputs
 
 Score against KT-RK2 §4 only (items 0–7), and state (Derived sign lost) (i)/(ii). MEMO.md in a1/: certified table, T1/T2/T3, fit,
-scoring, OPEN. Budget 12 CPU-h; disk floor 40 GB; no .npy > 10 MB. Feasibility amendments, if any, go to PREREG_A1_AMEND*.md with
+scoring, OPEN. Feasibility amendments, if any, go to PREREG_A1_AMEND*.md with
 mtimes, before the runs they govern.

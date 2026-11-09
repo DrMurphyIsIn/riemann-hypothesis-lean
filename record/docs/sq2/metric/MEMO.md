@@ -44,7 +44,7 @@ nit (Theorem T pole plane when H ∈ ℍ); pre-edit copy MEMO_pre_bb_3d6ecce3.md
    signature (1,1) on every window (det S > 0 certified), λ_min < 0 under both sign readings, and entries ½[φ(d)U(e) + φ(e)U(d)] of
    PRODUCT type: never a function of d/e, so no Λ(d/e) and no dilation law. The second direction carries at most Δ-row data
    (U_Γ(d) = Λ(d) exactly for d ≤ 6). Any other non-rotation-invariant measure has a free parameter: posited.
-8. Cost: Arb ≈ 10 s in total (C1 0.1 s, C2 3 s with 4 workers, C3 2 s). PREREG P1–P7, C1–C3 all HELD (§7).
+8. PREREG P1–P7, C1–C3 all HELD (§7).
 
 ## 1. Inputs (md5 checked this session)
 
@@ -211,7 +211,7 @@ E: y² = x³ − x; primitive division polynomials in x from the F_n recursion (
 labels, degrees 4, 24, 36, 60, 192, 324, 480 = φ_K((m))/2 as predicted); split primes p = a² + b² via gcd(F_p, num(X_a(x) − X_b(−x)))
 (for p = 5 this gcd is 5x⁴ − 2x² + 1 = ((1+2i)x² − 1)((1−2i)x² − 1), hand-checked; degrees 4 | 8 and 12 | 72 for p = 5, 13 as predicted,
 PREREG_AMEND A1). Roots: acb_poly.roots (tol 2^−100), radii ≤ 1e-33; U_FS(𝔞) = Σ_{x-roots} log(1 + |x|² + |x³ − x|) (two points per
-root), CERTIFIED to ≥ 11 digits. 4 workers, 3 s.
+root), CERTIFIED to ≥ 11 digits.
 
 | 𝔞 | φ_K(𝔞) | U_FS(𝔞)/φ_K(𝔞) (CERTIFIED) | Λ_K(𝔞) | (U_FS + (3/2)Λ_K)/φ_K |
 |---|---|---|---|---|
@@ -313,7 +313,7 @@ not only for λ-invariant ones; FS on ℙ¹_ℤ is rank 1 (½φφ; rr Lemma 2.4)
 | PREREG.md | 3eafbf59 | pre-registration (unchanged) |
 | PREREG_AMEND.md | 17fb998a | A1: split-prime labels for C2; A2: C3 pre-registration |
 | scripts/c1_fs_cyclotomic.py | f1ae0ab3 | C1 (Arb, prec 128) |
-| scripts/c2_fs_torsion_E.py | 4170e3b9 | C2 (division polynomials, Arb roots, 4 workers) |
+| scripts/c2_fs_torsion_E.py | 4170e3b9 | C2 (division polynomials, Arb roots) |
 | scripts/c2b_mirror_column.py | a4149499 | the (U + 3/2 Λ_K)/φ_K column |
 | scripts/c3_nonrotational.py | 0efd40a9 | C3: non-rotation-invariant measures (Arb, exact 2×2 reduction) |
 | out/c3_nonrotational.json | 4a097ec4 | C3 results |
@@ -323,10 +323,10 @@ not only for λ-invariant ones; FS on ℙ¹_ℤ is rank 1 (½φφ; rr Lemma 2.4)
 | out/c1_fs_cyclotomic.json | f857b971 | C1 results (balls as decimal endpoints) |
 | out/c2_fs_torsion_E.json | c8669e82 | C2 results |
 | out/c2b_mirror_column.txt | bcaaf24d | mirror column |
-| out/c2_run.log | 90d26374 | C2 run log (DONE file out/c2.DONE) |
+| out/c2_run.log | 90d26374 | C2 run log |
 
-Cost: C1 0.1 s; C2 3 s wall on 4 workers; total Arb < 10 s. No Lean (nothing here needs a kernel: the certified cells are rank-1 forms
-whose structure is exact, and C2's role is to exhibit a direction, not a sign). No subagents; no git; research-main untouched.
+No Lean (nothing here needs a kernel: the certified cells are rank-1 forms
+whose structure is exact, and C2's role is to exhibit a direction, not a sign).
 
 ## 9. Honest limits
 
@@ -372,7 +372,7 @@ u(ζ) = log|2ζ − 1 + 2√(ζ² − ζ)|_{≥1} + const;
 (d) anything else (a circle |q − 1| = r, a point other than 0, 1, ∞, a non-symmetric smooth density) carries a free radius, point or
 function: POSITED (K1). (The real circle ℝ ∪ ∞ through 0, 1, ∞ has no canonical probability measure on the sphere without a further choice.)
 
-### 10.4 C3 (scripts/c3_nonrotational.py 0efd40a9 → out/c3_nonrotational.json 4a097ec4; Arb prec 128, 2 s)
+### 10.4 C3 (scripts/c3_nonrotational.py 0efd40a9 → out/c3_nonrotational.json 4a097ec4; Arb prec 128)
 U_Γ(d) = Σ_{ζ∈C_d, |1−ζ|>1} log|1 − ζ| (|1 − ζ_d^k| = 2 sin(πk/d), exact balls) and U_seg(d) for d ≤ 48; then on F1 (labels 1..12, s = 1/25)
 the window Gram M = ½(φUᵀ + Uφᵀ) + cφφᵀ (W2 reading, entries at the bump centres) for c ∈ {0, ½}. Rank 2 by construction; the two
 non-zero generalised eigenvalues of (M, G) are those of B·S, S = WᵀG⁻¹W (W = [φ, U]), B = [[c, ½],[½, 0]]; det S > 0 CERTIFIED ⇒ det(BS) < 0

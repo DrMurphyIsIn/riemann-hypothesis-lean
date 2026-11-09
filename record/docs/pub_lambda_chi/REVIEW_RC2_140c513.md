@@ -1,7 +1,6 @@
 # REVIEW_RC2_140c513: bb's pre-check of the Telperion rc2 fix (sameConst without a derived BEq ConstantInfo)
 
-2026-11-06. **AI review by bb, NOT an operator read-back.** It is a pre-check of a local, unpushed diff. Any push, pin or rerun is
-the owner's word.
+2026-11-06. **AI review by bb, NOT an operator read-back.** It is a pre-check of a local, unpushed diff.
 
 **Object.**
 - [local path] **d22bebaf**. It is byte-identical to bb's own
@@ -49,7 +48,7 @@ the owner's word.
   - test_k3 (v4.35 env only) asserts never-looser for all cases, and stricter exactly on the `-binder-` labels.
   - test_rc2_compile compiles the replay template and SAME_CB on a bare rc2 toolchain. It compares fingerprints with v4.35.0
     (bare env) and runs the probe controls (VACUOUS / REFUTED / PROBE_ONLY / WITNESSED) plus the six pins on a Mathlib rc2 env.
-- **ISLANDS.md** records the 289f078 failure, the fix and "rerun on the owner's word" correctly.
+- **ISLANDS.md** records the 289f078 failure, the fix and the re-run gate correctly.
 
 ### Needed with the final commit (evidence, not code changes)
 
@@ -59,22 +58,22 @@ the owner's word.
    tests RAN, not skipped (`-rs`).
 3. **The closure-audit callback** (the pending commit) compiled and exercised on rc2, with a must-reject control. ZZ19 noted that the
    callbacks hold most of Telperion's Lean code and had never been compiled on rc2.
-4. Then a new pin, a fresh assignment and the #19 rerun, on the owner's word.
+4. Then a new pin, a fresh assignment and the #19 rerun.
 
 ### bb's own run
 
 - **Setup.** `git archive 140c513` into bb's scratch directory, run with PYTHONPATH set to the copy's src. TELPERION_LEAN_ENV and
-  TELPERION_LEAN_ENV_RC2 were unset, so no shared env was touched. Lean ran through default_wrapper (leanlock, SLOTS=1). bb checked
+  TELPERION_LEAN_ENV_RC2 were unset, so no shared env was touched. Lean ran through default_wrapper. bb checked
   that _compile_body and lean_replay use plain lean, not lake.
 - **Result:** `pytest tests/test_rc2_compile.py -rs`: **3 passed, 6 skipped** (32 s).
   - The bare rc2 toolchain compiles the replay template, and SAME_CB passes `check_same_lines`.
   - The fingerprint callback compiles, including the list_declared variant, and matches the bare v4.35.0 fingerprints. The v4.35.0
     toolchain is installed, so the cross-version comparison RAN.
   - The declaration-ranges script works.
-  - The 6 skips are the Mathlib rc2 env tests (item 2 above). bb left them to the owner's run, because the lead's session was using
-    the envs.
+  - The 6 skips are the Mathlib rc2 env tests (item 2 above). bb left them to a separate run, because the envs were
+    in use.
 
-AI review by bb, NOT an operator read-back. Nothing is pushed or published without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Evidence status (2026-11-06 ~18:30; bb read the lead's logs read-only and reran nothing)
 
@@ -89,14 +88,14 @@ AI review by bb, NOT an operator read-back. Nothing is pushed or published witho
 - **Item 1, the v4.35 regression: OPEN.**
   - The only v4.35 run of tests/test_lean_replay.py is lean435.log (ended 13:15). That is BEFORE f84eb11 (13:16) and 140c513
     (13:51).
-  - In that run **test_k3** (never looser than the derived BEq) **FAILED on a 1800 s list-run timeout**: 1 failed, 536 passed. The
-    timeout includes the leanlock wait, so contention is the likely cause, but k3 has never passed.
+  - In that run **test_k3** (never looser than the derived BEq) **FAILED on its list-run timeout**: 1 failed, 536 passed. The
+    timeout includes waiting for a build slot, so contention is the likely cause, but k3 has never passed.
   - The final sameConst (exhaustive hints/safety, 140c513) has not been through the v4.35 replay suite. lean435b (fingerprint,
     negation probe, islands; running) does not include test_lean_replay.
   - bb does not run test_lean_replay itself: _build uses `lake env lean` inside the shared lean-env.
   - The non-Lean suite at 140c513 + the dirty test change: 4595 passed, 316 skipped (nonlean2.log).
 - **Verdict on evidence: not yet complete.** Pin and #19 rerun wait on item 1 (k2/k3 passing at the final commit) and on the
-  commit for item 3. The owner's word is still needed after that.
+  commit for item 3.
 
 AI review by bb, NOT an operator read-back.
 

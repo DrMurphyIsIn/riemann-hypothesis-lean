@@ -4,9 +4,9 @@
 v1.3 (a1703808), section 4, K2.
 - **Frozen inputs:** code_frozen, read only; bands_v2/modern_548_550.json 69064b78; modern_profile 416022ec. The frozen F0 (558248cd)
   was not touched.
-- **Lean:** only through `ARDA_LEAN_SLOTS=1 leanlock.sh`, with plain lean v4.34.1 against the read-only CN-1/Mathlib build
+- **Lean:** plain lean v4.34.1 against the read-only CN-1/Mathlib build
   (lean/bblean.sh 4bbd2c9b). No lake was run.
-- **No subagents** (COMMON.md).
+- [internal operating detail omitted from this copy]
 
 ## Verdict
 
@@ -20,13 +20,13 @@ decided by `decide +kernel`), the extrapolated per-band kernel cost is:
 The peak memory of any single unit is **9.6 GB**, against the K2 limits of 24 h and 64 GB.
 
 **How the units measure up:**
-- **§8.1 is the dominant unit, as I expected,** but it does not bind: 52 s per cell at degree 24, 11 s at degree 10.
+- **§8.1 is the dominant unit, as I expected,** but it does not bind, at degree 24 or at degree 10.
 - **The precision budget is set by the gap obligation:**
   - Arb's working-precision threshold is **204 bits** (COMPUTED);
   - the verifier itself needs only **about 112-bit enclosures** (COMPUTED);
   - S = Σ|c_j|F_j = **1.63e30**.
 - **Exact rational ℚ is the wrong number type.** It is about **21× slower** than Int fixed point on the identical computation.
-- **In-kernel exact θ by trial division** works at 10⁴ (8.8 s) but **times out at 10⁵ (over 132 s, 23 GB)**.
+- **In-kernel exact θ by trial division** works at 10⁴ but **hits the kernel's deterministic timeout at 10⁵**.
 
 **Where the real cost of KC-1 sits.** In the NEW LEMMAS the moment-side enclosures need, and in the verifier's soundness proof, not
 in kernel time:
@@ -38,8 +38,7 @@ in kernel time:
 
 CN-1's existing ζ and Γ enclosures (first-order EM, Bohr-Mollerup) are far too coarse at 2^-112.
 
-**Recommendation to the user (go/no-go is the user's):** GO on kernel cost. Price the new-lemma work separately, about 10-16
-agent-days (INFERRED). It is the real KC-1 risk.
+**Recommendation:** GO on kernel cost. Price the new-lemma work separately. It is the real KC-1 risk.
 
 ## 1. Precision budget (COMPUTED)
 
@@ -66,22 +65,21 @@ agent-days (INFERRED). It is the real KC-1 risk.
 
 ## 2. Kernel units (COMPUTED unless labelled)
 
-All units passed. Each unit is one file, with times from /usr/bin/time -l under leanlock. The baseline Mathlib.Data.Rat import is
-about 1 s wall and 1.26 GB.
+All units passed. Each unit is one file.
 
-| Unit | What the kernel does | Wall | Peak RSS | Axioms | Files (md5) |
-|---|---|---|---|---|---|
-| U1 (final inequality) | Σ_j w_j m_j / Z - err - ram > 0 from 41 moment enclosures (112-bit) | 1.1 s | 1.26 GB | std 3 | U1_112.lean ad3ca91e / .out 5f29a9ab |
-| U1 tamper | errU raised by 1.4e-3 | rejected (exit 1) | — | — | U1_112_tamper.lean 79598ad6 / .out a57cbd0a |
-| U1 lower side, ℚ (U1b) | 41 Laplace moments from node brackets: powers u^(25+4j), primitives, outward 2^-170 rounding, Σ b_j acc_j / Z >= REF | 263.6 s | 6.15 GB | std 3 | emit_u1b.py 19f889d5, U1b_170.lean d9a85c64 / .out 3911a746 |
-| **U1 lower side, Int fixed point (U1c)** | the same computation, intervals of Int at scale 2^-170 | **18.8 s** (12.3 s user) | 4.49 GB | propext | emit_u1c.py 283ab9e2, sim_u1c.py c1704fac, U1c_170.lean 18923c46 / .out 50e713d4 |
-| **U2: one §8.1 cell, degree 24 (frozen)** | degree-25 Taylor series of H_j(Yc+t) for 41 moments (exp series, product, series reciprocal), U = Σ w_j H_j, sup over the cell of U' + Cauchy remainder < -γ | **51.9 s** | **9.62 GB** | propext | emit_u2c.py 1ef8850b, U2c_150_26.lean 8e22d98d / .out 552f4be9 |
-| U2: same cell, degree 10 | as above, NS = 12 (remainder 0.011, still certifies) | 11.2 s | 3.11 GB | propext | U2c_150_12.lean 4871faca / .out 552f4be9 |
-| B_root | 100 CN-1-style integer root brackets m^(-p/q), S = 2^128, q = 50 | 1.25 s | 1.26 GB | none | B_root.lean f39d91e4 / .out a01a2584 |
-| B_exp | 100 exp brackets on [-0.4, 0]: Taylor N = 26 + the Real.exp_bound remainder, exact ℚ | 2.7 s | 1.60 GB | std 3 | B_exp.lean db5703d2 / .out c63ba2b1 |
-| B_log | 30 log brackets (m <= 31) to about 120 bits, atanh series | 1.5 s | 1.39 GB | std 3 | B_log.lean cc9b2dac / .out dfbfab84 |
-| U5, θ to 10^4 | exact prime product, chunked trial division | 8.8 s | 2.89 GB | none | U5_10000.lean 492f90a1 / .out 9cde8808 |
-| **U5, θ to 10^5** | same | **(kernel) deterministic timeout after 132 s, 23 GB** | 23.1 GB | — | U5_100000.lean 512ea6cc / .out dd35dbd0 |
+| Unit | What the kernel does | Axioms | Files (md5) |
+|---|---|---|---|
+| U1 (final inequality) | Σ_j w_j m_j / Z - err - ram > 0 from 41 moment enclosures (112-bit) | std 3 | U1_112.lean ad3ca91e / .out 5f29a9ab |
+| U1 tamper | errU raised by 1.4e-3 | — | U1_112_tamper.lean 79598ad6 / .out a57cbd0a |
+| U1 lower side, ℚ (U1b) | 41 Laplace moments from node brackets: powers u^(25+4j), primitives, outward 2^-170 rounding, Σ b_j acc_j / Z >= REF | std 3 | emit_u1b.py 19f889d5, U1b_170.lean d9a85c64 / .out 3911a746 |
+| **U1 lower side, Int fixed point (U1c)** | the same computation, intervals of Int at scale 2^-170 | propext | emit_u1c.py 283ab9e2, sim_u1c.py c1704fac, U1c_170.lean 18923c46 / .out 50e713d4 |
+| **U2: one §8.1 cell, degree 24 (frozen)** | degree-25 Taylor series of H_j(Yc+t) for 41 moments (exp series, product, series reciprocal), U = Σ w_j H_j, sup over the cell of U' + Cauchy remainder < -γ | propext | emit_u2c.py 1ef8850b, U2c_150_26.lean 8e22d98d / .out 552f4be9 |
+| U2: same cell, degree 10 | as above, NS = 12 (remainder 0.011, still certifies) | propext | U2c_150_12.lean 4871faca / .out 552f4be9 |
+| B_root | 100 CN-1-style integer root brackets m^(-p/q), S = 2^128, q = 50 | none | B_root.lean f39d91e4 / .out a01a2584 |
+| B_exp | 100 exp brackets on [-0.4, 0]: Taylor N = 26 + the Real.exp_bound remainder, exact ℚ | std 3 | B_exp.lean db5703d2 / .out c63ba2b1 |
+| B_log | 30 log brackets (m <= 31) to about 120 bits, atanh series | std 3 | B_log.lean cc9b2dac / .out dfbfab84 |
+| U5, θ to 10^4 | exact prime product, chunked trial division | none | U5_10000.lean 492f90a1 / .out 9cde8808 |
+| **U5, θ to 10^5** | same; the kernel hits its deterministic timeout | — | U5_100000.lean 512ea6cc / .out dd35dbd0 |
 
 **Correctness checks:**
 - Python simulations of U1c and U2c reproduce Arb: lower 10.644201217966 against 10.6442012179662, and sup U' = -2.2756587447 against
@@ -90,12 +88,11 @@ about 1 s wall and 1.26 GB.
   Corrected to 2^-170 and 1e-10. My first U2c run had two elaboration errors (Nat.factorial and |·| unavailable under the minimal
   import), fixed with local `fact`/`iabs`.
 
-**Units not run, INFERRED from the measured per-operation costs** (U1c: about 47k interval operations in about 11 s, so about
-0.23 ms each at 170 bits):
-- **U3, one sieve row** (sieve.row_check): about 200 operations, plus a few root and log brackets. About 0.1-0.3 s each.
-- **U4, one envelope stage:** 35 rows, each with 2 envelope evaluations over 35 segments and 2 low-precision logs. About 2 s.
-- **X1 mode bounds** (not in the K2 formula): about 62k low-precision terms as frozen (the 39x39 grid times 41), so about 60-80 s.
-  With a tail bound from nb >= 3 (those terms are below e^-220), about 1 s.
+**Units not run, INFERRED from the measured per-operation costs** (U1c: about 47k interval operations at 170 bits):
+- **U3, one sieve row** (sieve.row_check): about 200 operations, plus a few root and log brackets.
+- **U4, one envelope stage:** 35 rows, each with 2 envelope evaluations over 35 segments and 2 low-precision logs.
+- **X1 mode bounds** (not in the K2 formula): about 62k low-precision terms as frozen (the 39x39 grid times 41).
+  A tail bound from nb >= 3 (those terms are below e^-220) makes it negligible.
 
 ## 3. The K2 extrapolation (INFERRED from the measured units)
 
@@ -110,17 +107,17 @@ Per band, in seconds:
   Units must be in separate files or theorems, so that kernel caches do not accumulate.
 - **Nine bands:** about 1.4 h (frozen) or about 25 min (lean). That is far inside 24 h and 64 GB. **No re-scope is needed on kernel
   grounds.**
-- **The one-time shared library** (INVENTORY rows 1-6 and 9: about 290 values at about 112 bits) is INFERRED at minutes of kernel
-  time, from the B_root, B_log and B_exp rates. The lemmas behind it do not exist yet.
+- **The one-time shared library** (INVENTORY rows 1-6 and 9: about 290 values at about 112 bits) is INFERRED to be small, from the
+  B_root, B_log and B_exp rates. The lemmas behind it do not exist yet.
 - **K(1/9) needs a cheaper certificate.** As frozen it is 3000 certified quadratures. A concave or trapezoid rule needs N ~ 50
   (INFERRED).
 
 ## 4. Does §8.1 reduce in the kernel? (bb's v3 note)
 
 **YES.**
-- The frozen cell (degree 24, 41 moments, the full series reciprocal) reduces in 51.9 s and 9.6 GB.
+- The frozen cell (degree 24, 41 moments, the full series reciprocal) reduces in the kernel.
 - It is the dominant unit, about 75% of a band, which is the binding step I expected. It is nowhere near the limit.
-- Degree 10 suffices for this narrow band (remainder 0.011 against the margin 2.04), at 11.2 s. The verifier should take the number
+- Degree 10 suffices for this narrow band (remainder 0.011 against the margin 2.04). The verifier should take the number
   of cells and the degree as band data.
 
 ## 5. The quadrature form, priced (INFERRED)
@@ -139,8 +136,8 @@ COMPUTED:
   - U1, U1c and U2c pass with propext only, or the standard three axioms;
   - no native_decide;
   - the tamper is rejected.
-- Int fixed point (dyadic intervals, floor/ceil via Int.ediv by 2^P) is about 21x faster in CPU than exact ℚ (12.3 s against
-  261.6 s on the identical U1 lower side).
+- Int fixed point (dyadic intervals, floor/ceil via Int.ediv by 2^P) is about 21x faster than exact ℚ (on the identical
+  U1 lower side).
 - Shared subterms are cached by the kernel: carrying powers through the loop costs each power once.
 - Rules:
   - structural recursion with fuel;
@@ -169,7 +166,7 @@ See INVENTORY.md (69fd2394, in this directory). In summary:
 ## 8. Notes for the lead and the other streams
 
 - [internal operating detail omitted from this copy]
-- **UNCOND stream:** in-kernel exact θ by trial division is infeasible beyond about 10^4-10^5 (10^5 timed out at 23 GB). X0 = 10^6-10^8
+- **UNCOND stream:** in-kernel exact θ by trial division is infeasible beyond about 10^4-10^5 (10^5 hit the deterministic timeout). X0 = 10^6-10^8
   needs a lane-packed bitset sieve (EHC-1 style), and the primorial or exp comparison at about 1.44 X0 bits meets the Nat.pow exponent
   limit near X0 ~ 10^7 (FROM MEMORY, [an internal note]). Price that separately before any X0 claim.
 - **KC-1 PLAN:** record that the verifier uses Int fixed point and per-band (cells, degree), and that the library is band-independent
@@ -178,10 +175,10 @@ See INVENTORY.md (69fd2394, in this directory). In summary:
 ## Labels and caveats
 
 - **COMPUTED:** the precision bisection, the counts, every kernel timing in §2, and the Python simulations.
-- **INFERRED:** U3, U4 and X1 costs, the per-band totals, the library cost, the quadrature pricing, and the agent-day estimates.
+- **INFERRED:** U3, U4 and X1 costs, the per-band totals, the library cost and the quadrature pricing.
 - **FROM MEMORY:** Mathlib's Real.exp_bound, its 20-digit π bounds, the absence of a digamma asymptotic in Mathlib, and the kernel
   Nat.pow limit (a memory note from EHC-1). None of these is load-bearing for the K2 verdict.
 - **Not covered:**
-  - the timings are on one band, the binding one, on a shared machine (load average up to about 17);
+  - the measurements are on one band, the binding one;
   - the enclosures used as data are Arb-derived, not yet proved;
   - EM, Stirling and Bessel enclosure kernels could not be timed, because those lemmas do not exist.

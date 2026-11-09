@@ -8,7 +8,7 @@
 ## Verdict
 
 **D1, D2 and D4 PASS. D3 PASS with two required precisions (P-1, P-2), so that it says no more than the witnesses support.** No
-ORTH-1 text and no KT number ✓. The user's word is needed before any edit.
+ORTH-1 text and no KT number ✓.
 
 ### D2 ✓
 - The OLD string matches CORE :86–87 exactly.
@@ -75,8 +75,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 - **P-2 ✓.** bb's zoo wording, verbatim.
 - **Nit ✓.** "For d ≥ 2 and at least 2 primes".
 - **Optional ✓.** BC's "the sign it keeps carries no prime".
-- No other lines changed. **No objection.** D3 now says no more than the witnesses support. It is FIT for the user, whose word is
-  needed for any CORE edit.
+- No other lines changed. **No objection.** D3 now says no more than the witnesses support. It is FIT.
 
 AI review by bb, NOT an operator read-back.
 

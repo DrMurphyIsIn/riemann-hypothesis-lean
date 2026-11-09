@@ -150,7 +150,7 @@ check of sign and normalisation, is the right lesson from CN-1 M1.
   State the probe's d next to each table, so that no number is compared across d.
 - **§0's "changes no candidate until 547".** Confirmed: 547 is the next prime q = 19 (mod 24) below 565.
 - **T1 (the conditioning stop) is good.** Apply it to the ceiling run R3 (i) too, if that run uses degree > 20.
-- **The size rule (8)** is the user's call. If R3 (i) shows a large ceiling, consider reporting the method's measured reach,
+- **The size rule (8).** If R3 (i) shows a large ceiling, consider reporting the method's measured reach,
   with the input class named, even when a release is not made.
 
 ## R8: what the probes do and do not show

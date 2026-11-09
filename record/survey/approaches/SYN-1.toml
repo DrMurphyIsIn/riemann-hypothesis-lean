@@ -34,7 +34,7 @@ source = "synthesis/SYNTHESIS.md §7"
 
 [[evidence]]
 path = "synthesis/ATLAS.md"
-md5_published = "50b397c1d4de39adc2a6e7f41c1fd7b7"
+md5_published = "2b705a92b51040967428db7055425a0c"
 md5_original = "ef00b6525ed343bbf9ce48da563fd424"
 
 [[evidence]]
@@ -44,7 +44,7 @@ md5_original = "d12d71ff1477106db20b2ef6b0f6d06d"
 
 [[evidence]]
 path = "synthesis/SYNTHESIS.md"
-md5_published = "34b2818c59e6aaf483da2bb2497199c1"
+md5_published = "5c65700e4d369a16d5ec7e4c177f7493"
 md5_original = "77d6840902dcc3704e5d958741334c4c"
 
 [[evidence]]
@@ -60,5 +60,5 @@ earlier_md5 = ["9859ad51ebbdf6e4de1e83660fb9f566"]
 
 [[reviews]]
 path = "synthesis/REVIEW_SYN2_WITNESSES.md"
-md5_published = "bd212843deb844580610a6124aeeb7b5"
+md5_published = "ef36751fa158b765e541510d62d8fc84"
 md5_original = "a35bc2de7bf328e5e71f55eb6b2b944c"

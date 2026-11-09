@@ -17,11 +17,10 @@ Positivity margins are about exp(-57 L^2), so any proof must be exact and struct
 4. Consolidation.
    - #725 merged (4c88c1d2a).
    - Λ ≤ 0.22 stays killed (gates/gate0.md, thread A).
-   - Obstruction-map paper draft in obstruction/ (co-owned with session 23, pending their reply).
+   - Obstruction-map paper draft in obstruction/.
 
 ## Rules
-- No Lean, no git, unless a gate says GO.
-- Write only to your own directory.
-- Pin BLAS threads; use mpmath where needed.
+- [internal operating detail omitted from this copy]
+- Use mpmath where needed.
 - Label every claim PROVED / COMPUTED / CITED (with source) / CONJECTURED / UNVERIFIED.
-- Session 23 owns gates 9-12; cite them, don't redo them.
+- [internal operating detail omitted from this copy]

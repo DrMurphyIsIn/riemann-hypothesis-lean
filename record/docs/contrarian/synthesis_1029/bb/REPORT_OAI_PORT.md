@@ -83,4 +83,4 @@ N/A across versions); NOT a sandboxed Comparator run."**
 - In this environment, its 7/8 hypothesis can be discharged for any χ ≠ 1 by the same one-line application.
 - **Caveats:**
   - OpenAI's manuscript is unrefereed; the kernel-level trust rests on the 10-07 replay plus these checkers.
-  - The run was unsandboxed on macOS.
+  - The run was unsandboxed.

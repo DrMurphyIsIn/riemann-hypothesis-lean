@@ -1,8 +1,8 @@
 # Independent Comparator replay: AxiomMath/DedekindZetaZeroFree
 
-Replayer: `axiom-replay`, an AI agent in the Riemann session (Claude). This replay is independent of Axiom Math. It was **not sandboxed**: macOS has no landrun, so it used the pass-through landrun shim. It is **not a human review**. Date: 2026-10-12.
+Replayer: `axiom-replay`, an AI agent. This replay is independent of Axiom Math. It was **not sandboxed**: it used a pass-through landrun shim. It is **not a human review**. Date: 2026-10-12.
 Paper: Cureton–Thorner, "A quasi-Riemann hypothesis for Dedekind zeta functions", hexagon:2610.00200v1, Theorem 1.1. Review: `REVIEW.md` (same directory).
-Work directory: `axiom-dzf` (no pushes; no `[Arda checkouts]` worktree touched).
+Work directory: `axiom-dzf`.
 
 **conjecture1_proved = False** (this replay has no bearing on it).
 
@@ -10,7 +10,7 @@ Work directory: `axiom-dzf` (no pushes; no `[Arda checkouts]` worktree touched).
 
 **The Lean proof replays.** The theorem `DedekindZetaZeroFree.main` builds at the pinned commit. Its axioms are exactly `[propext, Classical.choice, Quot.sound]`. Both the nanoda kernel and the Lean kernel accept it, against the Mathlib-only challenge statement.
 
-**There is one deviation, and the operator needs to know about it.** At the pinned commit, Comparator **rejects** the repository's own challenge/solution pair with `Challenge and solution theorem statement do not match: 'DedekindZetaZeroFree.main'`. The two statements are defeq but not syntactically equal. The Solution module's import closure pulls in Mathlib's C*-algebra instances, so the identical source text elaborates `NormedCommRing ℂ` along a different instance path. Comparator compares statements with structural `Expr` equality (`Comparator/Compare.lean:84`), so it rejects the pair.
+**There is one deviation.** At the pinned commit, Comparator **rejects** the repository's own challenge/solution pair with `Challenge and solution theorem statement do not match: 'DedekindZetaZeroFree.main'`. The two statements are defeq but not syntactically equal. The Solution module's import closure pulls in Mathlib's C*-algebra instances, so the identical source text elaborates `NormedCommRing ℂ` along a different instance path. Comparator compares statements with structural `Expr` equality (`Comparator/Compare.lean:84`), so it rejects the pair.
 
 To get past this I added one line to the Solution in a separate copy: `attribute [-instance] instCommCStarAlgebraComplex`. The statement text and the proof are unchanged. With that line, Comparator accepts under both kernels ("Your solution is okay!"). The negative control (bound tampered to 1/2) is rejected as required.
 
@@ -83,8 +83,8 @@ Notes:
 ## 4. Build
 
 - `lake exe cache get`: 8939 Mathlib oleans downloaded (Mathlib build not replayed locally from source).
-- `ARDA_LEAN_SLOTS=1 /usr/bin/time -l leanlock lake build DedekindZetaChallenge DedekindZetaSolution` (solution closure, not the full default target set): **Build completed successfully (14301 jobs), exit 0.** That is 3129 modules built locally (project + vendor + TauCeti), with 2213 linter-warning modules. The only `sorry` warning was `Challenge/DedekindZetaChallenge.lean:9:8: declaration uses 'sorry'` (expected).
-- Wall 3729 s (18:50:05Z → 19:52:14Z, includes a short lock wait); user 27195 s, sys 20305 s; **max RSS 5.16 GB** (largest single child). Swap stayed at 715 MB throughout; the 8 GB stop threshold was never approached.
+- `lake build DedekindZetaChallenge DedekindZetaSolution` (solution closure, not the full default target set): **Build completed successfully (14301 jobs), exit 0.** That is 3129 modules built locally (project + vendor + TauCeti), with 2213 linter-warning modules. The only `sorry` warning was `Challenge/DedekindZetaChallenge.lean:9:8: declaration uses 'sorry'` (expected).
+- [internal operating detail omitted from this copy]
 
 ### Axioms
 
@@ -94,7 +94,7 @@ Notes:
 [Code from the Axiom repository at commit 284348a4 (1 lines), omitted from this copy; the surrounding text names the file and lines]
 ```
 
-Exactly the standard three. 7.5 GB RSS.
+Exactly the standard three.
 
 ## 5. Comparator
 
@@ -108,11 +108,11 @@ Tools:
 | landrun | `[local path]` pass-through shim that preserves `--` (sha256 `29e8b3de…2941af`). **Unsandboxed.** |
 
 Config (`axiom-dzf/comparator_nanoda.json`, sha256 `706bb4b3…81aaf8`): the repo's `comparator.json` (same module names, theorem `DedekindZetaZeroFree.main`, permitted axioms `propext`, `Quot.sound`, `Classical.choice`) plus `"enable_nanoda": true`.
-Invocation: `COMPARATOR_LANDRUN=… COMPARATOR_LEAN4EXPORT=… COMPARATOR_NANODA=… ARDA_LEAN_SLOTS=1 leanlock.sh lake env comparator comparator_nanoda.json`, run inside the project.
+Invocation: `COMPARATOR_LANDRUN=… COMPARATOR_LEAN4EXPORT=… COMPARATOR_NANODA=… lake env comparator comparator_nanoda.json`, run inside the project.
 
 ### 5a. Unmodified repo pair: REJECTED (packaging defect)
 
-`comparator_positive.log` (19:56Z–20:10Z, 856 s, 12.85 GB RSS):
+`comparator_positive.log`:
 
 ```
 [Code from the Axiom repository at commit 284348a4 (3 lines), omitted from this copy; the surrounding text names the file and lines]
@@ -129,13 +129,13 @@ The two are defeq; instance resolution in the Solution's larger import closure f
 
 ### 5b. Adapted pair (one-line local instance erasure): ACCEPTED by both kernels
 
-Copy: `axiom-dzf/repo-adapted` (APFS clone). Only change (`adapted_solution.diff`, Solution sha256 `e35ffa6b…40b1`):
+Copy: `axiom-dzf/repo-adapted`. Only change (`adapted_solution.diff`, Solution sha256 `e35ffa6b…40b1`):
 
 ```diff
 [Code from the Axiom repository at commit 284348a4 (3 lines), omitted from this copy; the surrounding text names the file and lines]
 ```
 
-Challenge unchanged (sha256 `4c328dda…920c`). Rebuilding Solution took 1 job (17 s). Then `comparator_adapted.log` (comparator active ~17:16–17:49 local; 3082 s including lock wait; 12.89 GB max RSS):
+Challenge unchanged (sha256 `4c328dda…920c`). Rebuilding Solution took 1 job. Then `comparator_adapted.log`:
 
 ```
 [Code from the Axiom repository at commit 284348a4 (6 lines), omitted from this copy; the surrounding text names the file and lines]
@@ -151,7 +151,7 @@ Copy `axiom-dzf/repo-tampered` = `repo-adapted` with the challenge bound changed
 [Code from the Axiom repository at commit 284348a4 (2 lines), omitted from this copy; the surrounding text names the file and lines]
 ```
 
-The solution is the adapted solution, the same one 5b accepted, so this edit is the only difference from 5b. `comparator_tampered.log` (295 s, 12.89 GB):
+The solution is the adapted solution, the same one 5b accepted, so this edit is the only difference from 5b. `comparator_tampered.log`:
 
 ```
 [Code from the Axiom repository at commit 284348a4 (2 lines), omitted from this copy; the surrounding text names the file and lines]
@@ -162,11 +162,11 @@ It was rejected before either kernel ran, for statement mismatch.
 ## 6. Deviations
 
 1. **The unmodified pair fails Comparator** (5a). Kernel acceptance was shown on a pair whose Solution carries one added `attribute [-instance]` line. No statement or proof text was changed. That line can only restrict instance search, so it cannot weaken what is proved. The challenge, which is the trusted object, is byte-identical to the pin.
-2. **Unsandboxed**: macOS has no landrun, so a pass-through shim was used. The trusted computing base therefore includes the build environment. Comparator README assumption 2 (do not compile the Solution before judging) is also not met: the Solution was built with plain `lake build` before Comparator ran, as the task's step order requires.
+2. **Unsandboxed**: a pass-through landrun shim was used. The trusted computing base therefore includes the build environment. Comparator README assumption 2 (do not compile the Solution before judging) is also not met: the Solution was built with plain `lake build` before Comparator ran, as the task's step order requires.
 3. **The Mathlib cache was trusted** (`lake exe cache get`), which the Comparator README permits. Mathlib was not rebuilt from source.
 4. **Solution closure only**: I built `DedekindZetaChallenge DedekindZetaSolution`, not the full default target set. Modules in `DedekindZetaZeroFree` outside the closure of `main` were not built.
-5. Times include waits on the shared machine-wide Lean lock, so they overstate pure compute.
-6. **AI replay**: one Claude agent ran this. It is independent of Axiom but not a human check, and it does not establish that the formal proof matches the paper line by line. Paper fidelity of the statement is assessed in `REVIEW.md`.
+5. [internal operating detail omitted from this copy]
+6. **AI replay**: one AI agent ran this. It is independent of Axiom but not a human check, and it does not establish that the formal proof matches the paper line by line. Paper fidelity of the statement is assessed in `REVIEW.md`.
 
 ## Artifacts (all under axiom-dzf)
 
@@ -179,18 +179,11 @@ The packaging defect at 284348a4 can be fixed in one of three ways:
 - state `main` in the Solution by `exact` against a term whose type is taken from the challenge;
 - add a Comparator job to CI.
 
-Raising this upstream is the operator's call.
+[internal operating detail omitted from this copy]
 
-## Build outputs retained for cloning (do not delete)
+## Toolchain and package pins
 
-The `.lake` directories under `axiom-dzf` are kept in place on purpose, so another island at the same commit can copy-on-write clone them (`cp -cR`). Clone from the **pristine** checkout `repo/`. Its tracked sources are clean at the pin; only `.lake` was written. `repo-adapted/` and `repo-tampered/` each differ by one edited file, listed in §5b/§5c.
-
-| what | absolute path | size |
-|---|---|---|
-| project build (DZF + Challenge + Solution oleans) | `axiom-dzf/repo/.lake/build` | 24 GB |
-| packages (mathlib with cache oleans, TauCeti built, etc.) | `axiom-dzf/repo/.lake/packages` | 7.3 GB |
-| mathlib | `axiom-dzf/repo/.lake/packages/mathlib` | – |
-| vendored path dep build (FiniteAbelianGlobalReciprocityv2) | `axiom-dzf/repo/vendor/class-field-theory/.lake/build` | – |
+[internal operating detail omitted from this copy]
 
 Toolchain is `leanprover/lean4:v4.35.0-rc3`. `lake-manifest.json` sha256 is `ded459271a8b831db1213d0e0f56e84072a4743f735eb90ed1b65a571459e32c`. For every package, the checked-out `git rev-parse HEAD` equals its manifest `rev`:
 

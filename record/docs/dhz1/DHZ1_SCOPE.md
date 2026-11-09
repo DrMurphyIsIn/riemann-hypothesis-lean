@@ -8,8 +8,8 @@ approved it. The kill test in section 7 is **KT-DHZ1 v1 (proposed)**; it is not 
 cited**: the FE-CITED fallback is REFUSED. If R2 overruns, it counts against K-1 (10 days); stop and report. The
 "PLANS ONLY until 10-28" status below is STALE (U4). The build still waits for the user's approval of KT-DHZ1 v2 (§7).
 
-**Round status (historical, 2026-10-23): PLANS ONLY.** Nothing is executed before Wed
-2026-10-28, 16:00 ET, when usage limits reset. This round is reading and writing only: no Lean or lake runs and no long
+**Round status (historical, 2026-10-23): PLANS ONLY.** Nothing is executed before
+2026-10-28. This round is reading and writing only: no Lean runs and no long
 numerical jobs (a short mpmath check of a zero's location is allowed).
 - **Disclosure.** Two Lean probes and a few minutes of numerical scans were run BEFORE that instruction reached me:
   - the contraction lemma, at both pins;
@@ -19,7 +19,7 @@ numerical jobs (a short mpmath check of a zero's location is allowed).
   Their results are kept below, labelled PROBED (pre-instruction), because they were observed. They are NOT
   load-bearing: they are scheduled again as the first build tasks P0-a and P0-b (section 6), and the plan stands on the
   P0 re-runs.
-- After the instruction, only short mpmath checks were run (data/dh2442_check.py, about 3 s).
+- After the instruction, only short mpmath checks were run (data/dh2442_check.py).
 
 v1 adds the **second target** the lead requested for Q78 (Q78_SCOPE.md KT-Q78 item 4b, md5 86fc9125…): the
 Arb-certified DH zero above 7/8, at σ ≈ 0.89775, t ≈ 2442.530 (section 3.4). v0 is kept as DHZ1_SCOPE_v0_b3474a9f.md.
@@ -232,7 +232,7 @@ the quartic character, and κ is needed only as a rational bracket in the final 
 ### 2.1 What the pinned Mathlib has
 
 Checked by grep at [local path] rev d13f23b723b8a846827a245b89c10fc7d3f11612, and repeated at
-Arda's Mathlib v4.32.0 = 81a5d257 (read-only, in another worktree's .lake).
+Arda's Mathlib v4.32.0 = 81a5d257.
 
 | Tool | d13f23b | Notes |
 |---|---|---|
@@ -281,7 +281,7 @@ Route C is safe by construction:
 
 ### 2.3 Route C, step by step (the proposed certificate)
 
-**General lemma** (PROBED pre-instruction, re-run in P0-a: dhz1/probe/ContractionZero.lean, md5 82ad1108…, 92 lines; compiled in about 30 s
+**General lemma** (PROBED pre-instruction, re-run in P0-a: dhz1/probe/ContractionZero.lean, md5 82ad1108…, 92 lines; compiled
 at both pins; axioms [propext, Classical.choice, Quot.sound], output ContractionZero.out, md5 2458e3c0…):
 
 ```lean
@@ -457,7 +457,7 @@ dhz1/probe/port/port_probe.py (md5 f6faa448…) copies the 18 Arda modules from 
 compiles them in dependency order against Lean v4.34.1 / Mathlib d13f23b (the OAI root's packages).
 - **Run 1, default heartbeats:** five modules pass; EMZetaComplex.lean:506 hits a deterministic `whnf` heartbeat
   timeout (200000) (port_probe_run1.log).
-- **Run 2, `-DmaxHeartbeats=1000000`:** all 18 modules compile, each in 0-20 s (port_probe_run2.log, md5 12fa79fb…).
+- **Run 2, `-DmaxHeartbeats=1000000`:** all 18 modules compile (port_probe_run2.log, md5 12fa79fb…).
   `#print axioms` on `EMOff.em_zeta_orderK_enclosure_ext`, `EMHigh.em_zeta_orderK_enclosure` and
   `SpD.cell_deriv_ne_zero` gives [propext, Classical.choice, Quot.sound]. That is the cached form; the KT's
   closure-walk audit is still required ([an internal note]).
@@ -486,7 +486,7 @@ external/berzai_dh/certs/arb_all_above2000.jsonl (line 23: CERTIFIED, winding 1,
 layer, bb-reviewed CROSSCHECK; [an internal note]). Its lower Re edge, 0.87775, is above 7/8.
 
 **Location** (COMPUTED, data/dh2442_check.py, md5 348ef42445fd69b85be73df64fb44d23; output md5
-bc5885c8254feb98f07d4fa207bc0498; short mpmath run, about 3 s):
+bc5885c8254feb98f07d4fa207bc0498; short mpmath run):
 - ρ_DH = 0.89775015497701096385 + 2442.5302924684860315 i, with |D(ρ)| = 7e-29;
 - it lies inside the Arb box above; Re ρ − 7/8 = 0.02275;
 - |D'(ρ)| = 2.061, |D''(ρ)| = 5.70.
@@ -700,12 +700,11 @@ DH (DHZ-1b) would narrow (b) to arguments that use conductor 1 specifically.
 
 ## 6. Tracks, effort, risks
 
-Agent-days are rough (INFERRED), measured as in HCN_SCOPE against CN-1's record of about one day per track. A single
-Lean slot stretches wall time.
+Agent-days are rough (INFERRED), measured as in HCN_SCOPE against CN-1's record of about one day per track.
 
 | Track | Content | Days | Depends on |
 |---|---|---|---|
-| P0 pre-flight (first build tasks) | **P0-a**: re-run the contraction probe (probe/ContractionZero.lean) under leanlock at d13f23b only (U1). **P0-b**: vendor the 18 Arda files, md5-pinned, with the one heartbeat diff, and build at d13f23b (re-running port_probe). **P0-c**: time the evaluator, (i) 180 terms at σ = 167/179 for EP5 (risk R3), (ii) 300 and 8,000 terms at σ = 79/88, t ≈ 2442.53 for DH target 2 (risk R9, K-5). F0 statement review (section 7 (0)), including the DH definition agreed with Q78. Compile the three character definitions and Φ. Untrusted Arb producer (arb_fakes `fake_eval("EP5", …)` already gives F(z0) = −1.95e-9 − 8.9e-10 i at the 1e-9 centre). | 1-1.5 | bb + user approval |
+| P0 pre-flight (first build tasks) | **P0-a**: re-run the contraction probe (probe/ContractionZero.lean) at d13f23b only (U1). **P0-b**: vendor the 18 Arda files, md5-pinned, with the one heartbeat diff, and build at d13f23b (re-running port_probe). **P0-c**: time the evaluator, (i) 180 terms at σ = 167/179 for EP5 (risk R3), (ii) 300 and 8,000 terms at σ = 79/88, t ≈ 2442.53 for DH target 2 (risk R9, K-5). F0 statement review (section 7 (0)), including the DH definition agreed with Q78. Compile the three character definitions and Φ. Untrusted Arb producer (arb_fakes `fake_eval("EP5", …)` already gives F(z0) = −1.95e-9 − 8.9e-10 i at the 1e-9 centre). | 1-1.5 | bb + user approval |
 | A coefficients | 4.2-4.4: LSeries form, multiplicativity, prime-power analysis, non-negativity / evenness / Ramanujan, no Euler product | 1.5-2.5 | P0 |
 | B FE and pole | 4.1, 4.5, 4.6: primitivity, the three Gauss sums, the FE in `ZetaLikeNoEP` format, residue | 1.5-2.5 | P0 |
 | G Hurwitz EM | L1: order-2K identity for hurwitzZeta, continuation, both remainder forms | 3-5 | P0 |
@@ -718,7 +717,7 @@ Lean slot stretches wall time.
 | O (optional) | 4.8: Epstein identification through ClassPartition and a genus character | 3-6 | A |
 | 1b (optional, later) | the low DH zero (t = 85.7) and DH as a barrier object (section 1.4); about 0.5 day for the zero once D2 exists | 0.5-3 | D2 |
 
-Sequencing: P0, then (A ∥ G), then (B ∥ V), then Z, then (X ∥ D2), all from 2026-10-28 16:00 ET at the earliest.
+Sequencing: P0, then (A ∥ G), then (B ∥ V), then Z, then (X ∥ D2).
 Q78 needs only D2's zero theorem; D2 follows Z, because the contraction instance code is shared.
 
 **Risks** (with mitigations):
@@ -789,7 +788,7 @@ The rational bounds are regenerated from the certificate by script, never typed 
 - (U3) Tools pinned: the [local tools] Comparator (v4.34.0 tag, toolchain bumped to v4.34.1); nanoda at 37cb87b7 (NOT HEAD); the
   sandboxed shim with `--cap-drop ALL`.
 - Standard axioms only (propext, Classical.choice, Quot.sound); no `sorry`, no `native_decide`.
-- The tree is frozen with md5s, each computed with `md5 -q` before it is quoted.
+- The tree is frozen with md5s.
 - **(1a) Closure-based axiom check**, as KT-ELEM (1a) / KT-HCN (1a):
   - walk the full closure of `F_offline_zero` and of `barrier` (types, proof terms, definition bodies), with every
     `axiomInfo` among the three;
@@ -865,11 +864,7 @@ The round does not edit CORE.md or KT_INDEX.md. Their changes go through dated n
 
 **(8) Governance.**
 - The user's read-back. An AI read-back by another session may stand in only as recorded in [an internal note], never under the user's identity and never as a self-audit.
-- Nothing pushed, nothing public (no Zenodo, arXiv, Zulip or upstream Mathlib PR) without the user's word.
-- Lean only through `ARDA_LEAN_SLOTS=1 leanlock`; `df -g /` before builds, stop below 40 GB; never
-  `lake update`.
-- (U2) Since 2026-10-24: NO lake command of any kind on the [local path] packagesDir. Build with plain `lean` + LEAN_PATH
-  (boclean.sh).
+- [internal operating detail omitted from this copy]
 - (U4) The EM island is not in standalone Telperion (absent at f90d983), so vendoring stays pinned to Arda af4fde89 + md5s
   (local origin/main is still af4fde89), or re-verify against a later main. VENDORED.json is optional.
 - F0 note (bb): `divisors 0 = ∅` forces b 0 = 0, so ζ's witness is (0 at 0, else 1), not `fun _ => 1`.
@@ -893,7 +888,7 @@ same holds for DH's FE (R10).
 
 --------------------------------------------------------------------------------------------------------------------
 
-## Appendix: files (all under dhz1/, md5 by `md5 -q`)
+## Appendix: files (all under dhz1/)
 
 | File | md5 | What |
 |---|---|---|
@@ -910,7 +905,7 @@ same holds for DH's FE (R10).
 | data/dh_zero.py / _out.txt | 6c06fb7c02c1bcb64805286ff6912490 / bb0a01b9790d9d142bfc9ddb38b945e3 | DH zero and FE check |
 | data/epstein_cs_scan.py / _out.txt | 16b1de242bd42e31ce0e11824bc7294d / 6ade59a75a13d99d9afad94dd898e6a9 | CS check and disc -23 scan |
 | data/controls_plan.py / _out.txt | a1d9258ee1a6577e4cf00060aa129aee / 653067f739d460ca80970a726d2d2235 | negative-control values |
-| data/dh2442_check.py / _out.txt | 348ef42445fd69b85be73df64fb44d23 / bc5885c8254feb98f07d4fa207bc0498 | target 2: location, \|D'\|, EM budget at t ≈ 2442, margins (post-instruction, about 3 s) |
+| data/dh2442_check.py / _out.txt | 348ef42445fd69b85be73df64fb44d23 / bc5885c8254feb98f07d4fa207bc0498 | target 2: location, \|D'\|, EM budget at t ≈ 2442, margins (post-instruction) |
 | DHZ1_SCOPE_v0_b3474a9f.md | b3474a9f1f585d12ce0f89f39d9bf9cd | v0 as first delivered |
 
 External sources cited, with md5s:

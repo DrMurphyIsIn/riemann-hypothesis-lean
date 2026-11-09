@@ -75,7 +75,7 @@
 **F4. Add KT item (7): a consequence audit.** Every candidate lists what else it proves.
 - If it proves something FALSE, for example no real zero of a ladder Z_Q, it is killed.
 - If it proves a famous open problem (near-GRH; Chowla's real-zero conjecture for all odd characters), the extraordinary-claims rule
-  applies: the word "improvement" is not used without external human review. That is the user's call.
+  applies: the word "improvement" is not used without external human review.
 
 **F5. Calibration (the question asked).**
 - **(i) Order: no-collapse first.**
@@ -112,7 +112,7 @@
   2610.29018 is per-conductor, so it is correctly labelled FINITE.
 - **Overlap with Q78.** G1 must not re-run the dropped Track Q memo. Cite its half-plane finding, as §2A already does. It still needs
   Track A's constraint table first.
-- **Budget.** 3 agent-days, with SG1 as the natural negative close. Proportionate.
+- **Budget.** SG1 is the natural negative close. Proportionate.
 
 ---
 
@@ -141,8 +141,7 @@ _v5_722531d8). bb computed both md5s; the lead's message said "md5 below" but ca
   - The approximation must be in φ = P², by Weierstrass applied to √φ on [0, 1]. The limit uses kernels localised at FINITE x. If
     L_q - U_q is positive only as x → ∞ (that is, y = e^(-ex) → 0), the limit statement needs the tail handled separately.
 - **(b) The criterion gives the IDEAL boundary only.** For certification, the X1 mode error grows with the degree, through
-  S = Σ|c|F. v5's (a)/(b) framing already separates numerical reach from ideal reach. Keep the two numbers apart in anything sent to
-  the user.
+  S = Σ|c|F. v5's (a)/(b) framing already separates numerical reach from ideal reach. Keep the two numbers apart.
 
 ---
 

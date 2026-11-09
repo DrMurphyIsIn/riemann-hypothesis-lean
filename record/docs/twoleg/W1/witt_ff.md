@@ -173,8 +173,8 @@ G2_F5 (y² = x⁵ + x³ + 3x + 2 over F₅, S = C − ∞, R not a PID, Cl(R) �
   - That is gate 0's ambient-surface obstruction restated, not a new lead.
 
 ## Files
-- `W1/scripts/w1_ghost_ff.py` (output in `W1/out/w1_ghost_ff.txt`; about 3 s): the Dwork characterisation, intersection ideals over F_q[t] for q = 2, 3, 5, the Carlitz/Teichmüller samples, and the Teichmüller-image gluing.
-- `W1/scripts/w1_gram_ff.py` (output in `W1/out/w1_gram_ff.txt`; about 1 s):
+- `W1/scripts/w1_ghost_ff.py` (output in `W1/out/w1_ghost_ff.txt`): the Dwork characterisation, intersection ideals over F_q[t] for q = 2, 3, 5, the Carlitz/Teichmüller samples, and the Teichmüller-image gluing.
+- `W1/scripts/w1_gram_ff.py` (output in `W1/out/w1_gram_ff.txt`):
   - P¹ Δ-rows with affine and projective base;
   - aggregated off-diagonals with a closed form;
   - the Weil P¹ Gram;

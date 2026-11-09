@@ -102,11 +102,9 @@ file at opening is recorded in the lead's notes.
 - Read first: this file; CORE.md; the "Where we start" files your track names.
 - Calibration discipline (CORE closure rule): every mechanism is run, at least on paper, on DH, EP5, TW, G, N8/ζ_A,
   BDR-deletion and PT2, and fails on each at exactly the axiom that fake breaks, with the failing step named.
-- No pushes to any git remote; no edits under [Arda checkouts] worktrees, [local path] auditor's tree, [Arda checkout] or the missions
-  registry; no Lean builds unless the lead asks (write statements and stop). Scripts and outputs under your track's
-  out/. Papers via arxiv.org / doi.org; mark what you read. math-inc/RiemannHypothesisCurves: cite only.
+- No Lean builds unless the lead asks (write statements and stop). Papers via arxiv.org / doi.org; mark what you read. math-inc/RiemannHypothesisCurves: cite only.
 - Revisions after submission: copy the memo to out/<memo>_pre_<edit>.md before each edit and report the new md5.
-- Finish with a one-screen summary to the lead and stop. Do not open new tracks.
+- [internal operating detail omitted from this copy]
 
 ## Closure
 

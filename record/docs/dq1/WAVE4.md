@@ -93,15 +93,4 @@ conjecture1_proved = False is a status, not a prediction. Nothing below is progr
     or a de Branges chain with a monotone parameter?
   - Either outcome is valuable: a proved no-go is a CORE line, and an escaping class is the next wave's target.
 
-## 5. Rules (as for the earlier waves)
-- **Telperion:** `cd [Telperion checkout] && PYTHONPATH=src python3 -m telperion.cli <verb>`, pure-Python verbs or
-  imported pure-Python modules only. Never [Telperion checkout].
-- **Lean:** goes to the lead (who builds via leanlock and plain lean in [local tools]/lean-env). Never lake.
-- **Compute:**
-  - jobs ≤ 30 min, at most 4 workers unless the lead raises it, BLAS threads pinned to 1, DONE files, foreground waits, no pgrep;
-  - a pilot first, then report the measured cost;
-  - anything over ~4 CPU-h goes to the lead, then the user.
-- **Scope:** read-only outside your own output directory. No git, no external code run, no subagents. Write to scratch directory,
-  never /tmp.
-- **Reporting:** your final message is your report (subagents return text; the lead writes any report files). The memo itself
-  is your working file in Y<k>/.
+[internal operating detail omitted from this copy]

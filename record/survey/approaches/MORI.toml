@@ -55,7 +55,7 @@ scope = """process record (honesty edit)"""
 source = "mori/KILL_TEST_QRH_ROUTE_2026-10-15.md §3"
 
 [[open_items]]
-text = """The preprint's (doi:10.5281/zenodo.23355293) Prop 3.1 (the moment extension), the analytic half of its Prop 4.1 and its §6 assembly are unverified here; a κ-extension of the Lean would be an Arda fork of 42 files of openai/math at adc7f124 plus a re-instantiation of Liu's modules, not authorised (the user's call by name)."""
+text = """The preprint's (doi:10.5281/zenodo.23355293) Prop 3.1 (the moment extension), the analytic half of its Prop 4.1 and its §6 assembly are unverified here; a κ-extension of the Lean would be an Arda fork of 42 files of openai/math at adc7f124 plus a re-instantiation of Liu's modules, not undertaken."""
 source = "mori/NOTE.md §NOT verified: Mori's analytic steps"
 
 [[open_items]]
@@ -69,17 +69,17 @@ md5_original = "8c91b3056b29f62353750fdf38519df2"
 
 [[evidence]]
 path = "mori/KILL_TEST_QRH_ROUTE_2026-10-15.md"
-md5_published = "a23fd86a887aa9ed19ecca143ebe784d"
+md5_published = "ffe54602bea7c200b4c278e460c3d7e8"
 md5_original = "68e220555d22d1f46c5e3c75db87958b"
 
 [[evidence]]
 path = "mori/NOTE.md"
-md5_published = "b9fc4c1f6e40e7bf0fda542dff6fb1ed"
+md5_published = "86d67978af4fdc3ea2c88111bea9c5d5"
 md5_original = "3d6257615f79eca25b9d71441f0b94d3"
 
 [[evidence]]
 path = "mori/PLAN.md"
-md5_published = "07cf0d07eee03f9817d0336554070884"
+md5_published = "4945d30d78ac5155185daed7e246114a"
 md5_original = "2424a84831cca8ace6b082991aa447c4"
 
 [[evidence]]

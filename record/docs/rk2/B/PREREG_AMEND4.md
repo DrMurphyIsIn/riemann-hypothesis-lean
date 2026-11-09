@@ -3,7 +3,7 @@
 PREREG 62a6aadd, AMEND1 447770f8, AMEND2 ca6f2e95, AMEND3 2ed254b5 stay binding. conjecture1_proved = False.
 No WINDOW (D3) run has been made. Crossings (D2) are certified for 11 pairs; 5 have none <= 2.5.
 
-Why: RK-1's costs (rk1/out: L = 2.25, N_cut ~ 3200, ~300 CPU-s per member; L = 2.4, N_cut ~ 7000, ~900-2000 CPU-s) and the
+Why: RK-1's costs (rk1/out: L = 2.25, N_cut ~ 3200; L = 2.4, N_cut ~ 7000) and the
 operator wall T_op ~ exp(lambda - log|D| + 2 log 2pi)^(1/2) mean that windows L > ~2.3 at small |D| need N_cut >> 10^4 (D = -52 at
 L_hi = 2.64: T_op ~ 10^4). y1_refuse's dense Arb eigensolve is O(m^3) at working precision and is infeasible for m > ~600.
 

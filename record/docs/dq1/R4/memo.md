@@ -168,7 +168,7 @@ external code was run.
   - every unshifted J^{d,0} with d ≤ 50 is hyperbolic.
 - DH: γ_DH(n) > 0 for all n ≤ 50. **Every J^{d,n}_DH with 2 ≤ d ≤ 8 and n ≤ 50 − d is hyperbolic, and every unshifted J^{d,0}_DH
   with d ≤ 50 is hyperbolic.** This holds although DH has the off-line zero 0.8085 + 85.70i.
-  - Roots were found by mpmath polyroots at 160 digits; a non-real root would show a nonzero imaginary part. Run time 316 s.
+  - Roots were found by mpmath polyroots at 160 digits; a non-real root would show a nonzero imaginary part.
   - This is consistent with Chasse/Farmer dispersal, which predicts that the off-line zero is first seen at d of order 10³–10⁴.
     That estimate is HEURISTIC, from Farmer's table: X₁₀ to X₆₀ need d ≈ 1.2|γ|².
 - **Root location (ζ, d = 50).** √|dX| for the six smallest roots: 13.56, 19.55, 23.29, 27.23, 30.18, 33.26. The zeros are γ_k =

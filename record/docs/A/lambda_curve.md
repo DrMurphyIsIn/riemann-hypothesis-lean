@@ -205,7 +205,7 @@ which rests on Thm 1.3's effective error terms.
 
 ## Files and reproduction
 
-All under `A`; the scripts run with `[local engine dir]/venv/bin/python` and `OMP_NUM_THREADS=1`.
+All under `A`.
 
 - `scripts/canopy.py`: the canopy bound; running it prints the validation against P15.
 - `scripts/envelope.py N1,N2,... out.json`: the Λ_pure search. Setting `P15_NOERR=1` gives the zero-error variant.

@@ -66,7 +66,7 @@ Nothing from the bundle was run, and the library was not built locally.
 - **Recommended fix.** A hand-written `ciSame` mirroring the derived instance field by field, with `Expr.equal` (stricter than `==`,
   which ignores binder annotations). Version-gate nothing.
 - **Show it changes nothing on v4.35.0.** All existing pins (the fingerprint pins and the test suite) must stay byte-identical.
-- **Then a new Telperion pin and a re-run of Part B.** That needs a fresh assignment, a bb pre-check of the diff, and the user's word.
+- **Then a new Telperion pin and a re-run of Part B.** That needs a fresh assignment and a bb pre-check of the diff.
 - **Alternative routes.**
   - Leave zeta-zeros-v2 self-reported. The island is pinned below the floor anyway, by exception.
   - Port the island to v4.35.0. That means a new commit and is not the authors' pin, so it is not recommended.
@@ -79,4 +79,4 @@ Nothing from the bundle was run, and the library was not built locally.
   replay ran.
 - **Disk.** E_B and P_B were kept or freed per the contrarian's own record; that is not inspected here.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the owner's word.
+AI review by bb, NOT an operator read-back.

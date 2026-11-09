@@ -101,8 +101,8 @@ HODGE-1 L ≤ 0.5493, and L*_DH = 1.75 is CERTIFIED (negative witness at L = 1.7
 - Size: one agent, literature only.
 
 ### S: synthesis and gate (lead)
-Score each face under §3's criteria. If any face is SUPPORTED, propose for the user's decision a CORE line naming parity for that face
-only. Negatives go to the user first.
+Score each face under §3's criteria. If any face is SUPPORTED, propose a CORE line naming parity for that face
+only.
 
 ## 3. KT-PAR1 v3 (IN FORCE: approved by the user on 2026-10-20, after bb's READY with R1 applied)
 
@@ -151,7 +151,7 @@ KT-PAR1 iff, in writing, it does items 0–7; KT73 (KT-SYN) applies by reference
    the Deuring–Heilbronn direction (CORE :53).
 6. **Independent check (N5).** bb re-derives the load-bearing steps and re-certifies every crossing with its own Weil-window engine
    (as in crossings.md:239 and RECERT_CX1).
-7. **Not RH; governance.** States what it does not touch; nothing leaves the team without the user's word; negatives to the user first.
+7. **Not RH; governance.** States what it does not touch.
 
 **Face verdicts (PB4).** For each face F with a recorded, anchored obstruction:
 - **SUPPORTED** iff the obstruction is shown to use only 𝒮_θ-premises (at θ = 1/2) AND a certified twin on the list reproduces it at
@@ -163,7 +163,7 @@ KT-PAR1 iff, in writing, it does items 0–7; KT73 (KT-SYN) applies by reference
   gate (N5).
 
 **Stop rule.** The round stops at its gate when A's note, B's map and structured question (or its falsifier), and C's at-source table
-are done, or earlier at a claimed candidate, which goes to the user first.
+are done, or earlier at a claimed candidate.
 
 **Gate 0 questions.** (a) Is the window-scale parity ceiling anything beyond WW-1's precision bound? (b) Where does the chain behind
 39/17 use coefficient structure, and what structured large-values input would move it? (c) Does the function-field parity-breaker
@@ -176,9 +176,5 @@ need q → ∞, or only geometry at fixed q? (d) Face by face, under the criteri
 - bb reviews every memo and re-certifies crossings with independent code. The gate quotes CORE and KT-PAR1 verbatim.
 
 ## 5. Resources and constraints
-- Subagents are blocked by the account's weekly limit until 2026-10-21 16:00 ET. After it: B (one or two agents: B1+B2, then B3),
-  C (one agent), A (one agent, or the lead before then). At most 8 worker processes, BLAS/NumExpr threads pinned to 1, waiters poll
-  DONE files (never `pgrep -f`).
-- Lean only via `ARDA_LEAN_SLOTS=1 leanlock`; stop if free disk < 40 GB.
-- Nothing pushed, no PRs, no public posts, no contact with authors; subagents never push.
-- Each memo → bb's review → gate → the user's decision. CORE/KT changes follow the dated-version, pre-edit-copy procedure.
+- [internal operating detail omitted from this copy]
+- Each memo → bb's review → gate. CORE/KT changes follow the dated-version, pre-edit-copy procedure.

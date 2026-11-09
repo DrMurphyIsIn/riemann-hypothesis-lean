@@ -71,7 +71,7 @@ l.102 "arb-bracketed" refers to FF Toeplitz floors.)
     ρ = 0.8695305796 + 240.4046723514i.
   - They call the DH inventory "rigorous", but it rests on arb_dh.winding_number, which is UNSOUND
     (bb's review_telperion_winding). The committed counts survive a rigorous recheck.
-  - The fix PR (fix/arb-winding-rigor) is in preparation, unmerged.
+  - [internal operating detail omitted from this copy]
 
 ## Next
 WALL-2 (wall2/PLAN.md) attacks the located wall, frontally and from the flanks.

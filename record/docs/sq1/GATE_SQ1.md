@@ -1,6 +1,6 @@
 # GATE_SQ1 (lead, 2026-11-05): round SQ-1 against KT-SQ1 v2.1
 
-Revision 2, after bb REVIEW_GATE_SQ1 e872a3fc (G1–G6). The gate verdict needs bb's delta check, then the user's word.
+Revision 2, after bb REVIEW_GATE_SQ1 e872a3fc (G1–G6). The gate verdict needs bb's delta check.
 Nothing here is progress on RH. conjecture1_proved = False.
 
 Kill test of record: KT-SQ1 v2.1, sq1/PLAN.md §3 (29e839d7), IN FORCE 2026-11-05 (bb PASS REVIEW_KT_SQ1 b5103e7e; user approval).
@@ -36,7 +36,7 @@ kernel is negative on ζ; other kernels K1), for the towers (Lemma H′, an item
 surviving candidate; item 6 is vacuous or pre-registered on every track; item 7 has nothing to collapse. Early stop (a) is NOT
 triggered (growth); nothing closes by early stop (b).
 
-Proposed CORE wording (for the user, after bb): append to the (Sign source over Z) line: "SQ-1 (gate GATE_SQ1.md <md5>): the
+Proposed CORE wording (after bb): append to the (Sign source over Z) line: "SQ-1 (gate GATE_SQ1.md <md5>): the
 remaining target needs a prime-defined, finite-rank level pairing converging pointwise to −R with an archimedean part fixed by the
 geometry (Lemma W); Hecke-generated towers fail by the Hecke–dilation incompatibility (Lemma H′; N squarefree, general odd N
 CITED), and the cyclotomic configuration's radial completion, with the kernel of the cited trace formula, is Weil's Γ_ℝ term

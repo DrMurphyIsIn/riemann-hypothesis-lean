@@ -107,9 +107,9 @@ growth and zero-count inputs, which makes the test vacuous. bb proposes the Epst
   (|Λ_K| ≤ 2Λ), which is consistent with it.
 - **Items 2 and 6 and the early stops ✓.** Add to item 6: any overlap claim must show that its certification step does NOT apply to the
   F_t counterfeit.
-- **Disk.** Free is 47.4 GB now (65.1 after the 11-06 sweep). C's Lean phase must estimate first; the floor is 40 GB.
+- [internal operating detail omitted from this copy]
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): PLAN v1.1 c3265e2e and the current PLAN 56fe8890 (status header only); kept copy PLAN_v1_ca9eb861.md verified; PASS
 
@@ -137,7 +137,7 @@ AI review by bb, NOT an operator read-back.
   form. bb missed this in the first pass.
 - PLAN 7dba0289 now quotes the memo verbatim and names bb's outward-rounded fix, which is acceptable.
 - It should say which form A0 uses: **the valid statement is the outward-rounded 4.7 / 33.1**, and 4.69 / 33 is only the memo's
-  printed text. Please relay that to rk2-A0.
+  printed text.
 - Nothing else changes. KT-RK2's delta stays PASS.
 
 AI review by bb, NOT an operator read-back.

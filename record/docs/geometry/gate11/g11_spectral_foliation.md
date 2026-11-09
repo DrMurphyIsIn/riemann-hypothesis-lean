@@ -392,10 +392,10 @@ MEMORY).
 
 ## 6. Reproduce
 
-In `gate11/spectral/`, BLAS pinned inside the scripts:
-- `[local engine dir]/venv/bin/python s1_checks.py` (about 11 s) writes `s1_out.txt`: local fixed-point model, sign folding,
+In `gate11/spectral/`:
+- `s1_checks.py` writes `s1_out.txt`: local fixed-point model, sign folding,
   transverse-measure exponent, flat-twist λ_min.
-- `[local engine dir]/venv/bin/python s2_doubling_hurwitz.py` (about 25 s) writes `s2_out.txt`: doubling/matching test on the first
+- `s2_doubling_hurwitz.py` writes `s2_out.txt`: doubling/matching test on the first
   300 zeros, Hurwitz class-number sums for p < 60.
 
 No Lean, no repository edits, nothing written outside `gate11/`.

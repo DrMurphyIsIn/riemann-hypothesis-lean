@@ -48,7 +48,7 @@ reproduces the classical region" is NOT assumed. The track registers its own pre
 **Upside.** Any regime in which the constants favour certification is a zero-free or density improvement. The presumptive-error rule
 applies, and bb checks it before any claim.
 
-## 1. Tracks (Fable; at most 3 concurrent including RK-2 C; each reports once; RULES as rk2/RULES.md, adapted)
+## 1. Tracks
 
 - **H (FULL track, priority): height as the second scale.**
   - **H0 (theory).**
@@ -128,7 +128,7 @@ A result counts as a HEIGHT-SCALE EXCLUSION (a zero-free or zero-density improve
   - Consistency with the Ω-results (Littlewood large values; resonance).
   - Consistency with AH and (Phase).
   - A density-form claim is compared with Ingham, Huxley and Guth–Maynard.
-- **7. Governance.** bb checks everything independently; nothing leaves the team without the user's word.
+- **7. Governance.** bb checks everything independently.
 
 Gate default: NO.
 
@@ -139,8 +139,7 @@ Gate default: NO.
 
 ## 5. Resources
 
-- **Agents:** Fable, at most 3 concurrent including RK-2 C.
-- **Numerics:** Arb with at most 4 workers per track. About 12 CPU-h for H1 and 2 CPU-h for each one-memo track. Above that, report
-  the cost; do not run.
-- **Disk:** the floor is 40 GB. About 46 GB is free now. No Lean in RK-3 except F's optional later step.
+- [internal operating detail omitted from this copy]
+- **Numerics:** Arb, within a registered CPU budget per track. Above that, report the cost; do not run.
+- No Lean in RK-3 except F's optional later step.
 - **Stop rule:** at a NO close, the lead reports. No automatic next round.

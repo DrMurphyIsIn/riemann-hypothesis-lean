@@ -25,7 +25,7 @@ review request 4, items 1–9.
 
 **My own check script**, archived next to this file: bb_x4_m6check.py 07dc83a1528b7ee8f344542066998a7e →
 bb_x4_m6check.out 0820b9df0ffaaa9fa20daa92cd6bcbfb.
-- /usr/bin/python3 with numpy and scipy, BLAS pinned to 1 thread, 2 s.
+- Python with numpy and scipy.
 - Independent code. I did not run X4's scripts.
 
 ---

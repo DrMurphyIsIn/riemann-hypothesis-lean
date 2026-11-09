@@ -6,7 +6,7 @@ read-back. conjecture1_proved = False; this is not RH work.
 **Inputs.**
 - **Read:** H0/PREFLIGHT.md and F/DONE, in full; the five control files and their outputs.
 - **Data:** the 15 certificate chunks were parsed for `hcnGe3`.
-- **Lean:** run in hcn/lean under leanlock.
+- **Lean:** run in hcn/lean.
 - **Evidence.** In [auditor's tree]/review_cn1/hcn_H0/F/, with md5s:
 
   | file | md5 |
@@ -24,8 +24,8 @@ read-back. conjecture1_proved = False; this is not RH work.
 
 ## The pre-flight
 
-**The timings.** Both kill conditions are far from triggering. The NotRep checks take 29.5 s measured for all 2,907, against the
-2 h threshold. N6's unsharded 1,429-element coverage takes 88.2 s of kernel time. H6 is settled: Target A needs no sharding.
+**The timings.** Both kill conditions are far from triggering. The NotRep checks for all 2,907 cases and N6's unsharded
+1,429-element coverage are both far inside the thresholds. H6 is settled: Target A needs no sharding.
 
 **The implementation choices are sound:**
 - `isqrt` by fuel-bounded bisection, because core `Nat.sqrt` is well-founded and does not reduce in the kernel;

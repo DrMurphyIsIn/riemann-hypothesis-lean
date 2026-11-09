@@ -20,6 +20,6 @@ h78/b_h78.py. No team file other than this one was written.
   b_h78_6000.out predates the edit, but the computing code is unchanged.
 
 **Still open (as before).** The red range-(3)-dependent values stay red until `cover_check --runs p3/runs p35_ 3500` PASSES and
-bb confirms it, unless the user chooses to present the (H) route as primary. Release and posting are the user's word.
+bb confirms it.
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

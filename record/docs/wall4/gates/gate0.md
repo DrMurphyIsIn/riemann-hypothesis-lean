@@ -1,4 +1,4 @@
-# WALL-4 Gate 0 (lead, session e4), 2026-10-15. S and W CLOSED by bb; gate reviewed by bb (3 fixes applied)
+# WALL-4 Gate 0 (lead), 2026-10-15. S and W CLOSED by bb; gate reviewed by bb (3 fixes applied)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH.
 - **Tracks.**
@@ -85,4 +85,4 @@ from the "no" side.
 - WALL-5 D1's D-arith conjecture (Q-C) is the live successor question: its one missing input splits into a
   Lindelöf-on-average mean value (FE-type) and prime-sum/zero independence (LI/GSH-type), per bb; both OPEN.
 - WALL-5 (CLOSED) and WALL-6 (Q1/Q2 CLOSED; Q3/Q4 running) continue the calibration of the core.
-- Paper, registry and release are the user's call.
+- [internal operating detail omitted from this copy]

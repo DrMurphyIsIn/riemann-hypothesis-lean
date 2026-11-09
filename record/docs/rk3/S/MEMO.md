@@ -90,7 +90,7 @@ arch_0 := arch − ℓ‖·‖² = κ₀‖·‖² + D(·), with κ₀ = −7.60
    - F4′ (AMEND): the theorem checks pass 17/17. The calibration places planted crossings inside [L_X̃, L_det] in 15/17 cells.
      The 2 misses are 1 of the 6 new fields (2 cells): the most inert-heavy record (−585811843), where the planted object crosses
      before any 𝒟_0 certificate can.
-6. **Cost:** < 0.1 CPU-h of 4. Peak 4 workers. Outputs 2.6 MB. Disk 45 GB free. No process left running.
+6. **Cost:** far inside the registered budget.
 
 ---
 
@@ -373,7 +373,7 @@ holds at Ritz level down to ℓ = 7.6.
 | 4 Detection | Height 0. W1C Theorem A is not used. Detection is characterised as a family (𝒟_0) with a proved floor (Theorem X̃) and a proved sharper member (D♮), under (Iso_K) as in Theorem D (CONDITIONAL in the same sense). The far field is as in rk2/A D′ (not redone) |
 | 5 Calibration | B's Siegel-pattern brackets (−403/−427) reproduced inside; A1's 48 certified windows consistent (as a check only); A1's L = 1 vs L = 2 margin reversal reproduced and explained (§1.1); FC4/F4′. DH and EP5 (including the in-force clause "refuses at the Euler-product input", bb P-3): not applicable to a height-0 race, since their certified zeros are complex; both sit outside class C at the Euler-product input (rk2/A §7, unchanged). The minimal pair: both laws fail EP5 at the prime side (rk2/A §7, unchanged) |
 | 6 Known limits | Nothing is excluded, so the result is consistent with Siegel ineffectivity, Deuring–Heilbronn and Conrey–Iwaniec. The barrier says these window methods stay strictly short of the Siegel range, as expected |
-| 7 Governance | Unreviewed. bb to check. Nothing leaves the team |
+| 7 Governance | Unreviewed. bb to check. |
 
 - **Gate (exclusion): NO.**
 - **Early stop (a) (a proved barrier): REACHED**, relative to 𝒟_0 (CERTIFIED) and 𝒟_C^loc (COMPUTED).
@@ -421,4 +421,4 @@ holds at Ritz level down to ℓ = 7.6.
 - **Outputs (out/):** v1.out bb55ff66; ceiling.out 53152637 / .json 06ec04ac; barrier.out e1593b75 / .json b0f39090;
   det.out f51038df / .json ccddb7e3; fc4b.out a9d4f859 / .json 5baa804a; small.out 7a8f1a3b / .json c1fcca0c; hbc.out aaff879f.
 - **Copies:** copies/ (rk1 scripts, rk2/A, rk2/A/a1, rk2/B) with ORIGIN_MD5.txt 7a9b19e5. The originals were never edited.
-- **Environment:** python-flint 0.9.0 ([local venv]), prec 160 (s_arb) / 192 (a0_lib), BLAS threads 1, ≤ 4 workers.
+- **Environment:** python-flint 0.9.0 ([local venv]), prec 160 (s_arb) / 192 (a0_lib).

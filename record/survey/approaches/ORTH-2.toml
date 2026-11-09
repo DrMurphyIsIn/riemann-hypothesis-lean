@@ -100,12 +100,12 @@ source = "orth2/GATE_ORTH2.md §4"
 
 [[evidence]]
 path = "orth2/GATE_ORTH2.md"
-md5_published = "603bc63eb31bd111eb16edd0a0ab2442"
+md5_published = "ac44c9897b0bb8e6803ba589ef4e4298"
 md5_original = "d444ed0e4c8a34294532f1472508cd27"
 
 [[evidence]]
 path = "orth2/PLAN.md"
-md5_published = "b61d46895c586150b59091bad5ce1893"
+md5_published = "0bda0cb4dfb5465f02c29b038cc83307"
 md5_original = "8922611a1d77730be1219cbbf63722a0"
 
 [[evidence]]
@@ -115,23 +115,23 @@ md5_original = "269ace7090b9caf017f38293ddd4451e"
 
 [[evidence]]
 path = "orth2/RULES.md"
-md5_published = "387ad958543baba4e0e583d1358751f6"
+md5_published = "ecba631c9d9599e52c4fd0d8bba901cb"
 md5_original = "f0269b86340346d45a9f9fdd8ed83da2"
 
 [[evidence]]
 path = "orth2/pole/CORE_DELTA_PROPOSAL.md"
-md5_published = "1c686ab45180e1e52f9be9ff14786571"
+md5_published = "9e3d185a0c00443a4016d10837789850"
 md5_original = "bf83f0152c7888bbd7d9aa03b7129e9a"
 
 [[evidence]]
 path = "orth2/pole/MEMO.md"
-md5_published = "4ce511ac44785544cab83cb0cc8abc20"
+md5_published = "17bd18612bcaba26c86423cbe2bd078f"
 md5_original = "4ce511ac44785544cab83cb0cc8abc20"
 earlier_md5 = ["d4aef521"]
 
 [[evidence]]
 path = "orth2/pole/PREREG.md"
-md5_published = "838e0db668c3e1c9216649e77ddfebf9"
+md5_published = "c5c9185b49af9db5906562868e74c34a"
 md5_original = "2e5fead0c5f20da54be89b6eac341971"
 
 [[evidence]]
@@ -146,12 +146,12 @@ md5_original = "fed7aa5abd3f4eec8d74c7a5cd062359"
 
 [[evidence]]
 path = "orth2/qab/MEMO.md"
-md5_published = "bf9df2f05d0001df3888aa4e585e51d5"
+md5_published = "82692fbeb25ae570e3c9c60ac5676a8e"
 md5_original = "30e3f1e56afaf38ca8a41f55a26dfbfb"
 
 [[evidence]]
 path = "orth2/qab/PREREG.md"
-md5_published = "74c82b529e29155eef45ada832ca439d"
+md5_published = "68a83a9db94f8a9015a802bde1fd5d0f"
 md5_original = "e8881b365ca16c6c05a9a6b7261d3e27"
 
 [[evidence]]
@@ -171,12 +171,12 @@ md5_original = "8b6f05109cd4667d9624f0067b6ea8fb"
 
 [[evidence]]
 path = "orth2/tensor/MEMO.md"
-md5_published = "f63c874ac7954e3b7ae4c45e3b58f732"
+md5_published = "14a3c4cc311d4a62db613590019a6dda"
 md5_original = "f63c874ac7954e3b7ae4c45e3b58f732"
 
 [[evidence]]
 path = "orth2/tensor/PREREG.md"
-md5_published = "626c1754d40a4e27106f970ff813d0c2"
+md5_published = "ce15783a5cff8fa60e60fdb9c01caa36"
 md5_original = "736283b0c7b892ff5cab1fcac182010d"
 
 [[evidence]]
@@ -201,17 +201,17 @@ md5_original = "190e8ebb8b18669f564bc45e46ac2f22"
 
 [[reviews]]
 path = "orth2/REVIEW_GATE_ORTH2.md"
-md5_published = "531bdc2b1f7b50be21b1a39e9711550b"
+md5_published = "c2071bc15af8016432978aea511e0b45"
 md5_original = "531bdc2b1f7b50be21b1a39e9711550b"
 
 [[reviews]]
 path = "orth2/REVIEW_ORTH2_KT.md"
-md5_published = "ccf329d8282285280c28d789d459ecdb"
+md5_published = "2e019101d7af00eceea8c4a5fac12dbb"
 md5_original = "9e8a1daf7f30e58356fe037ea3ba25af"
 
 [[reviews]]
 path = "orth2/REVIEW_ORTH2_POLE.md"
-md5_published = "66e666041702f43e4517666f3c6629b9"
+md5_published = "9017d6d14a12be7745a7c9197163b651"
 md5_original = "66e666041702f43e4517666f3c6629b9"
 
 [[reviews]]

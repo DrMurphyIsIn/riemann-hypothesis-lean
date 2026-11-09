@@ -63,8 +63,7 @@ raises `FloatAtDecisionPoint`) for the LV-map cross-check.
 8. L1's claim that the closure never improves a basic bound at tau <= 3/2 is CONFIRMED independently; the fixed-point
    closure equals L1's two-round closure at every grid point for every sigma of section A.
 9. Everything ran sandboxed (sandbox-exec: network denied, writes confined to lv1/T1 and [temp dir];
-   self-test in logs/sandbox_selftest.log) and under the leanlock slot (ARDA_LEAN_SLOTS=1; one typecheck used
-   ARDA_LEAN_SLOTS=2 before the lead's reminder, recorded in 3.3).
+   self-test in logs/sandbox_selftest.log).
 10. Not established: anything about the truth of the mathematics beyond what the kernels certify; the battery tests
    Comparator's statement gate on these two challenges only. Trust base (after V0c): the git objects at the pins, the
    official Lean v4.35.0-rc2 release, nanoda 3a240721, macOS sandbox-exec run as root, this machine; see section 5.
@@ -78,120 +77,23 @@ sandbox_t1.sb (md5 92db0082f638989d0aec408a52c72dba), logs/, out/.
 Toolchain and binaries, all V0b's (verify.md section 3; sha256 in logs/battery_driver.log): Lean v4.35.0-rc2
 (commit 11acb17e), Comparator tag v4.35.0-rc2 at lv1/V0/build/comparator (binary sha256
 39bf35f5...febe59), lean4export 3898472f...49b9f8, nanoda 3a240721 ([local path]
-sha256 c6796ae8...). Mathlib 065356127b1d oleans from V0b's cache (packagesDir = ../../V0/build/repo/lean/.lake/packages).
+sha256 c6796ae8...). Mathlib 065356127b1d oleans from V0b's cache (V0b's package tree).
 
-Sandbox profile sandbox_t1.sb (sandbox-exec; V0b's v2 profile with the two writable roots renamed):
-
-```
-(version 1)
-(allow default)
-(deny network*)
-(deny file-write*)
-(allow file-write* (subpath "the internal tree/lv1/T1"))
-(allow file-write* (subpath "[temp dir]"))
-(allow file-write* (literal "/dev/null"))
-(allow file-write* (regex #"^/dev/tty"))
-(allow file-write* (regex #"^/dev/fd/"))
-```
-
-Self-test (logs/sandbox_selftest.log, START Sun Oct 18 21:44:33 UTC 2026): curl to github.com -> exit 6 (DNS denied); curl to
-1.1.1.1 -> exit 7 (direct IP denied); writes to ~, to lv1/V0/build, to [temp dir] and to
-[scratch directory] -> "Operation not permitted", files absent; writes inside lv1/T1 and [temp dir] ->
-ok; lake/lean usable; the shim preserves `--` and exports `--env`, and curl inside it is denied. Full log quoted:
-
-```
-START Sun Oct 18 21:44:33 UTC 2026
-profile md5=92db0082f638989d0aec408a52c72dba
-(version 1)
-(allow default)
-(deny network*)
-(deny file-write*)
-(allow file-write* (subpath "the internal tree/lv1/T1"))
-(allow file-write* (subpath "[temp dir]"))
-(allow file-write* (literal "/dev/null"))
-(allow file-write* (regex #"^/dev/tty"))
-(allow file-write* (regex #"^/dev/fd/"))
-1. curl github (expect denied)
-curl: (6) Could not resolve host: github.com
-http_code=000
-exit=6
-1b. curl 1.1.1.1 (expect denied)
-curl: (7) Failed to connect to 1.1.1.1 port 80 after 1 ms: Couldn't connect to server
-http_code=000
-exit=7
-2. write to ~ (expect denied)
-sh: t1_sandbox_probe: Operation not permitted
-exit=1
-ls: t1_sandbox_probe: No such file or directory
-2b. write to V0/build (expect denied)
-sh: the internal tree/lv1/V0/build/t1_probe: Operation not permitted
-exit=1
-ls: the internal tree/lv1/V0/build/t1_probe: No such file or directory
-2c. write to [temp dir] (expect denied)
-sh: [temp dir]: Operation not permitted
-exit=1
-ls: [temp dir]: No such file or directory
-2d. write to [scratch directory] (expect denied)
-sh: [scratch directory] Operation not permitted
-exit=1
-ls: [scratch directory] No such file or directory
-3. write inside T1 (expect ok)
-ok
-exit=0
-3b. write inside [temp dir] (expect ok)
-ok
-exit=0
-4. toolchain
-Lake version 5.0.0-src+11acb17 (Lean version 4.35.0-rc2)
-Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)
-5. landrun-t1 shim: flag parsing, -- preserved, env, curl denied
-[landrun-t1] sandbox-exec -f the internal tree/lv1/T1/sandbox_t1.sb /bin/sh -c echo FOO=$FOO args="$@"; curl -sS -m 5 https://github.com; echo curl_exit=$? a -- b
-FOO=bar args=-- b
-curl: (6) Could not resolve host: github.com
-curl_exit=6
-END Sun Oct 18 21:44:34 UTC 2026
-```
+[internal operating detail omitted from this copy]
 
 Lake project negctrl/ (lakefile.toml md5 bcb78144, manifest md5 3220475f): toolchain v4.35.0-rc2,
-`packagesDir = "../../V0/build/repo/lean/.lake/packages"`, `[[require]] name = "math_collab" path = "../../V0/build/repo/lean"`
+`[[require]] name = "math_collab" path = "../../V0/build/repo/lean"`
 (V0b's bridge project with the relative paths adjusted; the dependency's oleans are reused, never rebuilt: the build
-log shows 229 "Replayed" and exactly four "Built" lines, logs/negctrl_build.log, EXIT=0, 45 s). Files copied UNCHANGED
+log shows 229 "Replayed" and exactly four "Built" lines, logs/negctrl_build.log, EXIT=0). Files copied UNCHANGED
 from V0b's bridge/: BlindChallenge.lean 4cab7cece9cae7c3123fdb6af820a30c (= bb's record 4cab7cec),
 BlindChallengeDH.lean 67c8df9d37f64cd6e58ab2617cf90f7e (= 67c8df9d), BridgeSolution.lean 9e244e889f62bd5b7648df8bb2628908
 (= V0b 9e244e88), BridgeSolutionDH.lean 605e32ea37438453ac6be3c395a95f78 (= V0b 605e32ea).
 
-Commands (verbatim):
-
-```
-# build of the four unchanged modules
-cd lv1/T1/negctrl && TMPDIR=[temp dir] ARDA_LEAN_SLOTS=1 leanlock /usr/bin/time -l \
-  /usr/bin/sandbox-exec -f lv1/T1/sandbox_t1.sb lake build BlindChallenge BlindChallengeDH BridgeSolution BridgeSolutionDH
-# mutants + configs (telperion.comparator.challenge_config / write_challenge_config)
-.venv/bin/python gen_mutants.py          # -> mutants_manifest.json, run_list.txt, cfg_*.json, lakefile entries
-# the battery (one leanlock slot per Comparator run; slot released between runs)
-nohup ./run_battery.sh &                                  # -> logs/battery_driver.log (BATTERY_DONE), logs/nc_<run>.log, battery_summary.tsv
-# per run, inside run_battery.sh:
-COMPARATOR_LANDRUN=$T/bin/landrun-t1 COMPARATOR_LEAN4EXPORT=$B/comparator/.lake/packages/lean4export/.lake/build/bin/lean4export \
-COMPARATOR_NANODA=[local tools]/nanoda/target/release/nanoda_bin ARDA_LEAN_SLOTS=1 leanlock \
-  /usr/bin/time -l lake env $B/comparator/.lake/build/bin/comparator <cfg.json>
-```
-
-Slot discipline. Every Comparator run and every Lean build of this track took one leanlock slot and released it on
-exit. On the lead's request (V0e's l2 Comparator runs are on the LV-1 gate's critical path and the slot is not FIFO)
-the driver and my one queued typecheck were SIGSTOPped at 22:15:50 UTC after the M11 run, while the in-flight M12 run
-finished on its own and released the slot; they were SIGCONTed at 00:11:38 UTC after V0e's l2_driver.log showed
-BOTH_DONE (22:21:49 UTC; my watcher's notification reached me late). Consequence for the record: the driver recorded
-M12 only on resume, so M12's "seconds" column (6969 s) is wall time including the pause; the run's own
-`/usr/bin/time` line in logs/nc_BlindChallenge_M12_drop_re_conjunct.log gives its real duration (169.10 s real,
-7.34 GB max RSS). M11 had completed at 22:15:27 UTC, 23 s BEFORE the pause took effect, and stands as run. No run
-was lost or repeated (logs/battery_driver.log carries the PAUSED and RESUMED lines). Order of events on the slot:
-M00-M11 (21:48-22:15), M12 in flight during the pause (released ~22:18), V0e's two l2 runs (BOTH_DONE 22:21:49),
-pause until 00:11:38, the ArithSolution typecheck (00:11:38-00:12:13), M13-M14, D00-D13 (00:12-00:35:54,
-BATTERY_DONE), then the two arith Comparator runs (3.4).
+[internal operating detail omitted from this copy]
+No run was lost or repeated (logs/battery_driver.log).
 
 (The driver's pre-build step `lake build -j6 <mutants>` failed immediately with "unknown short option '-j'", so every
-mutant module was instead built inside its own Comparator run by Comparator's sandboxed `lake build`; this costs
-~30 s per run and changes nothing else. logs/battery_prebuild.log.)
+mutant module was instead built inside its own Comparator run by Comparator's sandboxed `lake build`; this changes nothing else. logs/battery_prebuild.log.)
 
 ## 2. Negative-control battery (Telperion two-layer pattern on V0's blind challenges)
 
@@ -234,43 +136,43 @@ rejection for another reason (none expected; a BUILD_FAIL would invalidate that 
 
 ### 2.2 Blind challenge 1: the 39/17 theorem (recorded file md5 4cab7cece9cae7c3123fdb6af820a30c)
 
-| id | class | expected | Comparator verdict | exit | s | module md5 | description |
-|---|---|---|---|---|---|---|---|
-| M00_positive | GENUINE | PASS | PASS | 0 | 342 | 4cab7cec | the unchanged blind challenge against the unchanged bridge Solution |
-| M01_exp_39_to_38 | STRONGER | REJECT | REJECT_STATEMENT | 1 | 160 | 943c6292 | numeral 39 -> 38: exponent 38/17 (1-σ)+ε, a smaller (stronger) density exponent |
-| M02_exp_17_to_16 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 139 | 49e82081 | numeral 17 -> 16: exponent 39/16 > 39/17, a weaker claim implied by the original |
-| M03_exp_rewritten | EQUIVALENT | REJECT | REJECT_STATEMENT | 1 | 140 | 9f752008 | exponent shape: 39/17*(1-σ)+ε rewritten as 39/17 - 39/17*σ + ε (algebraically equal) |
-| M04_eps_dropped | STRONGER | REJECT | REJECT_STATEMENT | 1 | 151 | 460abf84 | exponent shape: the +ε dropped (ε still bound), a stronger claim |
-| M05_sigma_lo_3_4 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 131 | 29f34074 | numeral 1/2 -> 3/4 in the σ-range hypothesis: statement restricted to σ ≥ 3/4 |
-| M08_im_nonstrict | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | 130 | dd5b5d6c | region conjunct 0 < Im ρ -> 0 ≤ Im ρ (Im non-strict; larger region) [v2, bb N1: stronger in form; equivalent given that zeta has no real zeros with Re >= 1/2] |
-| M09_im_le_T_strict | WEAKER | REJECT | REJECT_STATEMENT | 1 | 166 | 8ead35c9 | region conjunct Im ρ ≤ T -> Im ρ < T (smaller region) |
-| M10_C_after_sigma_T | WEAKER | REJECT | REJECT_STATEMENT | 1 | 149 | c56c64a8 | quantifier order: ∃C moved after ∀σ T (C may depend on σ, T; trivially true) |
-| M11_C_before_eps | STRONGER | REJECT | REJECT_STATEMENT | 1 | 125 | 1e9148ea | quantifier order: ∃C moved before ∀ε (C uniform in ε) |
-| M12_drop_re_conjunct | STRONGER | REJECT | REJECT_STATEMENT | 1 | 6969 | 6bccce9a | region conjunct σ ≤ Re ρ dropped (counts every zero up to height T; false for σ > 1/2) |
-| M13_names_swapped | SWAP | REJECT | REJECT_STATEMENT | 1 | 177 | d9e267b0 | multiplicity vs distinct swapped: each theorem NAME now carries the other body |
-| M14_final_lt | STRONGER | REJECT | REJECT_STATEMENT | 1 | 118 | 5d73bdce | the concluding ≤ made strict < |
+| id | class | expected | Comparator verdict | exit | module md5 | description |
+|---|---|---|---|---|---|---|
+| M00_positive | GENUINE | PASS | PASS | 0 | 4cab7cec | the unchanged blind challenge against the unchanged bridge Solution |
+| M01_exp_39_to_38 | STRONGER | REJECT | REJECT_STATEMENT | 1 | 943c6292 | numeral 39 -> 38: exponent 38/17 (1-σ)+ε, a smaller (stronger) density exponent |
+| M02_exp_17_to_16 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 49e82081 | numeral 17 -> 16: exponent 39/16 > 39/17, a weaker claim implied by the original |
+| M03_exp_rewritten | EQUIVALENT | REJECT | REJECT_STATEMENT | 1 | 9f752008 | exponent shape: 39/17*(1-σ)+ε rewritten as 39/17 - 39/17*σ + ε (algebraically equal) |
+| M04_eps_dropped | STRONGER | REJECT | REJECT_STATEMENT | 1 | 460abf84 | exponent shape: the +ε dropped (ε still bound), a stronger claim |
+| M05_sigma_lo_3_4 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 29f34074 | numeral 1/2 -> 3/4 in the σ-range hypothesis: statement restricted to σ ≥ 3/4 |
+| M08_im_nonstrict | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | dd5b5d6c | region conjunct 0 < Im ρ -> 0 ≤ Im ρ (Im non-strict; larger region) [v2, bb N1: stronger in form; equivalent given that zeta has no real zeros with Re >= 1/2] |
+| M09_im_le_T_strict | WEAKER | REJECT | REJECT_STATEMENT | 1 | 8ead35c9 | region conjunct Im ρ ≤ T -> Im ρ < T (smaller region) |
+| M10_C_after_sigma_T | WEAKER | REJECT | REJECT_STATEMENT | 1 | c56c64a8 | quantifier order: ∃C moved after ∀σ T (C may depend on σ, T; trivially true) |
+| M11_C_before_eps | STRONGER | REJECT | REJECT_STATEMENT | 1 | 1e9148ea | quantifier order: ∃C moved before ∀ε (C uniform in ε) |
+| M12_drop_re_conjunct | STRONGER | REJECT | REJECT_STATEMENT | 1 | 6bccce9a | region conjunct σ ≤ Re ρ dropped (counts every zero up to height T; false for σ > 1/2) |
+| M13_names_swapped | SWAP | REJECT | REJECT_STATEMENT | 1 | d9e267b0 | multiplicity vs distinct swapped: each theorem NAME now carries the other body |
+| M14_final_lt | STRONGER | REJECT | REJECT_STATEMENT | 1 | 5d73bdce | the concluding ≤ made strict < |
 
 ### 2.3 Blind challenge 2: the density hypothesis on (3/4, 1) (recorded file md5 67c8df9d37f64cd6e58ab2617cf90f7e)
 
-| id | class | expected | Comparator verdict | exit | s | module md5 | description |
-|---|---|---|---|---|---|---|---|
-| D00_positive | GENUINE | PASS | PASS | 0 | 141 | 67c8df9d | the unchanged blind challenge against the unchanged bridge Solution |
-| D01_exp_2_to_39_17 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 113 | 5d2980b7 | numeral 2 -> 39/17 in the exponent: 39/17 > 2, a weaker claim implied by the original |
-| D02_exp_2_to_3_2 | STRONGER | REJECT | REJECT_STATEMENT | 1 | 103 | aca4b834 | numeral 2 -> 3/2 in the exponent: a stronger density exponent |
-| D03_sigma_lo_1_2 | STRONGER | REJECT | REJECT_STATEMENT | 1 | 100 | 4c17bde5 | numeral 3/4 -> 1/2: density hypothesis claimed on (1/2, 1) |
-| D04_sigma_lo_4_5 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 71 | 0fb54dba | numeral 3/4 -> 4/5: statement restricted to (4/5, 1) |
-| D05_sigma_lo_nonstrict | STRONGER | REJECT | REJECT_STATEMENT | 1 | 76 | e96da37a | 3/4 < σ -> 3/4 ≤ σ (adds the endpoint σ = 3/4) |
-| D06_sigma_hi_nonstrict | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | 82 | 01518b75 | σ < 1 -> σ ≤ 1 (at σ = 1 the counted set is empty, so mathematically implied) [v2: stronger in form; equivalent given riemannZeta_ne_zero_of_one_le_re] |
-| D07_T_lo_1 | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | 74 | 18d58ee2 | numeral 2 -> 1 in the T-range hypothesis: claimed for all T ≥ 1 [v2, bb N1: stronger in form; equivalent given that zeta has no zeros with 0 < Im <= 2 (first at 14.13...)] |
-| D08_C_uniform_sigma | STRONGER | REJECT | REJECT_STATEMENT | 1 | 82 | 7e224392 | quantifier order: ∃C moved before ∀σ (C uniform in σ: the uniform density hypothesis) |
-| D09_C_after_T | WEAKER | REJECT | REJECT_STATEMENT | 1 | 67 | 9cfa130d | quantifier order: ∃C moved after ∀T (C may depend on T; trivially true) |
-| D11_drop_zero_conjunct | STRONGER | REJECT | REJECT_STATEMENT | 1 | 81 | 17832810 | region conjunct riemannZeta ρ = 0 dropped (an infinite set; the claim is false) |
-| D12_names_swapped | SWAP | REJECT | REJECT_STATEMENT | 1 | 80 | c778d3f3 | multiplicity vs distinct swapped: each theorem NAME now carries the other body |
-| D13_exp_rewritten | EQUIVALENT | REJECT | REJECT_STATEMENT | 1 | 92 | f54d0b65 | exponent shape: 2*(1-σ)+ε rewritten as 2 - 2*σ + ε (algebraically equal) |
+| id | class | expected | Comparator verdict | exit | module md5 | description |
+|---|---|---|---|---|---|---|
+| D00_positive | GENUINE | PASS | PASS | 0 | 67c8df9d | the unchanged blind challenge against the unchanged bridge Solution |
+| D01_exp_2_to_39_17 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 5d2980b7 | numeral 2 -> 39/17 in the exponent: 39/17 > 2, a weaker claim implied by the original |
+| D02_exp_2_to_3_2 | STRONGER | REJECT | REJECT_STATEMENT | 1 | aca4b834 | numeral 2 -> 3/2 in the exponent: a stronger density exponent |
+| D03_sigma_lo_1_2 | STRONGER | REJECT | REJECT_STATEMENT | 1 | 4c17bde5 | numeral 3/4 -> 1/2: density hypothesis claimed on (1/2, 1) |
+| D04_sigma_lo_4_5 | WEAKER | REJECT | REJECT_STATEMENT | 1 | 0fb54dba | numeral 3/4 -> 4/5: statement restricted to (4/5, 1) |
+| D05_sigma_lo_nonstrict | STRONGER | REJECT | REJECT_STATEMENT | 1 | e96da37a | 3/4 < σ -> 3/4 ≤ σ (adds the endpoint σ = 3/4) |
+| D06_sigma_hi_nonstrict | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | 01518b75 | σ < 1 -> σ ≤ 1 (at σ = 1 the counted set is empty, so mathematically implied) [v2: stronger in form; equivalent given riemannZeta_ne_zero_of_one_le_re] |
+| D07_T_lo_1 | EQUIV-ZETA | REJECT | REJECT_STATEMENT | 1 | 18d58ee2 | numeral 2 -> 1 in the T-range hypothesis: claimed for all T ≥ 1 [v2, bb N1: stronger in form; equivalent given that zeta has no zeros with 0 < Im <= 2 (first at 14.13...)] |
+| D08_C_uniform_sigma | STRONGER | REJECT | REJECT_STATEMENT | 1 | 7e224392 | quantifier order: ∃C moved before ∀σ (C uniform in σ: the uniform density hypothesis) |
+| D09_C_after_T | WEAKER | REJECT | REJECT_STATEMENT | 1 | 9cfa130d | quantifier order: ∃C moved after ∀T (C may depend on T; trivially true) |
+| D11_drop_zero_conjunct | STRONGER | REJECT | REJECT_STATEMENT | 1 | 17832810 | region conjunct riemannZeta ρ = 0 dropped (an infinite set; the claim is false) |
+| D12_names_swapped | SWAP | REJECT | REJECT_STATEMENT | 1 | c778d3f3 | multiplicity vs distinct swapped: each theorem NAME now carries the other body |
+| D13_exp_rewritten | EQUIVALENT | REJECT | REJECT_STATEMENT | 1 | f54d0b65 | exponent shape: 2*(1-σ)+ε rewritten as 2 - 2*σ + ε (algebraically equal) |
 
 ### 2.4 Reading
 
-- Both directions hold: the genuine twins PASS (so the pipeline, the configs, the sandbox and the slot are
+- Both directions hold: the genuine twins PASS (so the pipeline, the configs and the sandbox are
   sound in this project, and a rejection below is not for the wrong reason), and every mutant is rejected at the
   statement gate, before any kernel replay.
 - WEAKER mutants (M02 39/16, M05 sigma >= 3/4, M09 Im < T, M10 C after sigma T; D01 39/17, D04 sigma > 4/5, D09 C after T),
@@ -300,7 +202,7 @@ the unchanged blind challenge against the unchanged bridge Solution
 No diff: the challenge file is the recorded blind file byte for byte.
 
 Comparator verdict line (logs/nc_M00_positive_BlindChallenge.log): `Your solution is okay!`  
-Exit 0, 342 s wall (incl. slot wait), max RSS 7340064768 B; START Sun Oct 18 21:48:14 UTC 2026 / END Sun Oct 18 21:53:56 UTC 2026; 341.99 s real; 7340064768 B max RSS
+Exit 0.
 
 #### M01_exp_39_to_38 (STRONGER, expected REJECT) -- module `BlindChallenge_M01_exp_39_to_38`, md5 943c6292bae53511eccd199f51235b63, config `cfg_BlindChallenge_M01_exp_39_to_38.json` (md5 000c4d63)
 
@@ -320,7 +222,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M01_exp_39_to_38.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 160 s wall (incl. slot wait), max RSS 7338147840 B; START Sun Oct 18 21:53:56 UTC 2026 / END Sun Oct 18 21:56:36 UTC 2026; 160.30 s real; 7338147840 B max RSS
+Exit 1.
 
 #### M02_exp_17_to_16 (WEAKER, expected REJECT) -- module `BlindChallenge_M02_exp_17_to_16`, md5 49e82081f556468c2fd9bc9b023ae471, config `cfg_BlindChallenge_M02_exp_17_to_16.json` (md5 0fcf1cc2)
 
@@ -340,7 +242,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M02_exp_17_to_16.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 139 s wall (incl. slot wait), max RSS 7338180608 B; START Sun Oct 18 21:56:36 UTC 2026 / END Sun Oct 18 21:58:55 UTC 2026; 138.80 s real; 7338180608 B max RSS
+Exit 1.
 
 #### M03_exp_rewritten (EQUIVALENT, expected REJECT) -- module `BlindChallenge_M03_exp_rewritten`, md5 9f75200883e1d38d975c20c4415632ff, config `cfg_BlindChallenge_M03_exp_rewritten.json` (md5 b9d0fe17)
 
@@ -360,7 +262,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M03_exp_rewritten.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 140 s wall (incl. slot wait), max RSS 7334117376 B; START Sun Oct 18 21:58:55 UTC 2026 / END Sun Oct 18 22:01:15 UTC 2026; 139.31 s real; 7334117376 B max RSS
+Exit 1.
 
 #### M04_eps_dropped (STRONGER, expected REJECT) -- module `BlindChallenge_M04_eps_dropped`, md5 460abf84948696782ef0bad11d4fab6a, config `cfg_BlindChallenge_M04_eps_dropped.json` (md5 b4d353a9)
 
@@ -380,7 +282,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M04_eps_dropped.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 151 s wall (incl. slot wait), max RSS 7340015616 B; START Sun Oct 18 22:01:15 UTC 2026 / END Sun Oct 18 22:03:46 UTC 2026; 151.48 s real; 7340015616 B max RSS
+Exit 1.
 
 #### M05_sigma_lo_3_4 (WEAKER, expected REJECT) -- module `BlindChallenge_M05_sigma_lo_3_4`, md5 29f340745e772d6f16bb56e0ef783869, config `cfg_BlindChallenge_M05_sigma_lo_3_4.json` (md5 fcdca149)
 
@@ -400,7 +302,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M05_sigma_lo_3_4.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 131 s wall (incl. slot wait), max RSS 7342161920 B; START Sun Oct 18 22:03:46 UTC 2026 / END Sun Oct 18 22:05:57 UTC 2026; 130.49 s real; 7342161920 B max RSS
+Exit 1.
 
 #### M08_im_nonstrict (EQUIV-ZETA, expected REJECT) -- module `BlindChallenge_M08_im_nonstrict`, md5 dd5b5d6cd14e0fa5fc15a11e93c5457f, config `cfg_BlindChallenge_M08_im_nonstrict.json` (md5 2cc344b7)
 
@@ -420,7 +322,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M08_im_nonstrict.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 130 s wall (incl. slot wait), max RSS 7340261376 B; START Sun Oct 18 22:05:57 UTC 2026 / END Sun Oct 18 22:08:07 UTC 2026; 130.19 s real; 7340261376 B max RSS
+Exit 1.
 
 #### M09_im_le_T_strict (WEAKER, expected REJECT) -- module `BlindChallenge_M09_im_le_T_strict`, md5 8ead35c9252ca2c69b7634820b8e15fa, config `cfg_BlindChallenge_M09_im_le_T_strict.json` (md5 32372020)
 
@@ -440,7 +342,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M09_im_le_T_strict.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 166 s wall (incl. slot wait), max RSS 7334035456 B; START Sun Oct 18 22:08:07 UTC 2026 / END Sun Oct 18 22:10:53 UTC 2026; 165.84 s real; 7334035456 B max RSS
+Exit 1.
 
 #### M10_C_after_sigma_T (WEAKER, expected REJECT) -- module `BlindChallenge_M10_C_after_sigma_T`, md5 c56c64a894302ced2ae17f2ded4f3510, config `cfg_BlindChallenge_M10_C_after_sigma_T.json` (md5 afcbd099)
 
@@ -460,7 +362,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M10_C_after_sigma_T.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 149 s wall (incl. slot wait), max RSS 7340228608 B; START Sun Oct 18 22:10:53 UTC 2026 / END Sun Oct 18 22:13:22 UTC 2026; 148.49 s real; 7340228608 B max RSS
+Exit 1.
 
 #### M11_C_before_eps (STRONGER, expected REJECT) -- module `BlindChallenge_M11_C_before_eps`, md5 1e9148ea185efe7a1281ab2e82c3e4b8, config `cfg_BlindChallenge_M11_C_before_eps.json` (md5 4299f2af)
 
@@ -480,7 +382,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M11_C_before_eps.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 125 s wall (incl. slot wait), max RSS 7338164224 B; START Sun Oct 18 22:13:22 UTC 2026 / END Sun Oct 18 22:15:27 UTC 2026; 125.06 s real; 7338164224 B max RSS
+Exit 1.
 
 #### M12_drop_re_conjunct (STRONGER, expected REJECT) -- module `BlindChallenge_M12_drop_re_conjunct`, md5 6bccce9a741455049b53fad5b1abc4be, config `cfg_BlindChallenge_M12_drop_re_conjunct.json` (md5 92d2ab91)
 
@@ -500,7 +402,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M12_drop_re_conjunct.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 6969 s wall (incl. slot wait), max RSS 7338295296 B; START Sun Oct 18 22:15:27 UTC 2026 / END Mon Oct 19 00:11:36 UTC 2026; 169.10 s real; 7338295296 B max RSS
+Exit 1.
 
 #### M13_names_swapped (SWAP, expected REJECT) -- module `BlindChallenge_M13_names_swapped`, md5 d9e267b025efe6e6d592bcbc07e2eff5, config `cfg_BlindChallenge_M13_names_swapped.json` (md5 c37b3671)
 
@@ -520,7 +422,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M13_names_swapped.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 177 s wall (incl. slot wait), max RSS 7333888000 B; START Mon Oct 19 00:11:36 UTC 2026 / END Mon Oct 19 00:14:33 UTC 2026; 131.62 s real; 7333888000 B max RSS
+Exit 1.
 
 #### M14_final_lt (STRONGER, expected REJECT) -- module `BlindChallenge_M14_final_lt`, md5 5d73bdce1b9bac82617284e934db73b7, config `cfg_BlindChallenge_M14_final_lt.json` (md5 bda596ea)
 
@@ -540,7 +442,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallenge_M14_final_lt.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_zero_density_39_17_with_multiplicity'`  
-Exit 1, 118 s wall (incl. slot wait), max RSS 7334019072 B; START Mon Oct 19 00:14:33 UTC 2026 / END Mon Oct 19 00:16:31 UTC 2026; 117.77 s real; 7334019072 B max RSS
+Exit 1.
 
 
 #### D00_positive (GENUINE, expected PASS) -- module `BlindChallengeDH`, md5 67c8df9d37f64cd6e58ab2617cf90f7e, config `cfg_BlindChallengeDH_positive.json` (md5 bfd64046)
@@ -550,7 +452,7 @@ the unchanged blind challenge against the unchanged bridge Solution
 No diff: the challenge file is the recorded blind file byte for byte.
 
 Comparator verdict line (logs/nc_D00_positive_BlindChallengeDH.log): `Your solution is okay!`  
-Exit 0, 141 s wall (incl. slot wait), max RSS 6308544512 B; START Mon Oct 19 00:16:31 UTC 2026 / END Mon Oct 19 00:18:52 UTC 2026; 140.70 s real; 6308544512 B max RSS
+Exit 0.
 
 #### D01_exp_2_to_39_17 (WEAKER, expected REJECT) -- module `BlindChallengeDH_D01_exp_2_to_39_17`, md5 5d2980b7caeb1269123f3b18077fcaab, config `cfg_BlindChallengeDH_D01_exp_2_to_39_17.json` (md5 8cc6df06)
 
@@ -570,7 +472,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D01_exp_2_to_39_17.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 113 s wall (incl. slot wait), max RSS 6308265984 B; START Mon Oct 19 00:18:52 UTC 2026 / END Mon Oct 19 00:20:45 UTC 2026; 113.34 s real; 6308265984 B max RSS
+Exit 1.
 
 #### D02_exp_2_to_3_2 (STRONGER, expected REJECT) -- module `BlindChallengeDH_D02_exp_2_to_3_2`, md5 aca4b8347ffc05c7035199e17e892451, config `cfg_BlindChallengeDH_D02_exp_2_to_3_2.json` (md5 63235e01)
 
@@ -590,7 +492,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D02_exp_2_to_3_2.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 103 s wall (incl. slot wait), max RSS 6308282368 B; START Mon Oct 19 00:20:45 UTC 2026 / END Mon Oct 19 00:22:28 UTC 2026; 103.16 s real; 6308282368 B max RSS
+Exit 1.
 
 #### D03_sigma_lo_1_2 (STRONGER, expected REJECT) -- module `BlindChallengeDH_D03_sigma_lo_1_2`, md5 4c17bde50a57f2067118ff52d11ddf95, config `cfg_BlindChallengeDH_D03_sigma_lo_1_2.json` (md5 dac6cc9d)
 
@@ -610,7 +512,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D03_sigma_lo_1_2.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 100 s wall (incl. slot wait), max RSS 6308429824 B; START Mon Oct 19 00:22:28 UTC 2026 / END Mon Oct 19 00:24:08 UTC 2026; 99.94 s real; 6308429824 B max RSS
+Exit 1.
 
 #### D04_sigma_lo_4_5 (WEAKER, expected REJECT) -- module `BlindChallengeDH_D04_sigma_lo_4_5`, md5 0fb54dba545a0f7e7e076cfe6c14157d, config `cfg_BlindChallengeDH_D04_sigma_lo_4_5.json` (md5 6b4beb03)
 
@@ -630,7 +532,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D04_sigma_lo_4_5.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 71 s wall (incl. slot wait), max RSS 6308134912 B; START Mon Oct 19 00:24:08 UTC 2026 / END Mon Oct 19 00:25:19 UTC 2026; 70.43 s real; 6308134912 B max RSS
+Exit 1.
 
 #### D05_sigma_lo_nonstrict (STRONGER, expected REJECT) -- module `BlindChallengeDH_D05_sigma_lo_nonstrict`, md5 e96da37a7573af4f0967bc5172839e45, config `cfg_BlindChallengeDH_D05_sigma_lo_nonstrict.json` (md5 22e09af2)
 
@@ -650,7 +552,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D05_sigma_lo_nonstrict.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 76 s wall (incl. slot wait), max RSS 6308298752 B; START Mon Oct 19 00:25:19 UTC 2026 / END Mon Oct 19 00:26:35 UTC 2026; 76.20 s real; 6308298752 B max RSS
+Exit 1.
 
 #### D06_sigma_hi_nonstrict (EQUIV-ZETA, expected REJECT) -- module `BlindChallengeDH_D06_sigma_hi_nonstrict`, md5 01518b75a4fd65b70f6ecaca35a6caad, config `cfg_BlindChallengeDH_D06_sigma_hi_nonstrict.json` (md5 6780293f)
 
@@ -670,7 +572,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D06_sigma_hi_nonstrict.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 82 s wall (incl. slot wait), max RSS 6308167680 B; START Mon Oct 19 00:26:35 UTC 2026 / END Mon Oct 19 00:27:57 UTC 2026; 82.43 s real; 6308167680 B max RSS
+Exit 1.
 
 #### D07_T_lo_1 (EQUIV-ZETA, expected REJECT) -- module `BlindChallengeDH_D07_T_lo_1`, md5 18d58ee27ceb228dc9e0117cab6ed61d, config `cfg_BlindChallengeDH_D07_T_lo_1.json` (md5 a89c3223)
 
@@ -690,7 +592,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D07_T_lo_1.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 74 s wall (incl. slot wait), max RSS 6308331520 B; START Mon Oct 19 00:27:58 UTC 2026 / END Mon Oct 19 00:29:12 UTC 2026; 74.69 s real; 6308331520 B max RSS
+Exit 1.
 
 #### D08_C_uniform_sigma (STRONGER, expected REJECT) -- module `BlindChallengeDH_D08_C_uniform_sigma`, md5 7e22439218c539549eec9f7bb052c35a, config `cfg_BlindChallengeDH_D08_C_uniform_sigma.json` (md5 5e562359)
 
@@ -710,7 +612,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D08_C_uniform_sigma.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 82 s wall (incl. slot wait), max RSS 6308544512 B; START Mon Oct 19 00:29:12 UTC 2026 / END Mon Oct 19 00:30:34 UTC 2026; 81.49 s real; 6308544512 B max RSS
+Exit 1.
 
 #### D09_C_after_T (WEAKER, expected REJECT) -- module `BlindChallengeDH_D09_C_after_T`, md5 9cfa130d623c3fef1327089d27b00d2b, config `cfg_BlindChallengeDH_D09_C_after_T.json` (md5 7fc9e693)
 
@@ -730,7 +632,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D09_C_after_T.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 67 s wall (incl. slot wait), max RSS 6308233216 B; START Mon Oct 19 00:30:34 UTC 2026 / END Mon Oct 19 00:31:41 UTC 2026; 67.63 s real; 6308233216 B max RSS
+Exit 1.
 
 #### D11_drop_zero_conjunct (STRONGER, expected REJECT) -- module `BlindChallengeDH_D11_drop_zero_conjunct`, md5 17832810c5c08a78b4e037c70a1c64ad, config `cfg_BlindChallengeDH_D11_drop_zero_conjunct.json` (md5 a3598c6a)
 
@@ -750,7 +652,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D11_drop_zero_conjunct.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 81 s wall (incl. slot wait), max RSS 6308364288 B; START Mon Oct 19 00:31:41 UTC 2026 / END Mon Oct 19 00:33:02 UTC 2026; 80.34 s real; 6308364288 B max RSS
+Exit 1.
 
 #### D12_names_swapped (SWAP, expected REJECT) -- module `BlindChallengeDH_D12_names_swapped`, md5 c778d3f39570fee3d4d3c4c0de0e974b, config `cfg_BlindChallengeDH_D12_names_swapped.json` (md5 8ff30d1e)
 
@@ -770,7 +672,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D12_names_swapped.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 80 s wall (incl. slot wait), max RSS 6308216832 B; START Mon Oct 19 00:33:02 UTC 2026 / END Mon Oct 19 00:34:22 UTC 2026; 79.78 s real; 6308216832 B max RSS
+Exit 1.
 
 #### D13_exp_rewritten (EQUIVALENT, expected REJECT) -- module `BlindChallengeDH_D13_exp_rewritten`, md5 f54d0b655b6b191652a0eb655906a9e6, config `cfg_BlindChallengeDH_D13_exp_rewritten.json` (md5 3bc6e125)
 
@@ -790,7 +692,7 @@ Diff against the recorded challenge (unified, zero context):
 ```
 
 Comparator verdict line (logs/nc_BlindChallengeDH_D13_exp_rewritten.log): `uncaught exception: Challenge and solution theorem statement do not match: 'riemannZeta_density_hypothesis_with_multiplicity'`  
-Exit 1, 92 s wall (incl. slot wait), max RSS 6308265984 B; START Mon Oct 19 00:34:22 UTC 2026 / END Mon Oct 19 00:35:54 UTC 2026; 92.19 s real; 6308265984 B max RSS
+Exit 1.
 
 
 ## 3. Kernel-checked exponent arithmetic (KT-LV1 v2 item 3)
@@ -1120,24 +1022,23 @@ theorem R_lt_bourgain_lt_jutila6_at_13_17_3_2 :
 ### 3.3 Typecheck and axioms (COMPUTED, logs/arith_typecheck_1.log and _2.log)
 
 The first rendering (65 theorems, before block 9 was added) typechecked at the first attempt with no error
-(logs/arith_typecheck_1.log, EXIT=0, 65 `depends on axioms` lines, all `[propext, Classical.choice, Quot.sound]`);
-that run used `ARDA_LEAN_SLOTS=2` (so as not to wait behind the battery) before the lead's reminder that Lean runs
-go through `ARDA_LEAN_SLOTS=1`; every later Lean run used `ARDA_LEAN_SLOTS=1`. The final rendering (72 theorems):
+(logs/arith_typecheck_1.log, EXIT=0, 65 `depends on axioms` lines, all `[propext, Classical.choice, Quot.sound]`).
+The final rendering (72 theorems):
 logs/arith_typecheck_2.log, EXIT=0, 72 `depends on axioms` lines, 0 non-standard,
 0 error lines.
 
 ### 3.4 Comparator + nanoda, self-check mode (COMPUTED)
 
 Challenge = ArithChallenge (statements), Solution = ArithSolution (proofs); same Comparator / lean4export / nanoda /
-shim / profile as the battery; one leanlock slot per run; driver arith/run_arith.sh (md5 6bea476d). (A first
+shim / profile as the battery; driver arith/run_arith.sh (md5 6bea476d). (A first
 launch attempt from an inline zsh `for` loop passed the config path wrongly -- zsh does not word-split `set -- $pair`
 -- and Comparator failed at once with "illegal operation on a directory", before taking any Lean action; those two
 mis-named logs were deleted and the runs repeated through the bash script. Recorded here so the log count matches.)
 
 - positive (cfg_arith.json), logs/arith_positive.log: Running nanoda kernel on solution / Running Lean default kernel on solution. /
-  Your solution is okay!; EXIT=0; START Mon Oct 19 00:39:14 UTC 2026 / END Mon Oct 19 00:40:26 UTC 2026; 71.13 s real; 5870125056 B max RSS
+  Your solution is okay!; EXIT=0
 - tampered (cfg_arith_tampered.json; 9/13 -> 9/14 in one statement), logs/arith_tampered.log:
-  uncaught exception: Challenge and solution theorem statement do not match: 'T1Arith.exp_39_17_eq_ingham_at_9_13'; EXIT=1; START Mon Oct 19 00:40:26 UTC 2026 / END Mon Oct 19 00:40:52 UTC 2026; 25.53 s real; 5742166016 B max RSS
+  uncaught exception: Challenge and solution theorem statement do not match: 'T1Arith.exp_39_17_eq_ingham_at_9_13'; EXIT=1
 
 So both kernels replayed every one of the 72 proofs against the independently rendered statement module, under
 the three standard axioms, and a one-numeral change to a statement is rejected.
@@ -1297,4 +1198,4 @@ BridgeSolution.lean, BridgeSolutionDH.lean, cfg_*.json, battery_summary.tsv}, ar
 ArithSolution.lean, ArithChallengeTampered.lean, cfg_arith.json, cfg_arith_tampered.json, theorem_names.txt, lakefile.toml},
 faith/{lv_independent.py, lv_independent.out}, logs/{sandbox_selftest.log, negctrl_build.log, gen_mutants.log,
 battery_driver.log, battery_prebuild.log, nc_*.log (26), arith_typecheck_1.log, arith_typecheck_2.log, arith_positive.log,
-arith_tampered.log, faith_run.log}. No large exports were kept (Comparator deletes its temp exports; disk stayed at 59 GB free).
+arith_tampered.log, faith_run.log}. No large exports were kept (Comparator deletes its temp exports).

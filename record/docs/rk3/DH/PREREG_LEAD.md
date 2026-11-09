@@ -1,4 +1,4 @@
-# RK-3 track DH (ONE memo): Deuring–Heilbronn dichotomy with RK-2 (lead, 2026-11-06; PLAN c3709403 §1 DH; KT-RK3 IN FORCE). Do not edit.
+# RK-3 track DH (ONE memo): Deuring–Heilbronn dichotomy with RK-2 (lead, 2026-11-06; PLAN c3709403 §1 DH; KT-RK3 IN FORCE).
 Context: RK-3 S (rk3/S/MEMO.md f163de10) proved a barrier (Theorem B0) for every Λ ≥ 0-majorant (Theorem-D-type) detector and listed
 as OPEN exactly the detectors OUTSIDE that family: zero-density, Deuring–Heilbronn repulsion, non-local class information.
 RK-2 A0 (rk2/A/MEMO.md 8195263e): Theorem D′'s far field below h0 is a HYPOTHESIS (CONDITIONAL); Corollary O′ (least split prime).

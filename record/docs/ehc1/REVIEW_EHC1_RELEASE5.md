@@ -1,8 +1,6 @@
 # REVIEW_EHC1_RELEASE5: bb's check of the entry-5 published tree (release5)
 
-2026-11-03. **AI review by bb, NOT an operator read-back.** The checks in the table used copies in bb's scratch directory (bbrel5/), with no lake,
-Lean or git. Add.1 is the fresh build (lake, git, Lean) on the user's explicit go, in bb's own directory. No team file other than
-this one was written.
+2026-11-03. **AI review by bb, NOT an operator read-back.** The checks in the table used copies in bb's scratch directory (bbrel5/), without running Lean. Add.1 is the fresh build, on the user's approval, in bb's own directory.
 
 ## Verdict: PASS. The published tree is the run of record modulo comments, and bb's own fresh-build replay (Add.1) passes with both kernels
 
@@ -32,12 +30,11 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 **Authorisation.** The user approved a full fresh replay (2026-11-03); the lead relayed the same approval.
 
 **Setup.**
-- **Run as:** the user, `sudo -u [owner] -H env ARDA_LEAN_SLOTS=1 leanlock`. It queued behind the lead's
-  clone build and held slot 1 from 13:19 to 14:39.
+- [internal operating detail omitted from this copy]
 - **Directory:** bb's own [auditor's tree]/review_cn1/ehc1/release5_bbreplay/, a fresh copy of release5/formalization. 144 .lean =
   ad6e14c8 and comparator_config.json = 5f7eeb86, both verified before the start.
-- **Its own state:** its own .lake/packages (never the [local replay tools] packagesDir) and its own MATHLIB_CACHE_DIR.
-- **Script:** bb_fresh.sh e9b2996f. It refuses to start if .lake exists, if a packagesDir is set, or if free disk is below 45 GB.
+- **Its own state:** its own .lake/packages and its own MATHLIB_CACHE_DIR.
+- **Script:** bb_fresh.sh e9b2996f.
 - **Log:** bb_fresh.log **b146d122**, kept.
 
 **Steps, all OK.**
@@ -52,15 +49,14 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 **Oleans against the lead's fresh1** (lists kept: olean_md5s_bb.txt 609bee67, olean_md5s_lead_fresh1.txt):
 - all **2 924** openai/math oleans are **byte-identical**;
 - **121 of 142** project oleans are byte-identical. The other 21 (for example CN1/Epstein/Lattice, CS/FullDecay) differ by **16–24
-  bytes** in size, consistent with auxiliary-name numbering. bb ran with LEAN_NUM_THREADS = 12 and the lead with the default; the
-  cause was not investigated.
+  bytes** in size, consistent with auxiliary-name numbering. The cause was not investigated.
 
 This does not affect the verdict: both kernels checked the export of bb's **own** build.
 
 **Not closed.** The same machine, toolchain and tool binaries were used, so only a replay elsewhere closes the machine gap, as the paper
 says.
 
-**Cleanup.** tree/ (25 GB) and mathlib-cache/ were deleted after the evidence was saved. Free disk went from 46 GB back to 71 GB.
+[internal operating detail omitted from this copy]
 
 ## Add.1 (cont.): the paper's new text, paper.tex **f9a46921** (diffed against the last-passed 593554b6): PASS, one suggestion
 
@@ -75,7 +71,6 @@ says.
 - **Proposed sentence for bb's replay.** "A separate AI review session repeated the fresh build from its own copy of the published
   tree, in its own directory with its own package store and its own download of the Mathlib cache, and Comparator (the same
   binaries and configuration) again reported that nanoda and Lean's kernel accept all 28 theorems."
-- **Noted.** origin/release-v2.0.0 is on the public remote (commits 65ed656 and 0c6180a; Co-Authored-By only, no Claude-Session
-  trailer ✓). Pushing and tagging are on the user's word.
+- [internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

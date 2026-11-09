@@ -1,7 +1,7 @@
 # B0 weil-scoper: Weil detection horizon and the QRH-conditioned positivity gate (2026-10-07)
 
 `conjecture1_proved = False`. Nothing here is RH progress. All numbers are float64 numerics (not Arb, not
-kernel-checked). Scripts are in `B/scripts/`, read-only worktree `the internal tree-wt-b0` @ origin/main 790d67dec.
+kernel-checked). Scripts are in `B/scripts/`, read against origin/main 790d67dec.
 
 **Gate recommendation: KILL B.** No QRH-conditioned statement gains anything over the unconditional
 certificates without an on-line lower bound. That holds at every support L, not just past 1/2. The strip
@@ -54,7 +54,7 @@ Legendre K = 30/40, real tests, converged to 3 or more digits):
 
 **Correct current frontier.** Weil positivity, on the goal-node class with half-width L, is proved for
 L <= 2/5 (`weil_positivity_window_two_fifths`, default build, floor 4e-5). With the heavy certificates it is
-proved for L <= 9/20 and L <= 1/2 (`KWin2_BridgeHeavy`, floors 4.5e-6 and 3.5e-7, roughly 17 to 19 GB peak).
+proved for L <= 9/20 and L <= 1/2 (`KWin2_BridgeHeavy`, floors 4.5e-6 and 3.5e-7).
 
 The proved floors sit 2.7 to 4.5 times below the true floors, so they are consistent. The explicit formula
 closes to 0.5%; the gap is the truncation of the zero list at 2000 pairs.
@@ -217,8 +217,8 @@ L*_cf from `scripts/counterfeit.py` (K = 160) and `scripts/cf1000.py` (K = 160):
 ## Reproduce
 
     cd B/scripts
-    PY=[local engine dir]/venv/bin/python
-    $PY reconcile.py                     # §1 (about 1 min)
+    PY=python3   # with the engine's Python dependencies
+    $PY reconcile.py                     # §1
     $PY horizon.py 192 add 14.134725141734694,50,100; $PY horizon.py 224 add 1000; $PY horizon.py 128 replace 14.134725141734694,50,100
     $PY step3.py                         # §3 table
     $PY counterfeit.py 160; $PY cf1000.py 160   # §4

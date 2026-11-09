@@ -30,7 +30,7 @@ SKETCH · FROM MEMORY (never load-bearing).
 ## 0. One screen
 
 1. **The equality data exist now, and they are consistent with the FLINT truth.** P2's batch stored only positivity floors, so
-   m_{10⁷}(t) was recomputed prime-side at 6751 exact rational t in [10¹³, 10¹³ + 1000] (Arb, prec 192, 1.39 CPU-h; P2's
+   m_{10⁷}(t) was recomputed prime-side at 6751 exact rational t in [10¹³, 10¹³ + 1000] (Arb, prec 192; P2's
    cross-check value reproduced to 28 digits). Subtracting the 4471 FLINT zeros' k₀ terms leaves the far field r(t) exactly
    (Theorem M). **CERTIFIED:** |r(t)| ≤ 8.1·10⁻⁴·Ψ(t) at every interior point, where Ψ is a PROVED envelope of the far field
    from HSW + MTY (Ψ = 3.25 at the centre). COMPUTED reading: at the centre r = 0.0022096, and the mean value of an on-line far
@@ -53,7 +53,7 @@ SKETCH · FROM MEMORY (never load-bearing).
    right one, and its linearisation on the real configuration (COMPUTED) puts the no-isolation threshold for one planted pair at
    ≈ 0.2–0.3, the same order as Y2's W_g (0.234).
 5. **New avenue:** super-resolution / Vandermonde conditioning (Moitra 2015; Candès–Fernandez-Granda 2014), read at source.
-6. **Compute:** 1.42 CPU-h total, 2 workers, longest job 1300 s. Not progress on RH: the window is already verified by FLINT; the
+6. Not progress on RH: the window is already verified by FLINT; the
    content is a certificate TYPE (prime-side exact values ⇒ local displacement bound under isolation) and its measured constants.
 
 ---
@@ -241,21 +241,20 @@ centre. Not run; next step.
 c_n n^{−½} as Arb balls, e^{−it log n} by acb exp, ℓ(t) by acb digamma, prec 192, t an exact rational. R_X(t) is evaluated
 exactly with kmax = 50 trivial-zero terms and a rigorous tail ball |tail| ≤ π/(tL) (R-tail). Pilot (z2_pilot.py 50ec1cb3 →
 z2_pilot.json b619ca41): P2's cross-check value m_{10⁵}(10¹³ + ⅓) = 20.419909106586085492425020315… (P2 §9.3) is reproduced:
-**20.4199091065860854924250203154 ± 2.65·10⁻²⁹**. Cost measured: 0.63–0.65 CPU-s per point at X = 10⁷ (pilot 0.69).
+**20.4199091065860854924250203154 ± 2.65·10⁻²⁹**.
 
 **4.2 Grids (all offsets t − T₀ exact rationals; z2_data.py e376b553, runner z2_run_data.sh 85a183f5).**
 
-| tag | offsets | step | points | CPU-s | file (md5) |
-|---|---|---|---|---|---|
-| coarse | 0 … 1000 | ½ | 2001 | 1290 | z2_data_coarse.json 56c459d8 |
-| centre | 475 … 525 | 1/40 | 2001 | 1300 | z2_data_centre.json 397d14a7 |
-| site2 | 448 … 468 | 1/40 | 801 | 505 | z2_data_site2.json 8cd704ee |
-| extA | 437.5 … 474.975 | 1/40 | 1500 | 956 | z2_data_extA.json a57a7d43 |
-| extB | 525.025 … 562.5 | 1/40 | 1500 | 949 | z2_data_extB.json a4250494 |
+| tag | offsets | step | points | file (md5) |
+|---|---|---|---|---|
+| coarse | 0 … 1000 | ½ | 2001 | z2_data_coarse.json 56c459d8 |
+| centre | 475 … 525 | 1/40 | 2001 | z2_data_centre.json 397d14a7 |
+| site2 | 448 … 468 | 1/40 | 801 | z2_data_site2.json 8cd704ee |
+| extA | 437.5 … 474.975 | 1/40 | 1500 | z2_data_extA.json a57a7d43 |
+| extB | 525.025 … 562.5 | 1/40 | 1500 | z2_data_extB.json a4250494 |
 
 6751 distinct points; 1052 offsets occur in two files (coarse ∩ fine, site2 ∩ extA) and the two independently computed balls
-are **identical** at every one (printed to 30 digits with radius; z2_zero_side.log). Total 5000 CPU-s = 1.39 CPU-h, two workers,
-longest job 1300 s. The fine grids tile [437.5, 562.5] at spacing 1/40 with no gap (checked as exact rationals).
+are **identical** at every one (printed to 30 digits with radius; z2_zero_side.log). The fine grids tile [437.5, 562.5] at spacing 1/40 with no gap (checked as exact rationals).
 
 Values: m_{10⁷}(T₀ + 500) = 31.40447003557569688549977 ± 2.2·10⁻²⁴; the window values range over about [4, 52] (the certified
 E-iso upper bounds m − R + Ψ on the fine region range over [11.34, 51.73]).
@@ -309,7 +308,7 @@ for ζ. Compare P2 §14: the same hypothesis gives η₀ < 0.4347 (positivity on
 
 Coarse cells (radius 0.09 around the 1748 coarse points at distance ≥ ½ from the edges; cover 36% of the window): 14 vacuous (near
 the edges, where Ψ ≥ 10³), 205 with η* = 0, median η* = 0.135, maximum 0.492. The radius-0.09 Taylor loss M₂(η)r²/2 is what weakens
-them; a 1/40 grid over the whole window (≈ 7 CPU-h) would give the fine profile everywhere.
+them; a 1/40 grid over the whole window would give the fine profile everywhere.
 
 **6.2 Planted alternatives with KNOWN other positions (CERTIFIED (ARB); z2_planted.json 2a5ddb0b).** Here Z′ = FLINT
 configuration (FLINT trust class, local) with a local change, and the test is lower|r + σ_ν| > upper Ψ at some data point (Theorem LR(i) applied pointwise;
@@ -361,7 +360,7 @@ Readings (all COMPUTED, and the linearisation is only meaningful for |δ| ≲ 2�
 
 | obstruction | workaround | outcome | next |
 |---|---|---|---|
-| P2's batch holds no equality values (only floors) | recompute m_{10⁷} prime-side on exact rational grids | DONE: 6751 Arb values, 1.39 CPU-h, P2's cross-check reproduced to 28 digits | 1/40 grid on the whole window ≈ 7 CPU-h (lead) |
+| P2's batch holds no equality values (only floors) | recompute m_{10⁷} prime-side on exact rational grids | DONE: 6751 Arb values, P2's cross-check reproduced to 28 digits | 1/40 grid on the whole window (lead) |
 | far field unknown (NG1: band data cannot see a displaced far lattice) | explicit envelope Ψ from HSW + MTY (Lemmas 3.1–3.2), three tiers | PROVED; Ψ(centre) = 3.25, Ψ(50) = 18.8; data consistent with FLINT at 1200× margin | tighten C(η) by the smooth B-spline weight (P2's L7) if the window is re-run |
 | M3-iso's η* = 0.4347 (P2 §10.2: near-zero envelope 40–60 ≫ main term) | use the VALUE of m_X, drop on-line neighbours by positivity (Theorem E-iso) | **PROVED + CERTIFIED: η* ≤ 0.1522 on a 125-unit region, η* = 0 on 55% of it; same isolation clause** | η₁-relaxation (§3.6); Λ-modulation + value to push toward the detection law 1.3/L ≈ 0.08 |
 | isolation clause (Y2 NG1/NG2: some clause is necessary for positivity data) | equality data: Theorem LR for specific alternatives; linearised universal test | LR PROVED; planted Lehmer pair excluded at η ≥ 0.07 (positions known); universal threshold COMPUTED ≈ 0.2–0.3 (linear) | nonlinear adversary search (NG2-style, now against equality values) |
@@ -398,11 +397,11 @@ Readings (all COMPUTED, and the linearisation is only meaningful for |δ| ≲ 2�
 - B-Z2.2: no universal non-periodic rigidity constant for clustered on-line atoms at band L = 1.147·πρ (Moitra Thm 3.1 / Slepian);
   position recovery is the wrong target; the right one (distance from an off-line signature to on-line rearrangements) is
   nonlinear and only its linearisation was computed (≈ 0.2–0.3): §3.4, §7.
-- B-Z2.3: the coarse-grid cells (r = 0.09) are weak; the full-window fine profile costs ≈ 7 CPU-h: §6.1.
+- B-Z2.3: the coarse-grid cells (r = 0.09) are weak; the full-window fine profile is not run: §6.1.
 - B-Z2.4: Ψ is dominated by C(η_A) ≈ 179 (far zeros allowed at the MTY edge); any improvement of the far envelope needs either a
   wider zero-free region or a smoother weight (B-spline, P2 L7) that decays like 1/v⁴: §3.3.
 
-**Best next step (one).** Run the 1/40 grid on the whole window (≈ 7 CPU-h, lead/user) and the η₁-relaxation (§3.6) with
+**Best next step (one).** Run the 1/40 grid on the whole window and the η₁-relaxation (§3.6) with
 certified M⁻(η₁): that gives the complete certified profile "under η₁-isolation, η₀ < η*(t)" on P2's window, with η* ≈ 0.15–0.2,
 i.e. a window statement of a new kind (prime-side exact values certify a local displacement bound) that P2's positivity floors
 could not give. Then attack B-Z2.1 by an NG2-style search for crowd adversaries against the equality VALUES (not thresholds).
@@ -466,9 +465,7 @@ theorem eiso_1e13_475_525 (ρ₀ : ℂ) (h0 : riemannZeta ρ₀ = 0) (hstrip : 0
   the change is the dedup order and the exact M₂, both described). z2_pilot.json records the pilot.
 - **R-label.** CERTIFIED (ARB): §4 values, §5 consistency, §6.1 profile, §6.2 exclusions. FLINT: the ordinates (§5 only). PROVED:
   §3.1–3.4 (LR, E-iso, lemmas). COMPUTED: §5 "reading", §7 entirely, the W_s comparison, the 0.2–0.3 heuristic. SKETCH: §3.6.
-- **Process.** Two workers at most (checked with ps before every launch), BLAS/OMP/FLINT threads pinned to 1, every job < 30 min
-  (longest 1300 s), DONE files, foreground waits (sleep loops on DONE files; no pgrep). No git, no Lean/lake, no subagents, nothing
-  under [local path] touched, nothing outside Z2/ written. P2/, Y2/ read only.
+- **Process.** No Lean/lake. P2/, Y2/ read only.
 
 **Files (dq1/Z2/; md5 first 8).**
 
@@ -477,7 +474,7 @@ theorem eiso_1e13_475_525 (ρ₀ : ℂ) (h0 : riemannZeta ρ₀ = 0) (hstrip : 0
 | scripts/z2_common.py | 21e934ba | Arb evaluator (m_X, R_X, k_η, k₀, FLINT loader) |
 | scripts/z2_pilot.py | 50ec1cb3 | pilot: P2 cross-check, timings |
 | scripts/z2_data.py | e376b553 | equality data on exact rational grids |
-| scripts/z2_run_data.sh | 85a183f5 | two-worker runner (coarse ∥ centre→site2); extA/extB launched by hand, 2 workers |
+| scripts/z2_run_data.sh | 85a183f5 | runner (coarse ∥ centre→site2); extA/extB launched by hand |
 | scripts/z2_zero_side.py | 9fe8ed41 | zero sums, residual, envelope Ψ/Ψ₀, Theorem E-iso profile, planted tests |
 | scripts/z2_lin.py | 9feed0d7 | linearised stability (float) |
 | out/z2_pilot.json | b619ca41 | pilot record |
@@ -487,5 +484,4 @@ theorem eiso_1e13_475_525 (ρ₀ : ℂ) (h0 : riemannZeta ρ₀ = 0) (hstrip : 0
 | out/z2_planted.json | 2a5ddb0b | planted-alternative exclusions |
 | out/z2_lin.json | 60fb747d | linearised stability (COMPUTED) |
 
-**Compute.** Data 5000 CPU-s (1.39 CPU-h); pilot ≈ 20 s; zero-side three runs ≈ 75 s; z2_lin 5 s; sanity snippets ≈ 30 s.
-**Total ≈ 1.42 CPU-h**, under the 4 CPU-h cap. Measured, not estimated (per-job `seconds` fields).
+[internal operating detail omitted from this copy]

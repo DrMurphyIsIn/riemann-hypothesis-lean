@@ -137,7 +137,7 @@ had been built before. bb asked for evidence that the challenge side was untouch
   **Assumption 2 holds.**
 - **A failed first attempt, disclosed.** The first fresh-check attempt failed in setup (a missing Cli dependency) and built
   nothing (b08cf68a). It has no evidential value and was re-run.
-- **A side observation.** bb's own pre-flight builds of the 4 challenge modules, made with plain `lean -o` on macOS, have
+- **A side observation.** bb's own pre-flight builds of the 4 challenge modules, made with plain `lean -o` locally, have
   .ilean files identical to the run's, but different .olean bytes. bb did not investigate this; the build driver (plain lean
   versus Lake) is the likely cause. It does not bear on the check, which compares Lake with Lake. bb's pre-flight had already
   shown the challenge constants identical at the ConstantInfo level (challenge/preflight/).

@@ -74,5 +74,5 @@ counterfeit (both certified for M ≤ M*); only the Weil step separates them. Th
 
 ## 4. Compute
 
-Arb (python-flint 0.9.0, [local venv]), PARI/gp for exact charpolys (every gp process closed). ≤ 4 workers, BLAS = 1.
-Budget 2 CPU-h; expected < 10 CPU-min. Output in rk3/F/out/. No Lean, no git.
+Arb (python-flint 0.9.0, [local venv]), PARI/gp for exact charpolys (every gp process closed).
+Expected < 10 CPU-min. Output in rk3/F/out/. No Lean.

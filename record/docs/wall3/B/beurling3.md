@@ -312,7 +312,7 @@ non-constructively**. (With integer multiplicities in both branches, the same ho
 - Controls in the same sampler:
   - RCTRL: TW with random phases, so the same magnitudes and no planted zero;
   - ICTRL: TWI with fair random signs, so the same noise level and no drift or zero.
-- BLAS pinned to one thread; at most 2 processes; swap stayed at 0.
+- [internal operating detail omitted from this copy]
 
 | object | β0 | γ0 / seed | slope sup\|E\| | slope RMS | sup\|E\|/x^{θ_heur} (last 3 blocks) | slope M_P | M_P/x^{β0} (last 3 blocks) |
 |---|---|---|---|---|---|---|---|
@@ -444,7 +444,7 @@ The review of this report has not happened. Nothing here should be promoted befo
 - `summary.py` → `out/summary.txt`: the table in §4.
 - `errhunt.py` → `out/errhunt.txt`: the error hunt (§0.1).
 - `plots.py` → `out/fig_N_M_b0.85.png`, `out/fig_N_M_b0.75.png`: N and M_P for every seed and control.
-- `arb_zero.py` → `out/arb_zero.txt`: the Arb enclosures (python-flint, venv wall2/T/venv).
+- `arb_zero.py` → `out/arb_zero.txt`: the Arb enclosures (python-flint).
 - `out/tw*_X1e+09.json`: the raw per-block data.
 - `refs/`: the downloaded sources (2309.01567 BDR, 2004.11501 BDV, 1901.06866 Neamah–Hilberdink, the Broucke–Hilberdink
   omega paper, math/0410270 Hilberdink–Lapidus, an OWR 2017 report).

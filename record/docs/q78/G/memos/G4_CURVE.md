@@ -9,7 +9,7 @@ result is scored against.*
 All three items are **CERTIFIED** with Arb (python-flint 0.9, outward rounding). The two pinned scripts were copied, md5-asserted
 and not edited.
 
-- **(1) PASS.** d_M is strictly increasing on (1/2, 1). This is PROVED from an Arb certificate, which runs in about 6 seconds.
+- **(1) PASS.** d_M is strictly increasing on (1/2, 1). This is PROVED from an Arb certificate.
   - The proof first rewrites the function exactly, using the functional equation:
     log d_M(1/2 + x/2) = 2 log(2/pi) + 2 Phi(x)/x, with Phi odd.
   - It then certifies Phi'' > 0 on (0, 1), with Taylor models and Cauchy-circle tails.
@@ -64,7 +64,7 @@ Superseded drafts are kept, not used:
 - g4_sigma_curve_v2_e8d0af79.py: rounded-to-nearest decimals;
 - g4_sigma_curve_v3_2467cc96.py: a name-shadowing crash in the curve part. Its fund output is byte-identical to the final one.
 
-Compute: one process at a time, BLAS threads 1, total CPU under 2 minutes. Disk: 132 GiB free.
+[internal operating detail omitted from this copy]
 
 ## 1. Item (1): d_M is strictly increasing on (1/2, 1)
 
@@ -336,4 +336,4 @@ Branch Z strip yardstick.
 5. **Minor:** the pinned dM loses about 220 of its 300 bits near 1/2 (radius about 3.5e-13 at x = 0.001). It is harmless here
    (the back-off absorbs it), but worth a line in rcs_grh's notes.
 
-Nothing here needs the user's decision. Budget used: about 0.3 agent-day of the 0.5.
+[internal operating detail omitted from this copy]

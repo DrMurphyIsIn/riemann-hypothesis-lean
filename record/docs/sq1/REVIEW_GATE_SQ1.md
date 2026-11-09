@@ -63,8 +63,7 @@
 - **§2 item 1** matches growth (Theorem Z and Lemma W) as passed. **§2 item 4** matches telp as passed.
 - **§4's open items** are honest. bb would add one optional line: "merely continuous (non-C¹) archimedean metrics on the circle
   fibre: rr's obstruction not proved (bb R2)".
-- **Governance.** The gate does not assign a KT number or a KT_INDEX row. That belongs to round closure and goes to the user with
-  the CORE wording.
+- The gate does not assign a KT number or a KT_INDEX row. That belongs to round closure.
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
@@ -80,4 +79,4 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   question.
 - **Optional nit.** §3 :34 still says "the forced kernel is negative on ζ". "The trace-formula kernel" would match Q1. It is not
   required, since §1, §2 and the CORE text already say it.
-- **Left to the user.** The CORE `<md5>` placeholder is filled at the CORE edit. The KT number and KT_INDEX row are the user's.
+- [internal operating detail omitted from this copy]

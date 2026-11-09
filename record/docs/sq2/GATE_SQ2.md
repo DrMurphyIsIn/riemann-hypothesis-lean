@@ -1,6 +1,6 @@
 # GATE_SQ2 (lead, 2026-11-05): round SQ-2 against KT81 + S1–S4 (sq2/PLAN.md v2.1 §3, IN FORCE, ad25e799)
 
-All six memos (four + the extension tracks kun and metric) are final and bb-passed; the gate verdict needs bb's check, then the user's word. Nothing here is progress on RH.
+All six memos (four + the extension tracks kun and metric) are final and bb-passed; the gate verdict needs bb's check. Nothing here is progress on RH.
 conjecture1_proved = False. Gate default: NO.
 
 ## 1. Verdict per track

@@ -1,9 +1,9 @@
 # WALL-8 track S: "Siegel first". The Conrey–Iwaniec chain on synthetic objects with a real zero; KT-S1; Deuring–Heilbronn in the Beurling class
 
-Track S (session 016MHXfy), 2026-10-15. AI work. **conjecture1_proved = False. Nothing here is progress on RH.**
+Track S (session [session ref]), 2026-10-15. AI work. **conjecture1_proved = False. Nothing here is progress on RH.**
 Labels: PROVED / COMPUTED (float, one seed unless stated) / CITED-READ (I read the text at the lines named) /
 CITED-ABS / CITED-SECOND (read in a citing paper or a team memo) / FROM MEMORY / HEURISTIC. Scripts and outputs under
-`out/` (BLAS pinned to one thread in every script). Written only under `wall8/S/`. bb's scope notes S1–S4
+`out/`. bb's scope notes S1–S4
 (`[auditor's tree]/review_wall8/CHECKLIST.md`) are applied throughout and marked where they bite.
 
 What I read: `wall8/PLAN.md`; `wall7/gates/gate0.md`; `tagteam/SYNTHESIS_2026-10-15.md` §2–3; `wall7/W/coincidence.md`
@@ -455,13 +455,13 @@ the verified ranges are untouched (no zero predicted or removed).
 ## 8. Files and reproduce
 
 `out/bzreal.py` (class BZReal, winding, box_count); `out/run_bzreal.py` → `out/bzreal_results.txt`,
-`out/bzreal_results.json`, `out/run_bzreal.log` (1022 s, mostly contour evaluations over 10⁵–6·10⁵ primes);
+`out/bzreal_results.json`, `out/run_bzreal.log` (mostly contour evaluations over 10⁵–6·10⁵ primes);
 `out/winding_fix.py` → `out/winding_fix.txt` (windings at β = 0.98, 0.99 with radius (1−β)/2);
 `out/sup_check.py` → `out/sup_check.txt` (Lemma S1 test); `out/run_mix2.py` → `out/mix2.txt`, `out/mix2.json`;
-`out/bdr_near1.py` → `out/bdr_near1.txt`, `out/bdr_near1.json` (`python3 bdr_near1.py 1e7`, 2 s);
+`out/bdr_near1.py` → `out/bdr_near1.txt`, `out/bdr_near1.json` (`python3 bdr_near1.py 1e7`);
 `out/refs/conrey_iwaniec_math0111012.pdf`, `out/refs/ci_p1_8.txt` (pdftotext pp. 1–8); `out/draft_siegel_first.md`
 (the pre-run draft with placeholders, kept for the record); `out/siegel_first_pre_rev2.md` (pre-edit copy of
-revision 2). All scripts pin BLAS to one thread. Python 3.9 with numpy
+revision 2). Python 3.9 with numpy
 1.23.5, scipy 1.13.1, mpmath.
 
 conjecture1_proved = False.

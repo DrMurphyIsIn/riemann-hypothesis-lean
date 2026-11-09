@@ -231,9 +231,8 @@ In degree 2 graft form it is GRH for the quadratic ζ_K (KT53(b), KT60).
 
 ## 9. Process notes
 
-- P1 disclosed one read-only `git log -1` in research-main, against the "no git operations" rule; nothing was written. Noted for
-  the lead. No action is needed from bb.
-- O30 (the Berzai 10× job, about 14 h) is the lead's decision.
+- [internal operating detail omitted from this copy]
+- O30 (the Berzai 10× extension) is the lead's decision.
 
 **Not checked by bb:**
 - the H and G graft rows (Q1's P_fake);

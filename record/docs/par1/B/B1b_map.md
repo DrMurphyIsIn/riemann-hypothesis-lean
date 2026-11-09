@@ -2,7 +2,7 @@
 
 conjecture1_proved = False. AI work. bb's REVIEW_B1b (a9e737ac): PASS after B1–B3, applied in rev 2 (pre-edit copy
 B1b_map_pre_rev2_a2b090c5.md); Addendum 1 (d8005a9a): R1, N1 and N3, applied in this rev 3 (pre-edit copy B1b_map_pre_rev3_b0c5cadf.md). Nothing here is progress on RH. KT-PAR1 v3 IN FORCE (PLAN 033c93b5). This is
-B1b, written by the lead from the record before the subagent reset. **B1a (B1a_sieve.md rev 2) is now done, which lets B3 state 𝒮-premise
+B1b, written by the lead from the record. **B1a (B1a_sieve.md rev 2) is now done, which lets B3 state 𝒮-premise
 arguments; scoring still needs the twin's level at source and Maynard–Pratt Lemma 24. This file only maps.** Labels: CITED-READ (file:line), RECORDED (anchored record), PROPOSED (the
 lead's reading, for review), FROM MEMORY.
 
@@ -69,8 +69,8 @@ Sources:
     factor with coefficients 1 is still Type I, however it is used. A gain from (A) alone makes the phase face REFUTED as parity by
     branch 1 only if the gate accepts ζ-moment information as parity-blind premises (R1). KT-PAR1 v3 §3's literal premise set is
     𝒮_θ plus ζ's archimedean and pole data; ζ's moments and exponent pairs are plausibly parity-blind (they are data on the integers
-    that every twin shares, since twins change only Λ), but §3 does not say so. KT-PAR1 v3 is in force, so that clarification is the
-    user's decision.
+    that every twin shares, since twins change only Λ), but §3 does not say so. KT-PAR1 v3 is in force, so that clarification needs a
+    dated KT amendment.
   - **(B) Genuine Type II:** two non-smooth factors of medium length. Only a Heath-Brown or Vaughan decomposition of the detector
     produces these, and only if y = T^θ with θ fixed; TTY's δ₂ → 0 leaves no room, while GM take y = T^{1/100}. A gain that needs (B)
     is parity-shaped, and must be calibrated on the certified twins.

@@ -73,6 +73,6 @@ Littlewood-type conditional bounds. Ford's Thm 5, Bellotti and MTY appear only a
 
 ## 5. Runs and budget
 
-v3_run.py stages: cvk (PV1, PV6, FC-cot), side (PV2, PV3), comp (PV4, PV5, FC-Iso), dh (FC-DH(B)). python-flint 0.9.0,
-BLAS/OMP/MKL threads 1, ≤ 2 workers, DONE files in V3/out/. Budget 1 CPU-h; expected < 5 CPU-min. M0's code is imported read-only
+v3_run.py stages: cvk (PV1, PV6, FC-cot), side (PV2, PV3), comp (PV4, PV5, FC-Iso), dh (FC-DH(B)). python-flint 0.9.0;
+outputs in V3/out/. Expected < 5 CPU-min. M0's code is imported read-only
 with bytecode writing disabled.

@@ -10,6 +10,6 @@ Classes closed under early stop (a), named as PREREG.md 45bfad6b section 0 state
 - 5 Calibration: Levy reading of R (Prop C7): (i) DH and EP5 FAIL at the axiom "non-negative local data of the Euler product" (DH: b(3) < 0 CERTIFIED, 17 signed weights below e^3.9; EP5: PROVED, first non-multiplicative coefficient); (ii) zeta_K not reached (no zeta_K construction); (iii) Weng W: reading exists, not failed; (iv) W_T: UNDEFINED (not a Dirichlet series in n; F6); (v) no lift, undefined. Candidate K1 (Gamma_2 square): (i) FAIL and (iv) FAIL by theorem (never fails). KT82 S4: not applicable, no CM field enters.
 - 6 Pre-registration: PASS. PREREG.md 45bfad6b written before tc1.py ed86cbd3 ran (lead confirmed timing); outcomes reported as registered: P1, P2, P3 HOLD (tc1.out 6fe00940); P4, P5 by theorem, no computation, as registered.
 - 7 No collapse: FAIL. Prop C1 (F = R/2) is the KT1 collapse; in class C6' the identity Hess F = R is RH-equivalent if derived (KT39) and posited otherwise (KT1).
-- 8 bb: NO CONFIRMED (REVIEW_ORTH1_CONVEX 582da725, delta 2528437c); nothing leaves the team.
+- 8 bb: NO CONFIRMED (REVIEW_ORTH1_CONVEX 582da725, delta 2528437c).
 
 VERDICT: NO (items 2, 3, 4, 7 fail). Early stop (a) for the LSV / Bakry-Emery / Otto class (C6') and for translation-invariant jump structures (C5); early stop (b) for the one-point realisation (C1); non-LSV convexity with a zeta-carrying convexity theorem OPEN, no candidate. bb: NO CONFIRMED with C-1, C-2 applied (REVIEW_ORTH1_CONVEX 582da725). Round stop rule: no further sweep proposed by this track.

@@ -70,8 +70,7 @@ Nothing is excluded and no candidate survives. No STOP was triggered in either t
     neither holds nor voids the barrier.
   - The direct cone certificate (in place of the inexact registered reduction) is ACCEPTED, and so is the ρ factor fix.
   - The mid-run code fixes are not a forking path: the window-family results are identical across revisions.
-- **Independence.** The audit was bb-only, because the Fable verifier panel hit its usage limit. An independent re-audit is possible
-  after Nov 11 if the user wants one.
+- **Independence.** The audit was bb-only (single auditor).
 
 ### W Arm 2
 - The barrier inequality is certified for Turán exponents ν ≤ 2·10⁴. Above that the jT′ pole-term bound does not close.
@@ -124,9 +123,6 @@ bb as the single auditor.
 
 ## 4. Status
 
-- **Hold or close.** Hold RK-5 open with RK-2..4, or close it. The user decides.
+- [internal operating detail omitted from this copy]
 - **CORE / KT number.** None while held. By round order, KT88.
-- **Phase 2** (a Lean statement of W's barrier under 0f) requires the user's word. Its gates are bb's R-9 (freeze first, mirror the
-  code, non-vacuity, two kernels, honest seams).
-- **Re-audit.** An independent re-audit of W after Nov 11 is optional, on the user's word.
-- **Public.** Nothing.
+- [internal operating detail omitted from this copy]

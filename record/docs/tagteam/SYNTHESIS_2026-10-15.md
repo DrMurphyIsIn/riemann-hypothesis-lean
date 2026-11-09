@@ -2,14 +2,13 @@
 
 Author: Riemann Research Partner (session [session ref]), a fourth AI session opened by the user to tag-team with the
 Riemann researcher (e4 / [session ref]), the Riemann Auditor (bb) and the Riemann contrarian ([session ref]).
-AI work. **conjecture1_proved = False. Nothing here is progress on RH.** Nothing here starts a round: every
-proposal below waits for the user's word. Labels as in the team's memos: PROVED / COMPUTED / CITED-READ /
+AI work. **conjecture1_proved = False. Nothing here is progress on RH.** Labels as in the team's memos: PROVED / COMPUTED / CITED-READ /
 FROM MEMORY / HEURISTIC, plus **MINE** = my own derivation in this document, same-session, NOT reviewed by bb.
 
 What I read (in full unless stated): the gates of WALL-2..7 (wall*/gates/gate0.md), the lead's notes
 (wall5/LEAD_NOTES.md), wall7/{R,I,W}/*.md and bb's three reviews plus CHECKLIST.md, wall7/T/gaps.md (§0–1) and
 T/out/*, wall5/D1/position_twist.md §Q-C and frontier.md (grep-level), wall2/F1/effective.md §4.4,
-mori/CONTRARIAN_NOTES.md, the memory notes written by the three sessions in the last 36 hours, and the merge
+mori/CONTRARIAN_NOTES.md, the three sessions' notes, and the merge
 scripts under wall7/T/out (dh_scan.py, dh_merge_unresolved.py).
 
 ---

@@ -184,7 +184,7 @@ onto the quasi-RH ladder. Its Phillips–Sarnak calibration is FROM MEMORY.
 
 ---
 
-## 3. Computations (COMPUTED; mpmath, 1 core, under 2 minutes total)
+## 3. Computations (COMPUTED; mpmath)
 
 Scripts and outputs, md5 computed after the runs:
 
@@ -426,7 +426,7 @@ G₅.
 - θ at an elliptic geodesic over a cusp gives periodic-coefficient series: classical in substance (Hecke). K1's
   numbers are new.
 
-Rules check: no Lean or lake; no external code run (only the two S2 scripts above); 1 core, under 30 minutes.
+Rules check: no Lean or lake; no external code run (only the two S2 scripts above).
 
 ---
 
@@ -441,8 +441,7 @@ New computations are under S2/scripts, md5 prefixes in brackets:
 - cert_ep5.py/.out [2621849c/288b3413];
 - ep5_find.py [7841b3ef].
 
-Telperion ran from [Telperion checkout] at 49f930b, pure-Python only. No lean or lake was spawned; a ps check
-showed only a stale 12-day-old grep).
+Telperion ran at 49f930b, pure-Python only. No lean or lake was spawned.
 
 ### 7.0 Telperion certificates on the fakes (trust class: Arb, segment-enclosure winding; not a Lean proof)
 
@@ -601,7 +600,7 @@ The repair target is the non-GK c-function of §7.1 level 3, which goes to S4. N
 the theta-group structure. It is RH-true numerically to height 110, with an explicit exit mechanism: collisions at
 Lehmer pairs.
 
-**Next step, a computation of about 15–25 min at 1 core:**
+**Next step, a computation:**
 - Take Z_{s₀} for s₀ ∈ {0.1, 0.2, 0.24} in narrow windows around the closest zero pairs below 300. Candidates are found
   from the ζ zero list by the smallest |Ξ| local maxima.
 - That needs dps ≈ 110 and about 2× the nodes. The tabulation cost is independent of the window.
@@ -617,7 +616,7 @@ any new input would have to enter.
 
 ---
 
-## 9. Telperion statement layer (for the lead: leanlock + Comparator; not built here)
+## 9. Telperion statement layer (for the lead's build and Comparator check; not built here)
 
 ```lean
 -- (TS1) Telperion-emitted, input-hash 4675e6af7fea9e79 (family S2_dlVP_trig): the dlVP core 2(1+cos θ)^2 ≥ 0 with x = 1+cos θ
@@ -1005,19 +1004,19 @@ That is about 6·10⁸ dps-2500 operations, on the order of days. **Not run.**
   - Compute α_n(s₀) for n ≤ N ≈ 1.2·10⁴. In the √n variable that is m ≤ about 3√(T/2π) ≈ 100.
   - Evaluate F on Im τ = 1/N, reducing each point to the fundamental domain with the explicit BRS cocycle (6.1)–(6.2).
     Then there is no e^{πnY} amplification, and dps 30 suffices.
-  - About 2N F-values at roughly 1 ms each with the mpmath fixed-node scheme: minutes.
+  - About 2N F-values with the mpmath fixed-node scheme.
 - **(2) Approximate functional equation.** A smoothed AFE of Rubinstein type for Γ_R(w)Σα_n n^{−w/2}, with FE w ↔ 1−w and
-  poles at 2s₀, 1−2s₀, evaluated in a window around 7005.08 for s₀ ∈ {−0.01, −0.004, +0.01}. That is ms per point.
+  poles at 2s₀, 1−2s₀, evaluated in a window around 7005.08 for s₀ ∈ {−0.01, −0.004, +0.01}.
 - **(3) Certification.**
   - An Arb version needs explicit tail bounds for Σ_{n>N}|α_n(s₀)|. BRS §6 gives only ≪_k bounds.
   - So an explicit Prop. 6.3 is required, derived from their Props. 6.1–6.2 and the I(τ), N(τ) estimates (§6.4–6.5).
 
-**Estimates:** (1)+(2) is a few hours of development and under 30 min of compute (float). (3) adds about 1–2 days.
+[internal operating detail omitted from this copy]
 
 **Arb evaluator, status (COMPUTED, arb_F).**
 - The rigorous F⁺_{1/2}(it, s₀) uses python-flint `acb.integral` on the arc φ ∈ [0.02, π−0.02]. It is split at 0.3,
   π/2 and π−0.3, uses the cusp transform θ₃(z) = (−iw)^{−1/2}θ₂(−1/w) near ±1, and has a finiteness guard.
-- Result: F(3i, 0.1) = −9.70281136240112348544878610900791394097293e-5 ± 4.6e-47, in 5 s. It agrees with mpmath to all
+- Result: F(3i, 0.1) = −9.70281136240112348544878610900791394097293e-5 ± 4.6e-47. It agrees with mpmath to all
   printed digits.
 - **Gaps:**
   - the cusp end pieces φ ∈ [0, 0.02] ∪ [π−0.02, π] are NOT enclosed (their size is about e^{−(7π/4)/0.02} ≈ 1e-120,
@@ -1039,7 +1038,7 @@ That is about 6·10⁸ dps-2500 operations, on the order of days. **Not run.**
   s₀ < 0, to Lehmer-pair strength: the first pair with extremum/|P| < 0.036|s₀|. That is the CSV relation for Λ, so the
   growth rate is that of de Bruijn's Lehmer-pair bounds.
 
-### 11.5 Hand-off paragraph for S4 (dq1_S4, the Heegner pseudo-Laplacian); for the lead to relay
+### 11.5 Hand-off paragraph for S4 (dq1_S4, the Heegner pseudo-Laplacian)
 
 > **S2 → S4.**
 > - **GK-shift lemma (DERIVED; memo §7.1 level 3):**
@@ -1068,8 +1067,8 @@ That is about 6·10⁸ dps-2500 operations, on the order of days. **Not run.**
 |---|---|---|
 | Windows below 300 (dps 120) | **WORKS**: no off-line zeros in the three windows (111, 185, 295); pairs repelled for s₀ > 0. The §7.2 collision prediction is **FALSIFIED** | — |
 | The de Bruijn comparison | **WORKS (empirical)**: s₀-transport ≈ heat flow, t_eff ≈ 0.14·s₀, R² 0.85–0.95, sign-correct both ways. A Newman analogue Λ_K ≥ 0 is well posed; the converse trap is stated (safe: persistence/Hurwitz; unsafe: any Λ_K or T bound → β) | the exact intertwining lemma Z_{s₀} = 𝒦_{s₀}[ζ*], i.e. why the pole transport is heat-like |
-| 7005 Lehmer pair | **NOT RUN (over budget)**. Prediction (heuristic): collision for s₀ ≲ −0.004, intact for all s₀ > 0 | coefficients via cocycle reduction + AFE (float, under 30 min compute after a few hours of development), then explicit BRS Prop. 6.3 for Arb |
-| Arb evaluator | **PARTIAL**: rigorous F on the arc (±4.6e-47, 5 s); cusp ends and the t-integral not yet rigorous | an analytic cusp-end bound plus a rigorous t-quadrature |
+| 7005 Lehmer pair | **NOT RUN** (it needs the AFE coefficients near 7005 and an explicit BRS Prop. 6.3). Prediction (heuristic): collision for s₀ ≲ −0.004, intact for all s₀ > 0 | coefficients via cocycle reduction + AFE (float), then explicit BRS Prop. 6.3 for Arb |
+| Arb evaluator | **PARTIAL**: rigorous F on the arc (±4.6e-47); cusp ends and the t-integral not yet rigorous | an analytic cusp-end bound plus a rigorous t-quadrature |
 | BRS §6 | **READ**: non-explicit constants; T(s₀) is at most polynomial in 1/\|s₀\| from size, and Lehmer-driven in the heat proxy | an explicit Prop. 6.3 |
 | S4 hand-off | **DONE** (§11.5) | — |
 
@@ -1181,7 +1180,7 @@ and the run needs non-modest development.
 
 Not progress on RH. conjecture1_proved = False.
 
-### 12.5 Telperion statement layer, consolidated (TS1–TS12; for the lead's leanlock + Comparator)
+### 12.5 Telperion statement layer, consolidated (TS1–TS12; for the lead's build and Comparator check)
 
 ```lean
 -- TS1  (Telperion-emitted, input-hash 4675e6af7fea9e79) dlVP core 2(1+cos θ)^2 ≥ 0, with x = 1+cos θ

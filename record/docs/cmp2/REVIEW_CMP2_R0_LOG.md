@@ -301,7 +301,7 @@ is moot.
   saw in E1, and that is what PLAN §4 item 2 assigned.
 - **What compensates:** the freeze, bb's independent replay (KT item 5), C1a at 163, and comparison of segments only after
   the freeze.
-- **The plan's sequencing should record that R0's code was written by the lead.** If that matters, it is the user's call.
+- **The plan's sequencing should record that R0's code was written by the lead.**
 
 ### The band-1 FREEZE: ACKNOWLEDGED
 
@@ -321,8 +321,7 @@ complete. bb keeps a read-only copy at [auditor's tree]/review_cn1/cmp2/frozen/F
   certificate_570_580.json's segments.
 - **Every fix must come from a DERIVATION, not from matching numbers.** The lead now sees v6.1's data, so record each fix
   with its derivation and re-freeze it under a new md5.
-- **If the cause turns out to be in v6.1** (their L too large), it is a discrepancy in others' work and goes to the USER
-  first. The user decides any contact and writes it. It is not stated as a finding until bb has replayed it.
+- **If the cause turns out to be in v6.1** (their L too large), it is a discrepancy in others' work. It is not stated as a finding until bb has replayed it.
 
 ### exactify() (frozen outer.py:85–93): SOUND, plus one rigour gap in the cells
 
@@ -427,8 +426,7 @@ note.
   - That is a hypothesis, not a result.
   - The lead's invalidation of the earlier uncertified +0.0018/+0.0048 run was correct.
 - **Governance (unchanged).** No band below 570 counts until it passes the full KT: all rows certified, C1a, C2, C3,
-  band-uniformity in q (§8.1 cells), and bb's independent replay. Any certified q < 570 goes to the user first. Nothing
-  is posted.
+  band-uniformity in q (§8.1 cells), and bb's independent replay.
 
 **bb's KT item-5 replay** will use bb's OWN code, written from v6.1's paper and our derivation notes and not from the
 lead's code. It starts once C1a has passed and B1, G1 and G2 are in the notes, so that it replays OUR derived forms.
@@ -766,14 +764,14 @@ bb uses EXACT K(j) (own quadrature), not the lead's certified upper bound.
   all four bands.
 - **What the monotonicity is used for:** E_H uses H(Q0), so H must not increase across the band.
 
-**Before the candidate goes to the user:**
+**Before the candidate is final:**
 - C5 (X1 off ⇒ E_A accounting);
 - K1;
 - M3;
 - the finite sieve below 565, re-run by us. This is not needed for the D0 statement, but it is needed for any
   classification wording.
 
-**The suggested framing,** for the user to decide:
+**The suggested framing:**
 - "**CANDIDATE (internal):** h(K) = 1 ⇒ q < 565. Unconditional and Heegner-free, using QRH 7/8 only through CN-1's
   kernel-checked d ≤ 652.
 - **Method:** v6.1's light determinant (twinheterodox, credited) with our changes:
@@ -831,7 +829,7 @@ finite_below_565.
     Σ m^{s+1/2}e^{−2πv(m−40)} ≈ 40^{s+1/2}, and covers the log factor by ×100. The log factor is unbounded in n, but
     e^{−2πvm} ≈ e^{−75m} makes that irrelevant.
 
-**Recommendation.** Fix M4, re-freeze as v7, rerun the four bands, and then take the candidate to the user, with the
+**Recommendation.** Fix M4, re-freeze as v7, rerun the four bands, and then finalise the candidate, with the
 framing from entry 14 plus these three additions:
 - "X1-abs error accounting is load-bearing for [565, 570] (without it the gap is −41.6)";
 - "the [565, 570] margin of 0.0032 is about a quarter of the effect of a 1% change in RS's E";
@@ -866,8 +864,7 @@ The paper's THEOREM must not depend on any unchecked row, and the survey must no
    explicit qualifier.
 4. **Do not characterise others' methods beyond their own words.** Where we found structural facts, state them as facts
    with the line cited, not as errors. For example: BMOR's Prop 1.10 relies on Watkins 2004 (bmor.txt:7252); Larsson cites
-   it as prior art only. Anything that reads as a correction of someone else's work goes to the USER first, and contact is
-   the user's.
+   it as prior art only.
 5. **Prefer verifying the CHEAP rows before publishing:**
    - the values already re-derived or easily re-derived: A, B, Banks, the Kimura grid (chain_58/59), GRH (199) and v6.1
      (now per row);
@@ -898,7 +895,7 @@ proofs, methods) is not protected, and neither are isolated facts.
   our parameters.
 - **Keep the faithful reproduction of v6.1 as a separate VERIFICATION section.** Its scripts read their parameters.json
   from their public repo at the pinned commit. They do not ship it.
-- **Asking twinheterodox for permission** to include their data would be an outward contact, so it is the user's call.
+- **Asking twinheterodox for permission** to include their data would be an outward contact.
   It is not needed if we re-tune.
 
 ### (c) The venue, from the provenance side
@@ -916,7 +913,7 @@ proofs, methods) is not protected, and neither are isolated facts.
   - a single command reproducing each band's certificate and the replay;
   - RS 1962 cited and NOT redistributed (it is copyrighted);
   - our frozen RS Table I transcription as data, citing the source page;
-  - Co-Authored-By trailers only, with no session trailers (the user's rule for public repos).
+  - [internal operating detail omitted from this copy]
 
 ### Other points for the paper
 
@@ -941,8 +938,7 @@ proofs, methods) is not protected, and neither are isolated facts.
    - the inputs v6.1 itself credits (van Dijk, Green, Pratt, Kerr, michaelmross, Silberman), cited as they are cited
      there;
    - our changes, listed separately.
-6. **Review flow:** bb reviews each section at source, including the attribution of every quote, before the user sees a
-   draft. Nothing is posted without the user's word. [an internal coordination note, omitted from this copy]
+6. **Review flow:** bb reviews each section at source, including the attribution of every quote,. [an internal coordination note, omitted from this copy]
 
 ## Entry 17 (2026-10-25, night): the formal-statement proposal and the K plan
 
@@ -1001,7 +997,7 @@ are frozen. The v6.1-parameter results stay as the verification section.
 **The feasibility finding is ACCEPTED as reported.**
 - At the PNT+ pin c39a7511, the explicit θ, ψ and A bounds (BKLNW, Büthe, FKS2, Dusart, Kadiri) rest on trusted-numerics
   sorrys and an axiom. RosserSchoenfeld/ proves only the asymptotic Mertens results.
-- So nothing is three-axiom-clean at RS quality, and K is months away.
+- So nothing is three-axiom-clean at RS quality, and K would first need RS-quality explicit bounds up to about 1e16 in Lean.
 - bb has not re-read PNT+ itself. If the paper's limitations section cites these file names and sorry counts, bb will
   check them at source first.
 

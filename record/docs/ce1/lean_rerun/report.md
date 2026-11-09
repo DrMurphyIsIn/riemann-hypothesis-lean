@@ -26,7 +26,7 @@ only new content is the gitignored `.lake/` build output of the two Lake project
 ## 2. Toolchain
 
 From `lean --version` / `lake --version` run inside each project directory (elan selects the toolchain
-from the project's `lean-toolchain` file), each through the leanlock prefix (`toolchain.log`):
+from the project's `lean-toolchain` file) (`toolchain.log`):
 
 | project | lean-toolchain file | `lean --version` | `lake --version` |
 |---|---|---|---|
@@ -41,24 +41,24 @@ decompressed), so no Mathlib module was compiled locally; only the island module
 ## 3. Exact commands
 
 Driver: `ce1/lean_rerun/run.sh` (md5 cd25efe658dad33c4762b58121138743). Every Lean/Lake command
-was run as `ARDA_LEAN_SLOTS=1 leanlock <cmd>` from the project directory shown.
+was run from the project directory shown.
 Per-step stdout+stderr is in `<step>.log`, exit code in `<step>.rc`; `steps.log` is the timeline.
 
 ```
 # cwd = telperion/examples/zeta_reflection/lean
-ARDA_LEAN_SLOTS=1 leanlock lake exe cache get                                  # zr_cache_get  RC=0  17:34:09 -> 17:36:48
-ARDA_LEAN_SLOTS=1 leanlock lake build RS_BridgeSharp RS_AxiomGuardSharp         # zr_build      RC=0  17:36:48 -> 17:38:24
-ARDA_LEAN_SLOTS=1 leanlock lake env lean RS_AxiomGuardSharp.lean                # zr_guard      RC=0  17:38:24 -> 17:38:30
-ARDA_LEAN_SLOTS=1 leanlock lake env lean ce1/lean_rerun/ZR_scratch.lean   # zr_scratch  RC=0  17:38:30 -> 17:38:35
+lake exe cache get                                  # zr_cache_get  RC=0  17:34:09 -> 17:36:48
+lake build RS_BridgeSharp RS_AxiomGuardSharp         # zr_build      RC=0  17:36:48 -> 17:38:24
+lake env lean RS_AxiomGuardSharp.lean                # zr_guard      RC=0  17:38:24 -> 17:38:30
+lake env lean ce1/lean_rerun/ZR_scratch.lean   # zr_scratch  RC=0  17:38:30 -> 17:38:35
 
 # cwd = telperion/examples/dbn/lean
-ARDA_LEAN_SLOTS=1 leanlock lake exe cache get                                  # dbn_cache_get RC=0  17:38:35 -> 17:40:59
-ARDA_LEAN_SLOTS=1 leanlock lake build M6gapZetaZeroConfinement M6gapDlvpZetaSymmetry   # dbn_build RC=0  17:40:59 -> 17:41:12
-ARDA_LEAN_SLOTS=1 leanlock lake env lean ce1/lean_rerun/DBN_scratch.lean  # dbn_scratch RC=0  17:41:12 -> 17:41:18
+lake exe cache get                                  # dbn_cache_get RC=0  17:38:35 -> 17:40:59
+lake build M6gapZetaZeroConfinement M6gapDlvpZetaSymmetry   # dbn_build RC=0  17:40:59 -> 17:41:12
+lake env lean ce1/lean_rerun/DBN_scratch.lean  # dbn_scratch RC=0  17:41:12 -> 17:41:18
 
 # toolchain capture (afterwards, same prefix, same cwds)
-ARDA_LEAN_SLOTS=1 leanlock lean --version
-ARDA_LEAN_SLOTS=1 leanlock lake --version
+lean --version
+lake --version
 ```
 
 Scratch files (outside the repository):
@@ -82,8 +82,7 @@ import M6gapDlvpZetaSymmetry
 
 Scope note. For zeta_reflection the repository's own guard module `RS_AxiomGuardSharp` was built AND run
 with `lake env lean` (all 71 of its `#print axioms` lines were checked, see section 5). For dbn the
-repository guard `AxiomGuardDBN.lean` imports every module of the island (dozens of modules, ~15 GB of
-build in sibling worktrees), so per the task's "only the modules needed" rule it was NOT run; the two
+repository guard `AxiomGuardDBN.lean` imports every module of the island (dozens of modules), so per the task's "only the modules needed" rule it was NOT run; the two
 needed modules (each `import Mathlib` only) were built and queried from `DBN_scratch.lean` instead.
 `AxiomGuardDBN.lean` lines 810 and 818 were confirmed to be exactly the two `#print axioms` lines quoted
 in section 5 (the scratch file issues the same two commands).
@@ -230,11 +229,7 @@ No other discrepancy found. Nothing in the memo's labels needs changing: both ro
 
 ## 8. Caveats for the reviewer
 
-- This session ran as uid root (`id -un` = root) with HOME=/Users/[owner]. Files written by the run
-  (`ce1/lean_rerun/*`, the new `.lake/` trees under the two project directories in
-  `[Arda checkout]`, and any new entries in `[local path]`) are therefore root-owned. The
-  worktree's tracked files were not modified.
-- Disk: 72 GB free before, 56 GB free after (the two `.lake` trees).
+- [internal operating detail omitted from this copy]
 - `lake exe cache get` reported "No files to download" for both projects: the Mathlib oleans came from
   the local `[local path]` store, which is the same store the sibling worktrees have used. They were
   not recompiled here; the island modules listed in section 4 were.

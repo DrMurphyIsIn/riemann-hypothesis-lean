@@ -94,7 +94,7 @@ Euler-product step but at the pairing (no content), the same step as the ζ_K ta
 pass), and the memo says which target each formula computes (both, identically). Falsifier: a metric whose Gram on the
 principal-class labels differs in rank or sign structure from its Gram on all labels.
 
-## 3. Computations (Arb; python-flint 0.9.0, venv314; at most 4 workers; ≤ 2 CPU-h expected)
+## 3. Computations (Arb; python-flint 0.9.0; ≤ 2 CPU-h expected)
 
 C1 (the first gate and the habiro windows; the FS cyclotomic Gram). For each family F1–F13 of sq1/habiro (labels, s, γ as in
 arbgram.py FAMILIES) compute as balls:

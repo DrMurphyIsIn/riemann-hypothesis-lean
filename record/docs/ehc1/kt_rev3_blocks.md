@@ -267,7 +267,7 @@ BoundaryV2.lean. The rest is verbatim, including pv-o's PRE-RUN column, which is
   (PV_FACTS `552a8169`). Primitivity/Field.lean is `c0a903909ddbafb22ca7f89d6eda823c`; its last change from `986f22fe`
   is docstring-only (PV_FACTS). pv-o's duplicate CNF copies are not used, and the superseded
   challenge drafts are not copied.
-- **They build in the main tree:** five dependency-ordered groups of at most 4 modules, all exit 0, 242 s
+- **They build in the main tree:** five dependency-ordered groups of at most 4 modules, all exit 0
   (build_merge1.log, md5 `82f83bc61d0162537f9de311e66d2987`; script build_merge.sh).
 - Each root is declared once: `classNumber_le_sharp` only at ClassNumberFormula/Main.lean:147. The solution main
   (Phase 2b, not yet written) imports ClassNumberFormula.Main, PolyaVinogradov.ClassNumber and Primitivity.Field and

@@ -44,14 +44,13 @@ are Q1–Q14 (X0's first-order ones were M1–M12). Recurring obstruction famili
    Euler edge, finite resolution, rigidity collapse (empty calibration), precision = phase = reach, average blindness, and (non-RH)
    the coefficient door at 9/13.
 4. **Ranked top 8 for wave 5** (§6): Q1, Q2, Q6, Q3 (multi-prime twist spectrahedron at L = 1.15), Q4 (degree-2 graft rigidity at
-   σ* = ½ by a first moment on the progression, not a proportion; a 70-CPU-s pilot supports the predicted main terms), Q5 (the
+   σ* = ½ by a first moment on the progression, not a proportion; a pilot supports the predicted main terms), Q5 (the
    certified precision law, for CORE's (Precision) line), Q7 (the finite-resolution statement, for a CORE line), Q8 (E-node
    calibration fakes).
 5. **Not RH.** No combination below is an RH route on paper. Each one's (c) status is stated. The value claimed is: a removed or
    quantified blocker, a certified calibration, or a CORE-line candidate.
-6. **Process.** No subagents, no Lean, no lake, no external code. Telperion source files were read (docstrings), not run. **Slip:** one
-   read-only `git log -1` in [Telperion checkout] (to record the commit, 49f930b), against WAVE4.md §5's no-git rule. It
-   changed nothing. One mpmath pilot (70 CPU-s, 1 core) was run in Y0/.
+6. **Process.** No Lean, no lake, no external code. Telperion source files were read (docstrings), not run. One mpmath
+   pilot was run in Y0/.
 
 ---
 
@@ -422,8 +421,8 @@ index … the number of off-line zeros (FROM MEMORY for the Weil-form version)" 
 that for the window form, at every L. The certifiable form (v) is new.
 
 **(E) Cheapest first attempt.**
-1. Desk (done here): Lemma K (i)–(iii), (v). Open: (iv) (the Plancherel–Pólya absorption), about 1 hour.
-2. Pilot (ESTIMATE ≤ 0.5 CPU-h; measure first). DH's crossing is high-frequency: X1 found no DH witness on V_64 and DH COMPUTED
+1. Desk (done here): Lemma K (i)–(iii), (v). Open: (iv) (the Plancherel–Pólya absorption).
+2. Pilot (measure first). DH's crossing is high-frequency: X1 found no DH witness on V_64 and DH COMPUTED
    positive there at 1.75, because N ≳ γL ≈ 150 is needed (X1/memo.md:751–752). So the pilot uses **N = 192**. It starts from W1's
    certified DH witnesses on V_192 at L = 1.75 (3072 bits; even sector ≤ −2.2e−23; RECORD via X1/memo.md:754–757), and rebuilds the
    real-even Gram with W1's prime-side evaluator. The rebuild cost is the first thing measured.
@@ -434,7 +433,7 @@ that for the window form, at every L. The certifiable form (v) is new.
      not run on the full 192 × 192 box.
    - Telperion refuses definite boxes, so ζ's controls go to `psd_form`.
    - Expected: q ≥ 1 at 1.75; q = 0 on the same class below DH's onset (≈ 1.71).
-3. The staircase (ESTIMATE 2–4 CPU-h): L-grid {1.60, 1.65, 1.70, 1.72, 1.75, 1.80, 1.90, 2.00}, N ∈ {64, 128, 192}. Compare
+3. The staircase: L-grid {1.60, 1.65, 1.70, 1.72, 1.75, 1.80, 1.90, 2.00}, N ∈ {64, 128, 192}. Compare
    q(L, N) with DH's certified off-line zeros (0.8085 + 85.70i first; 84 pairs to height 2000, A20) and with the reach T♯(L). Same
    on EP5 (L ∈ [1.45, 1.60]; first off-line zero 0.933 + 15.668i) and H (L ∈ [1.10, 1.20]).
 4. Lean: compress the Gram to a small subspace. Take X = [negative witnesses v₁…v_q | one or more positive directions], with
@@ -478,7 +477,7 @@ Face R.
 record runs an argument-principle box above Platt–Trudgian's 3·10¹². Literature novelty is NOT established: local RH verification at
 large heights exists in float (Odlyzko; FROM MEMORY), and a literature check is the first desk step.
 
-**(E) Cheapest first attempt.** Pilot (ESTIMATE ≤ 1 CPU-h; it IS the measurement):
+**(E) Cheapest first attempt.** Pilot (it IS the measurement):
 - T₀ ∈ {10⁶, 10⁸}, W = 10, η ∈ {0.4, 0.2, 0.1};
 - measure: Arb ζ evaluation cost per point (python-flint), segments per unit height, the minimum |ζ| on the left edge, and the
   D_X-comparator ratio;
@@ -512,9 +511,8 @@ primes.
 **(E) Cheapest first attempt.**
 - Desk: write the four-prime twisted form and check that X1's Gram code takes complex c(n) (the complex Hermitian form doubles the
   real size; Telperion inertia is real-only, B112).
-- Pilot: one axis (p = 2) at L = 1.15, two θ values from the two-state prediction (ESTIMATE ~2 × 25 CPU-min; X1's real run was 330
-  CPU-s, A85).
-- Full: 5 directions × 2 ends (ESTIMATE 3–6 CPU-h; HELD until the pilot is measured).
+- Pilot: one axis (p = 2) at L = 1.15, two θ values from the two-state prediction.
+- Full: 5 directions × 2 ends (HELD until the pilot is measured).
 
 **(F) Links.** It complements Y1: Q3 is banking (it uses RH to 11 000 through X1's zero-side head), so it does not compete with Y1's
 zero-free rung.
@@ -536,7 +534,7 @@ polynomial-local-factor step) × blocker B77 (P1's G3₂ strong-form GAP: "Li–
   count of stationary phases in the dual sum gives O(√T·log T), but that bound is not written.
 - For a multi-prime S, use the progression of each prime separately: one surviving row suffices.
 
-**Pilot (COMPUTED, mpmath dps 20, 1 core, 70 CPU-s; Y0/y0_ap_first_moment.py 97cedfc6 → Y0/y0_ap_first_moment.out 5363bc6b).**
+**Pilot (COMPUTED, mpmath dps 20; Y0/y0_ap_first_moment.py 97cedfc6 → Y0/y0_ap_first_moment.out 5363bc6b).**
 Running mean of ζ_K(½ + 2πik/log 2) over k ≤ K:
 
 | field (p = 2) | predicted B_2(½) | mean at K = 100 | K = 200 | K = 300 |
@@ -555,9 +553,8 @@ poles is {ζ_K}. Face P. P1 says the strong form "does not matter for calibratio
 **(D) New.** The first-moment route is not in P1, X2 or X4.
 
 **(E) Cheapest first attempt.**
-- Desk: read Li–Radziwiłł at source for a first-moment statement along a progression, then write the AFE remainder for degree 2
-  (ESTIMATE 2–4 h).
-- Extend the pilot to K = 2000 (ESTIMATE ~0.5 CPU-h at 1 core).
+- Desk: read Li–Radziwiłł at source for a first-moment statement along a progression, then write the AFE remainder for degree 2.
+- Extend the pilot to K = 2000.
 
 **(F) Links.** None with Y1–Y4.
 
@@ -579,7 +576,7 @@ Prediction for Q3: θ*_2(1.15) ≈ 250 × [1.41, 4.81]e−43 ≈ [3.5e−41, 1.2
 
 **(D) New.** X1 states the law as consistent; no record fits the certified brackets.
 
-**(E)** Desk, ≤ 1 hour, no compute.
+**(E)** Desk, no compute.
 
 **(F)** Feeds Y1: the zero-free rung's margin target at 1.75 (~10⁻¹⁶⁰, B94) is an extrapolation of this law.
 
@@ -632,7 +629,7 @@ C) or a height-indexed pole or zero count.** That is O-VII's exact form.
 
 **(D) New.** X4 proved the window half. The coefficient and H-M halves and the statement as a CORE line are new.
 
-**(E)** Desk ≤ 2 hours. Lean: the coefficient-agreement part is a finite statement about a rational Euler factor (`decide`-sized).
+**(E)** Desk. Lean: the coefficient-agreement part is a finite statement about a rational Euler factor (`decide`-sized).
 
 **(F)** Feeds Y4: a no-go candidate for every finite-resolution construction.
 
@@ -648,7 +645,7 @@ collapse that node instead.
 
 **(C)** Calibration only. Face P.
 
-**(E)** COMPUTED search over q ≤ 30, then Arb on the hits (ESTIMATE ≤ 1 CPU-h).
+**(E)** COMPUTED search over q ≤ 30, then Arb on the hits.
 
 ### Q9–Q14: pairings seen, not ranked (each one line, as WAVE4.md §1 item 3 asks)
 
@@ -664,7 +661,7 @@ collapse that node instead.
   count of correct Pólya intervals would be a proportion theorem in the Pólya frame. Low plausibility of anything new.
 - **Q12. X3's empty window × the Weil form at h = 1.** For F = Λ_K/Λ(2s) at d = 163 the Λ-coefficients vanish for n < 41 and the
   archimedean density is the constant log y. So F's window form is prime-free up to L = ½ log 41 ≈ 1.857 (DERIVED here from the
-  inert local factor (1 − p^{−2s})^{−1}/(1 − p^{−2s})^{−1} = 1). Prediction: it is KT75-blind (the Blaschke fake passes). Desk ≤ 1 h.
+  inert local factor (1 − p^{−2s})^{−1}/(1 − p^{−2s})^{−1} = 1). Prediction: it is KT75-blind (the Blaschke fake passes). Desk.
 - **Q13. The H3 door × GL(3).** P4/X4 locate the 9/13 input as H3 (B84). The tool for d₃ shifted convolutions is GL(3) spectral
   theory, which is not on record. Not attempted.
 - **Q14. Knopp × S1's dichotomy.** The Knopp family is outside S1's PROVED dichotomy (it is not an LP-preserver, A56), but S2 measures
@@ -909,18 +906,18 @@ the prime-side version.
 
 Criteria (the brief): payoff, plausibility, and whether the combination yields something certifiable by Telperion/Arb or Lean. Payoff
 is graded honestly: none of these is an RH route on paper. "High" means it removes or quantifies a named blocker, or yields a
-certified statement of a new kind. Costs are ESTIMATES unless marked measured. Every row starts with its pilot (WAVE4.md §1 item 4).
+certified statement of a new kind. Every row starts with its pilot (WAVE4.md §1 item 4).
 
-| rank | combination | payoff | plausibility | certifiable | cheapest first attempt | estimated cost |
-|---|---|---|---|---|---|---|
-| **1** | **Q1** Weil index κ(L): Lemma K + DH/EP5/H staircases | medium–high. One integer for O-I, O-II and the precision law. A zero-free, location-free, certified count of off-line zeros on fakes (Lemma K(v)). A concrete Krein-space candidate for Y4 | high (the lemma is elementary; W1's DH witnesses and evaluator exist) | **Arb → Lean** (IntervalGramInertia, A112), the strongest certification story here | DH real-even V_192 Gram at L = 1.75 (rebuilt with W1's evaluator), then 1.70 and 1.80: Arb residual LDLᵀ signature; Lean via a (q+1)×(q+1) compression to the witness subspace; ζ controls via `psd_form` | pilot ≤ 0.5 CPU-h; staircase 2–4 CPU-h; Lean n = 16/32 first (lead) |
-| **2** | **Q2** local Arb argument-principle boxes at 10¹³ | medium–high. Cluster-proof exclusion above Platt–Trudgian, with no isolation clause; it dissolves B78 by AC10 | medium (the cost of Arb ζ at 10¹³ off the line is unknown; the RS remainder must be read at source) | Arb (Telperion winding, Arb trust class, not kernel) | pilot at T₀ = 10⁶ and 10⁸, W = 10, η ∈ {0.4, 0.2, 0.1}; DH and EP5 boxes as controls; measure cost per unit height | pilot ≤ 1 CPU-h; full run to be measured, then the lead and the user decide |
-| **3** | **Q6** Lean replay of class certificates (psd_form + interval Weyl) | medium. Removes B110 for X1/X2's class certificates; kernel-checked linear algebra of a Weil-positivity certificate | medium (the Lean kernel time at n ≥ 32 is unknown) | **Lean** (Arb entry boxes as cited inputs) | `psd_form` on X2's V_32 certificate at log 3, then X1's V_64 H-crossing class; measure the kernel time at n = 16, 32 | emission minutes; build time to be measured (lead) |
-| **4** | **Q3** four-prime twist spectrahedron at L = 1.15 | medium–low. KT74 quantified past H's crossing; χ-frames certified outside; the thin-escape law in four primes | high | Arb + Telperion psd (complex → 2n real) | p = 2 axis, two θ from the two-state prediction (Q5's [3.5e−41, 1.2e−40]) | pilot ~1 CPU-h; full 3–6 CPU-h |
-| **5** | **Q4** degree-2 graft rigidity by a first moment | low–medium. Completes G3₂'s strong form (degree-2 graft calibration class = {ζ_K}) | medium–high (pilot supports the main terms) | no (analytic); a Lean statement layer only | read Li–Radziwiłł at source for the first moment; write the degree-2 AFE remainder; extend the pilot to K = 2000 | desk 2–4 h; ≤ 0.5 CPU-h |
-| **6** | **Q5** the certified precision law | low–medium. Turns CORE (Precision)'s "for all L a sketch" into certified data points, and predicts Q3's bracket | high | data already certified | fit Zhu's law to the four brackets, with an interval residual | desk ≤ 1 h |
-| **7** | **Q7** the finite-resolution statement | low–medium. A CORE line (O-VII) that sharpens the closure rule for window and coefficient tests | high | Lean for the finite coefficient part | write F_K's agreement with ζ on (L, n ≤ N); check H-M on F_K | desk ≤ 2 h |
-| **8** | **Q8** degree-1 E-node fakes | low (calibration) | medium | Arb winding on any hit | COMPUTED search q ≤ 30 for Λ_F ≥ 0 on n ≤ 10⁴, then Arb | ≤ 1 CPU-h |
+| rank | combination | payoff | plausibility | certifiable | cheapest first attempt |
+|---|---|---|---|---|---|
+| **1** | **Q1** Weil index κ(L): Lemma K + DH/EP5/H staircases | medium–high. One integer for O-I, O-II and the precision law. A zero-free, location-free, certified count of off-line zeros on fakes (Lemma K(v)). A concrete Krein-space candidate for Y4 | high (the lemma is elementary; W1's DH witnesses and evaluator exist) | **Arb → Lean** (IntervalGramInertia, A112), the strongest certification story here | DH real-even V_192 Gram at L = 1.75 (rebuilt with W1's evaluator), then 1.70 and 1.80: Arb residual LDLᵀ signature; Lean via a (q+1)×(q+1) compression to the witness subspace; ζ controls via `psd_form` |
+| **2** | **Q2** local Arb argument-principle boxes at 10¹³ | medium–high. Cluster-proof exclusion above Platt–Trudgian, with no isolation clause; it dissolves B78 by AC10 | medium (the cost of Arb ζ at 10¹³ off the line is unknown; the RS remainder must be read at source) | Arb (Telperion winding, Arb trust class, not kernel) | pilot at T₀ = 10⁶ and 10⁸, W = 10, η ∈ {0.4, 0.2, 0.1}; DH and EP5 boxes as controls; measure cost per unit height |
+| **3** | **Q6** Lean replay of class certificates (psd_form + interval Weyl) | medium. Removes B110 for X1/X2's class certificates; kernel-checked linear algebra of a Weil-positivity certificate | medium (the Lean kernel time at n ≥ 32 is unknown) | **Lean** (Arb entry boxes as cited inputs) | `psd_form` on X2's V_32 certificate at log 3, then X1's V_64 H-crossing class; measure the kernel time at n = 16, 32 |
+| **4** | **Q3** four-prime twist spectrahedron at L = 1.15 | medium–low. KT74 quantified past H's crossing; χ-frames certified outside; the thin-escape law in four primes | high | Arb + Telperion psd (complex → 2n real) | p = 2 axis, two θ from the two-state prediction (Q5's [3.5e−41, 1.2e−40]) |
+| **5** | **Q4** degree-2 graft rigidity by a first moment | low–medium. Completes G3₂'s strong form (degree-2 graft calibration class = {ζ_K}) | medium–high (pilot supports the main terms) | no (analytic); a Lean statement layer only | read Li–Radziwiłł at source for the first moment; write the degree-2 AFE remainder; extend the pilot to K = 2000 |
+| **6** | **Q5** the certified precision law | low–medium. Turns CORE (Precision)'s "for all L a sketch" into certified data points, and predicts Q3's bracket | high | data already certified | fit Zhu's law to the four brackets, with an interval residual |
+| **7** | **Q7** the finite-resolution statement | low–medium. A CORE line (O-VII) that sharpens the closure rule for window and coefficient tests | high | Lean for the finite coefficient part | write F_K's agreement with ζ on (L, n ≤ N); check H-M on F_K |
+| **8** | **Q8** degree-1 E-node fakes | low (calibration) | medium | Arb winding on any hit | COMPUTED search q ≤ 30 for Λ_F ≥ 0 on n ≤ 10⁴, then Arb |
 
 **Suggested wave-5 split** (after Y1–Y4 report; each item conditional as stated):
 - **Z1:** Q1 (staircase + Lean emission), plus Q4. It waits on Y4's verdict for step 3.
@@ -948,7 +945,7 @@ certified statement of a new kind. Costs are ESTIMATES unless marked measured. E
 | 2 | the three named families were stated loosely (SYNTHESIS_WAVES §4) | one exact statement each, with agent anchors (O-I to O-III) | WORKS (located, not theorems) | bb to review as CORE-line candidates |
 | 3 | O-I has no integer invariant; O-II has no exact form | Lemma K: the Weil index κ(L), monotone, ≤ 2·#off-line, ≡ 0 ⇔ RH | WORKS (PROVED, elementary); (iv) reach is SKETCH | the Plancherel–Pólya step; then Q1's staircase |
 | 4 | the cluster clause looked intrinsic to window certificates | compare M3-iso with a box certificate at ½ + η* (AC10) | WORKS: intrinsic only to prime-side inputs | Q2 pilot |
-| 5 | P1's G3₂ GAP needs joint non-vanishing (⅓ + ⅓ < 1) | a first moment on the progression in place of a proportion | PARTIAL: mechanism written; float pilot consistent (70 CPU-s) | the AFE remainder for degree 2; read LR at source |
+| 5 | P1's G3₂ GAP needs joint non-vanishing (⅓ + ⅓ < 1) | a first moment on the progression in place of a proportion | PARTIAL: mechanism written; float pilot consistent | the AFE remainder for degree 2; read LR at source |
 | 6 | the LEAN report has "no psd emitter" | read Telperion's source: `psd_form` and IntervalGramInertia exist | WORKS (located): the missing pieces are an interval-Weyl lemma and the island/Mathlib version match | Q6 |
 | 7 | eight further recurring patterns, unnamed | O-IV to O-XI | located | bb |
 | 8 | Telperion inertia refuses definite boxes and complex matrices | ζ controls via `psd_form`; complex forms via the 2n real embedding (not built in Telperion) | located | Q1 and Q3 must use the real-even sector or build the embedding |

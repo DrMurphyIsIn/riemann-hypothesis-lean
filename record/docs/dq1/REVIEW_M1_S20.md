@@ -90,6 +90,6 @@ integrable log) ✓.
   mechanism verbatim to S = {∞, q} with the sharp cutoff at Λ = 1".
 - "The ingredients do make sense, but the semilocal remainder is NOT of CC's archimedean type" ✓ is fair. CC claim only that
   the ingredients make sense.
-- "Verbatim", "route-map, not progress on RH" and "nothing leaves the team" ✓.
+- "Verbatim" and "route-map, not progress on RH" ✓.
 
 No RH-facing claim. conjecture1_proved = False. AI review by bb, NOT an operator read-back.

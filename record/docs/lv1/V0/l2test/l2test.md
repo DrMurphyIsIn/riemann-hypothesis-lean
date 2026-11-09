@@ -32,7 +32,7 @@ four callers of `large_values` above the cone (IndexedZeroLargeValues, ZeroLarge
 GuthMaynard/Improvement/ClassicalLargeValues) were kept compiling by inserting a one-line l^infinity-to-l^2 conversion
 (`coefficients_l2_of_bounded`, new). The full six-target build (`lake build MathCollab GuthMaynard WeylPort Solution
 VerificationStatements Challenge`, the same command V0b ran) completed with EXIT=0, 437 modules rebuilt, 0 errors,
-in 246 s wall, network denied; `#print axioms` on the modified `large_values`, on `uniform_comparison`, on
+network denied; `#print axioms` on the modified `large_values`, on `uniform_comparison`, on
 `zeta_density_bound`, on `classical_large_values` and on the 39/17 theorem `global_density_uniform` is exactly
 [propext, Classical.choice, Quot.sound] (logs/axioms_l2.log); the l^2 statement was then replayed by Comparator + nanoda, positive accepted and tampered control rejected at the statement comparison (section 2.5). So V0d's reading is confirmed by the kernel: the proof
 uses |a_n| ≤ 1 only through norm_sum_mul_sq_le and detectingPolynomial_norm_le, both of which hold under l^2.
@@ -71,19 +71,15 @@ and it is far beyond the l^2 record (at (3/4, 3) it claims 3/2 against the l^2-k
 Work directory lv1/V0/l2test/: repo/ (the modified copy), scratch/AxiomsL2.lean, sandbox.sb, build_l2.sh,
 exponents_l2.py, exponents_l2.out, lit/ (downloaded papers), logs/.
 
-Copy. `cp -Rc lv1/V0/build/repo lv1/V0/l2test/repo` (APFS clonefile: V0b's 11 GB .lake build cache,
-including the cache.mathlib.org oleans, is shared copy-on-write, so no network step was needed and no bytes were spent
-until files changed). HEAD = ee2a8a32be49a4f73c7386e9dffdea24d7e3d8c0, `git status --short | wc -l` = 0 before edits
-(logs/copy.log). Disk: 65 GB free before, 59 GB free after everything (the stop rule is 40 GB; never approached).
+Copy. `cp -Rc lv1/V0/build/repo lv1/V0/l2test/repo` (a copy-on-write clone of V0b's build tree,
+including the cache.mathlib.org oleans, so no network step was needed). HEAD = ee2a8a32be49a4f73c7386e9dffdea24d7e3d8c0, `git status --short | wc -l` = 0 before edits
+(logs/copy.log).
 V0b's own copy was not touched: `git -C lv1/V0/build/repo status --short | wc -l` = 0 at the end.
 
 Sandbox. sandbox.sb (md5 e467e43b) is V0b's v2 profile with the two allowed write subpaths replaced by
 the internal tree/lv1/V0/l2test and [temp dir] (TMPDIR exported for every lake command):
 
-    (version 1) (allow default) (deny network*) (deny file-write*)
-    (allow file-write* (subpath "the internal tree/lv1/V0/l2test"))
-    (allow file-write* (subpath "[temp dir]"))
-    (allow file-write* (literal "/dev/null")) (allow file-write* (regex #"^/dev/tty")) (allow file-write* (regex #"^/dev/fd/"))
+    [internal operating detail omitted from this copy]
 
 Self-test before any lake command (logs/sandbox_selftest.log, 19:04:31 UTC): curl https://github.com inside -> exit 6
 (DNS denied); curl http://1.1.1.1 inside -> exit 7 (direct IP denied); control outside -> http_code=200; writes inside
@@ -92,8 +88,7 @@ permitted", file absent afterwards; write to l2test/sandbox_probe_ok and to [tem
 `lake --version` / `lean --version` inside -> Lake 5.0.0-src+11acb17, Lean 4.35.0-rc2 commit 11acb17e. Both of bb's
 required demonstrations (denied network, denied write outside the work directory) are in the log.
 
-Every lake command ran as `ARDA_LEAN_SLOTS=1 leanlock /usr/bin/sandbox-exec -f sandbox.sb lake ...`
-from repo/lean. Builds were polled by grepping the log for a DONE marker; no `pgrep -f`.
+[internal operating detail omitted from this copy]
 
 ## 2. The mechanical test (a)
 
@@ -255,17 +250,17 @@ pow_le_pow_iff_left₀ (Algebra/Order/GroupWithZero/Basic.lean:682), pow_le_one�
 ### 2.3 Builds [PROVED, COMPUTED]
 
 Leaf build first (logs/build_leaf.log): `lake build MathCollab.Density.LargeValueDefinitions MathCollab.Density.ComparisonAlgebra`,
-19:07:12-19:10:55 UTC, "Build completed successfully (3204 jobs)", EXIT=0, both edited leaf modules accepted on the
+"Build completed successfully (3204 jobs)", EXIT=0, both edited leaf modules accepted on the
 first attempt (no proof iteration was needed).
 
 Full build (build_l2.sh, logs/build_full.log): from repo/lean,
 
-    ARDA_LEAN_SLOTS=1 leanlock /usr/bin/time -l /usr/bin/sandbox-exec -f lv1/V0/l2test/sandbox.sb \
+    /usr/bin/sandbox-exec -f lv1/V0/l2test/sandbox.sb \
         lake build MathCollab GuthMaynard WeylPort Solution VerificationStatements Challenge
 
-    START 19:11:15 UTC   END 19:15:21 UTC   (diff md5 recorded in the log header = 38e45f5d)
+    (diff md5 recorded in the log header = 38e45f5d)
     Build completed successfully (9762 jobs).   EXIT=0
-    246.25 real   1312.98 user   1083.12 sys     maximum resident set size 4 933 517 312 (one lean worker)
+    [internal operating detail omitted from this copy]
     'Built ' lines: 437  (the modules downstream of ComparisonAlgebra/LargeValueDefinitions; the other 9325 jobs were up to date)
     'error:' lines: 0.   'declaration uses sorry': 0 (Challenge.lean was not rebuilt, so its four known stubs did not re-print).
     Every in-source `#print axioms` that re-ran printed [propext, Classical.choice, Quot.sound] (the grep for any other
@@ -277,7 +272,7 @@ The same six targets, the same toolchain (v4.35.0-rc2, commit 11acb17e), the sam
 
 scratch/AxiomsL2.lean (outside the repository tree; imports MathCollab.Density.LargeValues, .DensityTheorem,
 GuthMaynard.Improvement.GlobalDensity, .ClassicalLargeValues), run as
-`leanlock.sh sandbox-exec -f ../../sandbox.sb lake env lean ../../scratch/AxiomsL2.lean`, 19:21:00-19:27:03 UTC, EXIT=0.
+`sandbox-exec -f ../../sandbox.sb lake env lean ../../scratch/AxiomsL2.lean`, EXIT=0.
 The kernel-accepted statement, verbatim from `#check`:
 
     @MathCollab.Density.large_values : ∀ {κ ε : ℝ}, 0 < κ → 0 < ε → ∃ C, 0 < C ∧
@@ -304,7 +299,7 @@ establishes: any judgment about the mathematics beyond the two kernels' certific
 Asked by the lead after bb's REVIEW_V0e (recommendation: "replay the modified ℓ² statement with the second kernel ...
 local only (AGPL)"). Set-up mirrors V0b section 6 exactly, inside l2test's sandbox:
 
-- Lake project cmp/ (lakefile.toml md5 ed001b48): `packagesDir = "../repo/lean/.lake/packages"`, `[[require]] name =
+- Lake project cmp/ (lakefile.toml md5 ed001b48): `[[require]] name =
   "math_collab" path = "../repo/lean"` (the MODIFIED copy), three one-theorem libraries L2Challenge, L2Solution,
   L2ChallengeTampered; manifest = V0b's bridge manifest with the package name changed; toolchain v4.35.0-rc2.
 - cmp/L2Challenge.lean (md5 3e24eab5): imports Mathlib and MathCollab.Density.LargeValueDefinitions only (the definitions
@@ -325,11 +320,10 @@ local only (AGPL)"). Set-up mirrors V0b section 6 exactly, inside l2test's sandb
 - bin/landrun-sbx (md5 a4847ed6): V0b's shim with the profile pointed at l2test/sandbox.sb (e467e43b) and TMPDIR at
   [temp dir] (three-line diff against V0b's, in the command log). run_comparator_l2.sh (40b549bc) = V0b's
   run_comparator.sh with the work directory changed; it uses V0b's Comparator binary (v4.35.0-rc2 tag, sha256 39bf35f5...),
-  lean4export (3898472f...) and nanoda (c6796ae8...) read-only; both runs under one leanlock slot (run_both.sh 55383552).
+  lean4export (3898472f...) and nanoda (c6796ae8...) read-only (run_both.sh 55383552).
 
-Positive run (cfg_positive.json; logs/l2_positive.log md5 8e56d9cc), queued behind other tracks' slot use, then:
+Positive run (cfg_positive.json; logs/l2_positive.log md5 8e56d9cc):
 
-    START 21:49:13 UTC (queued in leanlock until ~22:18)
     Building L2Challenge ... [landrun-sbx] sandbox-exec -f .../l2test/sandbox.sb lake build L2Challenge
     Build completed successfully (8949 jobs).
     Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, V0eL2.large_values_l2, propext, Classical.choice, Quot.sound, Nat.add, ...] from L2Challenge
@@ -339,17 +333,14 @@ Positive run (cfg_positive.json; logs/l2_positive.log md5 8e56d9cc), queued behi
     nanoda kernel accepts the solution
     Lean default kernel accepts the solution
     Your solution is okay!
-    148.39 real   131.13 user   33.25 sys     maximum resident set size 6 111 117 312 (6.11 GB)     EXIT=0
-    END 22:20:45 UTC
+    EXIT=0
 
 Tampered control (cfg_tampered.json; logs/l2_tampered.log md5 16e6ec0c):
 
-    START 22:20:45 UTC
     Building L2ChallengeTampered ... Build completed successfully (8949 jobs).     Exporting #[..., V0eL2.large_values_l2, ...]
     Building L2Solution ... Build completed successfully (8965 jobs).              Exporting #[..., V0eL2.large_values_l2, ...]
     uncaught exception: Challenge and solution theorem statement do not match: 'V0eL2.large_values_l2'
-    56.60 real     maximum resident set size 6 111 723 520     EXIT=1
-    END 22:21:42 UTC
+    EXIT=1
 
 So the tampered control fails at the statement comparison (step 4 of Comparator's pipeline), after BOTH builds and both
 exports succeeded; it does not fail at a build. The positive run is therefore not vacuous: a one-token change to the l^2
@@ -568,4 +559,4 @@ bin/landrun-sbx a4847ed6; run_comparator_l2.sh 40b549bc; run_both.sh 55383552; l
 logs/l2_tampered.log 16e6ec0c; logs/l2_driver.log; logs/failed_run1/ (the `exact`-less first attempt, both EXIT=1 at build).
 Pre-edit copies: out/l2test_pre_v2.md 4ca39c59 (the version bb reviewed first).
 repo/: ee2a8a32 + the eight modified files (hashes in 2.2); `git -C repo diff` reproduces logs/l2.diff. AGPL-3.0-only;
-stays here; never published. Disk at the end: 70 GB free; V0b's copy untouched (git status 0).
+stays here; never published. V0b's copy untouched (git status 0).

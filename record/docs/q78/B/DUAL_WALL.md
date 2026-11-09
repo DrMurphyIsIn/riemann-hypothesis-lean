@@ -93,7 +93,7 @@ derivations. In brief:
 (13877d3a), §5 + §10 applied verbatim. These are finite-N numerical estimates, not certificates.
 
 **Run record.**
-- `df -h ~`: 156 GB free. 8 workers, BLAS threads pinned to 1. The 34 grid cells took 50 s of CPU in total.
+- [internal operating detail omitted from this copy]
 - The Gauss-sum cache rebuilt by `prepare` is byte-identical to the frozen one (f179543c).
 - Rows and columns per cell equal the frozen counts: 74 / 139 / 294 / 583 / 1145 rows, 74 to 36992 columns.
 - **Consistency check (bb Add.8).** Cell e10_r16 reproduces bb's recorded v1.4 values bit-for-bit: fam0 1.0441910263651715,
@@ -250,7 +250,7 @@ B4 would:
 - price an L2 relaxation in the exponent model with DUAL-EXT as a labelled hypothesis;
 - keep the IDEAL statement (DUAL-EXT for all large Z) apart from the REACHABLE one (these 34 cells).
 
-**Running B4 is outside the approved Q78 scope.** Q78_SCOPE v2.0 trimmed Track B to B1 and E-B, so B4 is the user's call.
+**Running B4 is outside the approved Q78 scope.** Q78_SCOPE v2.0 trimmed Track B to B1 and E-B, so B4 would need a scope change.
 E-B's CANCELLATION is not progress by itself.
 
 **The E-B stream is CLOSED.**

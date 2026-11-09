@@ -177,7 +177,7 @@ different object, and runs in the repulsion direction, which is the direction ev
   SHARP at K = 0: the exact coefficient has worst case 0.121 t^{−3/4}, the measured ~0.02 being the typical size; payoff δ* ∝
   √constant; anything below 0.127 needs K = 1, 0.053 t^{−5/4}), then K = 1; a kernel proof makes Gabcke a pointer, not a premise, exactly as the
   ledger already treats `RSRemainder 2 200`; only if 0.127 were USED as a literature input would the thesis have to be read
-  first. **A formalisation task with a measured payoff; the user's call.**
+  first. **A formalisation task with a measured payoff.**
   *Dated addendum 2026-10-15 (bb, from the Lean headers on origin/main; supersedes, does not reopen, the closed record):* the
   kernel ALREADY proves sharper constants above t = 10000: `rs_remainder_C0` |R| ≤ 2 t^{−3/4} and the a-form
   `rs_remainder_C0_alpha` ≤ (2/5) a^{−3/2} = (2/5)(2π)^{3/4} t^{−3/4} = 1.587 t^{−3/4} ((2π)^{3/4} = 3.9686; "2" is the rounding (2π)^{3/4} ≤ 4,
@@ -187,7 +187,7 @@ different object, and runs in the repulsion direction, which is the direction ev
   mesh-bound above ≈ 4·10^4 with no new proof and makes n = 95248 mesh-fixable with local 1/128 refinement (bb: true-max ratio
   0.92 → 1.51); Gabcke's 0.127 is 12.5× below the a-form constant, not 20×. The sentences "n = 95248 beyond any mesh refinement"
   and "capped near t ≈ 10^5" hold for the template as emitted only; T is re-running the figures with the per-height provable
-  margin (dated addendum to T §6.1). Tier 0 execution waits for bb's read-back and the user's word (it changes the margin for new
+  margin (dated addendum to T §6.1). Tier 0 execution waits for bb's read-back (it changes the margin for new
   bands). *T's re-run (gaps.md §6.1 addendum, md5 7979da8b; rsc0/T_tier0_check.md; COMPUTED):* mesh-floor crossing (margin stops
   binding above) 5.1·10^4 as emitted (T corrects its own earlier "≈ 10^5"), 4.1·10^4 with constant 2, 3.4·10^4 with 1.587; refusals
   at 1/64 among the first 10^5 zeros: 3 as emitted, 2 under either sharper constant (n = 18859 passes); n = 95248 true-max ratio
@@ -224,7 +224,7 @@ different object, and runs in the repulsion direction, which is the direction ev
   1.92 at hw 2.1e−4, 2.10 at the recorded hw 1.84e−4; true-max 8.2), consistent with the ledger; n = 95248 under 3/5 passes at the 1/64
   mesh itself (ratio 2.25 at the recorded hw; true max minus hw 2.64, the contrarian's ≈ 2.6), so the enclosure-width caveat is live
   only for the 1.587 and 2 tiers, not for 3/5 (T, gaps.md md5 b70037ee).
-  Phase 2 (new theorems alongside the old, old statements as corollaries, under leanlock, no push/PR/registry/
+  Phase 2 (new theorems alongside the old, old statements as corollaries, no
   emitter change) started on that basis; its artefacts go to bb for read-back.
   *Dated correction 2026-10-15, revised on bb's second review (REVIEW_T.md / REVIEW_GATE.md; supersedes every per-band refusal
   figure in this hand-off, which stay as written above but are NOT to be quoted as point values):* the per-band refusal probabilities
@@ -252,6 +252,6 @@ different object, and runs in the repulsion direction, which is the direction ev
   at 1/64 under Tier 1" is COMPUTED (T's census of at-risk pairs, which assumed a larger hw, plus hw measured at the two flagged pairs),
   not a statement checked at every pair. The verdict is unaffected.
   KT55's certificate as a candidate one-line kernel fact: the Lean-like sketch in I §1.5 uses non-Mathlib
-  identifiers and would need rewriting before any build (not built, user's call).
+  identifiers and would need rewriting before any build (not built).
 - Process (bb): pre-edit copies out/<memo>_pre_<edit>.md before every revision, standing rule.
-- No next round queued; nothing starts without the user's word.
+- No next round queued.

@@ -3,8 +3,7 @@
 **Status: CLOSED as a written negative, under stop rule SG1.** G1 found the k = 2 continuation DEGENERATE, and G3 NAMES NO INPUT.
 - Every verdict below has passed bb's review. These are AI reviews, NOT operator read-backs, and there is no human check.
 - This is not RH or GRH work. Nothing is public.
-- Plan of record: G_PROGRAMME.md v1.7 (fbb06402). KT-G0 v1.4 was approved by the user on 2026-10-27, and the budget stop SG2 is
-  3.5 agent-days.
+- Plan of record: G_PROGRAMME.md v1.7 (fbb06402). KT-G0 v1.4 was approved by the user on 2026-10-27, with the budget stop SG2.
 
 ## What was asked
 
@@ -40,9 +39,7 @@ candidates).
   - REVIEW_G_PROGRAMME Add.3 (f2ca79cc): the Conrey-Soundararajan family is ODD.
   - G_PROGRAMME v1.7 carries that correction.
 
-## Budget
-
-About 1.7 agent-days of the 3.5 (SG2): G1 about 0.4, G2 about 0.5, G4 about 0.3, G3 about 0.5 (agent-reported).
+[internal operating detail omitted from this copy]
 
 ## What would reopen it
 

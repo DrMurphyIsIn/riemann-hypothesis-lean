@@ -70,7 +70,7 @@ HEURISTIC · FROM MEMORY (never load-bearing).
 6. **Controls: 5/5 score as registered** (§3a).
 7. **Predictions.** P1–P4 are HITs; P1 (the 1e1000 part) and P2 carry no independent weight (disclosure above). The expectation:
    **HIT on FAIL-on-read, with an OPEN residue of 2 sources.** How mixed outcomes aggregate was not registered.
-8. **Cost:** about 10 CPU-s (pre-check 8.8 s, quadrature 0.15 s, y_real and VK under 1 s). Disk 592 KB. No process left running.
+8. [internal operating detail omitted from this copy]
 
 ---
 
@@ -241,7 +241,7 @@ The section argues why each read input misses the range. It does not claim that 
 | 3 No circularity | No input on ζ's phases is used. The pre-check is about the aligned member and the form's weights only |
 | 5 Calibration | Five controls, all scored as registered (§3a) |
 | 6 Known limits | Consistent with VK (trivial at polylog length), with the Ω/resonance literature (realisation), and with RH ⇒ Cor O′_T |
-| 7 Governance | Written only in rk5/D2/. No git, no Lean, no subagents. bb CONFIRMED (d66d6814). Nothing leaves the team without the user's word |
+| 7 Governance | No Lean. bb CONFIRMED (d66d6814). |
 
 **(Derived sign lost), CORE :104–127.**
 - (i) is avoided: no multiplicative-weight form appears.
@@ -285,4 +285,4 @@ The section argues why each read input misses the range. It does not claim that 
   - out/vk_check.out cb68a157;
   - out/arxiv_api_queries.txt 8d9841ac (rev 1: the transcribed API queries and licence lines; WebFetch summaries, not raw XML).
 - **Fetched (full sha256 in §3b).** refs/1309.3595.{pdf,txt}; refs/1703.08315.{pdf,txt}. Keep these out of any public bundle.
-- **Environment.** python-flint 0.9.0 ([local venv]), prec 320, BLAS/OMP/MKL threads 1, one worker.
+- **Environment.** python-flint 0.9.0, prec 320.

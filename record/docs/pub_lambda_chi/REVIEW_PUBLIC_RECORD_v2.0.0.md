@@ -18,9 +18,7 @@ file other than this one was written.
 | v1 untouched | 23840082 is still v1.0.0, 2026-10-31, with main.pdf a4c6265a and the zip 61049e53, the concept unchanged |
 | GitHub | origin main = cd872452; tag v2.0.0 (424675f5) peels to cd872452; no GitHub Release (step 5) |
 
-**Remaining (user only):**
-- [an internal security follow-up, omitted from this copy]
-- Hexagon v2, through the user's account.
+[internal operating detail omitted from this copy]
 
 **Carried forward:** the README:308 / main.tex:539 nit (the verify_md5 scope omits certificates/) is for a later version.
 

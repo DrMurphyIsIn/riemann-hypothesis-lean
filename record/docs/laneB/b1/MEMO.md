@@ -1,7 +1,7 @@
 # MEMO — Lane B1: Arb certification of the sign of Suzuki's archimedean kernel g_theta, theta = 2
 
 Date 2026-11-05. Purpose: upgrade EXOTIC.md #1 (witness (ii) of CORE SYNTHESIS note 2, CORE.md:108-121) from COMPUTED
-to CERTIFIED. Nothing here is progress on RH; conjecture1_proved = False. No Lean, no git, no posts, no subagents.
+to CERTIFIED. Nothing here is progress on RH; conjecture1_proved = False. No Lean.
 PREREG.md (md5 89e1fbed, written 18:10 EST, before any run) fixed the statement, method and falsifiers; nothing was changed after.
 
 ## 1. Definitions (CITED-READ, arXiv 1907.07302v2, Suzuki, read in full via alphaXiv)
@@ -68,6 +68,6 @@ statement for theta != 2.
 ## 6. Labels summary
 CITED-READ: 1907.07302 (1.10)-(1.13), Thm 1.2, Prop 3.2, (3.13); DLMF 5.9.15.   PROVED: §2 reduction, §3 tail bound, §5 corollary.
 CERTIFIED: §4 table (Arb balls; both sides of every inequality are ball bounds).   COMPUTED: control C2 comparison.   FROM MEMORY: none.
-Cost: U=400 probe 0.7 s, U=20000 16 s wall (47 CPU-s), U=100000 71 s wall (212 CPU-s), 4 workers; total < 0.1 CPU-h of the 4 CPU-h budget.
+[internal operating detail omitted from this copy]
 Files: laneB/b1/{PREREG.md, MEMO.md, certify_g2.py, certify_g2_U400_probe.json, certify_g2_U20000.json, certify_g2_U100000.json,
 run_U20000.log, run_U100000.log, DONE}.

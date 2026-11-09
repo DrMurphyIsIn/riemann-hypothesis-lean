@@ -73,10 +73,9 @@ Let 0 < β < 1 with ζ_K(β) ≤ 0.
 ## What is cited and what is ours
 
 - **CITED:**
-  - (K) (Kimura; Lean-checked according to its author; our replay is deferred to the user, R1);
+  - (K) (Kimura; Lean-checked according to its author; not replayed here, R1);
   - the representation count w·a(n) in Step 2 (classical; Landau, Zagier);
   - Poisson summation for positive definite forms.
 - **Ours:** Steps 1, 3, 4 and 5, re-done here independently of Jaswal's text, with the same result.
 - **Formalization is an option (R2 "stronger").** Our vendored CN1/HCN tree already has Epstein zeta and
-  Chowla–Selberg machinery (HCN/Epstein/IdealZeta.lean), which could support a Lean version of Steps 1–4 later. That
-  needs the user's word as a separate piece of work.
+  Chowla–Selberg machinery (HCN/Epstein/IdealZeta.lean), which could support a Lean version of Steps 1–4 later.

@@ -1,7 +1,7 @@
 # L186: costing and design of the next full-class zero-free rung beyond L = 1.75 (DQ-1 decidable item, 2026-11-02)
 
 AI work, same session, NOT reviewed by bb, NOT an operator read-back. conjecture1_proved = False, which is a status, not a
-prediction. **Nothing here is progress on RH.** Brief: lead's message (target L near 1.86, probes and pilots ≤ 2 CPU-h, cost
+prediction. **Nothing here is progress on RH.** Brief: lead's message (target L near 1.86, probes and pilots, cost
 projection, no full run). Everything below lives in `dq1/Y1/L186/`; no file outside it was written, and no Y1 file was
 edited (the scripts are copies; the one deliberate code change is in the COPY `L186/scripts/y1_kb.py`, §4).
 
@@ -16,7 +16,7 @@ Labels as in Y1/memo.md: PROVED, CERTIFIED (python-flint 0.6.0 Arb balls), COMPU
    the certified DH-discriminating rung is already 1.75 (Y1 §13). What 1.86 adds is (a) a DH refusal that is **robust, not deep**:
    DH's class minimum is −0.055 (even) / −0.094 (odd) at 1.86 against −2.7e-23 / −7.8e-21 at 1.75, and (b) the first rung past
    the entries of the primes 37 (L = 1.8055) and 41 (L = 1.8572) into the window.
-2. **DH is refused at 1.86 by the identical pipeline, CERTIFIED** (this session, 250 CPU-s): the leading 640-order DH head is
+2. **DH is refused at 1.86 by the identical pipeline, CERTIFIED** (this session): the leading 640-order DH head is
    certified indefinite, Rayleigh quotients **−0.0551037408358 (even), −0.0941606738103 (odd)**, head radii 2.7e-64, one negative
    direction per parity; DH passes the operator wall (β_DH = 1.572 > 0), so the refusal is at the head, as at 1.75 (§6).
 3. **The head at 1.86 is 2.15× the 1.75 head and the cost is 8–20× the 1.75 cost.** Design (two sweeps, §3): both walls now bind
@@ -30,23 +30,15 @@ Labels as in Y1/memo.md: PROVED, CERTIFIED (python-flint 0.6.0 Arb balls), COMPU
    Validated against a 120-digit mpmath reference (rel. error ≤ 2.5e-131 at 60 points), against Y1's balls where tight, and against
    Y1's 1.75 constants (ψ_top 1.0971092e-94 and tail(T♯−T) = 0.0068501709183279 reproduced). With it, every ζ weight at 1.86 has
    radius ≤ 1.5e-238.
-5. **Measured unit costs (§5)** at 832 bits: Bessel table 0.11 s/node at x = 8367 (Y1's top) → **0.54 s/node at x = 18 328**
-   (P = 23 975 bits), mean over the 1.86 node set 0.28 s; products **39.5 ns per upper-triangle entry per node at sub = 100**
-   (the pipeline's 512×100×512 block shape; 11.5 ns for a 1200×600 shape, so `sub` ≥ 400 is the main lever); blocked Cholesky
-   at 832 bits: 22 s factor + 17 s residual at m = 1536 (m³ law, 1.33× the 672-bit cost); **memory 545 B per stored head entry**
-   (11.0 GB RSS at m = 6364, the same density as the 1.75 run).
-6. **Full-run projection (§8)** at L = 1.86, N 25 456, 72 304 nodes, 832 bits: **as built 150 CPU-h** (products 128, tables 11,
-   Cholesky 9), **58–64 CPU-h with sub ≥ 400 and shared tables**; wall at 8 workers 20 h as built / **9.3 h optimised**, of
-   which 2.3 h is the serial factorization per parity (needs checkpointing to meet the 30-min job rule). **Memory as built is
-   infeasible: 63 GB main + 45 GB per worker**; the products must be split by block columns (§9), after which 4 workers fit in
-   ≈ 30 GB. Disk ≈ 70 GB (121 GB free). Expected floor: the even sub-head estimate over all 72 304 nodes gives **λ̂ = 2.1456e-211** (COMPUTED, §7), so
+5. [internal operating detail omitted from this copy]
+6. **Full-run projection (§8)** at L = 1.86, N 25 456, 72 304 nodes, 832 bits: the serial factorization per parity needs
+   checkpointing, and **memory as built is infeasible at m = 12 728 per parity**: the products must be split by block
+   columns (§9). Expected floor: the even sub-head estimate over all 72 304 nodes gives **λ̂ = 2.1456e-211** (COMPUTED, §7), so
    the certificate would be ≈ 1.9e-211, 44 orders below the 1.75 rung; 832 bits leave 27 orders of headroom.
 7. **Cheapest credible configuration (§9):** L = 1.86, ε 0.10, b 140, λ = 7.203100281812409, T₁ 259.27, T 8944, T♯ 9854,
    N_cut 25 456, 832/960 bits, err 1e-245, bs 512, **sub 400**, block-column product split (8 column groups × 2 parities, tables
-   computed once per node and written to the group's accumulators), DH twin as run here. ≈ 60 CPU-h, ≈ 9–10 h wall at 8
-   workers, ≈ 30 GB. The fallback **L = 1.81** (N 17 034, 768 bits) costs ≈ 17–19 CPU-h optimised / 45 as built, 28 + 20 GB as
-   built, and already sits past DH's own certified crossing 1.808203 and the entry of 37.
-8. Pilot cost this session: ≈ 1.6 CPU-h (§12), under the 2 CPU-h cap. No full run was started.
+   computed once per node and written to the group's accumulators), DH twin as run here. The fallback **L = 1.81** (N 17 034, 768 bits) is cheaper and already sits past DH's own certified crossing 1.808203 and the entry of 37.
+8. No full run was started.
 
 ---
 
@@ -89,7 +81,7 @@ threshold for separation.**
   POS(1.86) would be one more finite fragment (Y1 §7, KT-WW1 v2 untouched).
 
 **Choice.** L = 1.86: it is the figure the KWin2 record names, it lies past the entry of 41, and the DH refusal there is robust.
-The cost (§8) is 8–20× the 1.75 run. If the budget is a few tens of CPU-h rather than ≈ 60, **L = 1.81** gives the robust-ish DH
+The cost (§8) is 8–20× the 1.75 run. If the budget is smaller, **L = 1.81** gives the robust-ish DH
 refusal (DH own witness −6.3e-6 at 1.808; scan −2.5e-7 at 1.800, −3.7e-4 at 1.825) and the entry of 37 at ≈ 1/3 of the cost; it is
 the recommended fallback, not the recommendation.
 
@@ -183,55 +175,23 @@ and note it under R-prec. The 1.75 certificate needs no recompute.
 
 ## 5. Measured unit costs (MEASURED; probes/unit.json db19b66b, bessel_big.json e823ed4b, pilot_*.json)
 
-**(a) Arb matrix products, ns per multiply-add** (random full-precision entries, 1 thread):
-
-| prec | 1200×600×1200 | 512×100×512 (the pipeline's block shape at sub = 100) |
-|---|---|---|
-| 672 | 9.38 | 24.5 |
-| 768 | 10.7 | 29.1 |
-| **832** | **11.5** | **32.9** |
-| 896 | 13.1 | 35.4 |
-| 960 | 14.0 | 39.6 |
-
-Y1's probe175 (9.9 ns at 704 bits, 1200×600) is reproduced; the pipeline's own shape is 2.6–2.9× slower per entry, so `sub` (the
-inner dimension) is the lever: ≈ 1/2.9 of the products cost is recoverable by sub ≥ 400 (table memory 400 × 25 456 × ≈ 140 B ≈
-1.4 GB per worker, acceptable).
+[internal operating detail omitted from this copy]
 
 **(b) Bessel tables, y1_bessel.table (c0be512b), exact-midpoint upward recurrence, prec 832 (800 in bessel_big):**
 
-| x | N | P used (bits) | s/node |
-|---|---|---|---|
-| 8367 (Y1's top node) | 11 911 | 12 075 | 0.113 |
-| 9500 / 10 500 / 11 500 / 12 500 | 13 451 … 17 529 | 13 425 … 17 001 | 0.14 / 0.16 / 0.21 / 0.24 |
-| 14 500 / 16 000 / 17 800 | 20 253 / 22 292 / 24 738 | 19 362 / 21 151 / 23 296 | 0.26 / 0.41 / 0.51 |
-| **18 328 (1.86 top node)** | **25 456** | **23 975** | **0.538** (pilot, 100 nodes) |
-| x/2, x/4 of the above | same N | 7177 … 12 741 / 4675 … 5913 | 0.04–0.14 / 0.02–0.03 |
+| x | N | P used (bits) |
+|---|---|---|
+| 8367 (Y1's top node) | 11 911 | 12 075 |
+| 9500 / 10 500 / 11 500 / 12 500 | 13 451 … 17 529 | 13 425 … 17 001 |
+| 14 500 / 16 000 / 17 800 | 20 253 / 22 292 / 24 738 | 19 362 / 21 151 / 23 296 |
+| **18 328 (1.86 top node)** | **25 456** | **23 975** |
+| x/2, x/4 of the above | same N | 7177 … 12 741 / 4675 … 5913 |
 
-Time ∝ N·P; all radii below 2^{-(prec+32)} at the first precision (no retry triggered up to P ≈ 24 000). Mean over the 1.86 node
-set (P predicted per node from the growth sum, calibrated on the top node): **0.283 s/node**. (The `max_rad` fields of
+All radii are below 2^{-(prec+32)} at the first precision (no retry triggered up to P ≈ 24 000). (The `max_rad` fields of
 unit.json/bessel_big.json are my probe's own input-ball radii — one node was built before ctx.prec was raised — not the
-tables'; the diagnostic in the session showed every recurrence radius below float's subnormal range.) Truncated tables: 0.0175 s
-at 6364 orders, 0.0043 s at 2048 orders (x = 18 328).
+tables'; the diagnostic in the session showed every recurrence radius below float's subnormal range.)
 
-**(c) Products in the pipeline (w_prod of y1_fz3 c738692e, prec 832, bs 512, sub 100; l186_pilot.py 627c4279; second anchor: the sub-head run, 1857 CPU-s for 72 304 nodes at m = 1024, bs 256 = 0.0257 s/node, of which ≈ 0.0045 s table and ≈ 0.004 s python, i.e. ≈ 33 ns per entry):** differenced
-over K = 100 and K = 200 top-x nodes at n_sub = 6364 (m = 3182): marginal 0.218 s/node, of which 0.0175 s is the 6364-order
-table, so **0.200 s/node = 39.5 ns per upper-triangle entry** (m²/2 entries), q = 100, including the per-chunk accumulator adds
-and the python entry building. Anchor check: Y1's as-run 1.75 products (20 275 CPU-s, 2 parities × 31 184 nodes, m = 5905,
-672 bits) give 0.325 s/node/parity ≈ 0.04 (table) + 5905²/2 × 16.3 ns. The 1.86 figure is 2.4× that per entry: 1.22× from the
-precision and the rest from the block shape at the larger m (more block pairs per node). The K = 12 pilots
-(pilot_m3182_sub100 etc.) are dominated by per-call fixed costs (serialisation, 6 s per call at m = 3182) and are not used.
-
-**(d) Blocked verified Cholesky (y1_bchol 455375c0) at 832 bits, synthetic SPD:** m = 1024: factor 9.7 s + residual 6.9 s;
-m = 1536: 22.0 s + 17.2 s (m³ law: ratio 2.27 against 3.375 expected, the small-m regime); chol_floor m = 600: 7.14 s against
-probe175's 6.0 s at 704 bits (× 1.19 for 832/704 = 1.18 bits: cost ∝ prec^{1.0–1.35}). Projection uses Y1's as-run large-m
-anchor (m = 5905, 672 bits: factor 615 s, residuals 2 × 280 s, est 80 s) scaled by (m/5905)³ (832/672)^{1.35}.
-
-**(e) Memory:** pilot RSS 3.1 GB at m = 3182 and **11.0 GB at m = 6364**: ≈ 545 B per stored upper-triangle entry (the Arb
-accumulators plus their serialised copy at return), the same density as the 1.75 run (9.1–9.3 GB per worker at m = 5905 →
-530 B). Scaling m²: **45.5 GB per worker and 63 GB main at m = 12 728.**
-
-**(f) Prep (y1_fz3 prep, fixed kernel): 724 CPU-s**, 261 MB (Gauss rules at 960 bits 460 s, the first time; cached since; weights
-265 s). DH prep at 256 bits: 66 s.
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -244,17 +204,17 @@ schur_dh_L1.91.json 1c156d31, 31 terms), prec 256, err 1e-60, n_sub 640 (320 mod
 - **Operator wall (dh_wall.json 36c2b488):** signed DH λ_max ≥ 4.43873089423 (certified Rayleigh, M = 800); Ω_DH(9854) = 8.967
   against λ^DH = 7.284 (for ζ: Ω_ζ(9854) = 7.358 against λ = 7.203, β = 0.061); **β_DH = 1.572 > 0**, A_|b| = 24.37 ≥ λ^DH (D1
   assert passes). So DH passes step C4 at 1.86 as at 1.75; the refusal must come from the head.
-- **Prep (prep.json 922bf316):** 159 panels, 35 360 nodes, quad err 3.3e-67, η 7.3e-147, ‖C_AD‖ 1.14e-236, DD 3.9e-483; 66 CPU-s.
-- **Products:** 2 × 67 CPU-s, head radii **2.7e-64** (against 1e+227 with Y1's kernel).
+- **Prep (prep.json 922bf316):** 159 panels, 35 360 nodes, quad err 3.3e-67, η 7.3e-147, ‖C_AD‖ 1.14e-236, DD 3.9e-483.
+- **Products:** head radii **2.7e-64** (against 1e+227 with Y1's kernel).
 - **Refusal (y1_refuse 2956dc0f; refuse_par0.json 419d597d, refuse_par1.json 8fd070fc):** certified Rayleigh quotients
   **−0.0551037408358065 ± 1.1e-17 (even)** and **−0.0941606738102740 ± 4.2e-17 (odd)**; approximate λ_min −0.0551037408358 /
-  −0.0941606738103; exactly one negative approximate eigenvalue per parity; 23 s each. By interlacing no verified-Cholesky
+  −0.0941606738103; exactly one negative approximate eigenvalue per parity. By interlacing no verified-Cholesky
   certificate exists for DH at these parameters.
 - Reading: W1's float class minima at 1.85 / 1.875 are −3.5e-2 … −4.6e-2 / −0.16 … −0.17 (N 192–320); our R̃^DH values on 320
   modes per parity lie between them and below, as R̃ ≤ Q requires. As in Y1 §13, this is a statement about the pipeline; DH's own
   negativity at 1.86 is W1's (certified from 1.75 on, Y1 §6.1, since Q_L does not depend on L beyond supp g).
 
-So the DH half of a 1.86 rung is already in hand at 250 CPU-s; the whole cost of the rung is the ζ half.
+So the DH half of a 1.86 rung is already in hand; the whole cost of the rung is the ζ half.
 
 ---
 
@@ -279,27 +239,7 @@ certificate; the minimiser lives at t ≲ T* = 259, i.e. Legendre orders ≲ 660
 
 ---
 
-## 8. Full-run projection (COMPUTED from §5; probes/projection.txt 6322ee1c)
-
-Model per parity: products = nodes × (m²/2) × ns; tables = nodes × 0.283 s (× 2 if built per parity, as now); Cholesky =
-(m/5905)³ (832/672)^{1.35} × 1270 s; assembly = (m/5905)² × 103 s; plus prep 724 s and the DH twin 300 s.
-
-| configuration | N_cut | m | nodes | products | tables (per pass) | Cholesky | **total CPU-h** | wall, 8 workers | memory as built (main / worker) | disk |
-|---|---|---|---|---|---|---|---|---|---|---|
-| **1.86 as built** (sub 100, tables per parity) | 25 456 | 12 728 | 72 304 | 128.5 h | 11.4 h | 9.4 h | **150 h** | 20 h | 63 / 45.5 GB | 72 GB |
-| 1.86, sub ≥ 400, tables once | 25 456 | 12 728 | 72 304 | 42.3 h | 5.7 h | 9.4 h | **58 h** | 9.3 h | (restructured §9: ≈ 30 GB) | 72 GB |
-| 1.86, sweep-2 floor (ε 0.08), optimised | 24 544 | 12 272 | 69 713 | 37.9 h | 5.1 h | 8.4 h | **52 h** | 8.3 h | ≈ 28 GB | 67 GB |
-| 1.81 as built (768 bits) | 17 034 | 8517 | 48 382 | 38.5 h | 3.4 h | 2.5 h | **45 h** | 6.1 h | 28 / 20 GB | 32 GB |
-| 1.81 optimised | 17 034 | 8517 | 48 382 | 12.7 h | 1.7 h | 2.5 h | **17–19 h** | 2.9 h | ≈ 14 GB | 32 GB |
-| 1.75 as run (Y1 §13, for scale) | 11 810 | 5905 | 31 184 | 5.6 h | (incl.) | 0.7 h | **7.5 h** | ≈ 2 h | 13.6 / 9.8 GB | 14 GB |
-
-Wall at 8 workers = (products + tables)/8 + the serial factorization per parity (2.3 h at m = 12 728, both parities in parallel)
-+ residual jobs /4 + prep. **The factorization exceeds the 30-min job rule** at m ≥ 8500 and needs a checkpoint per block row
-(the factor loop in y1_bchol is block-sequential, so this is a pickle of L's finished block rows every ≈ 25 min; an engineering
-change, not a mathematical one). Uncertainty: the products anchor (39.5 ns) is measured on the 200 most expensive nodes at
-m = 3182; the sub ≥ 400 rate (13 ns) is the measured 1200×600 shape plus overhead and is NOT measured in the pipeline (a 10-node
-pilot at sub = 400 would pin it; not run, budget). The Bessel mean is from the growth-sum prediction calibrated at the top node
-(±20%). The Cholesky scaling is the m³ law from Y1's own m = 5905 run (±30%).
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -309,22 +249,17 @@ pilot at sub = 400 would pin it; not run, budget). The Bessel mean is from the g
   bs 512** (out/Z186/params.json; the prep.pkl 079b1fb9 is already computed with the fixed kernel and can be reused as is).
 - **sub = 400** (inner dimension of the block products; cuts the dominant term ≈ 2.5–3×).
 - **Block-column split of the products** (the one structural change): each worker owns a contiguous range of block columns J and
-  accumulates only the pairs (I ≤ J) in its range; with 8 column groups × 2 parities the per-worker accumulator is ≈ 45.5/8 ≈
-  6 GB (the groups should be balanced by pair count, not by column count). Tables are computed ONCE per node per worker; to
-  avoid recomputing them per group, either (i) write each node's table to a shared memory-mapped file consumed by all groups
-  (25 456 × 140 B ≈ 3.6 MB per node, ≈ 260 GB for all nodes: too big; so stream in sub-chunks), or (ii) accept one table pass
-  per group (8 × 5.7 h = 46 CPU-h: no). The workable form is (iii): one process per (parity, node-chunk) computes the tables for
-  its sub-chunk and multiplies into ALL column groups, writing each group's partial accumulator to disk at the end of the chunk
-  (disk 2 × 9.3 GB per group pass, sequential), so the accumulator in memory is one group at a time: ≈ 6 GB per worker,
-  tables 1.4 GB. Main assembly then sums the partials per group (as stage_assemble does now, per part). This keeps y1_fz3's
+  accumulates only the pairs (I ≤ J) in its range (the groups should be balanced by pair count, not by column count). Tables
+  are computed ONCE per node per worker; to avoid recomputing them per group, the workable form is one process per (parity, node-chunk) computes the tables for
+  its sub-chunk and multiplies into ALL column groups, writing each group's partial accumulator to disk at the end of the chunk,
+  so the accumulator in memory is one group at a time. Main assembly then sums the partials per group (as stage_assemble does now, per part). This keeps y1_fz3's
   mathematics byte-identical (the same (I, J) block sums in a different order; Arb addition is associative up to ball
   rounding, so the result is a valid enclosure either way) and changes only the bookkeeping.
 - **Cholesky:** as y1_bchol, with a per-block-row checkpoint in `factor` and residual rows split 4 ways (the row ranges tile; the
   assert is already there).
-- **DH twin:** as run here (out/DH186/), ≈ 250 CPU-s; already certified.
-- Expected: ≈ 55–65 CPU-h, ≈ 9–10 h wall at 8 workers, ≈ 30 GB peak (4 × 6 + main 6 while merging), ≈ 70 GB disk.
-- **Fallback L = 1.81** (ε 0.09, b 125, L′ 1.855, λ 6.743…, T♯ 6725, N_cut 17 034, 768 bits): ≈ 17–19 CPU-h optimised, 45 as
-  built; fits 2 workers as built (28 + 2 × 20 GB) when REC-1's run leaves ≈ 60 GB free.
+- **DH twin:** as run here (out/DH186/); already certified.
+- [internal operating detail omitted from this copy]
+- **Fallback L = 1.81** (ε 0.09, b 125, L′ 1.855, λ 6.743…, T♯ 6725, N_cut 17 034, 768 bits): a smaller head (N_cut 17 034 against 25 456).
 
 ---
 
@@ -333,14 +268,13 @@ pilot at sub = 400 would pin it; not run, budget). The Bessel mean is from the g
 1. **The kernel defect (§4) is in Y1's shipped y1_kb.** Any Y1-pipeline run with σ′(T♯ + T) ≳ 300 without the fix produces
    uncertifiable heads (the DH twin here, out/DH186_oldkernel_VOID) or widened ζ balls. The fix must be reviewed (bb) before a
    full run; it is two lines plus the identity ₀F₁(;3/2;y) = sinh(2√y)/(2√y).
-2. **Memory as built is infeasible** (63 + 45 GB per worker). The block-column split (§9) is new code on the products stage and
+2. **Memory as built is infeasible** at m = 12 728 per parity. The block-column split (§9) is new code on the products stage and
    needs its own validation at a small L (byte-identical head against the as-built path at 1.15 or 1.495, as Y1 did in §13.2).
-3. **The 30-min job rule** is broken by the factorization (2.3 h serial at m = 12 728) unless checkpointed.
-4. **The products anchor** is 2.4× worse per entry than Y1's 1.75 as-run rate; if the true full-m rate at sub = 400 is nearer
-   Y1's 16 ns the cost falls to ≈ 50 CPU-h, if the shape penalty persists it stays ≈ 130. A 10-node pilot at sub = 400 and m =
-   12 728 with the split code would pin it (not run: memory and budget).
+3. **The factorization** at m = 12 728 is serial and needs checkpointing.
+4. **The products anchor** is 2.4× worse per entry than Y1's 1.75 as-run rate; whether the shape penalty persists at sub = 400
+   is not measured. A 10-node pilot at sub = 400 and m = 12 728 with the split code would pin it (not run).
 5. **Bessel precision** at x = 18 328 is P ≈ 24 000 bits with no retry; the ball growth prediction held at every probed x ≤
-   18 328 (zero retries), but the tables are 11 CPU-h as built and should be computed once per node, not per parity.
+   18 328 (zero retries), but the tables should be computed once per node, not per parity.
 6. **The floor** could be below 1e-212 if the Zhu-law drift accelerates; then 832 bits leave < 20 orders of headroom and the
    run should use 896 bits (+14% products). The sub-head λ̂ (§7) settles this before any products are run.
 7. **Scope.** A 1.86 rung is one more finite fragment; it does not change the status of any RH-facing claim, and the lead's
@@ -361,11 +295,11 @@ pilot at sub = 400 would pin it; not run, budget). The Bessel mean is from the g
 | R-prec | the defect of §4 found, fixed, validated; the Bessel retry loop never triggered; `max_rad` artefact in my probes explained (§5b) |
 | R-asrun | code in L186/scripts (md5s §12); every output directory has params.json, logs, DONE files; VOID directories carry VOID.txt |
 | R-label | the DH refusal is CERTIFIED (pipeline statement); the floor estimate, the design and the projection are COMPUTED; timings MEASURED |
-| process | live-copy checks (`ps -axo pid,command \| grep`) before every launch; ≤ 4 processes; every job < 30 min (longest: prep 12 min, sub-head workers ≈ 20 min); BLAS pinned; peak RSS 11.0 GB in one pilot (K = 12 at m = 6364, 55 s; the others ≤ 3.3 GB) |
+| [internal operating detail omitted from this copy] |
 
 ---
 
-## 12. Files, md5s (first 8), CPU
+## 12. Files, md5s (first 8)
 
 **Scripts (L186/scripts/):** y1_kb.py **9a9e6b3c** (fixed copy; Y1's is 808628e6), y1_fz3.py c738692e, y1_bchol.py 455375c0,
 y1_bessel.py c0be512b, y1_refuse.py 2956dc0f, y1_schur_dh.py 807c13a5, y1_dh_wall.py 3b08bd1c, x1copy/x1_schur_iter.py
@@ -379,17 +313,14 @@ kb_overlap_detail_v2.txt 4607edc2, pilot_m3182_K100.json b38ea3ed, pilot_m3182_K
 e5fcc239, pilot_m6364_sub100.json 46ee421c, pilot_m6364_sub200.json f409c0f0, projection.txt 6322ee1c.
 
 **ζ prep (out/Z186/):** params.json 20e074b4, prep.json 42736bdf, prep.pkl 079b1fb9 (72 304 nodes, reusable). Sub-head:
-out/Z186sub/ prod_par0.json d15d33ef (m = 1024, 72 304 nodes, head radius 1.45e-238, 1857 CPU-s), est_par0.json 21a158db,
-head_par0.pkl 0312ca42. VOID: out/Z186_oldkernel_VOID/ (killed at 16.5 min).
+out/Z186sub/ prod_par0.json d15d33ef (m = 1024, 72 304 nodes, head radius 1.45e-238), est_par0.json 21a158db,
+head_par0.pkl 0312ca42. VOID: out/Z186_oldkernel_VOID/ (killed).
 
 **DH twin (out/DH186/):** params.json 5641dc9f, prep.json 922bf316, refuse_par0.json 419d597d, refuse_par1.json 8fd070fc,
 dh_wall.json 36c2b488, schur_dh_L1.91.json 1c156d31, prod_par0.json 52bb67b8, prod_par1.json f550d997. VOID:
 out/DH186_oldkernel_VOID/ (head radii 1e+227).
 
-**CPU (MEASURED, user seconds from /usr/bin/time -l and the scripts' own timers):** Schur bounds 39 + 19 (DH); design sweeps 332 +
-315; unit probe 144; Bessel probe 2; kernel probes ≈ 30; ζ prep 722 (+ ≈ 990 for the VOID old-kernel prep, killed); DH chain
-≈ 250 (+ 360 VOID); pilots 19 + 53 + 53 + 82 + 158; sub-head even parity 1847 (2 workers) + est 14.
-Sub-head as measured: products 1847 user-s (931 s wall, 2 workers, 765 MB), est 14 s. **Total ≈ 5 500 CPU-s ≈ 1.5 CPU-h** (cap 2). Peak RSS 11.0 GB (one 55-s pilot); every other process ≤ 3.3 GB.
+[internal operating detail omitted from this copy]
 
 conjecture1_proved = False.
 
@@ -407,6 +338,5 @@ conjecture1_proved = False.
 - **(b) DH refused at 1.86, CERTIFIED and robust:** Rayleigh −0.0551037408358065 ± 1.1e-17 (even) and
   −0.0941606738102740 ± 4.2e-17 (odd); head radius 2.7e-64; β_DH 1.572 > 0.
 - **(c) Design ✓.** λ(1.91) is Arb-certified and rounded up; T_op now binds; the 2e-211 floor is COMPUTED.
-- **(d) Projection plausible:** 150 CPU-h as built, 55–65 CPU-h optimised. As-built memory is infeasible, so the full run
-  needs the block-column split and Cholesky checkpointing. The 1.81 fallback (~17–19 CPU-h) is offered alongside. The user
-  decides.
+- **(d) Projection plausible.** As-built memory is infeasible at m = 12 728, so the full run
+  needs the block-column split and Cholesky checkpointing. The 1.81 fallback is offered alongside.

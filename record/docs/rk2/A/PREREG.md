@@ -66,5 +66,5 @@ predicted (α): A0's laws conclude nothing about a real zero β₁.
 
 ## 4. Labels, compute, outputs
 PROVED / CITED-READ (HSW at arXiv) / CITED-RECORD / CERTIFIED (python-flint 0.9.0, [local venv]) / COMPUTED.
-OPENBLAS/OMP/MKL = 1, ≤ 4 workers, ≤ 6 CPU-h, outputs < 50 MB in rk2/A/. Scripts: a0_law.py (T-C, T-G, T-O grids),
+Outputs in rk2/A/. Scripts: a0_law.py (T-C, T-G, T-O grids),
 a0_eval.py (prime-side R(g) evaluator; FC2/FC4/FC5), a0_fc3.py (EP5/DH). Any change of plan goes in PREREG_AMEND.md first.

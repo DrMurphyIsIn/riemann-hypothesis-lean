@@ -148,7 +148,7 @@ measurement.
 ## Reproduce
 
 ```
-cd gate7/stars; PY=[local engine dir]/venv/bin/python; export RAYON_NUM_THREADS=1
+cd gate7/stars; PY=python
 $PY t_validate.py; $PY t_validate2.py; $PY t_zerosum.py
 $PY task5_lift.py zeta "0.5:4:6,0.625:4:6,0.75:4:6,0.875:4:6,1:4:6,0.75:6:6,1:8:6"     # A2, A3
 $PY task5b_lift_complement.py 0 1 2 3 4 5 6 7; $PY task5c_perturb.py                     # A4, A5

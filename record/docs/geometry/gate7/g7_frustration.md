@@ -142,9 +142,9 @@ that sees σ = ½ would be U(1)-valued and global in γ, which restates the expl
 ## Reproduce
 
 ```
-cd gate7/frustration; PY=[local engine dir]/venv/bin/python
+cd gate7/frustration; PY=python
 $PY t_validate.py 1.0 16                  # genuine L-functions positive; arch patches sane
-$PY weil_scan.py 16 0.4 2.0 0.1           # Q2 table (out/weil_scan_K16_0.4_2.0.json), ~12 min
+$PY weil_scan.py 16 0.4 2.0 0.1           # Q2 table (out/weil_scan_K16_0.4_2.0.json)
 $PY frust.py 0.125 0.5 2.0 0.25 30        # Q1 tables (out/frust_h0.125_0.5_2.0.json)
 $PY decomp.py 16                          # mass / Laplacian split (out/decomp_K16.json)
 ```

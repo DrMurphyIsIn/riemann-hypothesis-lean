@@ -1,6 +1,6 @@
 # Cross-check: the DH census at Zenodo 21910255 against our certified DH data
 
-2026-10-15. WALL-6 side task, lead: session e4. All AI work, one agent, one session; nothing here has been audited.
+2026-10-15. WALL-6 side task, for the lead. All AI work, one agent, one session; nothing here has been audited.
 **conjecture1_proved = False. This is not progress on RH.** It is a data cross-check between two independent
 enumerations of the zeros of one fixed function.
 
@@ -227,7 +227,7 @@ specimen: sigma +- 0.002). Every box lies strictly right of Re s = 1/2, so the F
 | ours, missing from theirs | 0.572406183 | 9133.167224 | same | ARB winding 1 |
 | ours, missing from theirs | 0.787504300 | 9568.339809 | same | ARB winding 1 |
 
-15/15 certified; 1 to 24 s each (the near-line specimen is the slow one: thin box, many bisections). So: ten of
+15/15 certified (the near-line specimen needs a thin box and many bisections). So: ten of
 The package's zeros above 2000 are real (nine CSV rows and the memo's record near-line pair), the near-line specimen
 exists but **is not in the published catalogue** (the CSV's smallest sigma is 0.50615 at t = 5861.53; the memo's
 3.5x record is 0.50456), and the five zeros from our wall1/C list that their census lacks are real too.
@@ -245,7 +245,7 @@ than 0.07 in t, so boxes are disjoint and each excludes its neighbours.
 **Result (ARB; totals checked independently by bb and by this agent from the JSONL, agreeing on every number):**
 
 - **1,148 rows, 1,148 CERTIFIED, 0 refused**, every winding 1 at prec 96 and again at prec 144 with a different
-  initial subdivision; t from 2007.919 to **19982.673**; 3,326 s total, slowest box 16.8 s.
+  initial subdivision; t from 2007.919 to **19982.673**.
 - **Every box has re0 > 1/2** (minimum re0 = 0.50005, for the row at sigma 0.50615): every certified zero is
   strictly OFF the line, and the FE partner is excluded by construction.
 - **The t-intervals of the boxes are pairwise disjoint**, so the run certifies **1,148 DISTINCT zeros**, one per row.

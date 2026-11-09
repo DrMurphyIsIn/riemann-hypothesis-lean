@@ -72,7 +72,7 @@ No emitter accepted a statement that is false for a fake.
 - **FK5:** no function-field emitter exists, so it was not run.
 
 ## 4. Kernel
-examples/wall2_fakes/lean/Ramification.lean, core Lean, checks in 6 s.
+examples/wall2_fakes/lean/Ramification.lean, core Lean.
 - For Q(i), Q(√5), Q(∛2), Q(ζ5) and each p < 30, `decide` checks the factorisation mod p, the irreducibility of each
   factor, Σ e f = n, and "ramified iff p | disc".
 - Dedekind–Kummer and disc = d_K are CITED, not checked.
@@ -93,7 +93,7 @@ arb_dh.winding_number / certify_offline_zero, the DEFAULT winding_box_zero backe
 ## Lead's notes on this addendum
 - **§D is superseded.** bb's review ([auditor's tree]/review_baez_duarte/) found the old variant WRONG, not merely
   unsupported: d²_N ≥ 1/2 − (ln 2)² ≈ 0.019547 for every N. The fix is PR #739 (Bagchi's g_k family), which the
-  auditor has cleared and which awaits the user.
+  auditor has cleared.
 - **§A labels.** "ARB-CANDIDATE (soundness audit pending)" applies to the arb_fakes certificates. bb's winding audit has
   since judged arb_fakes SOUND, apart from the pole guard, which is being added.
 

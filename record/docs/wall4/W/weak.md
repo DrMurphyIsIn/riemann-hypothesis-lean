@@ -1,6 +1,6 @@
 # WALL-4 / W: calibrating the weak target from the "no" side
 
-2026-10-15. Track W of WALL-4 (lead: session e4). AI work by one agent, same-session, **unreviewed**. Not progress on
+2026-10-15. Track W of WALL-4 (lead). AI work by one agent, same-session, **unreviewed**. Not progress on
 RH. **conjecture1_proved = False.**
 
 **Verdict: GO.** There are objects with an off-line zero whose recurrence near that zero is bounded (so sub-polynomial),
@@ -702,7 +702,7 @@ All scans:
 - use H's `beurling.BZ`, seed 20261014, with r = 0.04 and 64-point circles;
 - use a 16-point prefilter, whose sup is a lower bound for the 64-point sup, and a 64-point recheck;
 - use a τ grid, so the measure is estimated as (#hits)·dt;
-- were single-threaded, with at most 2 processes.
+- [internal operating detail omitted from this copy]
 
 A grid can miss recurrence intervals shorter than dt. For the zero discs this does not matter, because W1 is the
 theorem and the scan is only a sanity check.
@@ -848,7 +848,7 @@ argument for recurrence near a hypothetical ζ-zero is circular, by W3 + density
 - `refs/0707.2332.{pdf,txt}`: Risager, Selberg's small eigenvalue conjecture and residual eigenvalues (CITED-READ,
   Remark 1.2 and §1).
 
-Run (BLAS pinned to 1 thread inside the scripts; venv `wall2/T/venv/bin/python`):
+Run:
 ```
 python w_scan.py 1e5 0 2000 0.02 X1e5_ctrl 0.85,14.134725141734694 0.85,30 0.85,50 0.75,40
 python w_scan.py 1e6 400 4000 0.04 X1e6_zero 0.85,14.134725141734694

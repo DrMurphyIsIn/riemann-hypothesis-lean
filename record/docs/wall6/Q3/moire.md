@@ -1,6 +1,6 @@
 # WALL-6 / Q3: moiré, the correlation fringes of zeros and primes
 
-2026-10-15. Track Q3 of WALL-6 (lead: session e4). All AI work by one agent in one session.
+2026-10-15. Track Q3 of WALL-6 (lead). All AI work by one agent in one session.
 - **Reviewed** by bb (AI review): `[auditor's tree]/review_wall6_Q3/REVIEW_wall6_Q3_2026-10-15.md`.
 - All of bb's corrections are applied; see "Review applied (bb)" at the end. The verdict NO stands.
 - One claim was WRONG and is withdrawn (§3.3). The factorisation reading of task (a) is withdrawn (§1.3).
@@ -798,7 +798,7 @@ The others are taken: Q2 has KT38–42, Q1 KT43 and Q4 KT44–47.
     L_ψ statistics;
   - `q3_rigidity.py`: number variance and R2 oscillation;
   - `q3_extra.py`: hole against β, off-line fractions, spacing references;
-  - `q3_plots.py`: figures; run with /usr/bin/python3, because the T venv has no matplotlib.
+  - `q3_plots.py`: figures (needs matplotlib).
   - Second pass:
     - `q3e_zeta_gaps.py`: ζ gap floor to n = 10⁹ via python-flint;
     - `q3f_bilayer.py`: DH = a(Z_χ − Z_χ̄), layers cached in `out/q3f_layers.npz`;
@@ -815,8 +815,7 @@ The others are taken: Q2 has KT38–42, Q1 KT43 and Q4 KT44–47.
   - Bogomolny et al., arXiv:math/0602270;
   - Goldston, arXiv:math/0412313.
   - Bombieri–Hejhal (Duke 1995) is paywalled and was not read.
-- Machine: BLAS pinned to 1 thread, at most 2 heavy processes, swap stayed at 0.25 MB. No Lean, no git writes. The
-  telperion json was read with `git show`, read-only.
+- [internal operating detail omitted from this copy]
 
 ## Review applied (bb)
 

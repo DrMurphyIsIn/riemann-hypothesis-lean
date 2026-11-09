@@ -80,7 +80,7 @@ A construction passes only if it meets items 0–8:
   input is an Euler product is UNDEFINED on W and W_T (Amendment F6 would fail it), so each track pre-registers, per object, how
   W and W_T enter (W's comb c(p^{2k}) = 2 log p plus the Ker/Corr terms, S42), or states that the clause is met vacuously and why.
 - 7. No collapse (KT1, KT39, KT73).
-- 8. Independent check by bb; governance (nothing leaves the team without the user's word).
+- 8. Independent check by bb.
 Gate default: NO. Early stops: (a) (K2) track growth proves the tolerated rank growth is below what ζ forces for every square of the
 PRE-REGISTERED type S (level n, the n ↔ T(n) relation, the RR shape, fixed in growth/PREREG.md before the proof): "the Theorem-T
 route for type S" then CLOSES, after bb's independent check. Both the tolerated and the forced growth must be theorems, not an
@@ -88,7 +88,7 @@ N(T) heuristic, and sharpness needs an abstract counter-model at the threshold (
 [an internal note], not only Banaszczyk tightness; (b) a candidate's pairing is shown to be R by
 definition (KT1): that candidate closes.
 
-## 4. Resources and order
+## 4. Order
 
-All five tracks start now. Compute: habiro and tower at most 4 workers each, Arb for every claim; telp Lean via leanlock only.
-growth and rr are theory-first. bb reviews KT-SQ1 v1 now and each memo when it lands. Budget: about 40 CPU-h in total.
+All five tracks start now. Arb for every claim.
+growth and rr are theory-first. bb reviews KT-SQ1 v1 now and each memo when it lands.

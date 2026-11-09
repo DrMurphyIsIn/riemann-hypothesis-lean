@@ -47,7 +47,7 @@ source = "bridge/gates/gate0.md §Net requirement added by BRIDGE"
 
 [[evidence]]
 path = "bridge/B1/theta_square.md"
-md5_published = "0d950e5da65b08a9b13593dc95e55388"
+md5_published = "321cb14b9155e4607aa3c94dfa1aa1f9"
 md5_original = "ccf9210df68f017d4fe1fc5a79db5999"
 
 [[evidence]]
@@ -57,7 +57,7 @@ md5_original = "5a7a3b78d9260d058bb4c9cfab17cba7"
 
 [[evidence]]
 path = "bridge/PLAN.md"
-md5_published = "9b30085b4c39b2f9806f630d807164d9"
+md5_published = "eef25c783e6e8dfdfb0e260c48bc0702"
 md5_original = "a3ea5b3b257102883aa9a344167febad"
 
 [[evidence]]

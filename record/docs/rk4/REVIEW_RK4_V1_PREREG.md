@@ -38,7 +38,7 @@ the STOP report and the memo. conjecture1_proved = False.
   - So the classical constant degrades at most polynomially in k. The window law's Q^{−k} is classically dominated, as registered.
   - This is a SKETCH, FROM MEMORY on Titchmarsh §14, like Ruling 1. The track should reach PROVED-sketch level or say it did not.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## V-5 (2026-11-07; the lead's early question on M0's STOP): is the law with "no middle-field companions" classically dominated?
 

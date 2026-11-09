@@ -89,7 +89,7 @@ zero. conjecture1_proved = False.
 
 The barrier is not conditional on extremality. The proposed CORE sentence is fit after N-1.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO rev 3 156092d7 (pre-edit copy MEMO_52977570.md verified); PASS
 

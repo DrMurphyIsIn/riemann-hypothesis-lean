@@ -6,10 +6,7 @@
 - a positive mindset; a workaround for every obstruction; Telperion; combine routes;
 - the reassortment rule;
 - the soundness checklist, including R-ball, R-dir, R-tail and R-split;
-- each agent reports ONCE, ≤ 15 lines; bb sends ≤ 8 lines;
-- never edit [local path].
-
-Compute: once REC-1 has finished, ≤ 4 workers each.
+- [internal operating detail omitted from this copy]
 
 ## Targets
 - **W1 ★, the visibility-length law (a quantitative Weil criterion).**
@@ -22,12 +19,12 @@ Compute: once REC-1 has finished, ≤ 4 workers each.
     - Z2's Beurling–Selberg constant and HSW/MTY envelope;
     - Y2/Z0 T2's lower bound.
   - Calibrate on DH's certified onsets and on Z2's E-iso η* = 0.1522 at 10¹³.
-  - **The lead runs W1 now, because the agents are rate-limited until 11-04 15:00.**
+  - [internal operating detail omitted from this copy]
 - **W2, unconditional Λ_χ < 9/32 for every conductor.**
   - Z3-B's barrier (B), certified per character with Telperion Arb winding boxes, for m ≤ 4·10⁵.
   - Z3-U for m ≥ 9.5·10⁶.
   - The middle range, via the floor's corner slack (Z3-B2) and H-B's derivative kernel (Z3-B3).
-  - Results go to the lead for a v2.1. No publication.
+  - Results go to the lead for a v2.1.
 - **W3, Lean for the inertia staircase.**
   - Port RHLinalg to v4.35 (Telperion).
   - Chunk psd_form/psdfast for n ≥ 32; Z1's n=32 build failed on recursion depth and heartbeats.
@@ -47,4 +44,4 @@ Compute: once REC-1 has finished, ≤ 4 workers each.
   - Build Z5's missing pairing from CCM prolate/Loewner structure. Read Krein–Langer at source, since Z5 cited it FROM MEMORY.
   - Bring in converse theorems with poles (Z0 §6) and B135, the mixed datum.
   - Calibrate on the zoo.
-- **W0, synthesis.** Matrix v4; carry Z0's CORE drafts v3 through bb to the user; rank wave 7.
+- **W0, synthesis.** Matrix v4; carry Z0's CORE drafts v3 through bb's review; rank wave 7.

@@ -118,10 +118,7 @@ Labels:
    - **L_K:**
      - R: 2.75–3.375; C: 2.5–3.125; G: 2.375–3.0. The prediction [2.25, 4.25] is a HIT.
      - S: 21/43 at 2.0 and 22/43 at 2.25, against the predicted "2.0 in ≥ 90%": a MISS.
-7. **Cost: about 3.05 CPU-h of 12.**
-   - Cells: 9 123 CPU-s logged. The A1d reruns took 172 s of their 0.5 CPU-h cap.
-   - Planning, not logged per cell: about 0.5 h.
-   - Disk: 66 MB. No process is running.
+7. **Cost:** within the registered budget, including the A1d reruns' cap.
 
 ## 1. Controls (CERTIFIED; run before every deciding cell)
 
@@ -312,7 +309,7 @@ The odd floors at factor 0.5 (8.2–9.0) sit far below the even floors (12.1–1
 | 4 | Theorem D's law values are used as A0 proved them, under (Iso_K). Not re-derived. |
 | 5 | EP5 refused above L*. F_t refused (odd sector). rk1 replay. K4 everywhere. |
 | 6 | Nothing claimed beyond per-field windows, so consistent with Siegel / DH / CI. |
-| 7 | bb: PASS (CONFIRMED), REVIEW_A1_FINAL edb5554a. Nothing leaves the team without the user's word. |
+| 7 | bb: PASS (CONFIRMED), REVIEW_A1_FINAL edb5554a. |
 
 **Gate: NO.** The recordable findings below are CERTIFIED and per field. They rest on the windows, T1/T1-O, K4 and T3; the T2 margin verdicts are NOT
 ROBUST and are not record-facing (bb R-2).

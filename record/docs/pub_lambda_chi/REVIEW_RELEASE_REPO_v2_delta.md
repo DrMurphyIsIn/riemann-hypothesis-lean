@@ -134,7 +134,7 @@ trace of the UUID remains:
 The substitution is
 `sed 's|[scratch directory]|$SCRATCH|g'`.
 
-Whether to publish the raw path instead is the user's call. bb recommends the normalized copies.
+bb recommends the normalized copies over the raw path.
 
 ## Not checked
 

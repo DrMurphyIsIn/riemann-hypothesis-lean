@@ -29,7 +29,7 @@
 
 ### R-2 (temp dir) ✓
 
-- **`copy_space_problem`** refuses before copying when the temp dir's filesystem cannot hold the closure plus a 1 GiB margin. Where it
+- **`copy_space_problem`** refuses before copying when the temp dir's filesystem cannot hold the closure plus a safety margin. Where it
   can, it names the filesystem type (from /proc/self/mounts). It is tested with a mocked disk_usage.
 - **`--olean-dir`.** It is passed for each package the trusted env does not supply (_ENV_PACKAGES = Mathlib and its eight deps).
   - This is harmless for islands whose closure does not import those packages: the closure digest is over files actually read.
@@ -37,11 +37,11 @@
 
 ### Nits (not blocking)
 
-- **N-1 (docs).** Comparator's own export temp file (5–15 GB for weil) also goes to TMPDIR. ISLANDS.md's R-2 bullet covers only the
+- **N-1 (docs).** Comparator's own export temp file also goes to TMPDIR. ISLANDS.md's R-2 bullet covers only the
   replay copy. Add one line: point TMPDIR at disk for the Comparator step as well.
 - **N-2.** When the copy FITS but the filesystem is tmpfs, it lands in RAM, next to a replay that may get `--memory-mb MemTotal − 4096`.
   Log a warning when `_fs_type` is tmpfs, even on success.
-- **N-3 (cost).** The snapshot hashes every package build dir, including Mathlib (~6 GB) and, for weil, Stacks (~15 GB), twice.
+- **N-3 (cost).** The snapshot hashes every package build dir, including Mathlib and, for weil, Stacks, twice.
   Correct, but say so in the docs.
 
 ### E-1 (evidence): reconcile the Lean count
@@ -57,4 +57,4 @@
 
 **After E-1:** merge step6-overlay into step6-islands, rebase over 4a82d3f/5d039c2, then bb's whole-branch review, as planned.
 
-AI review by bb, NOT an operator read-back. Nothing is pushed or published without the user's word.
+AI review by bb, NOT an operator read-back.

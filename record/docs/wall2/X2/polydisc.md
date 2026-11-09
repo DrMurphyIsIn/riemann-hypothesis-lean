@@ -585,7 +585,7 @@ kernels k_{ρ_i}(s) = 1/(s + ρ̄_i − 1). For any fixed vector v,
 
 uniformly in N, in both the Bagchi and the plain variant.
 
-Script `bd_floor_arb.py`, run in track T's venv. Each zero from WALL-1/C is enclosed in a box of half-width 10⁻⁹
+Script `bd_floor_arb.py`, run in track T's environment. Each zero from WALL-1/C is enclosed in a box of half-width 10⁻⁹
 that `telperion.arb_fakes.certify_zero_box` certifies to contain exactly one zero (segment-enclosure winding,
 rechecked at 1.5× precision). The quotient is then evaluated in Arb with the zeros as balls covering the boxes.
 Sidecars: `out/bd_floor_{EP5_T100,EPQ2_T100,DH_T1000}.cert.json`.

@@ -1,7 +1,7 @@
 # REVIEW_X1_S1517: bb's review of X1 §15–§17 (R0, R1, F1–F3, the R2 certificate at L = 1.15 after the λ_max fix, the upper bounds)
 
 2026-10-31. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. I made one re-run: a copy of X1's as-run code in
-bb's scratch directory, output to the scratch directory, 4 workers, BLAS = 1, 326 CPU-s. No X1 file was written.
+bb's scratch directory, output to the scratch directory. No X1 file was written.
 
 **Object.**
 - X1/memo.md **86d6801dae3a130b5ff9f4dc39013689** (1437 lines), §15 (:1091), §16 (:1217, VOID banner) and §17 (:1359).
@@ -27,8 +27,7 @@ bb's scratch directory, output to the scratch directory, 4 workers, BLAS = 1, 32
 
 **What this supports, subject to R-a and N-r.** The claim is: "a full-class certified window at L = 1.15: past Liu's 17/16, and past
 H's indefiniteness (W1 certified H indefinite at 1.129493), with ζ certified positive and H certified negative at the same L". It is
-banking, since it uses RH to 11 000 (kernel) and FLINT zero positions. "First" is relative to the literature read in §13.3. Release is
-the user's call.
+banking, since it uses RH to 11 000 (kernel) and FLINT zero positions. "First" is relative to the literature read in §13.3.
 
 ## 1. λ_max strings (PASS)
 
@@ -47,12 +46,12 @@ the user's call.
 
 ## 2. R2 fixed (PASS, reproduced)
 
-- **Re-run** (scratch directory x1R2/, as-run x1_pilot.py 33baaad5 plus lib and geom, params 4d605019, 4 workers):
+- **Re-run** (scratch directory x1R2/, as-run x1_pilot.py 33baaad5 plus lib and geom, params 4d605019):
   - even ≥ 1.4125375446227544e−43, odd ≥ 7.079457843841379e−40, full class ≥ 1.4125375446140461e−43;
   - **identical to 5f3a64dd**;
   - 66 of 68 non-timing fields are identical. The two that differ are the Lommel-against-quadrature diagnostic diffs (about 1e−233),
-    which depend on how the panels are split across 4 against 8 workers;
-  - result md5 7739efd8, 326 CPU-s.
+    which depend on how the panels are split across workers;
+  - result md5 7739efd8.
 - **The 80-point disk remainder** (w_quad).
   - Per panel of half-length h: 4h·e^{8h}·4^{−2·gl}/(3/4), with |j_n(z)|² ≤ e^{2|Im z|} on the disk of radius 4h (Poisson).
   - The Bernstein ellipse E₄ of the panel has semi-axes 2.125h and 1.875h, so it lies inside that disk.

@@ -7,7 +7,7 @@ read-back. conjecture1_proved = False; this is not RH work.
 - **The interface is unchanged.** bb recomputed the md5s: Hypotheses 0c121288, Defs 576ea707, Glue 66f3d043, and the challenge
   c162eee6.
 - **What bb read:** the four DONE files (E2, E3a, E3c, E4) in full, and the key statements and proofs named below, at their source.
-- **The Lean** was compiled under leanlock in elem/lean, where every relevant .olean is newer than its source.
+- **The Lean** was compiled in elem/lean, where every relevant .olean is newer than its source.
 - **Evidence.** In [auditor's tree]/review_cn1/elem/wave2/, with md5s:
 
   | file | md5 |

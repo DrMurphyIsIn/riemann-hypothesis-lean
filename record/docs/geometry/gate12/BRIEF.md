@@ -15,5 +15,4 @@ g11_spectral_foliation.md (G4 open: band must come from extending the x_∞ fixe
 Gate-10 lesson: anything reproducing Weil's form or a twist-average is a restatement.
 
 ## Rules
-Verify citations (arXiv listings / full text); mark memory-only. Pin BLAS threads to 1; no orphan processes. No Lean, no repo
-edits; the internal tree and [local path] auditor's tree read-only (a Theorem N referee is running in referee/thmN; do not touch).
+Verify citations (arXiv listings / full text); mark memory-only. No Lean.

@@ -115,7 +115,7 @@ and nothing is excluded.
    - Frame (B)'s detector kernel (π/2η)cot(π(s − ρ)/2η) is positive on EVERY zero to the left of s, so it drops them all and uses
      growth at one point only. This is Theorem M-X's dichotomy with growth in place of Hadamard: zero-dropping costs scale, and the
      scale with growth is Φ(T), not log log T.
-8. **Cost:** about 20 CPU-s in total, single process, < 100 MB. No process left running. 44 GB free.
+8. **Cost:** far inside the registered budget.
 
 ---
 
@@ -488,4 +488,4 @@ VK is recovered only in frame (B) at scale Φ(T)."
   034139f9 / .json d5857740; dh.out 92bd8287 / .json 2a870d89; band.out d55ac4c6 / .json 7b5203bd; qtest.out 47de7602 / .json f5c4c417;
   m0_libtest.out 540a13c3; DONE files for each stage. The rev-1 outputs of side, comp, long and band are kept in out/rev1/ (computed with the
   wrong I_s; VOID per bb).
-- Environment: python-flint 0.9.0, prec 160, BLAS/OMP/MKL threads 1, a single process. Total about 20 CPU-s. No process left running.
+- Environment: python-flint 0.9.0, prec 160.

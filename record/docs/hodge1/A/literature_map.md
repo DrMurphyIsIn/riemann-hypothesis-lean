@@ -6,7 +6,7 @@
 `conjecture1_proved = False`. This file is a literature map plus derivations. It is not a proof. Tags:
 PROVED (argument given here), VERIFIED-TEXT (I read the statement in the source), UNVERIFIED (abstract,
 figure, or garbled extraction only), CONJECTURED. The small numbers here come from `lit_numbers.py`, with
-output in `lit_numbers.out`. The PDFs were read via pdftotext in the session scratch directory.
+output in `lit_numbers.out`. The PDFs were read via pdftotext.
 
 **Answer in one paragraph.** No published argument gives Weil positivity past 2L = log 2 by a
 non-numerical method. Every result past that point is a certified computation: our KWin2, Zhu

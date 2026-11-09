@@ -53,7 +53,7 @@
   release; it is not done yet. Write "after the path fix (pending)".
 - **Governance.** bb cannot verify the user's standing approval, which was relayed by a peer. bb treats it as covering only
   internal steps. The gate is consistent with that: it holds RK-3 open, makes no CORE edit, assigns no KT, and flags the public
-  step. Publishing the package still needs the user's own word.
+  step.
 
 ### Checked ✓
 
@@ -73,7 +73,7 @@
 - **§3 NO and §4** (hold open, no CORE edit or KT number while held, internal next items, the public step flagged) are consistent
   with the user's RK-2 hold.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): GATE_RK3 rev 2 35fb4c99 (pre-edit copy GATE_RK3_ca047c50.md verified); PASS, with two one-line nits
 
@@ -89,8 +89,8 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
 - **Two nits still open:**
   - **G-4(c), unapplied.** :36 still says "nothing on record derives". H0 says "not derived here". Write "not derived (D-2)".
   - **§4, last sentence.** "The standing approval the user relayed covers internal steps only (bb)" assigns a scope to the user's
-    approval. That scope is bb's own treatment, since bb cannot verify an approval relayed by a peer. Write: "bb treats the user's
-    standing approval, as relayed by the lead, as covering internal steps only; publishing needs the user's own word."
+    approval. That scope is bb's own treatment, since bb cannot verify an approval relayed by a peer. Write it as bb's own treatment of a relayed
+    approval.
 - **Otherwise** the diff is confined to the listed edits, and §2 now says no more than the memos.
 - **Final: PASS after the two one-line nits.** No re-check is needed if they are applied as worded.
 

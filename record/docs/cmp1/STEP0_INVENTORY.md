@@ -58,7 +58,5 @@ previous contributions" than the PLAN v2 framing ("nobody has done it systematic
    independently; then put it in the normal form. Verification is our main contribution; each sub-row's status is one of
    REPRODUCED / DISCREPANCY / NOT REPRODUCIBLE (artefact missing).
 3. New extractions only for section B's gaps.
-4. **Discrepancies in others' work** go to the user first. Any contact with an author is the user's decision and in the user's
-   own words, in the collaborative spirit (Tao: "build upon previous contributions ... with appropriate attribution").
-   Nothing is posted that corrects someone in public without the user's word.
+4. **Discrepancies in others' work** are reported internally first, in the collaborative spirit (Tao: "build upon previous contributions ... with appropriate attribution").
 5. Rows A and H (ours) stay the calibration.

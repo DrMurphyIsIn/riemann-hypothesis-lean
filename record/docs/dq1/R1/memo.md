@@ -8,7 +8,7 @@ here is progress on RH.**
 - **CITED-SECOND:** read only as quoted by a paper that was CITED-READ.
 - **FROM MEMORY:** never load-bearing.
 - **PROVED-here:** an elementary argument written in this memo. It has not been reviewed.
-- **COMPUTED:** mpmath at 30–60 digits, single core, not Arb-certified. The scripts are in `R1/scripts/`, with outputs in `*.out`.
+- **COMPUTED:** mpmath at 30–60 digits, not Arb-certified. The scripts are in `R1/scripts/`, with outputs in `*.out`.
 
 ## Verdict
 

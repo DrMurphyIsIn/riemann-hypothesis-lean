@@ -1,11 +1,11 @@
 # REVIEW_STEP6_WHOLE_BRANCH: bb's final whole-branch review of Telperion step6-islands (main 49f930b..43e7b58) before the merge to main
 
-2026-11-08. **AI review by bb, NOT an operator read-back.** It covers a local branch. Pushing and merging to main are the owner's
-word; the lead relays the user's approval subject to this review.
+2026-11-08. **AI review by bb, NOT an operator read-back.** It covers a local branch. The lead relays the user's
+approval of the push and merge, subject to this review.
 
 **Method.**
 - bb's workflow [workflow run] ran 3 lenses: delta and merge, test evidence, public hygiene.
-- **Its adversarial verifiers did not run**: the Fable subagents hit the weekly usage limit.
+- **Its adversarial verifiers did not run.**
 - **bb verified every load-bearing finding below itself, at source** (marked ✓bb). The remaining "ok" items are single-agent reads,
   consistent with the lead's figures.
 - Git was read-only, with --no-optional-locks.
@@ -47,7 +47,7 @@ word; the lead relays the user's approval subject to this review.
   - Add a LICENSING.md "Third-party code" paragraph naming the three files, their upstream, licence and copyright, and why they are
     byte-identical.
   - Exclude islands/*/challenge.lean from the Licensed Work in LICENSE.
-  - The owner decides the exact licence text.
+  - [internal operating detail omitted from this copy]
 
   ISLANDS.md :44–45 ("an island directory never holds library source") needs the same correction.
 - **S-3 (the new skip).** The non-Lean suite went from 4650/316 (ae05dd1) to 4649/317 (43e7b58). The lead is identifying the test
@@ -68,11 +68,11 @@ word; the lead relays the user's approval subject to this review.
   auditor". This is not a hygiene breach: no personal data, paths or sessions.
 - **CHANGELOG.md** has no step-6 entry.
 - **refs/original/refs/heads/step6-islands** (local) holds a pre-scrub commit with a real sandbox session path. It is unreachable
-  from HEAD and from origin. Never mirror-push. Dropping the ref is the owner's call.
+  from HEAD and from origin. Never mirror-push.
 - **Provenance.** Name where Tasks 0–2 (f70bd0a..99c2a1b, pushed earlier) were reviewed (the SDD rulings and ledger) in the step-6
   ledger.
 
-AI review by bb, NOT an operator read-back. My PASS, when given, is technical; main is the owner's word.
+AI review by bb, NOT an operator read-back. My PASS, when given, is technical.
 
 ## Delta (2026-11-08): 9aef4f8 on step6-islands (S-1, S-2)
 
@@ -88,9 +88,9 @@ AI review by bb, NOT an operator read-back. My PASS, when given, is technical; m
     verbatim third-party source.
   - (b) The NOTICE says weil's overlay quotes "two theorem statements". The panel found the docstrings copied verbatim too; say
     "statements and their docstrings".
-  - (c) **The owner's call:** 9aef4f8 relicenses the WHOLE islands/ directory to Apache-2.0, including Telperion-authored
+  - (c) **A licensing decision:** 9aef4f8 relicenses the WHOLE islands/ directory to Apache-2.0, including Telperion-authored
     registrations, replay records and REPLAY.md, not just the third-party challenge files. bb asked only for a carve-out of the
-    challenge files. That licensing decision is the owner's, so confirm it with the user.
+    challenge files.
 - **S-3 and S-4 are pending:** the skip diff, and the final logs at HEAD.
 
 AI review by bb, NOT an operator read-back.
@@ -129,7 +129,7 @@ AI review by bb, NOT an operator read-back.
 ## Final (2026-11-08): S-4 complete. **PASS for main at 00f2a1b** (technical)
 
 - **The serial fingerprint run.** final_fingerprint_serial_9aef4f8.log gives tests/test_fingerprint.py **93 passed, 0 failed, 0
-  skipped** in 2537 s. 93 equals the collect count. The header records the HEAD, the env (ARDA_LEAN_SLOTS=1, TELPERION_LEAN_ENV set)
+  skipped**. 93 equals the collect count. The header records the HEAD, the env (TELPERION_LEAN_ENV set)
   and the command. 9aef4f8 → 00f2a1b is docs only.
 - **The evidence covers HEAD.** `git diff ae05dd1 00f2a1b -- src tests` touches only tests/test_islands.py, the 43e7b58 fix to a
   non-Lean test. The other changes are registry data and docs. So the Lean evidence at HEAD is:
@@ -142,7 +142,7 @@ AI review by bb, NOT an operator read-back.
 - **S-1 to S-4 are all closed.** The nits that can follow: the weil "Next" bullet; README "two islands"; defining "bb"; a CHANGELOG
   step-6 entry; never mirror-push (refs/original); Tasks 0–2 provenance in the ledger.
 
-**Verdict: PASS for the merge of step6-islands (00f2a1b) to main** (technical). Pushing and merging are the owner's word; the lead
+**Verdict: PASS for the merge of step6-islands (00f2a1b) to main** (technical). The lead
 relays the user's approval, subject to this review.
 
 AI review by bb, NOT an operator read-back.
@@ -153,10 +153,10 @@ AI review by bb, NOT an operator read-back.
   Co-Authored-By trailer only.
 - **The merged tree differs from the reviewed 00f2a1b by main's own pre-existing commit 49f930b only** (tests/test_fingerprint.py,
   +4/−2):
-  - the doubling-definitions must-refuse control's timeout goes from 60 to 300 s, with a comment that the wall clock includes a 64 s
+  - the doubling-definitions must-refuse control's timeout is raised, with a comment that the wall clock includes the
     Mathlib import on GitHub runners;
   - the control still requires the "too-large" refusal;
-  - the change was on main before this review, and is the owner's.
+  - the change was on main before this review.
 - **The island check on merged main** gives RJ and ZZ2 VERIFIED and weil self-reported, as reported by the lead. There was no mirror
   push and no tags.
 

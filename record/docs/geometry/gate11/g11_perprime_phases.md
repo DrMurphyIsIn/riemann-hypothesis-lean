@@ -31,8 +31,7 @@ Labels:
 - **CONJECTURED**, **SPECULATIVE**: as usual.
 - **FROM MEMORY**: unverified.
 
-No Lean, no repository edits; the internal tree and [local path] auditor's tree were not touched. BLAS was pinned to 1 thread, and every run is a
-single foreground process of about 30 s.
+No Lean.
 
 ---
 

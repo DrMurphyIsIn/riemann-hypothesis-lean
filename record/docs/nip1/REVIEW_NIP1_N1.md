@@ -177,6 +177,6 @@ No coercivity and no RH are used, the PSD case is included, and the only externa
 
   Or drop the claim, since it is unused.
 
-**T2** (the Arb certification of the Conrey–Li ρ₃₄ witness) is ready when the user decides.
+**T2** (the Arb certification of the Conrey–Li ρ₃₄ witness) is ready.
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

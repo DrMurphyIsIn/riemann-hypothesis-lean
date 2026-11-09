@@ -101,12 +101,12 @@ Sources: `cone/hodge_fam.py`, `cone/out/hodge_summary.txt`. HODGE-1/C anchors re
 ## Reproduce
 
 ```
-cd gate1/cone; PY=[local engine dir]/venv/bin/python
-$PY run_L.py <L> 64 <prec>        # prec 512 (L<=1), 768 (1.1-1.6), 1024 (1.8, 2.0); about 2-16 min each
+cd gate1/cone; PY=python
+$PY run_L.py <L> 64 <prec>        # prec 512 (L<=1), 768 (1.1-1.6), 1024 (1.8, 2.0)
 $PY run_L.py <L> 48 <prec>        # N check;  $PY run_L.py 2.0 64 1536  # precision doubling
 $PY check_nonlinear.py 1.0 64 512 2   # exact (1+eta)^k Euler family vs linear
-/usr/bin/python3 analyze.py 64    # tables, fits, thickness_vs_L_N64.png (the venv lacks matplotlib)
+python3 analyze.py 64    # tables, fits, thickness_vs_L_N64.png
 $PY hodge_fam.py <L> 64 <prec>   # section 6 (L <= 0.62 adds the sector/class analysis)
 ```
 
-Outputs: `out/cone_L*_N*_p*.json`, `out/analysis_N64.txt`, `out/analysis_N48.txt`, `out/check_nonlinear.txt`. No lake was run. Nothing outside `gate1/cone/` and this report was written.
+Outputs: `out/cone_L*_N*_p*.json`, `out/analysis_N64.txt`, `out/analysis_N48.txt`, `out/check_nonlinear.txt`.

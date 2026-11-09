@@ -1,4 +1,4 @@
-# RK-4 track M0 (theory): lead's goals (2026-11-07; PLAN.md §1 M0; KT-RK4 DRAFT). Do not edit. PREREG.md first, md5 to the lead first.
+# RK-4 track M0 (theory): lead's goals (2026-11-07; PLAN.md §1 M0; KT-RK4 DRAFT). PREREG.md first, md5 to the lead first.
 Do M0(a)–(e) of PLAN.md. Registered lead expectation (failable): multi-height window laws recover the CLASSICAL zero-free region
 (1−β ≫ 1/log T, with an explicit constant), strictly better than single-height laws (RK-3 H0: "exclude nothing"), and no better than
 classical. The decisive sub-questions: (i) does the joint phase class's ceiling sit above the single-height ceiling, and by how much;

@@ -19,7 +19,7 @@ v2 applies bb's REVIEW_CMP2_PLAN (f72ab14f): P1-P7. Pre-edit copy: PLAN_v1_f99d7
 - **Credit.** The improvement route here builds on v6.1's mathematics: twinheterodox, with Green, van Dijk, Pratt, Kerr,
   michaelmross and Rosser-Schoenfeld as v6.1 credits them. The repo has no licence, so we use the mathematics with credit and copy
   no tex, code or data (bb (d)).
-- **Not a race.** If we get a result, it is offered collaboratively. The user decides any contact or post and writes it.
+- **Not a race.** If we get a result, it is offered collaboratively.
 
 ## 1. What the scoping found (E1; exploration only, NOT a result; cmp2/explore/)
 
@@ -75,13 +75,12 @@ A claimed bound counts only if it meets every item.
   Precision is S-aware (S <= 5e42 needs 45+ extra digits).
 - **5. Independent replay.** bb re-derives each band's numbers with its own code.
 - **6. Kernel-check** (for the "kernel-checked" claim): the statement is reviewed before the proof work; both kernels via
-  Comparator; a closure audit; standard axioms only; negative controls rejected; Lean only through leanlock, within the cap of 4.
+  Comparator; a closure audit; standard axioms only; negative controls rejected.
 - **7. Governance:**
-  - nothing leaves the team without the user's word;
-  - the user writes any comment;
+  - [internal operating detail omitted from this copy]
   - AI use is disclosed;
   - attribution is checked at source;
-  - a certified q < 570 is a new record, so it goes to the user first.
+  - [internal operating detail omitted from this copy]
 
 **Stop rules:**
 - X1-abs must double the certified margin at 570 at degree <= 20, or report that. X1-signed runs only if X2 shows degree >= 24 is
@@ -94,13 +93,10 @@ A claimed bound counts only if it meets every item.
 1. **Now (lead):**
    - R0 derivation notes for sections 2-6;
    - the X1 design note (mode formula, tail bound) for bb;
-   - this plan and KT to bb, then the user.
-2. **After 2026-10-28 16:00 ET:** agents cmp2-R0 (L(x) code), cmp2-X1, cmp2-X2/X3, and later cmp2-K, with bb reviewing each.
+   - this plan and KT to bb.
+2. **Then:** agents cmp2-R0 (L(x) code), cmp2-X1, cmp2-X2/X3, and later cmp2-K, with bb reviewing each.
 3. **Constraints:**
    - mpmath/Arb only (no floats in any claim);
-   - BLAS threads pinned to 1;
-   - Lean only via leanlock (4 slots, shared);
-   - no lake on the shared packagesDir;
-   - md5s computed before quoting.
-4. **Governance (bb P7):** KT-CMP2 is IN FORCE (the user, 2026-10-25). Agents start after 2026-10-28 16:00 ET.
-5. **REC-1 stays paused** (SIGSTOP) unless the user resumes it.
+   - [internal operating detail omitted from this copy]
+4. **Governance (bb P7):** KT-CMP2 is IN FORCE (the user, 2026-10-25).
+5. [internal operating detail omitted from this copy]

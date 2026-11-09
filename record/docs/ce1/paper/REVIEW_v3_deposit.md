@@ -1,7 +1,7 @@
 # REVIEW_v3_deposit: bb's check of the staged Zenodo v1.2.0 draft (dep 23489697): files, paper v3.2 and record metadata, 2026-10-20
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-Publishing is the user's decision. bb's verdict is not the user's approval, and bb has not touched the deposit.
+bb has not touched the deposit.
 
 **Versions reviewed.** bb's copies are in [auditor's tree]/review_ce1/PAPER/v3_2/.
 - The draft state is the lead's API fetch, zen4/d1.json (modified 2026-10-20T05:03:33Z). bb did not query Zenodo itself.
@@ -77,8 +77,7 @@ Publishing is the user's decision. bb's verdict is not the user's approval, and 
     paragraph on the phase in Section 2; no result changes, and the certificate and dataset files are unchanged since 1.0.0."
   - The rest of the notes ("Produced with AI assistance. Code under Apache-2.0; data and documentation under CC BY 4.0.") is correct.
 
-B1 and B2 are metadata-only edits, so no file needs re-uploading. bb asks to see the final description and notes, for example a
-re-fetched draft JSON, before the user publishes.
+B1 and B2 are metadata-only edits, so no file needs re-uploading.
 
 ## Notes (do not block)
 
@@ -94,7 +93,7 @@ re-fetched draft JSON, before the user publishes.
 - Files in draft 23489697 (pdf 3a405fcf, source zip a1cc671b, data zip c3788957, README 927419a4): PASS. The source zip
   rebuilds to the deposited PDF's text.
 - Metadata: B1 (DH attributed to "the pipeline") and B2 (version note) are binding before publication. Everything else is VERIFIED.
-- Publishing is the user's decision. conjecture1_proved = False.
+- conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
 
@@ -116,8 +115,7 @@ Zenodo itself. bb's copies are d2_as_received.json and meta5_as_received.json (4
 - **N1 applied.** "Every non-trivial zero ρ with 0 < Im ρ ≤ g_b".
 - No other part of the description changed. A line diff against d1 shows only those two paragraphs.
 
-**Verdict.** The draft as re-fetched (d2.json b2fbce11) is ready. Nothing in it needs changing. Publishing is the user's decision; this
-verdict is not the user's approval. After publication bb will check the live record (DOI 10.5281/zenodo.23489697, its files' md5s and
+**Verdict.** The draft as re-fetched (d2.json b2fbce11) is ready. Nothing in it needs changing. After publication bb will check the live record (DOI 10.5281/zenodo.23489697, its files' md5s and
 the concept link to 23486195) against this review. conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.

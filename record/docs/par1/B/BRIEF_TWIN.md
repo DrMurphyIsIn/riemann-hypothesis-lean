@@ -1,9 +1,9 @@
-# PAR-1 twin-certification brief (lead, 2026-10-20; for launch after 2026-10-21 16:00 ET)
+# PAR-1 twin-certification brief (lead, 2026-10-20)
 
 conjecture1_proved = False. You are a research agent in round PAR-1, which the user has held open. Read, to EOF:
 par1/PLAN.md (9fabf7ae; KT-PAR1 v3 in force with Clarifications 1 and 1a), B/B1a_sieve.md, B/B1d_twin_level.md (rev 3),
 and bb's B/REVIEW_B1d.md. Label every claim PROVED, CITED-READ (file:line), COMPUTED or FROM MEMORY; nothing load-bearing may be
-FROM MEMORY. Never push, never post, never contact authors. Write negatives plainly.
+FROM MEMORY. Write negatives plainly.
 
 ## Task: certify the twin of record, or say exactly what blocks it
 
@@ -23,5 +23,4 @@ The twin (bb's D3): c(n) = Σ_{pq=n, p,q>n^ε} log p·log q / ((1 − 2ε)·log 
 3. **Parity facts.** Zero mass on primes; Ω(n) = 2 on the support; it fails a bilinear Möbius cancellation of Friedlander–Iwaniec (B)
    type (μ(pq) = +1). State each with a proof.
 
-Deliverables: B/T_twin_cert.md, and B/T/ for scripts with md5s. When finished, write B/T/DONE listing files and md5s. Waiters poll DONE
-files; never use `pgrep -f`. At most 8 worker processes, with BLAS/NumExpr threads pinned to 1.
+Deliverables: B/T_twin_cert.md, and B/T/ for scripts with md5s.

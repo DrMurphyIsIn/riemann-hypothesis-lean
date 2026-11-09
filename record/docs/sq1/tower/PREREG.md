@@ -41,5 +41,5 @@ Forced (theorems at every finite level): Hodge index (Faltings–Hriljac), self-
 finite part of CM/Hecke intersections from ideal data (Gross–Zagier singular moduli; He–Zhu local densities), the
 Eisenstein eigenline T_l ↦ l+1. Posited (and shown impossible by P3): any identification Gram_N → R.
 
-Script: scripts/tower_hecke.gp (PARI, exact traces), scripts/tower_window.py (flint venv, Arb for every real number
-in a claim). At most 1 worker; expected cost < 0.2 CPU-h.
+Script: scripts/tower_hecke.gp (PARI, exact traces), scripts/tower_window.py (flint, Arb for every real number
+in a claim). Expected cost < 0.2 CPU-h.

@@ -57,7 +57,7 @@ inequality) · COMPUTED (float) · FROM MEMORY (never load-bearing).
    - ρ_err needed the factor 2P(0); this is immaterial.
    - The ν cap was missing.
    - The 1e100 DMV range was empty.
-5. **Cost:** ≈ 0.5 CPU-h of the 2 allowed; ≤ 4 workers; disk 0.8 MB. No process is left running.
+5. [internal operating detail omitted from this copy]
 
 ## 1. What ran, in order, and every deviation
 
@@ -70,7 +70,7 @@ Everything below ran after the GO. Before the PREREG, only the allowed tables ra
 | 3 | w_regress.py f84bf5cd → out/regress.out 86b7b4bc | M-C, V-lat, DH | all PASS |
 | 4 | w_tables.py v3b 7440eb0b → out_tables.txt e41635b3, out/tables.json 4427d2e8 | admissibility v3b (AMEND W-A1/W-A2) | all clauses PASS |
 | 5 | w_barrier.py e4821484 → out/barrier.out e5c73c3c / .json 3c5777f8 | the §4 decider | Arm 1 all PASS; (R2) PASS for ν ≤ 2·10⁴ |
-| 6 | w_sums.py 9becbb7d → out/sums.out 93c02607 / .json d8773350 | WR-2(b), (iii), the Xibar check (4 workers) | all PASS |
+| 6 | w_sums.py 9becbb7d → out/sums.out 93c02607 / .json d8773350 | WR-2(b), (iii), the Xibar check | all PASS |
 | 7 | w_ctrl.py b0c25c14 → out/ctrl.out df5ea6a6 / .json 8c421f8b | (i), (i′), (ii), DMV | all PASS, except the 1e100 DMV, which was NOT PERFORMED |
 
 **Deviations and code fixes (pre-edit copies kept where a version ran to output):**
@@ -593,7 +593,7 @@ Slack κ − 2P(0)(E + ρ), identical over ε to 3 significant figures:
 3. **The 1e100 named-Beurling DMV check** (its registered range was empty). The ruling is bb's.
 4. **S_L(κ) off the cone:** non-vacuity not shown, and no members with L > 29.17 (no ψ bound to e^{2L₁} on disk).
 5. **T-uniformity** over [10¹⁰⁰, 10¹⁰⁰⁰] (not attempted).
-6. Phase 2 (a Lean statement) only on bb's PASS and the user's word (0f).
+6. Phase 2 (a Lean statement) only on bb's PASS (0f).
 
 ## 10. Files (W/, md5 first 8) and cost
 
@@ -603,9 +603,9 @@ Slack κ − 2P(0)(E + ρ), identical over ε to 3 significant figures:
   b0c25c14 (copy w_ctrl_55b719a4.py).
 - **Outputs (out/):** quad.out 38cec77d; regress.out 86b7b4bc; tables.json 4427d2e8 (copies tables_38fb34f9 / _5485e21d.json);
   barrier.out e5c73c3c / .json 3c5777f8 (copies barrier_7de4b362.*, barrier_f03cca2c.*); sums.out 93c02607 / .json d8773350;
-  ctrl.out df5ea6a6 / .json 8c421f8b. Each stage has its DONE file.
-- **Cost:** ≈ 0.5 CPU-h (sums 270 s × 4 workers; barrier 80 s × 3; ctrl 150 s × 2; the rest < 1 min). Disk 0.8 MB.
-- **Environment:** python-flint 0.9.0, [local venv]; BLAS/OMP/MKL threads 1. No git, no Lean, no subagents.
+  ctrl.out df5ea6a6 / .json 8c421f8b.
+- [internal operating detail omitted from this copy]
+- **Environment:** python-flint 0.9.0. No Lean.
 
 ## Appendix A. The ρ-factor fix: every margin before and after (§1.7(1); out/rho_fix_table.md)
 

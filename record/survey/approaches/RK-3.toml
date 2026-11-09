@@ -50,47 +50,47 @@ source = "rk3/GATE_RK3.md §4"
 
 [[evidence]]
 path = "rk3/DH/MEMO.md"
-md5_published = "05f633e9e4d8e2d33bcabfc8825fc2af"
+md5_published = "3b0c08c7d60b506504eb37829b74f6ed"
 md5_original = "a1eb458f19c3bea499886897b41ed036"
 
 [[evidence]]
 path = "rk3/DH/PREREG.md"
-md5_published = "6c207a16053a9aa397436fbbec35fe39"
+md5_published = "56cd89e0434e7ef606af67d6a2110608"
 md5_original = "549e25ea644d9e4c8937d461058c7111"
 
 [[evidence]]
 path = "rk3/DH/PREREG_LEAD.md"
-md5_published = "9cf3bbf92201f32916c7bf5158c5a885"
+md5_published = "9b198aa817659dfb6e70d24a0a698c46"
 md5_original = "9cf3bbf92201f32916c7bf5158c5a885"
 
 [[evidence]]
 path = "rk3/F/MEMO.md"
-md5_published = "4485eafb5e6ddba96efff4c8c1b7907d"
+md5_published = "0867d8dbbc4f2e96270f711e5d681d59"
 md5_original = "56d4887a1a457bccf2851961c68f5cf2"
 
 [[evidence]]
 path = "rk3/F/PREREG.md"
-md5_published = "e6c6cd58fa94540b3979b252852e1301"
+md5_published = "22161a01918daf088584f973890bf342"
 md5_original = "6f9cb4e710cf04b9abc8b2bb38442251"
 
 [[evidence]]
 path = "rk3/F/PREREG_LEAD.md"
-md5_published = "23d22b34eac9b087cc0f1d6a406fb19c"
+md5_published = "2c5cfa8f3e25fce6baab6b98c8a9271b"
 md5_original = "81a8fd822ae773877c7a16cb346cf857"
 
 [[evidence]]
 path = "rk3/GATE_RK3.md"
-md5_published = "93da4256d8930ab4428d0b153c34abe2"
+md5_published = "ef082a7ea7da168ceb00c5dccc88aa2a"
 md5_original = "e530b3abf69b94d9363c3a8e6a7518ff"
 
 [[evidence]]
 path = "rk3/H/MEMO.md"
-md5_published = "0155bb368c327652d07282ae2a6b815d"
+md5_published = "4b7e256ed54f95c13ab86598d922f788"
 md5_original = "59543d19154315d93f333488125c8ef9"
 
 [[evidence]]
 path = "rk3/H/PREREG.md"
-md5_published = "1a423e307388538ebccaf4d9c50701c3"
+md5_published = "245686818b672b93e34312329a2f33c6"
 md5_original = "1a423e307388538ebccaf4d9c50701c3"
 
 [[evidence]]
@@ -100,12 +100,12 @@ md5_original = "462e70111ba0b1ca1226b67566fe2759"
 
 [[evidence]]
 path = "rk3/H/PREREG_LEAD.md"
-md5_published = "dedab6e616beb893b74d11ea1427288c"
+md5_published = "46260724ca3f740edbbb1f362fa5a380"
 md5_original = "dedab6e616beb893b74d11ea1427288c"
 
 [[evidence]]
 path = "rk3/PLAN.md"
-md5_published = "4a2a6ea97a82e6fac66cf449a5331471"
+md5_published = "5809c27fc48b96b60915d448e3b74646"
 md5_original = "c3709403a4a2b1fdf41142729475ed24"
 
 [[evidence]]
@@ -115,17 +115,17 @@ md5_original = "171f0b42ae4e7699bacc0f207e867b60"
 
 [[evidence]]
 path = "rk3/RULES.md"
-md5_published = "2d6273402f2010daad6f737bf753132f"
+md5_published = "4ad76059c8455472669d4f7a2e1e76bd"
 md5_original = "0db83922d813f6ce9d17a6a0ddc3061c"
 
 [[evidence]]
 path = "rk3/S/MEMO.md"
-md5_published = "157f4552b18a5bc722002ffb1151062b"
+md5_published = "25450d1be6948e74cd0bb7fee21b77e2"
 md5_original = "56bca47c44911c1e58caa02fa4d3f0e8"
 
 [[evidence]]
 path = "rk3/S/PREREG.md"
-md5_published = "117f809651a893e082e787a1ecd37fa2"
+md5_published = "42de5d64d692157310e8f9b6e219a66f"
 md5_original = "1a001fa3d3f7bef6fc4fd2129cdfd6f6"
 
 [[evidence]]
@@ -135,40 +135,40 @@ md5_original = "830b60a680ab59b882e4ed9a5646ced2"
 
 [[evidence]]
 path = "rk3/S/PREREG_LEAD.md"
-md5_published = "54cc4eb560e43253d7b3580742f6d9b4"
+md5_published = "2ac6d7c90e48e88cd4f72c8ee4c4a707"
 md5_original = "54cc4eb560e43253d7b3580742f6d9b4"
 
 [[reviews]]
 path = "rk3/DH/REVIEW_RK3_DH.md"
-md5_published = "feef4f97f44ee7352f1c736decda5f7c"
+md5_published = "43c6995eb31f8940afe594c6c52db143"
 md5_original = "d5c30a3d71b17c52ee15814f17fecb86"
 
 [[reviews]]
 path = "rk3/F/REVIEW_RK3_F.md"
-md5_published = "80e101729deca50719449fe852a9ac2a"
+md5_published = "3b6be8b24885c9e88ca254fba4f5e83a"
 md5_original = "80e101729deca50719449fe852a9ac2a"
 
 [[reviews]]
 path = "rk3/H/REVIEW_RK3_H0.md"
-md5_published = "7fe86da381b622fd8ad1c69b006a21a4"
+md5_published = "74e47190641d2bbe129280d9f1dadfd9"
 md5_original = "5686710c6ecbe3901b07bc0b4ab41c74"
 
 [[reviews]]
 path = "rk3/REVIEW_GATE_RK3.md"
-md5_published = "1374ab7d4f81ea842db94895dedfd2ff"
+md5_published = "96c65bd307d0a2666dad6dc8a2c85a96"
 md5_original = "1374ab7d4f81ea842db94895dedfd2ff"
 
 [[reviews]]
 path = "rk3/REVIEW_RK3_PLAN_SYN.md"
-md5_published = "a18fee7241b9fdbd67f86066edfcb383"
+md5_published = "151a6fc743e0bb8ad703e254b2890058"
 md5_original = "a18fee7241b9fdbd67f86066edfcb383"
 
 [[reviews]]
 path = "rk3/REVIEW_RK3_SOURCES_ADDENDUM.md"
-md5_published = "8265ab2dde8b05b1f3a42b10f0c1675e"
+md5_published = "45a60a1a920cfe48aa637f1d6219878e"
 md5_original = "8265ab2dde8b05b1f3a42b10f0c1675e"
 
 [[reviews]]
 path = "rk3/S/REVIEW_RK3_S.md"
-md5_published = "c9945636dceb7e7ab443db594ddd56eb"
+md5_published = "f388a9793ce07b664aae0faa5a6fd9cd"
 md5_original = "6fdf94db05b0c46dc138a9c7d821d026"

@@ -28,9 +28,8 @@ h(-D)=1 then D <= 331.
   - `bound-498/code/paper22/` has its own MIT LICENSE (copyright "Mira Cairn"). Note it; we still do not reuse it.
 
 ## Constraints (standing)
-- **Read only.** NEVER run their code. Our own independent scripts are fine where a number needs checking (venv314 + Arb, at
-  most 8 workers, BLAS threads 1).
-- No contact with the author. Nothing public.
+- **Read only.** NEVER run their code. Our own independent scripts are fine where a number needs checking (Arb).
+- [internal operating detail omitted from this copy]
 - Every number carries a label (PROVED / CITED-READ with file:line / COMPUTED with script md5 / INFERRED).
 - Keep "their claim" apart from "we checked".
 
@@ -54,11 +53,10 @@ h(-D)=1 then D <= 331.
 4. **Siegel-zero relevance.** Their h=1 norm-representation step does not generalise to h>1 or to Siegel zeros. Does ours
    avoid that dependence? If it does, that is a genuine axis on which our 548/540 differs, and it is worth stating.
 5. **KC-1.** Would a kernel check of a 331-style argument (algebraic plus six finite comparisons) be cheaper than our
-   548 kernel-check plan (K2 pilot: about 9 min per band; new lemmas 10-16 agent-days)? This is a pricing question only.
-   Any formalisation of their argument would be an independent reimplementation with credit, and that is the user's call.
+   548 kernel-check plan (the K2 pilot plan)? This is a pricing question only.
+   Any formalisation of their argument would be an independent reimplementation with credit.
 
 ## Deliverable
 - `chung331/REVIEW_331.md`: a verdict paragraph at the top, then answers to Q1-Q5, then a ranked list of "ideas
   worth a probe" for us, each with its cost.
-- md5 computed in the same command that writes the file. `chown -R [owner]:staff chung331`.
-- Reply in under 15 lines.
+- [internal operating detail omitted from this copy]

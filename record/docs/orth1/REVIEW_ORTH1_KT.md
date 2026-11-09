@@ -75,7 +75,7 @@
 - **§0's (a)/(b)/(c) taxonomy** follows correctly from the SQ-2 lesson: the mirror is the product formula, so a sign must come from a
   defect, from non-torsion positivity, or from another kind of positivity.
 - **The list of closed obstructions** matches the record (CORE v18.3, KT_INDEX v.16).
-- Gate default NO; governance item 7; RULES consistent with SQ-2's (pre-registration, labels, Arb, Lean controls, no subagents).
+- Gate default NO; governance item 7; RULES consistent with SQ-2's (pre-registration, labels, Arb, Lean controls).
 - **Watch-item for heightpos (not a KT change).** Height positivity on non-torsion objects is a positivity of a height FUNCTION, not of
   a quadratic form. On a finite-rank lattice it gives a positive-definite form of FINITE rank, which Lemma W excludes, and BSD-type
   readings give special values, which item 3 excludes. The track should say how a quadratic form of infinite rank arises.

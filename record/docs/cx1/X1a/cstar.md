@@ -14,13 +14,12 @@ arithmetic, every operation enclosed; the certificate is for one explicit test f
 **COMPUTED** (float64 on W1's Legendre class; noise ~1e-12 at N <= 192, below ~1e-10 at the smallest eigenvalues used),
 **CITED-READ** (file read this session), **FROM MEMORY**.
 
-Scripts (python3 3.9.6, numpy 1.23.5, scipy 1.13.1, python-flint 0.6.0; all under `X1a/out/`, BLAS pinned to one thread in every
-process; at most 12 processes):
+Scripts (python3 3.9.6, numpy 1.23.5, scipy 1.13.1, python-flint 0.6.0; all under `X1a/out/`):
 
 | file | does | writes |
 |---|---|---|
 | `cstar_lib.py` | the engine: W1's `wf64.Window` (same nodes, same E(u) matrices, same Legendre class) with the three Gamma shapes at conductor 1, `B(shape, q, r) = arch + pole`, the atoms `A_2`, `A_3`, the admissible interval `[c_lo, c_hi]` (section 2), the two-prime boundary; self-test against W1 | self-test |
-| `cstar_grid.py` | `[c_lo, c_hi]` for 30 data sets x 35 L x N in {32, 64, 96, 128, 192} (5250 rows, 9 s on 12 cores) | `cstar_grid.json/csv`, `witness/w_L*_N*.npz` |
+| `cstar_grid.py` | `[c_lo, c_hi]` for 30 data sets x 35 L x N in {32, 64, 96, 128, 192} (5250 rows) | `cstar_grid.json/csv`, `witness/w_L*_N*.npz` |
 | `xcert.py` | CERTIFIED pieces B(g), A_2(g), A_3(g) of an exact dyadic witness (W1's `wcert2` route: exact polynomial autocorrelation, enclosed kernel moments, Bessel in arb); one-sided bounds, negativity, emptiness | library |
 | `cert_runs.py` | the 62 certificates of section 5 (2048 bits, N = 128 witnesses) | `cert_runs.json/txt` |
 | `cert_extra.py` | zeta's two-prime slacks certified; arch + pole negative on odd g certified | `cert_extra.json/txt` |
@@ -414,7 +413,7 @@ finite-dimensional statement. `xcert_matrix.py` builds the whole form matrix on 
 polynomials E_jk(s) = sym int_{s-1}^1 P_j(t) P_k(t - s) dt, W1's enclosed kernel moments for int (f(0) - f(u)) K du, the pole as the rank-2
 Bessel matrix, the atoms as E(log n / L) — and runs a Cholesky factorisation in ball arithmetic on each parity block. If every pivot ball
 is positive, every real matrix inside the ball matrix is positive definite, in particular the true one: **the form is PD on the
-degree-< N class**. Results (N = 64, two blocks of 32, 2048 bits, 4 s each; `cert_matrix.txt`; every entry's relative radius <= 1e-250):
+degree-< N class**. Results (N = 64, two blocks of 32, 2048 bits; `cert_matrix.txt`; every entry's relative radius <= 1e-250):
 
 | data | L | PD on the degree-< 64 class? | min pivot (lower end), even / odd |
 |---|---|---|---|
@@ -495,15 +494,14 @@ kernel integral, unenclosed in the float engine); the CERTIFIED rows do not use 
 
 ```sh
 cd cx1/X1a/out
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
+[internal operating detail omitted from this copy]
 python3 cstar_lib.py                  # self-test against W1 (Gamma records, coefficients, zeta's lambda_min)
-NPROC=12 python3 cstar_grid.py        # 5250 rows, 9 s
+python3 cstar_grid.py        # 5250 rows
 python3 tw_cross.py; python3 qthresh.py; python3 twoprime.py; python3 needle.py
-NPROC=12 python3 cert_runs.py         # 62 certificates, 14 s
+python3 cert_runs.py         # 62 certificates
 python3 cert_extra.py; python3 xcert_matrix.py
 ```
-No Lean, no git, nothing written outside `cx1/X1a/`. Inherited trees were only read. Disk at start 109 GB free.
-Wall time of everything above: under ten minutes on 12 cores.
+No Lean. Inherited trees were only read.
 
 ## 8. Addendum 1 (2026-10-18, on the lead's three questions after X3's input; pre-edit copy `out/cstar_pre_v2.md`, md5 49389ca8)
 

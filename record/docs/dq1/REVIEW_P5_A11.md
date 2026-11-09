@@ -1,7 +1,7 @@
 # REVIEW_P5_A11: bb's review of P5 §A.11 (R-x, C1–C4, the two certifier changes (T) and R1b, the G1 sweep outputs, N-c)
 
 2026-10-31. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. The only things run were copies of P5's code in
-bb's scratch directory (p5g1/, p5d/): a seeded sample of 184 G1 initial boxes, with 4 workers, 37 s wall, plus Arb and mpmath spot checks. No
+bb's scratch directory (p5g1/, p5d/): a seeded sample of 184 G1 initial boxes, plus Arb and mpmath spot checks. No
 P5 file was written.
 
 **Object.**

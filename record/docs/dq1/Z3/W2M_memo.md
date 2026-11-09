@@ -19,8 +19,8 @@ Amendment 1 F5: everything built on Y3/Z3 machinery is **T3** (AI-written proofs
 (T2) and unrefereed preprints (T4); Lemma Z′ beyond 4·10⁵ carries both labels ("FGMPS Thm 4.3/Prop 4.18 for every m: our reading,
 auditor-checked only").
 
-Files: `dq1/Z3/w2m_*` (md5s §8). Every job one core, BLAS pinned to 1, at most 4 workers at once, longest job 15.4 min,
-memory ≤ 37 MB per worker. **Compute total 0.90 CPU-h** (cap 2 without a go). No Lean, no lake, no git, no external code.
+Files: `dq1/Z3/w2m_*` (md5s §8).
+No Lean, no lake, no git, no external code.
 
 ---
 
@@ -29,11 +29,11 @@ memory ≤ 37 MB per worker. **Compute total 0.90 CPU-h** (cap 2 without a go). 
 | # | Item (W2 brief) | Outcome |
 |---|---|---|
 | 1 | The uncovered range, exactly | **Unconditional Λ_χ < 9/32 is established only for odd m ≥ 9 500 000 and even m ≥ 21 000 000** (Theorem Z3-U, Arb class, T3 + the FGMPS reading; m ≥ 10⁸ by C2; the PUBLISHED record is weaker: odd ≥ 15 848 932, even ≥ 36 307 806, Remark U2). **Uncovered: odd 3 ≤ m < 9.5·10⁶ and even 5 ≤ m < 2.1·10⁷: 9 270 900 characters (2 887 661 odd, 6 383 239 even; w2m_count.json, exact), of which 9 027 729 have m > 4·10⁵.** The brief's premise that Z3-B's barrier is "certified per character with Telperion Arb winding boxes for m ≤ 4·10⁵" is **not the state of the record**: Theorem Z3-B is conditional on (B), and REVIEW_Z3 §2 states (B) is "not verified for any character"; Telperion has a generic rigorous winding routine but no evaluator of H_t^χ (Z3 blocker O-Z7). So m ≤ 4·10⁵ is uncovered too (242 characters with m ≤ 400 are partly covered by FGMPS's own D = 1 bounds: 136 of 242, CITED-READ via the published paper §1; 106 are not). §1. |
-| 2a | Z3-B2 (corner slack of the floor) | Assessed, not attempted: its ceiling is the exact-floor stepped limit, **10^{6.6} (odd) / 10^{6.86} (even)** (Z3 pilot_landing §(2), COMPUTED, reproduced here as the slack-0.03 row of w2m_b3_design); that would leave 3 412 121 characters. One session of certifier work (P5 A.9.4 "version 2 in the corner"). §3.1. |
+| 2a | Z3-B2 (corner slack of the floor) | Assessed, not attempted: its ceiling is the exact-floor stepped limit, **10^{6.6} (odd) / 10^{6.86} (even)** (Z3 pilot_landing §(2), COMPUTED, reproduced here as the slack-0.03 row of w2m_b3_design); that would leave 3 412 121 characters. Certifier work (P5 A.9.4 "version 2 in the corner"). §3.1. |
 | 2b | Z3-B3 (derivative kernel) | **NEW, the one positive finding: on the UNIFORM route (x-uniform floor, no barrier, no zero input) H-B's Thm 12 at p ≈ 3.25–3.5 is worth 0.4–0.5 decades**, where Z3 had measured it only on top of Z3-B and only at p = 5/2 (where it gives nothing). With MEASURED certifier floors at p = 3.5 (fixed grid, Arb values, not a cover) and a MODEL for G, the stepped + derivative-kernel wall is **odd 10^{6.18} ≈ 1.52·10⁶, even 10^{6.48} ≈ 3.05·10⁶** (w2m_slab_p35_*_design.out), against the certified 9.5·10⁶ / 2.1·10⁷. Closing it needs (a) an Arb certifier for G_i = sup_x ∂_pS over each slab (D″ in the LX/G1 machinery: formula in §3.3) and (b) Bernstein certificates of Φ_i ≥ 0 at A² = q_i, B = p² (H-B (34)–(36), exact rationals). **Labelled SKETCH + COMPUTED; nothing certified here.** It would cut the uncovered middle range from 9.03·10⁶ to ≈ 1.2·10⁶ characters, not to zero. §3.2–3.4. |
-| 3 | Per-character barrier (B) for m > 4·10⁵: pilot | Built the cheapest evaluator path python-flint allows (acb_dirichlet_l on a BALL argument is useless: radius 22 on \|L\| ≈ 16 at r = 10⁻³, so segment enclosures and acb.integral cannot be driven by it; point evaluations + Cauchy–Taylor models are needed). **Pilot on χ_{−400031} (odd, m = 400 031) at X = 150: 320 point evaluations of Λ(s, χ) at 1.47 s each = 471 s build the models (relative error 10⁻¹² to 3·10⁻¹⁰ against direct values); the barrier box [150, 151] × [0.2, 1] × {10⁻⁴, 0.05, 0.14, 0.28} has numerical winding 0 at every time and min\|H_t\| ≈ 0.1 × median, so (B) plausibly holds there (COMPUTED). The GRH-to-height step (zeros of H_0 with \|x\| ≤ X + 1 real, i.e. Z sign changes to T = 75.5): 756 evaluations at 1.22 s = 923 s, 173 sign changes against 172.9 expected.** Per character at m ≈ 4·10⁵: ≈ 23 min of point evaluations alone, before any rigorous winding/tail algebra (not built). Cost ∝ m per evaluation (Hurwitz route: 0.9–3 s at 4·10⁵, 2–3.7 s at 10⁶, 9–11 s at 5·10⁶). Memory 20–37 MB. §4. |
-| 4 | Cost projection, ≤ 4 workers | **≥ 3·10⁶ CPU-h for the 9.03·10⁶ characters of the middle range (lower bound: point evaluations only, prototype accuracy, no failures); ≈ 900 years at 4 workers.** The brief's pilot slice [4·10⁵, 4·10⁵ + 2000] alone (1 216 characters) is ≈ 460 CPU-h. **Not ≤ 30 CPU-h by five orders of magnitude; no full run is proposed.** Even FGMPS's evaluator (0.1–1 CPU-h per character by their mesh sizes, Z3 §5.1) gives ≥ 10⁶ CPU-h. §4.3. |
-| 5 | Recommendation | (i) Do **not** pursue per-character closure of the middle range on this machine. (ii) The decidable, cheap next step is **Z3-B3 on the uniform route**: a G certifier + Φ Bernstein certificates + certifying sweeps at p = 3.5 (the floors cost ≈ 5 CPU-min per parity, measured here); expected certified wall ≈ 1.6·10⁶ / 3.1·10⁶ (COMPUTED design), i.e. the published Remark U2 improved by ≈ 1.0 / 1.1 decades. One session plus bb. (iii) B2 on top of (ii) is the only further lever below that; both together cannot reach 4·10⁵ (the exact-floor + derivative-kernel one-step limit is ≈ 3.7·10⁶ / 7.7·10⁶, stepped ≈ 1.4·10⁶ / 2.6·10⁶ at slack 0.03: §3.2). (iv) Everything below ≈ 10⁶ needs zero location per character and is a cluster project or FGMPS's code. §5. |
+| 3 | Per-character barrier (B) for m > 4·10⁵: pilot | Built the cheapest evaluator path python-flint allows (acb_dirichlet_l on a BALL argument is useless: radius 22 on \|L\| ≈ 16 at r = 10⁻³, so segment enclosures and acb.integral cannot be driven by it; point evaluations + Cauchy–Taylor models are needed). **Pilot on χ_{−400031} (odd, m = 400 031) at X = 150: 320 point evaluations of Λ(s, χ) build the models (relative error 10⁻¹² to 3·10⁻¹⁰ against direct values); the barrier box [150, 151] × [0.2, 1] × {10⁻⁴, 0.05, 0.14, 0.28} has numerical winding 0 at every time and min\|H_t\| ≈ 0.1 × median, so (B) plausibly holds there (COMPUTED). The GRH-to-height step (zeros of H_0 with \|x\| ≤ X + 1 real, i.e. Z sign changes to T = 75.5): 756 evaluations, 173 sign changes against 172.9 expected.** Per character at m ≈ 4·10⁵: ≈ 1 076 point evaluations alone, before any rigorous winding/tail algebra (not built). Cost ∝ m per evaluation (Hurwitz route). §4. |
+| 4 | Cost projection | **The 9.03·10⁶ characters of the middle range each need ≈ 1 076 point evaluations at a cost ∝ m (lower bound: point evaluations only, prototype accuracy, no failures); no full run is proposed.** Even FGMPS's evaluator (Z3 §5.1) leaves the range out of reach. §4.3. |
+| 5 | Recommendation | (i) Do **not** pursue per-character closure of the middle range. (ii) The decidable, cheap next step is **Z3-B3 on the uniform route**: a G certifier + Φ Bernstein certificates + certifying sweeps at p = 3.5; expected certified wall ≈ 1.6·10⁶ / 3.1·10⁶ (COMPUTED design), i.e. the published Remark U2 improved by ≈ 1.0 / 1.1 decades. Then bb's review. (iii) B2 on top of (ii) is the only further lever below that; both together cannot reach 4·10⁵ (the exact-floor + derivative-kernel one-step limit is ≈ 3.7·10⁶ / 7.7·10⁶, stepped ≈ 1.4·10⁶ / 2.6·10⁶ at slack 0.03: §3.2). (iv) Everything below ≈ 10⁶ needs zero location per character and is a cluster project or FGMPS's code. §5. |
 | 6 | Soundness checklist | Nothing certified this session, so R-ball/R-dir/R-tail/R-split apply only to the design: R-dir checked on every bound used (floors as lower bounds, G as an upper bound, Φ ≥ 0 in the direction of Lemma 10, q ≤ q_i by the strip theorem, p² ≥ 5q asserted); R-tail: the Gaussian-form tail bound of §4.1 is PROVED-shaped but not implemented; R-label: every number here is COMPUTED or MODEL and says so. §6. |
 
 ---
@@ -89,7 +89,7 @@ entirely gives the exact-floor stepped limit: pilot_landing §(2) (slack 0.03, p
 (even)**; my w2m_b3_design reproduces 10^{6.595} / 10^{6.859} (same model, `stepped=True deriv_kernel=False`, slack 0.03). At the
 slack the certifiers actually have (0.15 in C), the same model gives 10^{6.795} / 10^{7.058}, i.e. the stepped route certified by
 Z3 (9.5·10⁶ = 10^{6.98} / 2.1·10⁷ = 10^{7.32}) is within 0.2–0.3 decades of its model. **B2 alone cannot reach below ≈ 4·10⁶ /
-7·10⁶ and leaves 3.4·10⁶ characters (table §1).** It is a certifier-engineering session (P5 A.9.4), not attempted here.
+7·10⁶ and leaves 3.4·10⁶ characters (table §1).** It is certifier engineering (P5 A.9.4), not attempted here.
 
 ### 3.2 Z3-B3 (H-B's derivative kernel) on the UNIFORM route: the finding (COMPUTED + MODEL; the theorem shape is PROVED-by-transposition)
 
@@ -144,7 +144,7 @@ which reproduces Z3's "nothing at p = 5/2".
 ### 3.3 The same design from MEASURED certifier floors at p = 3.5 (COMPUTED; w2m_b3_measured.py on w2m_slab_p35_*.json)
 
 z3_slab_measure.py (Z3's tool, unchanged; Y3_P = 3.5) on the bands odd [1.5·10⁶, 10⁸] and even [2.5·10⁶, 10⁸], 136 τ-slabs of
-ratio 1.03, G1 x-boxes of width 0.25 on [0, 16] + LX at v₀ = 2500, R-cells ≤ 0.02: 27 885 / 25 805 Arb box values in 331 / 306 s.
+ratio 1.03, G1 x-boxes of width 0.25 on [0, 16] + LX at v₀ = 2500, R-cells ≤ 0.02: 27 885 / 25 805 Arb box values.
 Each value is a valid lower bound on its box, so each slab minimum is a valid floor at that grid resolution (a certifying sweep would
 bisect and typically raise it; it is NOT a cover). Floors: odd −0.2069 (t ≈ 0) → −0.1868 (0.012) → −0.1629 (0.059) → −0.0173
 (0.29); even −0.3468 → −0.3297 → −0.3048 → −0.1355; LX ≥ 1.60 throughout (never binding). With G as in §3.2 (g_slack 0.05):
@@ -154,8 +154,7 @@ bisect and typically raise it; it is NOT a cover). Floors: odd −0.2069 (t ≈ 
 | odd | 13.076 (m = 1.5·10⁶) | no landing | 0.28140 (misses by 1.5·10⁻⁴) | 10^{7.497} (p = 3.5 is far from optimal for plain) | **L = 13.087, m = 10^{6.181} = 1.52·10⁶** (λ, μ) from (1.60, 0.64) at q ≈ 1 to (1.72, 0.84) at q ≈ 0.53 |
 | even | 13.587 (m = 2.5·10⁶) | no landing | 0.28404 | 10^{7.736} | **L = 13.785, m = 10^{6.484} = 3.05·10⁶** |
 
-So with the floors the certifier actually produces at p = 3.5 (grid values; a certifying sweep is ≈ 5 CPU-min per parity, like
-Z3-U's), the uniform wall would move from 9.5·10⁶ / 2.1·10⁷ to **≈ 1.6·10⁶ / 3.1·10⁶**, provided G_i ≤ model + 0.05 can be certified.
+So with the floors the certifier actually produces at p = 3.5 (grid values), the uniform wall would move from 9.5·10⁶ / 2.1·10⁷ to **≈ 1.6·10⁶ / 3.1·10⁶**, provided G_i ≤ model + 0.05 can be certified.
 The remaining uncovered set would then be ≈ 365 000 odd + 820 000 even in (4·10⁵, wall) plus 243 171 with m ≤ 4·10⁵ ≈ 1.4·10⁶
 characters: a factor 6.5 fewer than today, still nowhere near zero.
 
@@ -178,8 +177,7 @@ PROVED one-step wall; a PROVED version would need an upper bound on the true inf
   `.parity()`, and `acb.integral` (acb_calc_integrate). The quadratic character mod a prime q is `dirichlet_char(q, q − 1)`
   (asserted real and primitive at run time).
 - **Point evaluations are cheap and tight; ball evaluations are useless** (w2m_probe_l.json): at prec 64, L(½ + iT, χ) for q = 400 031
-  costs 0.88 s (T = 5), 2.1 s (T = 150), 3.1 s (T = 375), radius ≈ 10⁻¹⁹; q = 1 000 003: 2.0–3.7 s; q = 5 000 011: 9.3–11.2 s (the
-  Hurwitz route, cost ∝ q); prec 128 ≈ 2.5–3×. On a ball argument with Im-radius 10⁻³ the result radius is 22 on |L| ≈ 16 (10⁻²:
+  has radius ≈ 10⁻¹⁹ at T = 5, 150 and 375 (the Hurwitz route, cost ∝ q); prec 128 costs ≈ 2.5–3× more. On a ball argument with Im-radius 10⁻³ the result radius is 22 on |L| ≈ 16 (10⁻²:
   250 on 180), at every q. So `rigorous_winding`'s segment enclosures and `acb.integral` (which evaluates on balls) cannot be driven
   by `chi.l` directly.
 - **Path used:** Λ(s, χ) = (m/π)^{s/2}Γ((s+a)/2)L(s, χ) at N = 64 points on circles |s − c_j| = 1.2, c_j = σ_j + i(X/2 + ¼),
@@ -210,38 +208,36 @@ PROVED one-step wall; a PROVED version would need an upper bound on the true inf
 | boundary scan of [150, 151] × [0.2, 1] at t ∈ {10⁻⁴, 0.05, 0.14, 0.28} (400 points each) | model algebra | — | ≈ 90 | **winding 0.000 at all four times**; min|H_t| / median = 0.12, 0.13, 0.15, 0.16; max|∂_xH| / min|H| ≈ 14, 12, 9, 6 per unit x |
 | GRH to height (X + 1)/2 = 75.5: Z sign changes, step 0.1 (w2m_grh_pilot.py) | 756 Z | 1.22 | 923 | **173 sign changes, 172.9 expected** (Riemann–von Mangoldt, 0 ≤ Im ≤ T); 0 undecided |
 
-**Per character at m ≈ 4·10⁵: ≈ 1 400 s = 23 min of point evaluations** (471 + 923), before the rigorous algebra, and assuming the
+**Per character at m ≈ 4·10⁵: ≈ 1 076 point evaluations** (320 for the models, 756 for the GRH step), before the rigorous algebra, and assuming the
 first X tried is barrier-free (FGMPS search a window X ∈ [2h − Δ, 2h] of width 100 + 4500/m; a failed X costs another model build).
-Memory: 37 MB (models) / 19 MB (Z).
+[internal operating detail omitted from this copy]
 
-### 4.3 Projection (lower bounds; ≤ 4 workers ≈ 96 CPU-h/day)
+### 4.3 Projection (lower bounds)
 
 - Scaling: L and Z evaluations cost ∝ m (Hurwitz), the model build is 320 evaluations regardless of X, the GRH step needs
-  ≈ (X/4π)log(mX/4πe) ≈ 170 (m = 4·10⁵, X = 150) → 45 (m = 5·10⁶, X = 18) zeros at ≈ 4.4 evaluations per zero. Per character:
-  ≈ 23 min at 4·10⁵, ≈ 30 min at 10⁶, ≈ 70 min at 5·10⁶ (320 × 10 s + 200 × 9 s).
-- **Middle range, 9 027 729 characters: ≥ 3·10⁶ CPU-h (point evaluations only) ≈ 900 years at 4 workers.** Per decade: [4·10⁵, 10⁶):
-  3.6·10⁵ characters ≈ 1.6·10⁵ CPU-h; [10⁶, 2·10⁶): 6.1·10⁵ ≈ 3.5·10⁵ CPU-h.
-- The brief's pilot slice [4·10⁵, 4·10⁵ + 2000]: 1 216 characters ≈ 460 CPU-h.
+  ≈ (X/4π)log(mX/4πe) ≈ 170 (m = 4·10⁵, X = 150) → 45 (m = 5·10⁶, X = 18) zeros at ≈ 4.4 evaluations per zero.
+- [internal operating detail omitted from this copy]
 - m ≤ 400 (242 characters, the ones that matter for the record): X ≈ 2h_m ≈ 5·10⁵ … 6.7·10⁷, where acb_dirichlet_l's Hurwitz route
   (Euler–Maclaurin at height 3·10⁷) is hopeless; only FGMPS's effective approximation (their Thm 4.3, pp.19–48) works there. Z3 §5.1's
   request to the FGMPS authors stands as the only route for m ≤ 400.
-- With FGMPS's evaluator (0.1–1 CPU-h per character, their mesh sizes): ≥ 10⁶ CPU-h for the middle range.
+- [internal operating detail omitted from this copy]
 
-**Verdict: the per-character route is not ≤ 30 CPU-h; it is not ≤ 30 000 CPU-h. No full run is proposed.** The evaluator path is
-nevertheless real (it passed its checks) and would be the tool for a FEW characters (e.g. a worst-case list), at ≈ 0.5 CPU-h each.
+**Verdict: the per-character route needs ≈ 1 076 point evaluations, each at a cost ∝ m, for every one of the 9 027 729
+characters of the middle range. No full run is proposed.** The evaluator path is nevertheless real (it passed its checks)
+and would be the tool for a FEW characters (e.g. a worst-case list).
 
 ---
 
 ## 5. Recommendation (ranked)
 
 1. **Z3-B3 on the uniform route** (§3.2–3.3): build the G certifier (D″ in big2/floor_box), certify Φ_i ≥ 0 by H-B's Bernstein
-   route, run certifying sweeps at p = 3.5 (≈ 5 CPU-min per parity for six slabs, by Z3-U's cost), land in Arb with a Thm-12 version
+   route, run certifying sweeps at p = 3.5 (six slabs per parity), land in Arb with a Thm-12 version
    of z3_stepped_bound.py (k_i by (33)). Expected: unconditional Λ_χ < 9/32 for odd m ≥ ≈ 1.6·10⁶ and even m ≥ ≈ 3.1·10⁶ (COMPUTED
-   design), improving the published Remark U2 by ≈ 1.0 / 1.1 decades and Z3-U by 0.8 / 0.8. One session + bb. Risk: the G certifier's
+   design), improving the published Remark U2 by ≈ 1.0 / 1.1 decades and Z3-U by 0.8 / 0.8. Then bb's review. Risk: the G certifier's
    slack at t > 0 (the corner slack problem of B2 in the second derivative); the design assumed +0.05.
 2. **B2** afterwards, worth ≤ 0.3 decades on top (§3.1), same ceiling ≈ 10⁶.
-3. **Per-character work only for a short list** (e.g. characters a future paper names), ≈ 0.5 CPU-h each with the §4 path made
-   rigorous (one session + bb); never for the range.
+3. **Per-character work only for a short list** (e.g. characters a future paper names), with the §4 path made
+   rigorous (then bb's review); never for the range.
 4. **m ≤ 400**: ask FGMPS (Z3 §5.1); nothing here changes that.
 5. Fold Z3-U into v2.1 as already decided by the user; the W2 target "every conductor" is **not reachable without zero location
    per character below ≈ 10⁶**, and that is a cluster project or FGMPS's code.
@@ -258,7 +254,7 @@ nevertheless real (it passed its checks) and would be the tool for a FEW charact
 | R-split | slab seams: z3_slab_measure's slabs are contiguous (tau = tb); the design steps use the measured slab edges |
 | R-asrun | every script and output has an md5 in §8; nothing was edited after its run except w2m_grh_pilot.py (`.real` fix before its only completed run) and w2m_b3_uniform.py (floats in phi_ok before its only run) |
 | R-label | COMPUTED / MODEL throughout; the only CERTIFIED objects cited are Z3's and Y3's, unchanged |
-| process | live-copy check before every launch (`ps -axo pid,command | grep w2m_`); ≤ 4 workers; DONE files; BLAS pinned; no pgrep loops; no /tmp |
+| [internal operating detail omitted from this copy] |
 
 ---
 
@@ -272,11 +268,11 @@ nevertheless real (it passed its checks) and would be the tool for a FEW charact
 - W2-A3. Measured certifier floors at p = 3.5 on [1.5·10⁶, 10⁸] odd and [2.5·10⁶, 10⁸] even (w2m_slab_p35_*.json, 136 slabs each).
 - W2-A4. A working prototype H_t^χ evaluator path (Cauchy–Taylor models + Gaussian form) with measured costs (w2m_ht_pilot.py) and
   the finding that acb_dirichlet_l is unusable on balls (w2m_probe_l.json).
-- W2-A5. The per-character cost floor: ≈ 23 min at m = 4·10⁵ (320 L + 756 Z evaluations), ∝ m.
+- W2-A5. The per-character cost floor: 320 L + 756 Z evaluations at m = 4·10⁵, each costing ∝ m.
 
 **NEW BLOCKERS**
 - W2-B1. No certifier for G_i = sup_x ∂_pS (Z3-B3 (a), now with the exact formula): the gate to the 1.6·10⁶ / 3.1·10⁶ walls.
-- W2-B2. Below ≈ 10⁶ the uniform route is structurally closed (§3.4); per-character zero location costs ≥ 3·10⁶ CPU-h for the range.
+- W2-B2. Below ≈ 10⁶ the uniform route is structurally closed (§3.4); per-character zero location over the range's 9 027 729 characters is out of reach.
 - W2-B3. m ≤ 400 needs FGMPS's effective approximation (height ≥ 5·10⁵); no in-house evaluator reaches it.
 
 ---
@@ -285,14 +281,13 @@ nevertheless real (it passed its checks) and would be the tool for a FEW charact
 
 | file (md5) | content |
 |---|---|
-| w2m_count.py b028819d → w2m_count.json fbbb48fd | exact character counts (§1), 0.9 s |
-| w2m_probe_l.py 18fe8456 → w2m_probe_l.json 340d5fec | L(s, χ) / hardy_z timings and ball-argument test (§4.1), 332 s |
-| w2m_ht_pilot.py 6f35d383 → w2m_ht_q400031_X150.json 2a394d37, .DONE 4ef2d597, .log f9ae9acc | the evaluator pilot (§4.1–4.2), 572 s |
-| w2m_grh_pilot.py 04c95058 → w2m_grh_q400031_T75.json fc244810, .DONE 2f5d3262, .log 2eee01ab | Z sign changes to 75.5 (§4.2), 923 s |
-| w2m_b3_uniform.py 0afee7e4 → w2m_b3_uniform.out 30413149 | one-step derivative kernel on the exact uniform floor (§3.2, §3.4), 9 s |
-| w2m_b3_design.py 083835d5 → w2m_b3_design_s03_g05.out 5d58e924, _s15_g10.out a47a3bd4 | model walls, four routes × two parities (§3.2 table), 320 s each |
-| scripts/z3_slab_measure.py b472b4f9 (Z3's, unchanged; Y3_P = 3.5) → w2m_slab_p35_a1_m1.5e6.json 26088438 (.DONE 540d27d3), w2m_slab_p35_a0_m2.5e6.json dc472ed4 (.DONE 4e89421f) | measured floors at p = 3.5 (§3.3), 331 / 306 s |
-| w2m_b3_measured.py b14afad1 → w2m_slab_p35_a1_m1.5e6_design.out fed52fb6, w2m_slab_p35_a0_m2.5e6_design.out 9cb76ab0 | stepped + derivative-kernel landing from the measured floors (§3.3), ≈ 60 s each |
+| w2m_count.py b028819d → w2m_count.json fbbb48fd | exact character counts (§1) |
+| w2m_probe_l.py 18fe8456 → w2m_probe_l.json 340d5fec | L(s, χ) / hardy_z evaluations and ball-argument test (§4.1) |
+| w2m_ht_pilot.py 6f35d383 → w2m_ht_q400031_X150.json 2a394d37, .DONE 4ef2d597, .log f9ae9acc | the evaluator pilot (§4.1–4.2) |
+| w2m_grh_pilot.py 04c95058 → w2m_grh_q400031_T75.json fc244810, .DONE 2f5d3262, .log 2eee01ab | Z sign changes to 75.5 (§4.2) |
+| w2m_b3_uniform.py 0afee7e4 → w2m_b3_uniform.out 30413149 | one-step derivative kernel on the exact uniform floor (§3.2, §3.4) |
+| w2m_b3_design.py 083835d5 → w2m_b3_design_s03_g05.out 5d58e924, _s15_g10.out a47a3bd4 | model walls, four routes × two parities (§3.2 table) |
+| scripts/z3_slab_measure.py b472b4f9 (Z3's, unchanged; Y3_P = 3.5) → w2m_slab_p35_a1_m1.5e6.json 26088438 (.DONE 540d27d3), w2m_slab_p35_a0_m2.5e6.json dc472ed4 (.DONE 4e89421f) | measured floors at p = 3.5 (§3.3) |
+| w2m_b3_measured.py b14afad1 → w2m_slab_p35_a1_m1.5e6_design.out fed52fb6, w2m_slab_p35_a0_m2.5e6_design.out 9cb76ab0 | stepped + derivative-kernel landing from the measured floors (§3.3) |
 
-Compute: 332 + 572 + 923 + 331 + 306 + 640 + 9 + 120 + 1 ≈ 3 234 s ≈ **0.90 CPU-h**; peak 4 workers; longest job 15.4 min; max RSS
-37 MB (the count script's numpy sieve to 3.6·10⁷ peaked at 1.1 GB for 1 s).
+[internal operating detail omitted from this copy]

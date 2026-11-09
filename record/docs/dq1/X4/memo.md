@@ -42,17 +42,15 @@ bf01c550 (:66–80); hodge1/B/out/zeros_1500.json 3345b5c4 (data, read-only); P4
 - Not on arXiv, and so not read: Iwaniec 1980 (Sém. Bordeaux); Motohashi 1993 and his 1997 book; Ivić–Motohashi 1995; Iwaniec
   2024 (sixth moment and Kloosterman sums). Everything I use from them is through the citing pages above.
 
-**Scripts and outputs** (`dq1/X4/`; /usr/bin/python3 3.9.6; one process; BLAS pinned to 1 thread; every job ≤ 6 s):
+**Scripts and outputs** (`dq1/X4/`; Python 3.9.6):
 - `scripts/m5_exponents.py` 0ac3eac9 → `out/m5_exponents.out` 6405ba40. Every M5 exponent claim is asserted; the output ends
   "ALL ASSERTIONS PASSED".
 - `scripts/m6_split.py` 2a1c4c45 → `out/m6_split.out` 699210e3. Float64 head and tail, 40-digit linear algebra.
 - `scripts/x4_telperion_goals.py` 8d336bd0 → `out/x4_telperion_goals.out` bfc3456c.
 - `out/telperion_runs.txt` bccb5a68 (five `prove` runs) and `out/telperion_hunts.txt` 672f18ae (two `hunt` runs).
 
-**Telperion.** Seven runs, all from `[Telperion checkout]` (`PYTHONPATH=src python3 -m telperion.cli prove|hunt ...`),
-pure Python. A first batch failed at parsing because I passed "0 <= ..." as the expression; it emitted nothing and was re-run.
-Afterwards `find -newer` against a stamp file showed no file written in the worktree. Neither lean nor lake was started, nothing
-was run in [Telperion checkout], and there were no island or mission writes. No git command was run. Round 2 (§1.7) added three more runs (two `prove`, one `hunt`) under
+**Telperion.** Seven runs (`prove` and `hunt`), pure Python. A first batch failed at parsing because I passed "0 <= ..." as the expression; it emitted nothing and was re-run.
+Neither lean nor lake was started. Round 2 (§1.7) added three more runs (two `prove`, one `hunt`) under
 the same rules.
 
 ---
@@ -324,7 +322,6 @@ the same rules.
 - Script `m5_round2.py` (9159d2cd) → `out/m5_round2.out` (093c1311) and `out/m5_round2_goals.out` (5f0eb186). The script asserts
   everything and prints "ALL ASSERTIONS PASSED".
 - Telperion: `out/telperion_runs2.txt` (17210e91; two `prove` runs) and `out/telperion_hunts2.txt` (91224efd; one `hunt` run).
-  `find -newer` showed nothing written in the worktree.
 
 **(a) P4's saturation claim (B-5), checked against Motohashi's formula. P4 is right (PROVED).**
 - Motohashi's formula is an exact identity (Kaneko (1.1); Suvitie Lemma 2.3). So for any tiling of [T, 2T] by windows I_j, the

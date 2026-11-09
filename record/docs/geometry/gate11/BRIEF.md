@@ -20,5 +20,4 @@ G4 archimedean band (|t| < 6.2898); G5 twist sensitivity (now understood as a DE
 
 ## Output
 Memo leading with a verdict and the single most important new fact. Verify citations against arXiv/Crossref listings or full text;
-mark what is from memory. Pin BLAS threads to 1; the machine is loaded; no orphan processes. No Lean; no repository edits; do not
-modify [local path] auditor's tree or the internal tree.
+mark what is from memory. No Lean.

@@ -10,13 +10,13 @@ arithmetic or a cited Arb certificate; not a kernel check), **COMPUTED** (float6
 evaluation of a finite sum whose omitted tails are bounded in the text), **PROVED** (argued here, elementary),
 **CITED-READ** (I read the source in this session), **CITED-SECOND** (through a memo that read it), **FROM MEMORY**.
 
-Scripts (python3 3.9, mpmath 1.3, python-flint 0.6.0, numpy, scipy, sympy; one process, BLAS pinned to one thread):
+Scripts (python3 3.9, mpmath 1.3, python-flint 0.6.0, numpy, scipy, sympy):
 
-| file | does | time | writes |
-|---|---|---|---|
-| `curves.py` | item 1: point counts, zeta numerators, RH on the circle, Weil and BS bounds | 3 s | `out/curves.json`, `out/curves.txt` |
-| `fakes.py` | item 2: ψ_F − r x for DH, EP5, TW_raw (and ζ as control; EPQ2 zero side only), sharp and smoothed, per side (both / upper / lower), first-failure tables | 12 s | `out/fakes.json`, `out/fakes.txt`, `out/grid_S_*.npy` (signed), `out/grid_D_*.npy`, `out/grid_log10x.npy` |
-| `candidate.py` | runs a candidate's conclusions through both tables (section 1); `--side both|upper|lower`; `--selftest` = bb's C2 regression example | 10 s | stdout |
+| file | does | writes |
+|---|---|---|
+| `curves.py` | item 1: point counts, zeta numerators, RH on the circle, Weil and BS bounds | `out/curves.json`, `out/curves.txt` |
+| `fakes.py` | item 2: ψ_F − r x for DH, EP5, TW_raw (and ζ as control; EPQ2 zero side only), sharp and smoothed, per side (both / upper / lower), first-failure tables | `out/fakes.json`, `out/fakes.txt`, `out/grid_S_*.npy` (signed), `out/grid_D_*.npy`, `out/grid_log10x.npy` |
+| `candidate.py` | runs a candidate's conclusions through both tables (section 1); `--side both|upper|lower`; `--selftest` = bb's C2 regression example | stdout |
 
 External inputs, all read-only: `wall2/H/harness.py` (Dirichlet coefficients of DH and EP5 and the complete zero
 lists to T = 2000), `wall6/Q4/out/run_DH2000.txt` (the ARB band accounting of DH's zeros to 2000),
@@ -88,7 +88,7 @@ A candidate mechanism M supplies two conclusions, and `candidate.py` checks both
 
 ```sh
 cd ff1/C
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+[internal operating detail omitted from this copy]
 # Bombieri-Stepanov as written (regime q square > (g+1)^4) and the Schoenfeld genus window
 python3 candidate.py --curve-bound "(2*g+1)*sqrt(q)" --curve-regime "is_square(q) and q > (g+1)**4" --genus "log(x)**2/(16*pi)"
 # Weil's bound and a sub-exponential genus
@@ -510,13 +510,13 @@ Pre-edit copies: `out/harness_pre_rev3.md` (6145983a), `out/fakes_pre_rev3.py` (
 
 ```sh
 cd ff1/C
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-python3 curves.py        # 3 s   -> out/curves.json, out/curves.txt
-python3 fakes.py         # 12 s  -> out/fakes.json, out/fakes.txt, out/grid_S_*.npy, out/grid_D_*.npy
+[internal operating detail omitted from this copy]
+python3 curves.py        # -> out/curves.json, out/curves.txt
+python3 fakes.py         # -> out/fakes.json, out/fakes.txt, out/grid_S_*.npy, out/grid_D_*.npy
 python3 candidate.py --curve-regime "is_square(q) and q > (g+1)**4"      # the BS run of section 1
 python3 candidate.py --genus "0*x" --side upper                           # the Stepanov side
 python3 candidate.py --selftest                                           # bb's C2 regression example
 ```
 
-No Lean, no git, no file outside `ff1/C/` written. The wall2/H harness, the fakes library, the Q4 and Berzai data
+No Lean. The wall2/H harness, the fakes library, the Q4 and Berzai data
 were only read.

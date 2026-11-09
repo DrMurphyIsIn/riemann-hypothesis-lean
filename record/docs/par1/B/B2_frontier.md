@@ -2,7 +2,7 @@
 
 conjecture1_proved = False. AI work. bb's REVIEW_B2 (38541672): the computation is VERIFIED independently
 (bb_b2_check.py 922666c4); the sixth-moment caution was WRONG; PASS after F1–F3, applied in this rev 2 (pre-edit copy
-B2_frontier_pre_rev2_2798e846.md). Nothing here is progress on RH. Done by the lead before the subagent reset, as
+B2_frontier_pre_rev2_2798e846.md). Nothing here is progress on RH. Done by the lead, as
 narrowed by B3 (B3_reduction.md rev 3 d01250b3): which inputs on ζ's own large values exist at σ = 9/13, τ ≥ 2, and which one binds?
 Labels: CITED-READ (TTY = lv1/L0/papers/2501.16779.txt), COMPUTED (exact rationals, script below), PROVED, PROPOSED.
 

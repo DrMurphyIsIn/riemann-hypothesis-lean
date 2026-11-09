@@ -8,7 +8,7 @@
 1. **Is the one axiom literally RH-equivalent, or stronger?** The forward implication axiom ⇒ RH is formalised (`overcancellation_implies_rh`). The backward implication RH ⇒ axiom is **not** formalised anywhere in the package; the only in-Lean "iff" with RH discards the RH hypothesis and cites the axiom (§3.3). Mathematically, Nyman–Beurling/Báez-Duarte gives RH ⇔ d_N → 0, i.e. RH ⇔ inf_v ∫(1 − f_v)² → 0; the Cathedral's axiom asserts the sharper statement that the *specific* vector v = −μ(k)(1 − ln k/ln N) has vᵀG_N v ≤ 1 **exactly** for all large N. RH (via Báez-Duarte) gives at most vᵀGv ≤ 1 + o(1) for some good sequence of vectors, not ≤ 1 for this one. So the honest classification is: **the axiom is at least as strong as RH and not known to be equivalent to it; the package has, at minimum, assumed RH under another name, and possibly assumed more.** Its own text says "This IS the Riemann Hypothesis" and "Any proof that removes this axiom is a proof of the Riemann Hypothesis"; the "equivalent" half of that is asserted, not proved.
 2. **Which RH?** Mathlib's `RiemannHypothesis` over Mathlib's `riemannZeta`, not a local definition (§3.1, quoted there). This part is faithful.
 
-**Auditor:** AI session (Claude, the internal tree session e4 worker), 2026-10-15. All work in `external/cathedral/`. Nothing outside that directory touched. `conjecture1_proved = False` throughout; this audit is of the package's claim and makes no RH progress claim of its own.
+**Auditor:** AI session (a worker for the lead), 2026-10-15. All work in `external/cathedral/`. Nothing outside that directory touched. `conjecture1_proved = False` throughout; this audit is of the package's claim and makes no RH progress claim of its own.
 
 ---
 

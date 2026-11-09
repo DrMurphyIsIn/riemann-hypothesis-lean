@@ -208,5 +208,5 @@ not on the toric pieces.
 
 ## Files
 
-`gate9/charone/`: `charone_checks.py` (C1-C7, exact/40-digit, BLAS pinned, ~1 min), `charone_checks_out.txt`,
+`gate9/charone/`: `charone_checks.py` (C1-C7, exact/40-digit), `charone_checks_out.txt`,
 `sumi.pdf`/`sumi.txt`, compressed CC texts. No Lean, no repository edits; [local path] auditor's tree and the internal tree read only.

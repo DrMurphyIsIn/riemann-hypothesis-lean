@@ -75,7 +75,7 @@ Cross-checked against A0 8195263e, A1 fc255bf0 (bb REVIEW_A1_FINAL), B fad25f25 
 - **§3 ✓.** It ranks the combinations honestly and claims no breach. Combination 1's "(Reach) … exactly where windows are strongest" is
   true but trivial: the gain is log log T, monotone. It does not supply (Iso) near T. Add that sentence.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): PLAN v1.1 941ae4e2 (pre-edit copy PLAN_v1_550c0047.md) and SYNTHESIS d96ddf2c (pre-edit copy SYNTHESIS_RK_0d8459a2.md); PASS
 
@@ -94,7 +94,7 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
   - SYNTHESIS :23, "The class ceiling IS (Phase) in arithmetic form": write "is analogous to".
   - :17, "a least SPLIT prime of size about (log|D|)²": write "a split prime ≤ e^{2L′} ≈ (c log|D|)²".
   - :48, the (Reach) sentence: add "this gain is log log T and monotone, and (Reach) does not supply (Iso) near T".
-- **Final:** KT-RK3 v1.1 is FIT for the user's approval. SYNTHESIS is usable as SYNTHESIS and NOT a promotion candidate.
+- **Final:** KT-RK3 v1.1 is FIT. SYNTHESIS is usable as SYNTHESIS and NOT a promotion candidate.
 
 AI review by bb, NOT an operator read-back.
 

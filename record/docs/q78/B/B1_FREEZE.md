@@ -197,7 +197,7 @@ at H = 2^12 (and by one class at 2^11, with exactly 70). Resolved by Add.5 D2: a
 
 ## 4. Pre-run checks (re-run from `eb_frozen_v15/`; all PASS)
 
-The checks ran with one process, except `prepare` (8 workers), with BLAS threads pinned to 1. Outputs are in
+Outputs are in
 `eb_frozen_v15/checks/`. The Gauss-sum and column cache `eb_prep_v15/cache.npz` is byte-identical to v1.4's `eb_prep/cache.npz`.
 
 | Check | Result |
@@ -252,7 +252,7 @@ CITED-READ.
 - c1 (seeds 1-5), c2 (seeds 11-15), p1, and p2 at eta 0.03, 0.1 and 0.3 (seed 21);
 - the cube completion (fam0) with its own c2.
 
-**The grid:** 34 cells, with rows 74 / 139 / 294 / 583 / 1145. At most 8 workers.
+**The grid:** 34 cells, with rows 74 / 139 / 294 / 583 / 1145.
 
 **Stage 2:** the command is in `eb_grid_spec.json`. Stage 2 runs from `eb_frozen_v15/`, and writes `OUTPUTS_MD5.txt`
 before `eb_decide.py`. The v1.4 record is `B/eb_frozen/` (MANIFEST 055f2105).

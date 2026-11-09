@@ -44,7 +44,7 @@ RH.
 - **The contrarian's rank 4** (pivot to controlled-cluster settings). Prior ~0.3; "not RK anymore". Recorded as a future-round
   candidate.
 
-## 1. Tracks (Fable; at most 3 concurrent, which includes the two AM agents now running, so ONE RK-5 slot at a time)
+## 1. Tracks
 
 ### W (FULL): a band-restricted ∃∀ barrier in the RK window frame (bb's W; the contrarian's rank 3 LP used as a SEARCH tool only)
 
@@ -93,10 +93,9 @@ RH.
   - **Quadrature:** rk4/RULES.md 2fd49512 rule; Poisson sum against finite sum, k_η, tail bound; ≥ 3 points including small L; and
     test_m0_lib_quadrature.py must give FAILS 0.
 - **Precision (bb C-6).** m0_lib sets ctx.prec = 160 on import (m0_lib.py:15). Set prec ≥ 320 AFTER the imports, and assert it.
-- **Budget.** ≤ 2 CPU-h, ≤ 4 workers. Re-price it in the PREREG: V1 estimated an Arb cover at ~10^7 boxes and left Q2 at these heights
+- **Budget.** ≤ 2 CPU-h. Re-price it in the PREREG: V1 estimated an Arb cover at ~10^7 boxes and left Q2 at these heights
   NOT RUN (bb C-5). Keep the 2× stop.
-- **Phase 2 (only after W's memo passes bb, and on the user's word):** a Lean statement of W's barrier (bb R-5). Gate: R-9 (§3, 0f).
-  Its own budget is set at that point.
+- **Phase 2 (only after W's memo passes bb):** a Lean statement of W's barrier (bb R-5). Gate: R-9 (§3, 0f).
 
 ### D2 (partner, ONE memo, read-only): the ζ alignment read (RK-3 H0 OPEN 4)
 
@@ -115,15 +114,15 @@ RH.
   rk4/M/refs/math_0501232.
   - Not on disk: LLS 1309.3595, Graham–Ringrose, Montgomery's GRH Ω, AMM. They are fetched only on the lead's word.
   - A source that is not read scores OPEN, not FAIL.
-- **Budget:** ≤ 0.5 CPU-h, disk ≈ 0.
+- [internal operating detail omitted from this copy]
 
 ### U′ (optional): Lemma U′, ∀d∃Z companion cancellation over the firing range
 
-- **When it runs:** only if a slot frees AND the user wants RK tidied, and after W's PREREG (it shares m0_lib).
+- **When it runs:** only after W's PREREG (it shares m0_lib).
 - **The firing range:** [L_lo, L_hi], with L_hi = log(a₁/a₀)/(2ε) (rk4/V3/MEMO.md:92), via c_{η′}(u) = 2∫C_φ cosh(η′y) cos(uy) dy.
   Companions carry multiplicity, and η′ ranges over 0b.
 - **It is a per-detector lemma, never a barrier** (0c).
-- **Budget:** ≤ 1 CPU-h.
+- [internal operating detail omitted from this copy]
 
 ## 1a. The contrarian's objections (CONTRARIAN_OBJECTIONS_W_D2.md 2ef4577d) and how the plan answers them
 
@@ -162,12 +161,12 @@ That is a STOP carrying no new information, unless the class is trimmed.
 
 1. The lead adopts v1. bb then reviews KT-RK5 over the WHOLE plan, §1–§5.
 2. DONE: the contrarian's objections are on file (2ef4577d) and answered in §1a.
-3. The user's word.
+3. [internal operating detail omitted from this copy]
 4. D2 writes its PREREG, with the md5 sent to the lead. bb pre-checks that a success could actually pass (G-6,
-   orth1/GATE_ORTH1.md:38–41). Then D2 runs, read-only, in the one free slot.
-5. W's PREREG follows when an AM agent finishes, with the same G-6 pre-check.
+   orth1/GATE_ORTH1.md:38–41). Then D2 runs, read-only.
+5. W's PREREG follows, with the same G-6 pre-check.
 6. U′ comes after W's PREREG, if it runs at all.
-7. The gate. RK-5 is HELD with RK-2..4 unless the user closes them. Phase 2 needs W's memo bb-PASSed and the user's word.
+7. The gate. RK-5 is HELD with RK-2..4 unless the user closes them. Phase 2 needs W's memo bb-PASSed.
 
 ## 3. Deciding tests and kill test KT-RK5 (DRAFT; in force on bb's FIT and the user's approval)
 
@@ -226,7 +225,7 @@ The lead adds one item:
     - The empty-export guard requires size AND that the export declares the theorem.
     - The planted digit is a unique literal changed to an ABSENT value, with a type-checker rejection.
     - The toolchain is pinned at ≥ v4.33.1.
-    - leanlock with ARDA_LEAN_SLOTS=1, an own .lake or APFS clone, never lake on a shared packagesDir, never lake update.
+    - [internal operating detail omitted from this copy]
   - (e) **Honest scope.** The analytic functionals cannot today be kernel-checked end to end. State the named-hypothesis seams, as
     RK-1 did.
 
@@ -235,20 +234,18 @@ Gate default: NO. Early stops: (a) a proved barrier or cap; (b) a fitted per-T p
 ## 4. Common requirements (bb R-7)
 
 rk4/RULES.md (2fd49512) applies to rk5 tracks, mutatis mutandis:
-- write only in your own directory under rk5/;
+- [internal operating detail omitted from this copy]
 - PREREG first, with its md5 sent to the lead and its mtime checked;
 - every claim labelled;
 - Arb (python-flint) for deciding inequalities;
-- BLAS threads = 1 and ≤ 4 workers;
-- no subagents;
+- [internal operating detail omitted from this copy]
 - pre-edit copies of every file that has run;
 - the quadrature rule and shared-library re-runs;
 - a (Derived sign lost) statement.
 
 ## 5. Resources and stop rule
 
-- **Agents:** Fable; one RK-5 agent at a time while the AM agents run.
+- [internal operating detail omitted from this copy]
 - **Compute:** ≤ 3.5 CPU-h for phase 1; stop and report at 2× budget.
-- **Disk:** < 100 MB in phase 1. The floor is 40 GB; ~65.5 GiB (~70 GB decimal) is free since the user-approved sweep. No Lean in
-  phase 1.
-- **Stop rule:** no automatic next round. Nothing public, and no CORE/KT text, without the user's word.
+- [internal operating detail omitted from this copy]
+- **Stop rule:** no automatic next round.

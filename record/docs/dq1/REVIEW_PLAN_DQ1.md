@@ -11,7 +11,7 @@ applies verbatim.
 
 Recommended:
 - a **Gate 0 (desk) that closes the RH question NO** now, recording the lemma and the closed-form control (§4) as the outputs;
-- **H2 (Lean, point-mass de Bruijn) only as standalone infrastructure**, if the user wants it, labelled "not RH progress";
+- **H2 (Lean, point-mass de Bruijn) only as standalone infrastructure**, labelled "not RH progress";
 - H1(a) is a known theorem (§2.3), not a new one.
 
 ## 1. The decisive lemma (PROVED here, elementary; please re-check)
@@ -134,7 +134,7 @@ and the 8-worker H0 does not run.
   They lack the archimedean phase, the only place LY-1 found ζ-specificity, and they have no N → ∞ limit for t > 0.
 - **Outputs recorded:** the lemma; the closed-form threshold Λ(cos z + a cos 2z) = max(0, (1/3) log(1/|a|)); the corrected
   statements in §3.
-- **Optional standalone (the user's call):** H2 Lean point-mass de Bruijn, labelled not RH progress.
+- **Optional standalone:** H2 Lean point-mass de Bruijn, labelled not RH progress.
 - **Proposed KT addition** for future quasicrystal/Lee–Yang proposals: "Kronecker–Hurwitz: any real-rootedness / Lee–Yang
   property of an exponential polynomial with prime-generated frequencies holds on the line iff it holds torus-wide. KT40 then applies
   directly."

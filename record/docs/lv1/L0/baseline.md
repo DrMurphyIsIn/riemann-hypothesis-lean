@@ -170,7 +170,7 @@ What I could read, and what I could not. I did not reach a primary source for th
 
 ## 7. ANTEDB (teorth/expdb): how it encodes things, and the reproduction of Table 2
 
-Clone `ext/expdb`, commit **c8eda5e4f1f51024b6cbf70c7bef6c33da74c691** ("Merge pull request #243 from teorth/drop-unsourced-188", 2026-09-26). Python 3.12.x venv at `out/venv312` with numpy 2.5.4, scipy, matplotlib, `pycddlib 2.1.8.post1` built from source against Homebrew GMP 6.3.0 (no wheel exists; the build needs `-I/opt/homebrew/include -L/opt/homebrew/lib`), and **sympy 1.12** (sympy 1.14 fails in two more places, below). All reproduction runs were executed with the network denied: `sandbox-exec -p '(version 1)(allow default)(deny network*)'` (verified to block a test `urlopen`). Nothing in `ext/expdb` was modified.
+Clone `ext/expdb`, commit **c8eda5e4f1f51024b6cbf70c7bef6c33da74c691** ("Merge pull request #243 from teorth/drop-unsourced-188", 2026-09-26). Python 3.12.x with numpy 2.5.4, scipy, matplotlib, `pycddlib 2.1.8.post1` built from source against GMP 6.3.0 (no wheel exists), and **sympy 1.12** (sympy 1.14 fails in two more places, below). All reproduction runs were executed with the network denied (verified to block a test `urlopen`). Nothing in `ext/expdb` was modified.
 
 ### 7.1 Encoding (CITED-READ in the Python sources)
 

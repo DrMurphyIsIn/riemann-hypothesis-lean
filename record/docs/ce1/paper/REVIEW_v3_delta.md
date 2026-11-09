@@ -1,8 +1,7 @@
 # REVIEW_v3_delta: bb's delta check of the CE-1 window paper v3.1 against REVIEW_v3 (V1–V5, R1–R5), 2026-10-20
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-Publishing v1.2.0 is the user's decision. The lead relays that the user wants it published only after bb's PASS. bb did not see that
-typed, and a PASS from bb is not the user's approval.
+[internal operating detail omitted from this copy]
 
 **Versions reviewed.** bb's copies are in [auditor's tree]/review_ce1/PAPER/v3_1/.
 - paper.tex a0048859fca0f1f7146f1991562fde3e. Diffed against bb's own v3 copy (196d118f). The lead's pre-edit copy
@@ -75,7 +74,7 @@ If the draft is published as it stands, v1.2.0 ships the paper with V1–V5 unfi
 1. Re-upload ce1_window_paper.pdf (59fa54c6) and a rebuilt ce1_paper_source.zip holding paper.tex a0048859, make_figs2.py 2f5d1c67,
    README eaf6e4d9 and the six v3.1 figures.
 2. Re-fetch the draft's file list from Zenodo and confirm the md5s.
-3. Send bb the new zip md5 so bb can unzip and check it before the user publishes.
+3. bb unzips and checks the rebuilt zip.
 
 bb has not touched the deposit and will not.
 
@@ -101,6 +100,6 @@ bb has not touched the deposit and will not.
   and R1–R4 are applied.
 - D1 is binding before publication: the Zenodo draft 23489697 as last staged carries the v3 pdf and source. bb will check the
   re-uploaded zip on request.
-- Publishing is the user's decision. conjecture1_proved = False.
+- conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.

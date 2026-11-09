@@ -4,15 +4,7 @@ Agent telperion2-o (an AI; AI work, not an operator read-back). Started 2026-10-
 to build all unbuilt emitters. conjecture1_proved = False throughout; none of this is RH progress, the RH-flavoured
 emitters included.
 
-- Worktree: [Arda checkout], branch `telperion/unbuilt-emitters` from origin/main af4fde897.
-- Venv: venv (Python 3.12, `pip install -e telperion`, BLAS threads pinned
-  to 1 by zz_blas_single_thread.pth).
-- Lean packages: packages, an APFS reflink clone of
-  [local path] (Mathlib v4.32.0 81a5d257, same revisions as every
-  Telperion island manifest); each example's `.lake/packages` is a symlink to it. The clone keeps lake
-  from ever writing into BG's tree.
-- Lean only via `ARDA_LEAN_SLOTS=2 leanlock`; per-module builds, at most 2 lean
-  processes.
+- [internal operating detail omitted from this copy]
 
 Labels: COMPUTED (a run on record here), CERTIFIED (kernel-checked, axioms printed), CITED-READ,
 FROM MEMORY.
@@ -60,12 +52,6 @@ FROM MEMORY.
 - Design doc: telperion/docs/PIPELINE_TOOLS_T1_T2_T3_REGEN_DESIGN_2026-10-23.md.
 
 ## Lead note, 2026-10-23 ~21:45 ET
-TABLED by the user until the usage reset (Wed 2026-10-28 16:00 ET). The agent was stopped with TaskStop: the stop message
-never reached it mid-turn, and it kept working until 21:33. Branch HEAD at the stop: 8141625d9 (E12 committed).
-Uncommitted changes at the stop are listed under `git status` in [Arda checkout]; nothing was pushed.
-Ownership answers for the resume:
-- T3 (comparator tamper mode) is telperion2-o's.
-- E2 is built by telperion2-o as an N2 single-value face (two-sided Gamma(p/q) by Bohr-Mollerup). telperion-o drops item 7.
+[internal operating detail omitted from this copy]
 Release finding: tenth-discriminant certificates/gen_gamma_numbers.py fails on CPython >= 3.11 (int-to-str limit 4300
-digits; 34,977-digit product). Fix: PYTHONINTMAXSTRDIGITS=0, or set sys.set_int_max_str_digits(0) in the script. The repo
-fix is the user's call; it is not applied.
+digits; 34,977-digit product). Fix: PYTHONINTMAXSTRDIGITS=0, or set sys.set_int_max_str_digits(0) in the script. The fix is not applied.

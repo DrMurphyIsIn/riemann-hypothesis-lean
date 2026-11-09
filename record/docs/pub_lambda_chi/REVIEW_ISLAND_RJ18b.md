@@ -48,7 +48,7 @@ Nothing from the bundle was run. The external library was not built locally.
 - **E_A, #18's P, P_A and the caches were freed afterwards** (to make room for E_B). E_A is reproducible from the recorded revisions
   and the official cache.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the owner's word.
+AI review by bb, NOT an operator read-back.
 
 ## Ingestion check (2026-11-06): local commit 952bf92 (parent 131700e, unpushed); PASS
 
@@ -61,10 +61,10 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
 - **The log.**
   - `xz -dc replay/comparator.log.xz` equals rj_spec.out (76bc5e06) with the 16 occurrences of the sandbox scratch prefix replaced
     by `$SCRATCH`: md5 76562f25, sha256 d60dcee0…3ba3, equal to log_sha256.
-  - The archived log has 0 hits for 443cdd29, claude-0 or [owner].
+  - The archived log has 0 hits for 443cdd29, the scratch prefix or [owner].
   - REPLAY.md records the received log's md5 76bc5e06 and sha256 883713c3….
 - **`[replay]` fields.** commit c1e023fa, challenge eeae0da9…, NANODA_REV 37cb87b7, tag v4.35.0, verdict pass, date 2026-11-06 ✓.
-- **Commit.** Author noreply, Co-Authored-By only. The diff has 0 hits for 443cdd29, claude-0, [owner], /home/user or the
+- **Commit.** Author noreply, Co-Authored-By only. The diff has 0 hits for 443cdd29, the scratch prefix, [owner], /home/user or the
   user's email domain ✓.
 - **Before the push.**
   - docs/ISLANDS.md is now stale for riemann-jensen: :200 "neither island is verified yet", :267 "Status as of 2026-11-05 … both are
@@ -82,4 +82,4 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
 - The only remaining "pending" / "Next" lines are zeta-zeros-v2's, which is correct. Co-Authored-By only; 0 identifier hits.
 - Leaving 952bf92's "RJ16" citation as is is acceptable: it names a non-public review file, and rewriting it would mean rewriting a
   commit that has a child.
-- A push is the owner's word.
+- [internal operating detail omitted from this copy]

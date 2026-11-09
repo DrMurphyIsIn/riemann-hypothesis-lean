@@ -23,17 +23,15 @@ interval_gram_inertia, psd_form, window_form_floor, weil_form_enclosure, transce
 
 ## 1. Environment (no lake at all)
 
-- **Clone.** An APFS clone (`cp -cR`) of the already built next1104/cal/lean_build goes to rk1/lean_env.
-  - That project is itself a clone of rec1/kr_build plus the RHLinalg island: Lean v4.34.1, Mathlib d13f23b, own .lake.
-  - The kr_build clone made at 10:0x is deleted unused.
-- **Compiling.** Lean files are compiled with plain `lean -o` under `ARDA_LEAN_SLOTS=1 leanlock`, with an
+- **Copy.** A copy of the already built next1104/cal/lean_build goes to rk1/lean_env.
+  - That project is itself a copy of rec1/kr_build plus the RHLinalg island: Lean v4.34.1, Mathlib d13f23b.
+- **Compiling.** Lean files are compiled with plain `lean -o`, with an
   explicit LEAN_PATH built from the clone's own build dirs. No `lake` command is run.
 - **Second kernel.**
   - Export: lean4export from [local Comparator] (toolchain v4.34.1).
   - Checker: nanoda 37cb87b7 (`[nanoda 37cb87b7 binary]`), with the three permitted axioms,
     `unpermitted_axiom_hard_error: true` and the nat/string extensions (the nanoda_direct config).
-- **Disk.** Free is now 51 GB, so the floor leaves 11 GB. The clone is near 0 until written; oleans and exports are < 2 GB.
-  The clone is deleted at the end.
+- [internal operating detail omitted from this copy]
 
 ## 2. Units of work (each labelled with its trust class)
 
@@ -80,8 +78,7 @@ interval_gram_inertia, psd_form, window_form_floor, weil_form_enclosure, transce
 
 ## 4. Budget and stop
 
-- Cap: 4 CPU-h for this phase, counting Lean, export, nanoda and the Python certificate generation.
+- [internal operating detail omitted from this copy]
   If T1 at m = 136 exceeds 20 min kernel time, the remaining L = 1.0 instances are run only for the smallest m of each parity,
   and the cost is reported.
-- Every Lean, lean4export and nanoda run goes through `ARDA_LEAN_SLOTS=1 leanlock.sh`.
-- Processes are killed and the clone deleted before reporting.
+- [internal operating detail omitted from this copy]

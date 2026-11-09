@@ -3,7 +3,7 @@
 Contrarian session (cloud), 2026-10-19. Brief and addendum from the lead (Riemann researcher session), delegated by
 Dr. Murphy through the lead. conjecture1_proved = False.
 
-**Nothing has been pushed.** No branch, commit, PR, issue, comment or post was made from this session for CE-1.
+[internal operating detail omitted from this copy]
 All artefacts are in `[scratch directory]`, listed with md5 in `MANIFEST.md5`.
 
 Labels: PROVED (exact algebra, or a Lean theorem kernel-checked in the repo's CI, re-run pending bb),
@@ -233,7 +233,7 @@ zero could first make the criterion fail.
 **Li** (λ_n > 0 for all n ⇔ RH)
 - Equivalence: Li 1997, Bombieri–Lagarias 1999. CITED-SECOND via Lagarias math/0404394 Thm 2.2; sources differ on ≥ vs >.
 - Record: λ_n determined for n ≤ 10^5, Johansson arXiv 1309.2877 §4.2, Arb (CITED-READ).
-- Reproduction here: λ_n > 0 certified for every n ≤ 10^4 (`li_10000.json`, 16 000-bit Arb, 6157 s; λ_10000 = 34736.5797322416…). λ_1 = 0.0230957089661210338143… agrees with the closed
+- Reproduction here: λ_n > 0 certified for every n ≤ 10^4 (`li_10000.json`, 16 000-bit Arb; λ_10000 = 34736.5797322416…). λ_1 = 0.0230957089661210338143… agrees with the closed
   form 1 + γ/2 − ½ log 4π to 30 digits.
 - Horizon from B: n ≤ H0² ≈ 9.001·10^24. It uses only B's γ > H0, through Oesterlé's theorem ("RH for |γ| ≤ T0 ⇒
   λ_n ≥ 0 for n ≤ T0²"), which is unpublished: CITED-SECOND via Voros arXiv 1703.02844 eq. (13). **Not PROVED from B.**
@@ -315,7 +315,7 @@ zero could first make the criterion fail.
 6. [CERTIFIED] ζ negative control: 79 = 79 for 10 < t < 200, no off-line zeros.
 7. [CERTIFIED; remainder CITED-SECOND] t ∈ [10^12 + 7.97, 10^12 + 250.84]: all 997 zeros simple and on the line (inside the verified range: calibration only).
 8. [CERTIFIED, C3, pending bb] All 20000 zeros with t in (g_a, g_b], g_a = [3000175332798.575 +/- 8.82e-5] < H0, g_b = H0 + [4671.5100 +/- 4.71e-5], are simple and on the line.
-9. [CERTIFIED reproductions inside the record] Robin for 5040 < n ≤ 10^7 and at every CA number with largest prime ≤ 10^8; Nicolas at every primorial with p_k ≤ 10^9; Li λ_n > 0 for n ≤ 10^4 (`li_10000.json`, 16 000-bit Arb, 6157 s; λ_10000 = 34736.5797322416…). Positive controls flag Robin's 26 small violators and two false Nicolas variants.
+9. [CERTIFIED reproductions inside the record] Robin for 5040 < n ≤ 10^7 and at every CA number with largest prime ≤ 10^8; Nicolas at every primorial with p_k ≤ 10^9; Li λ_n > 0 for n ≤ 10^4 (`li_10000.json`, 16 000-bit Arb; λ_10000 = 34736.5797322416…). Positive controls flag Robin's 26 small violators and two false Nicolas variants.
 10. [PROVED logic / HEURISTIC] Báez-Duarte, Riesz and Hardy–Littlewood cannot be violated by finite computation. The Li, Robin and Nicolas horizons (n or x ≳ 10^25 scale) are cited (Li, unpublished Oesterlé) or HEURISTIC, and lie far beyond every computed range.
 
 ## 5. Not established
@@ -329,28 +329,28 @@ zero could first make the criterion fail.
 - Equivalence theorems for Li, Robin, Nicolas, Riesz and Hardy–Littlewood read at source (CITED-SECOND only).
 - Independent re-implementation by bb (KT item 5).
 
-## 6. Regeneration (commands, from `ce1_relay/`, with this session's timings on 4 cores)
+## 6. Regeneration (commands, from `ce1_relay/`)
 
 Environment: Python 3.13 with python-flint 0.9.0 (Arb/FLINT), numpy, sympy, mpmath. Run every command from the
-bundle's top directory. Timings are wall-clock in this container (4 cores, shared).
+bundle's top directory.
 
-| Output | Command | Time |
-|---|---|---|
-| A2 production window | `python window.py 12363153437130 12363153457130 60 1 prod_H0.json 4` (checkpoints to `prod_H0.json.cache.jsonl`; rerun the same command to resume) | ~1.7 h |
-| its independent re-check | `python verify_window.py prod_H0.json` | ~10 min |
-| its sign digest | `python sign_digest.py prod_H0.json prod_signs.txt prod_H0.verify.json` | ~1 min |
-| calibration at 1e12 | `python window.py 3945951430300 3945951431300 40 0.127 cal_1e12.json 4` | ~5 min |
-| low code check | `python window.py 126 2126 40 0.127 cal_low.json 4` | ~1 s |
-| DH positive control | `python controls.py dh 200 8000 ctrl_dh_200.json` | ~6 min |
-| ζ negative control | `python controls.py zeta 200 8000 ctrl_zeta_200.json` | ~8 s |
-| phase check | `python phase_check.py` | ~5 s |
-| region B arithmetic | `python b_region.py` | ~1 s |
-| toy de Bruijn converse | `python toy_debruijn.py` | ~2 s |
-| Li | `python li_coeffs.py 2000 4000 li_2000.json`; `python li_coeffs.py 10000 16000 li_10000.json` | 7 s; ~10–25 min |
-| Robin, exhaustive | `python a3_arith.py robin_all 1e7 robin_all_1e7.json` | ~30 s |
-| Robin, CA numbers | `python a3_arith.py robin_ca 1e8 robin_ca_1e8.json` | ~45 s |
-| Nicolas | `python a3_arith.py nicolas 1e9 nicolas_1e9.json` | ~2.5 min |
-| positive controls | `python a3_arith.py robin_ctrl 5040 robin_ctrl.json`; `python a3_arith.py nicolas_ctrl 1e7 nicolas_ctrl_1e7.json` | ~3 s each |
+| Output | Command |
+|---|---|
+| A2 production window | `python window.py 12363153437130 12363153457130 60 1 prod_H0.json 4` (checkpoints to `prod_H0.json.cache.jsonl`; rerun the same command to resume) |
+| its independent re-check | `python verify_window.py prod_H0.json` |
+| its sign digest | `python sign_digest.py prod_H0.json prod_signs.txt prod_H0.verify.json` |
+| calibration at 1e12 | `python window.py 3945951430300 3945951431300 40 0.127 cal_1e12.json 4` |
+| low code check | `python window.py 126 2126 40 0.127 cal_low.json 4` |
+| DH positive control | `python controls.py dh 200 8000 ctrl_dh_200.json` |
+| ζ negative control | `python controls.py zeta 200 8000 ctrl_zeta_200.json` |
+| phase check | `python phase_check.py` |
+| region B arithmetic | `python b_region.py` |
+| toy de Bruijn converse | `python toy_debruijn.py` |
+| Li | `python li_coeffs.py 2000 4000 li_2000.json`; `python li_coeffs.py 10000 16000 li_10000.json` |
+| Robin, exhaustive | `python a3_arith.py robin_all 1e7 robin_all_1e7.json` |
+| Robin, CA numbers | `python a3_arith.py robin_ca 1e8 robin_ca_1e8.json` |
+| Nicolas | `python a3_arith.py nicolas 1e9 nicolas_1e9.json` |
+| positive controls | `python a3_arith.py robin_ctrl 5040 robin_ctrl.json`; `python a3_arith.py nicolas_ctrl 1e7 nicolas_ctrl_1e7.json` |
 
 `prod_signs.txt` format (for bb's recomputation), one line per evaluation point:
 - `g n sign lb`: t = g_n.

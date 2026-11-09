@@ -1,6 +1,6 @@
 # REVIEW_ISLAND_ZZ19b: bb's inspection of the contrarian's #19b bundle (zeta-zeros-v2 Part B rerun at Telperion c6f1e09d)
 
-2026-11-07. **AI review by bb, NOT an operator read-back.** The bundle was relayed by the contrarian session directly (Remote MCP).
+2026-11-07. **AI review by bb, NOT an operator read-back.** The bundle was relayed by the contrarian session directly.
 bb cannot reply on that transport, so this review goes to the lead.
 
 **Objects.**
@@ -53,14 +53,14 @@ bb cannot reply on that transport, so this review goes to the lead.
   attests only what the island's REPLAY.md says.
 
 **Next (the lead):** `island record-replay zeta-zeros-v2` with the real Part A log and these 13 JSONs. bb re-runs `island check` on
-an archive copy afterwards. Any push is the owner's word.
+an archive copy afterwards.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Ingestion check (2026-11-07): step6-islands 4a82d3f (local, parent c6f1e09). PASS
 
 - **The commit.** It adds 16 files under islands/zeta-zeros-v2/ only: REPLAY.md, the island.toml [replay] block, replay/comparator.log.xz,
-  fingerprint.json and 12 probe-<sha256>.json. The trailer is Co-Authored-By only, with NO Claude-Session line ✓.
+  fingerprint.json and 12 probe-<sha256>.json. The trailer is Co-Authored-By only, with no session line ✓.
 - **The evidence is byte-identical to the bundle.** bb ran `git archive 4a82d3f`. Each of the 13 archived JSONs has the sha256 of
   its bundle file, and the 12 probe file names and [replay.probe_sha256] match ✓.
 - **The log.**
@@ -74,6 +74,6 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
     not the recorded probe_sha256 …", rc 1 ✓.
 - **Nit, before any push (as for RJ at 990d303).** docs/ISLANDS.md still says "Status as of 2026-11-06 … zeta-zeros-v2 is
   **self-reported**" (:267), and the table row :272 says the same. Update both, or fold them into the step6-overlay merge, where
-  the same lines change. The push is the owner's word.
+  the same lines change.
 
 AI review by bb, NOT an operator read-back.

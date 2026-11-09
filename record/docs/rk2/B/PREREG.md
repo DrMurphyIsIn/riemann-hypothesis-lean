@@ -92,5 +92,4 @@ only at L ≥ L_w is soundness, which every sound certificate shows and which us
 
 ## 5. Budget and hygiene
 
-≤ 4 CPU-h Arb (OPENBLAS_NUM_THREADS=1, ≤ 4 workers); disk floor 40 GB (heads deleted after use; outputs small); DONE files and
-sleep polling ≤ 10 min, never pgrep -f; write only in rk2/B; no git, no Lean, no subagents.
+Arb within a registered cost cap; heads deleted after use; outputs small; no Lean.

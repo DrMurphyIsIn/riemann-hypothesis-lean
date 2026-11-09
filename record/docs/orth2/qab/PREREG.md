@@ -44,7 +44,7 @@ conjecture1_proved = False. Nothing here is progress on RH. Mode: theory first; 
 - "Forced" vs "posited" as in ORTH-1: μ_∞ is posited unless the geometry fixes it; the only Galois-fixed choice is Haar (then μ_∞ − Haar
   = 0 and Theorem S applies). The named K1 instance without a choice of weights is μ_∞ = δ_id (the single embedding ℚ^ab ⊂ ℂ; CM 3.2.9
   restriction of the covering structure to one archimedean point).
-- Labels per RULES. Arb = python-flint 0.9.0 ([local venv]), 1 process, OPENBLAS/OMP/MKL threads = 1.
+- Labels per RULES. Arb = python-flint 0.9.0.
 
 ## 1. Predictions (theory; each with its falsifier)
 

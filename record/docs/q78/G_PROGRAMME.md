@@ -1,7 +1,7 @@
-# The 199 programme (G1-G4): toward a uniform real-zero-free strip for quadratic L-functions (CLOSED 2026-10-28 under SG1 as a written negative: see G/G_CLOSE.md; v1.8. PLANNING TRACK v1.7 (fbb06402) corrected the Conrey-Soundararajan parity per bb REVIEW_G2; v1.6 was 562e8f95; KT-G0 v1.4 APPROVED by the user; SG2 = 3.5 agent-days by the user; G_VARIATIONS v1.1 folded in per bb REVIEW_G_VARIATIONS Add.1 9cddcc1a; applies bb REVIEW_G_PROGRAMME b1936b94 F1-F5 and Add.2 2ed45011)
+# The 199 programme (G1-G4): toward a uniform real-zero-free strip for quadratic L-functions (CLOSED 2026-10-28 under SG1 as a written negative: see G/G_CLOSE.md; v1.8. PLANNING TRACK v1.7 (fbb06402) corrected the Conrey-Soundararajan parity per bb REVIEW_G2; v1.6 was 562e8f95; KT-G0 v1.4 APPROVED by the user; SG2 set by the user; G_VARIATIONS v1.1 folded in per bb REVIEW_G_VARIATIONS Add.1 9cddcc1a; applies bb REVIEW_G_PROGRAMME b1936b94 F1-F5 and Add.2 2ed45011)
 
 Status: **ADOPTED as a planning track by the user (2026-10-27)**,
-after bb's review (REVIEW_G_PROGRAMME, closed at Add.2/v1.2). KT-G0 (section 4, branched as in v1.4) was APPROVED by the user on 2026-10-27. It is IN FORCE once bb's delta-check of v1.4 (md5 084f116e) passes. It runs AFTER Wednesday's queued work. G1 needs Q78 Track A's constraint table first. It is not RH, not GRH, and no
+after bb's review (REVIEW_G_PROGRAMME, closed at Add.2/v1.2). KT-G0 (section 4, branched as in v1.4) was APPROVED by the user on 2026-10-27. It is IN FORCE once bb's delta-check of v1.4 (md5 084f116e) passes. G1 needs Q78 Track A's constraint table first. It is not RH, not GRH, and no
 schedule toward 199 is promised.
 
 ## 0. The target, honestly framed
@@ -57,14 +57,14 @@ the earlier example here was wrong and is dropped per bb REVIEW_G2 / REVIEW_G_PR
 
 ## 3. Proposed work (planning-only memos; each ends in a written verdict)
 
-- **G1 (about 1 agent-day): the k = 2 memo.**
+- **G1: the k = 2 memo.**
   - Can OpenAI's continuation principle (paper.tex:378-505) be STATED for a quadratic signal family?
   - Which of L1-L3 and H1-H3 survive, which degenerate, and what is the model floor?
   - Verdict: DEGENERATE (with the step named) / STATED (with the model floor) / UNKNOWN (with the precise obstacle).
   - CUT (G_VARIATIONS v1.1, bb-agreed): given bb F3's NIL prior, G1's target is the precise DEGENERATE step; the other verdicts
     are recorded only if met.
   - Depends on Q78 Track A's constraint table.
-- **G2 (about 0.5 agent-day): a literature map at source.** It ADDS (from G_VARIATIONS v1.1):
+- **G2: a literature map at source.** It ADDS (from G_VARIATIONS v1.1):
   - Goldfeld-Schinzel, Haneke and Pintz, at MEDIUM priority, with three questions: asymptotic or explicit? derived from the same
     form expansion (circular)? if independent, is c > 6/pi^2, or does the error term have a usable sign?
   - Bateman-Grosswald at source (the 7.0555 threshold and V6's floor).
@@ -74,13 +74,13 @@ the earlier example here was wrong and is dropped per bb REVIEW_G2 / REVIEW_G_PR
   Conrey-Soundararajan family's parity). Conrey-Soundararajan, Low, Platt-Trudgian 2610.29018, Watkins,
   Deuring-Heilbronn, and the parity material already held (PAR-1 C). One page: which statement each method can and cannot reach,
   with exact theorem numbers.
-- **G4 (about 0.5 agent-day; NEW from G_VARIATIONS; bb: YES): certify the requirement curve.**
+- **G4 (NEW from G_VARIATIONS; bb: YES): certify the requirement curve.**
   - (1) FIRST, a certificate that d_M is INCREASING on (1/2, 1), with an analytic expansion near 1/2, where d_M is flat (it also
     closes rcs_grh's open H4). It makes I_d = (1/2, d_M^{-1}(d)) for every d > 199.12.
   - (2) The certified sigma*(q) for every fundamental q in [200, 652].
   - (3) The c_req curve to 1e8, with the CLOSED-window convention: beta < sigma*(q).
   - It becomes the yardstick against which any zero-input result is scored.
-- **G3 (about 1 agent-day; speculative): the hybrid scoping memo.** It targets the V2 windows for q in [200, 652], and states its KT
+- **G3 (speculative): the hybrid scoping memo.** It targets the V2 windows for q in [200, 652], and states its KT
   BRANCH (§4) at its top.
   - Could a determinant-method input (a lower bound for inert-prime mass in intervals; prime sparsity under character conditions)
     enter a family zero-free argument?
@@ -115,9 +115,9 @@ the earlier example here was wrong and is dropped per bb REVIEW_G2 / REVIEW_G_PR
     programmes B-D only if a member with a certified real zero in the strip is exhibited.
 - **(4)** No parity-blind argument is claimed to break parity (CORE (Phase), PAR-1).
 - **(5)** bb's independent check.
-- **(6)** Governance: nothing public without the user's word. The word "improvement" is used only after (0)-(5) and (7).
+- **(6)** Governance: the word "improvement" is used only after (0)-(5) and (7).
 - **(7) Consequence audit (bb F4).** If a candidate implies something FALSE, kill it. If it implies a famous open problem, the
-  extraordinary-claims rule applies: no "improvement" without external HUMAN review (the user's call).
+  extraordinary-claims rule applies: no "improvement" without external HUMAN review.
 
 **Stop rules:**
 - SG1: G1 finds k = 2 DEGENERATE and G3 names no input. CLOSE with the memos, as a written negative.

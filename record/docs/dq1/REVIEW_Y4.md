@@ -21,7 +21,7 @@ y4_onset_refine.py (M = 480 part) and y4_finite_lemmas.py in bb's scratch direct
 | 4 | **Theorem HI** | **(i)–(iii) PASS (re-derived)** (detail below the table) |
 | 5 | **Float Nyström pilot (§4)** | **Reproduced bit-identically**, so the COMPUTED label stands. The normalisation question is now settled (detail below the table) |
 | 6 | **§11 (Y0's κ(L) folded in)** | **11.1 and 11.2(1), (3) PASS. 11.2(2) has two errors** (detail below the table) |
-| 7 | **KT-LF candidate** | **SOUND as a review guard after four edits (§6).** Numbering is the user's call |
+| 7 | **KT-LF candidate** | **SOUND as a review guard after four edits (§6).** |
 | — | Lean layer (§9) | The five statements are **true and faithful** to the finite cores (checked by hand). They formalise none of the analytic content, as the memo says |
 
 **Item 1, NG (a)–(c).**

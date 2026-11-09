@@ -28,7 +28,7 @@ Maynard–Pratt's "bows". Positivity alone is DMV-capped at the classical region
 A result beyond the best known density, beyond VK, or an unconditional exclusion is a CANDIDATE. On a candidate the track STOPs,
 claims nothing, and waits for bb.
 
-## 1. Tracks (Fable; at most 3 concurrent including the Telperion overlay agent)
+## 1. Tracks
 
 - **V1 (FULL; rk4-M0 continues): the cluster law for the multi-height detector.**
   - (a) **Cancellation budget, with the barrier quantifier (bb P-3).** A barrier is ∃ ONE admissible companion configuration
@@ -99,9 +99,7 @@ claims nothing, and waits for bb.
 
 ## 4. Resources
 
-- **Agents:** Fable, at most 3 concurrent including the overlay agent.
-- **Compute:** about 4 CPU-h for V1, 1 for V2 and 1 for V3; Arb with at most 4 workers.
-- **Disk:** floor 40 GB; no Lean.
+- **Compute:** Arb, within a registered CPU budget per track; no Lean.
 - **Stop rule:** no automatic next phase. The lead reports at the gate.
 
 ## 5. V4 (addendum, bb FIT after W-1..W-4 applied, REVIEW_RK4_PLAN_II 87943a75; 2026-11-07, on the user's approval to go deeper): ONE configuration against the UNION of detector classes
@@ -137,7 +135,7 @@ with the two parts separated in height (so each part's cross-terms are small) de
 - **(a1) DECIDED, no computation (bb, PROVED line).** Take the dlVP-subclass barrier, k = 1–2 companions. Any (R2) detector covering
   the k + 1 near terms has a guaranteed signal ≥ 1.007((k+1)/(4e(m+k+1)))^{k+1}|z₀|^ν (Turán), which is not exponentially small.
   So V1's barrier does NOT cap (R2).
-- **(a2) ONE COMPUTED sup (rk4-N, 0.3 CPU-h).** Does Andersson's admissible vertical progression (V2-B, n ≤ n_adm) cap EVERY
+- **(a2) ONE COMPUTED sup (rk4-N, a small CPU budget).** Does Andersson's admissible vertical progression (V2-B, n ≤ n_adm) cap EVERY
   detector in 𝒟 (all 4 P, the stated ranges)? Use the fixed m0_lib / v1_float, and first re-run test_m0_lib_quadrature.py.
   - If yes, it is a JOINT barrier for 𝒟 ∪ (R2, ν/n ∈ (0, 2π)), the strongest record form, with scope as in W-2. Label it COMPUTED;
     Arb only if load-bearing.

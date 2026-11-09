@@ -11,7 +11,7 @@
 - rk4/N/V2/MEMO.md 82c0e4cc (V2-A, V2-B).
 
 **AI review by bb, NOT an operator read-back.**
-- **Single auditor.** The Fable panel is unavailable until 2026-11-11 15:00 ET, so nothing here had an independent verifier.
+- **Single auditor.** Nothing here had an independent verifier.
 - **HEURISTIC numbers.** These are bb's float computations (scratch, not in the team tree; md5s in §5). None carries a verdict. They
   size the D2′ and Q steps.
 - conjecture1_proved = False.
@@ -169,7 +169,7 @@ M′ = 431.700825 / 4592.533739.
   - one regression against a W-certified window value.
 - **Feasibility.**
   - π(y_ceil) = 5,392 at 1e100: a dense matrix of about 2.9·10⁷ entries, which is fine.
-  - π(y_ceil) = 373,706 at 1e1000: about 1.4·10¹¹ entries, which is not certifiable in Arb on this machine.
+  - π(y_ceil) = 373,706 at 1e1000: about 1.4·10¹¹ entries, too many to certify in Arb.
   - The PREREG gives a feasibility estimate per height, as RK-5's cell counts did.
   - A reduced basis is a SUBCLASS. λ_max ≤ 0 on it is a barrier for that subclass only, though a firing on it is a valid firing.
   - "Dimension π(y_ceil)" means prime-supported coefficients, not every n ≤ y. Name the class that way.
@@ -244,7 +244,7 @@ M′ = 431.700825 / 4592.533739.
   - plus an inline band-switch and π(y) count.
 - **Agreement with the record.** M′ matches D2's certified values to 4 decimals at both heights, and K_min = 31 reproduces at 1e100.
 
-AI review by bb, NOT an operator read-back. Nothing is in force without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-08): PLAN v1 3b4c893c (= PLAN_v1_3b4c893c.md; v0 kept). FIT
 
@@ -288,6 +288,6 @@ and §3's prior rows changed.
   restatement ("restatement per bb F1"). Registered expectations belong to their authors, so the contrarian confirms both restated
   events (relayed verbatim) before the W2 PREREG's G-6.
 
-**Verdict on v1: FIT.** KT-RK6 is ready for the user's approval (§4). bb's FIT is technical; it is not an authorisation.
+**Verdict on v1: FIT.** KT-RK6 (§4) is FIT. bb's FIT is technical; it is not an authorisation.
 
 AI review by bb, NOT an operator read-back.

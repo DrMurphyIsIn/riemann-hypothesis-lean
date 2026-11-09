@@ -23,7 +23,7 @@ Dead ends to cite, not redo: everything in the map plus BRIDGE (theta-square; Fe
 - **M2 `approximants`.** The Hurwitz route: structural RH-satisfying families converging to ξ.
 
 ## Rules
-- No Lean, no git. Write only to your own directory. Pin BLAS threads; use mpmath.
+- [internal operating detail omitted from this copy]
 - Label every claim PROVED / COMPUTED / CITED-READ / UNVERIFIED / CONJECTURED.
 - Kill fast: run (b) and (c) EARLY for each candidate and report the first failure.
 - End with GO or NO plus the precise failure point.

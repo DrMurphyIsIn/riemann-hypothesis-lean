@@ -134,8 +134,7 @@ NO under KT-RK4. There is no exclusion and no surviving candidate.
 
 ## 4. Decisions (internal, under the standing approval; public steps flagged)
 
-- **Hold or close.** The lead proposes holding RK-4 open with RK-2 and RK-3, consistent with the user's hold on the RK line. The user
-  decides.
+- **Hold or close.** The lead proposes holding RK-4 open with RK-2 and RK-3, consistent with the user's hold on the RK line.
 - **CORE / KT number.** None while held open. By round order this would be KT87.
 - **Next work.** No automatic next round (stop rule). OPEN items:
   - the ∀P barrier for 𝒟;

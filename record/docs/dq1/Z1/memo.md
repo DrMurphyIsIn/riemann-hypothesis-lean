@@ -41,7 +41,7 @@ CITED-READ = read at source this session (alphaXiv, page/section given). FROM ME
 5. **Lean (§6).** Telperion `interval_gram_inertia` boxes emitted and self-checked at n = 16 (V_32 sector, (15, 1), 812 KB) and
    n = 32 (V_64, (31, 1), 5 MB) for ζ's R_even, 2×2/4×4 compressions, a 3×3 compression of DH's R on V_192(1.75) with signature
    (1, 2) and of EP5's R_even on V_64(1.75) with (1, 2); the definite half (ζ's Q_even, n = 16 and 32) via Telperion's exact
-   LDLᵀ `psd` checker rendered in the `psd_form` shape, since the symbolic `psd_form` emitter did not finish at n = 16 in 20 min.
+   LDLᵀ `psd` checker rendered in the `psd_form` shape, since the symbolic `psd_form` emitter did not finish at n = 16.
    The lead builds (island v4.32.0 for the inertia prelude).
 6. **B4 (visibility-length law): NOT a law; a scaling and certified class onsets (§4).** The packet construction gives
    L_vis ≲ (2/η)·log C(F, γ), i.e. η·L_vis = O(log C). The three certified onsets give η·L_vis = 0.528 (DH), 0.647 (EP5), 0.423 (H).
@@ -228,7 +228,7 @@ Compact support is recovered afterwards by truncation.
 | R-dir | lower bounds on ν₋ from negative-definite compressions, upper bounds from positive-definite ones (Lemma I); Lemma P's inequality direction checked on ζ (π_e ≫ ½ ⇒ +1) and H (no increase ⇒ π_e < ½) |
 | R-tail | Theorem K∞ step 2: the tail majorant e^{−((t−γ)² − W²)}|P(w)|² is summable under (H2) for all heights |
 | R-split | Theorem K∞ splits zeros into killed / near-smaller-displacement / far / on-line / mirror; the seam |t − γ_j| = W is covered by the far case (≥ W) and the near case (< W) |
-| process | `ps -axo pid,command | grep z1_inertia` before launching; 2 workers; BLAS pinned; DONE files; jobs ≤ 30 min |
+| [internal operating detail omitted from this copy] |
 
 ---
 
@@ -238,9 +238,8 @@ Compact support is recovered afterwards by truncation.
 1e4d5130) gives the Arb Gram of Q^F on V_N(L); R^F = Q^F − r_F·POLE with POLE from y1_lib.pole_vec; each parity sector of Q and
 of R goes through Lemma I (§2.1). Working precision 512 (N ≤ 64), 704 (N = 128), 768 (N = 192, L ≤ 1.75), 832 (1.9), 1024
 (2.0). Entry radii: 1e−131 (512 bits), 1e−164 (704), 1e−180 (768); the smallest certified floor is ζ's Q_even at V_128(2.0),
-2.1e−86, and at V_192(2.0) (see table), far above the radii. A pilot at L = 1.15 (N = 32: 2 s; N = 64: 11 s) preceded the ladder
-(out/pilot). The ladder runner out/run_ladder.sh (e0bf65dc) uses two worker queues; every job has a DONE file and a log with
-/usr/bin/time -l.
+2.1e−86, and at V_192(2.0) (see table), far above the radii. A pilot at L = 1.15 (N = 32 and 64) preceded the ladder
+(out/pilot). The ladder runner is out/run_ladder.sh (e0bf65dc).
 
 **3.2 Exact negative indices (ν₋(Q) | ν₋(R), both sectors summed; per-sector values [even, odd] where they differ from the
 obvious split).** "exact" everywhere below means BOTH Lemma-I floors certified in both sectors (ν₀ = 0). Source:
@@ -290,8 +289,7 @@ at L = 1.9; EP5: N = 64 at 1.495, N = 32 at 1.6; H: N = 32 at 1.15; Gdiv: N = 32
    sector cases OK, e.g. H π_e = −0.11, −0.73, −1.12, −1.53 (< ½: absorbed), EP5 π_e = 1.98, 2440, 2.5e4, 1.3e8 (> ½: +1) and
    π_o = −1.885 at L = 1.6 (< −½: the odd square is lost). For ζ float64 cannot resolve Q's spectrum (down to 1e−101) and the
    diagnostic is void (spurious float negatives); the certified counts settle ζ.
-7. **Cost.** 91–98 CPU-s per N = 128 rung (5 objects), 343 CPU-s at V_192(1.75) (768 bits), 390 at V_192(2.0) (1024 bits);
-   peak RSS 2.0 GB. Total in §7.
+7. [internal operating detail omitted from this copy]
 
 **3.4 What each rung implies (Lemma M), stated exactly.**
 - Lower bounds propagate to every larger class and every larger window: from the table, ν₋(R_DH on C_c^∞(−L, L)) ≥ 2 for all
@@ -367,7 +365,7 @@ not on alphaXiv and was not read.
 | 7 | Y0 Q6: no Lean replay of class certificates | Telperion `interval_gram_inertia` on the R boxes (indefinite, so accepted) and `psd_form` on Q (definite) | **EMITTED** at n = 16 and 32 (+ small compressions and DH's 3×3 at V_192) (§6, §7) | the lead measures the kernel time |
 | 8 | Y1 B4: Γ_C twins need an archimedean multiplier | none needed at the class level: Y1's engine integrates W1's kernel for Γ_C exactly | **MOOT at the class level** (EP5's HI count certified) | full-class EP5 twin still needs B4 |
 | 9 | Telperion inertia emitter is real-symmetric, island-pinned (Y0 Q1 E) | parity sectors are real symmetric; the island is the lead's | **no blocker for this memo** | — |
-| 10 | 2-worker, 4 CPU-h envelope | ladder ordered by value; N = 192 only at L ≥ 1.3; prec per L | **within cap** (§7) | — |
+| [internal operating detail omitted from this copy] |
 
 ---
 
@@ -425,16 +423,16 @@ end DQ1.Z1
   32 first).
 
 **6.3 Emission outcomes (measured).**
-| instance | emitter | signature / result | emission time | Lean size |
-|---|---|---|---|---|
-| ζ R_even V_32(1.15), 16×16 box, D = 60 | interval_gram_inertia | (15, 1), margins δ_X, δ_Y ≫ w·S | 1.7 s | 812 KB |
-| ζ R_even V_64(1.15), 32×32 box | interval_gram_inertia | (31, 1) | 26.4 s | 5.06 MB |
-| ζ R_even V_32(1.15), 4×4 / 2×2 compressions | interval_gram_inertia | (3, 1) / (1, 1) | 1 s each | 39 / 21 KB |
-| DH R V_192(1.75), 3×3 compression (both parities) | interval_gram_inertia | **(1, 2)**: ν₋(R_DH\|V_192(1.75)) ≥ 2 | 258 s gram + 8 s | 23 KB |
-| EP5 R_even V_64(1.75), 3×3 compression | interval_gram_inertia | **(1, 2)**: ν₋(R_EP5,even) ≥ 2 | 8 s | 29 KB |
-| ζ Q_even V_32(1.15), M_D − σI, σ = 1.09e−21 | psd_form (symbolic sympy) | **did not finish in > 20 min; killed at the cap** (the symbolic completing-the-square on 16 variables with 60-digit rationals is the bottleneck) | — | — |
-| same | telperion.psd exact LDLᵀ (find + verify), rendered in the psd_form theorem shape (z1_psd_fast.py) | PD, min pivot 5.5e−7, margin for the box σ − n·w = 1.09e−21 | 0.1 s (+ 1.1 s gram) | 167 KB |
-| ζ Q_even V_64(1.15), σ = 1.48e−34 | same | PD, min pivot 5.5e−7 | 1.3 s (+ 7.8 s gram) | 967 KB |
+| instance | emitter | signature / result | Lean size |
+|---|---|---|---|
+| ζ R_even V_32(1.15), 16×16 box, D = 60 | interval_gram_inertia | (15, 1), margins δ_X, δ_Y ≫ w·S | 812 KB |
+| ζ R_even V_64(1.15), 32×32 box | interval_gram_inertia | (31, 1) | 5.06 MB |
+| ζ R_even V_32(1.15), 4×4 / 2×2 compressions | interval_gram_inertia | (3, 1) / (1, 1) | 39 / 21 KB |
+| DH R V_192(1.75), 3×3 compression (both parities) | interval_gram_inertia | **(1, 2)**: ν₋(R_DH\|V_192(1.75)) ≥ 2 | 23 KB |
+| EP5 R_even V_64(1.75), 3×3 compression | interval_gram_inertia | **(1, 2)**: ν₋(R_EP5,even) ≥ 2 | 29 KB |
+| ζ Q_even V_32(1.15), M_D − σI, σ = 1.09e−21 | psd_form (symbolic sympy) | **did not finish; stopped** (the symbolic completing-the-square on 16 variables with 60-digit rationals is the bottleneck) | — |
+| same | telperion.psd exact LDLᵀ (find + verify), rendered in the psd_form theorem shape (z1_psd_fast.py) | PD, min pivot 5.5e−7, margin for the box σ − n·w = 1.09e−21 | 167 KB |
+| ζ Q_even V_64(1.15), σ = 1.48e−34 | same | PD, min pivot 5.5e−7 | 967 KB |
 Reading: the inertia boxes scale as n² literals × 60 digits (812 KB at n = 16, 5 MB at n = 32); the compressions are the practical
 kernel targets (DH's and EP5's 3×3 carry the separating content); the definite half should go through the exact LDLᵀ path, not
 the symbolic one (NEW BLOCKER B5).
@@ -459,7 +457,7 @@ the symbolic one (NEW BLOCKER B5).
 | out/run_ladder.sh | e0bf65dc9434922dd8fbfbad05468e07 | the two-queue runner |
 
 **Outputs.** out/pilot/L1.15_N{32,64}.json (+ .log, .DONE); out/ladder/L{0.8,1.0,1.15,1.3,1.495,1.6,1.75,1.9,2.0}_N{32,64,128}.json
-and L{1.3,1.495,1.6,1.75,1.9,2.0}_N192.json (36 jobs, each with .log from /usr/bin/time -l and a .DONE; ALL.DONE); out/lean/*
+and L{1.3,1.495,1.6,1.75,1.9,2.0}_N192.json (36 jobs); out/lean/*
 (Lean files, JSON boxes, logs). md5s of the Lean files:
 
 | file (out/lean/) | md5 | content |
@@ -480,9 +478,7 @@ f66910dc7b3033a5858be14943f1952b, z1_pairing.py 85fe014296380d2c214f94ffa114eeca
 All boxes use D = 60 digits (w = 5e−61 or 1e−60) against Arb radii ≤ 2.6e−143 (N = 32) and 2.2e−170 (N = 192): the rounding, not
 the enclosure, sets w. The emitter's margin checks (w·S < δ on both sides) passed in every emitted case.
 
-**Cost (measured).** Ladder + pilot: 3110 CPU-s = 0.86 CPU-h (36 + 2 jobs; the six N = 192 jobs are 2128 of it); emission: DH
-V_192 gram + box 272 s, ζ/EP5 boxes and compressions ≈ 50 s, psdfast 12 s, and the killed symbolic psd_form ≈ 1200 s. Total
-≈ 4650 CPU-s ≈ 1.3 CPU-h, within the 4 CPU-h cap; at most 2 workers at any time; peak RSS 2.0 GB; no job over 30 min.
+[internal operating detail omitted from this copy]
 
 ---
 

@@ -29,7 +29,7 @@ source = "wall4/gates/gate0.md §Hand-offs"
 
 [[evidence]]
 path = "wall4/PLAN.md"
-md5_published = "17a533b591c665b38920eacc5eeb85a7"
+md5_published = "458cef21a9ef96b98a0789c0719ef90d"
 md5_original = "acc6913597720538f5588aeaf6644840"
 
 [[evidence]]
@@ -39,15 +39,15 @@ md5_original = "4de84bec26ed8f03d851ed0a1d33094d"
 
 [[evidence]]
 path = "wall4/S/selberg.md"
-md5_published = "8db6ef7b4b2d9634b775a700b5d5d812"
+md5_published = "7ee49e08d1c922d8f7dce4093f56ef58"
 md5_original = "536cd7f12277a6be819a32e542cfebcc"
 
 [[evidence]]
 path = "wall4/W/weak.md"
-md5_published = "a07266624382f279449c30335f71ee04"
+md5_published = "fdaa47e8aca855840992969a13de8584"
 md5_original = "b61d39ff2ffa5176001917fc19bfb152"
 
 [[evidence]]
 path = "wall4/gates/gate0.md"
-md5_published = "fd346fc72a98e741da1d101f5d831f98"
+md5_published = "f0e6c92509b73fc676ffaf45f9a53274"
 md5_original = "9153b2ac3db074e17f59ebb6c9041360"

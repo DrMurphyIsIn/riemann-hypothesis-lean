@@ -63,9 +63,7 @@ That needs a PDF rebuild, so the PDF md5 will change. bb will re-check it.
 - **verify_md5.sh on b0a613a:** all match, rc 0.
 - Co-Authored-By only.
 
-**Next, on the user's word:** push main, then an annotated tag v1.0.0 pushed explicitly. Then build the zip with git archive,
-run verify_md5 in the unzipped copy, and send bb the tag commit and the zip and PDF md5s **before** any upload or Publish. If
-the tag points at b0a613a, the PDF md5 should be a4c6265a.
+[internal operating detail omitted from this copy]
 
 ## Addendum 2: the pushed tag and the upload candidates. CONFIRMED.
 

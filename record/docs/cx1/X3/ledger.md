@@ -6,7 +6,7 @@ at 2 / conductor 1"), X3-B2 ("unconstrained" statements restated as upper-bound 
 copy `out/ledger_pre_v2.md` (md5 35088d8b). Changed: §0 items 2, 3, 5, 6; §1 (one paragraph added); §2(a), (c), (d); Table 1 rows
 0.54/0.549; Table 2 cells; §3.1(ii); §3.2 (scope); Table 3 size-row cell and last row, remark (2); §4; §5; §6.
 
-Agent `cx1-X3` (Fable 5.1), round CX-1, brief: the lead's launch message of 2026-10-17; plan `cx1/PLAN.md`
+Agent `cx1-X3`, round CX-1, brief: the lead's launch message of 2026-10-17; plan `cx1/PLAN.md`
 (md5 1a7beffb at reading, Addendum 1 = KT-CX1 v2 in force, Addendum 2 errata). Read fully this session: PLAN.md;
 `ww1/gates/gate0.md` (bf01c550); `ww1/W3/margin.md` (57e5a0df); `ww1/W2/hecke_step.md` (5902abd8); `ww1/W1/crossings.md`
 (dbdd71d9, section 10 included). W1's engines `wobjects.py`, `wf64.py`, `wcert2.py`, `cert_zeta.py`, `zeta_arbvec.py` and
@@ -395,10 +395,10 @@ in section 5.
 ## 7. Reproduce
 
     cd cx1/X3/out
-    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
-    /usr/bin/python3 x3_arbvec.py 0.54; /usr/bin/python3 x3_arbvec.py 0.549    # gate-0 engine, N = 96, 768 bits -> zeta_arb/ (12 s each)
-    /usr/bin/python3 ledger_atoms.py > ledger_atoms.log                          # CERTIFIED ledger (Table 2, certificates), ~25 s
-    /usr/bin/python3 ledger_sizes.py > ledger_sizes.log                          # COMPUTED companion (Table 1 columns, Lemma P constants, 2 log 2 crossing), ~60 s
+    [internal operating detail omitted from this copy]
+    /usr/bin/python3 x3_arbvec.py 0.54; /usr/bin/python3 x3_arbvec.py 0.549    # gate-0 engine, N = 96, 768 bits -> zeta_arb/
+    /usr/bin/python3 ledger_atoms.py > ledger_atoms.log                          # CERTIFIED ledger (Table 2, certificates)
+    /usr/bin/python3 ledger_sizes.py > ledger_sizes.log                          # COMPUTED companion (Table 1 columns, Lemma P constants, 2 log 2 crossing)
 
 python3 3.9.6, numpy 1.23.5, scipy 1.13, python-flint 0.6.0 (the environment W1's engine was written in). Imports from
 `ww1/W1/out` and `gate0/weil_ladder` are read-only. Outputs: `ledger_atoms.{json,txt,log}`,

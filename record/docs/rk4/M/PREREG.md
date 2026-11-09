@@ -85,7 +85,7 @@ CONDITIONAL width c/log log T.
 ## 5. Runs (deciding), budget
 
 m0_dh.py (P6), m0_efs.py (P9), m0_ceilS.py (P1, FC-reg), m0_ncone.py (P2, P3, P5), m0_race.py (P4, P5, P7), m0_class.py (P8).
-python-flint 0.9.0, OPENBLAS/OMP/MKL threads 1, ≤ 4 workers, DONE files, outputs < 5 MB. Expected cost < 0.3 CPU-h (budget 6).
+python-flint 0.9.0. Expected cost < 0.3 CPU-h.
 
 ## 6. Mapping to the lead's amendment and KT-RK4 v1.1 (added before the md5 was sent and before any read or run)
 

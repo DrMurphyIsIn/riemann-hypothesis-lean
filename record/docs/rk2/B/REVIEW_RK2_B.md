@@ -8,7 +8,7 @@
 - out/witness/w_-403.json;
 - a0_law.json (track A0), for the cross-check.
 
-bb ran two independent computations, both read-only, in python-flint's venv with mpmath:
+bb ran two independent computations, both read-only, with python-flint and mpmath:
 - the four real zeros, by a different method;
 - A0's inert and split ceilings against B's brackets.
 
@@ -72,7 +72,7 @@ bb ran two independent computations, both read-only, in python-flint's venv with
   e^{2L_w}").
   - Without that, "a named Euler-product input" restricted to the window would accept E_Q there. That is exactly what §5 shows and what
     the clause's last sentence warns about.
-  - Otherwise (vi) is FIT for the user: necessary, not sufficient, and with (i) it rejects all four reference mechanisms.
+  - Otherwise (vi) is FIT: necessary, not sufficient, and with (i) it rejects all four reference mechanisms.
 
 ### Nits
 
@@ -81,7 +81,7 @@ bb ran two independent computations, both read-only, in python-flint's venv with
 - §7's P2 discussion: the Bateman–Grosswald "k > 7.0067" was FROM MEMORY in bb's REVIEW_RK2_KT K-2 too, and B's data refute it as bb
   applied it. bb records the correction in REVIEW_RK2_KT.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO fad25f25 (pre-edit copy MEMO_81823bd9.md verified); PASS
 
@@ -92,6 +92,6 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
   - n ≤ 400 exceeds e^{2L} for every run window: the largest is L_hi = 2.642, e^{2L} ≈ 197.
 - **Not applied (nit only):** the AMEND1 M-bound wording (the smallest σ for the second incomplete-gamma term). It is not
   load-bearing for this verdict.
-- **Final: PASS (CONFIRMED).** Clause (vi) as worded in fad25f25 is FIT to go to the user.
+- **Final: PASS (CONFIRMED).** Clause (vi) as worded in fad25f25 is FIT.
 
 AI review by bb, NOT an operator read-back.

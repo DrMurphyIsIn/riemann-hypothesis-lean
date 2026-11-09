@@ -3,7 +3,7 @@
 The user approved proceeding (2026-10-28). The plan of record is G_PROGRAMME v1.6 (`q78/G_PROGRAMME.md`, md5
 562e8f95acc5f05f39f1d21b617e5e06).
 - KT-G0 v1.4 is APPROVED and IN FORCE.
-- The budget stop SG2 is 3.5 agent-days for G1-G4 combined.
+- The budget stop SG2 applies to G1-G4 combined.
 - These are planning-only memos, each ending in a written verdict. This is AI work, NOT an operator read-back.
 
 Read G_PROGRAMME §0-§5 in full first. Your memo's definition in §3 is your requirement. Also read
@@ -23,13 +23,13 @@ Stephen Chung (DualverseAI) claims h(-D)=1 ⇒ D ≤ 331, by interpolation deter
   not re-scope beyond that.
 
 ## The three memos (each agent does ONLY its own)
-- **G1 (about 1 agent-day): the k = 2 memo** (G_PROGRAMME §3, including the CUT).
+- **G1: the k = 2 memo** (G_PROGRAMME §3, including the CUT).
   - It needs Q78 Track A's constraint table: `q78/A/WHY_7_8.md` v1.1 (f2f5f7f7, bb PASS).
   - Source: `[local path]`. It is read-only; check
     its md5 against Q78_SCOPE §0.
   - Target: the precise DEGENERATE step, per bb F3's NIL prior.
   - Output: `q78/G/memos/G1_K2.md`.
-- **G2 (about 0.5 agent-day): the literature map at source** (G_PROGRAMME §3: all the listed works plus the G_VARIATIONS
+- **G2: the literature map at source** (G_PROGRAMME §3: all the listed works plus the G_VARIATIONS
   additions).
   - Add one row: Chung's 331 (a Branch-H determinant result; cite `chung331/REVIEW_331.md` and the snapshot at
     `chung331/src/`).
@@ -37,23 +37,19 @@ Stephen Chung (DualverseAI) claims h(-D)=1 ⇒ D ≤ 331, by interpolation deter
     read is FROM MEMORY and is not load-bearing.
   - One page: which statement each method can and cannot reach.
   - Output: `q78/G/memos/G2_LITMAP.md`.
-- **G4 (about 0.5 agent-day): certify the requirement curve** (G_PROGRAMME §3 items (1)-(3)).
+- **G4: certify the requirement curve** (G_PROGRAMME §3 items (1)-(3)).
   - Use the pinned `cmp1/reduction/rcs_grh.py` (md5 bfcf5805) and `rcs_curve.py` (b7980f94). Copy them; never edit
     them.
   - Use Arb (python-flint) for every certified claim.
   - Order: (1) d_M increasing on (1/2, 1), with the expansion near 1/2 (this also closes rcs_grh's H4); (2) the certified
     sigma*(q) for every fundamental q in [200, 652]; (3) the c_req curve to 1e8, with the CLOSED-window convention
     beta < sigma*(q).
-  - CPU: AT MOST 4 workers, because REC-1 is using most of the machine. BLAS threads 1.
+  - [internal operating detail omitted from this copy]
   - Output: `q78/G/memos/G4_CURVE.md`, plus code and outputs in `q78/G/memos/g4/`.
 
 ## Constraints
-- Write only under `q78/G/memos/`.
-- md5 each file in the same command that writes it. Keep pre-edit copies. Run chown -R [owner]:staff on everything you
-  create.
-- Read external sources only, and never run external code. No contact with authors. Nothing public. No Lean.
+- [internal operating detail omitted from this copy]
+- Read external sources only, and never run external code. No Lean.
 - **KT-G0 is binding.** No "improvement" wording. Any candidate states its branch first. Any candidate that touches (S) faces
   Gates 1 and 2 and the ladder.
-- **Budget:** report and stop at 1.5x your memo's estimate.
-- Do not dispatch subagents.
-- **Reply:** under 15 lines, with the verdict, the memo path and md5, the key labelled numbers, and anything for bb or the user.
+- [internal operating detail omitted from this copy]

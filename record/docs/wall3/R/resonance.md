@@ -1,6 +1,6 @@
 # WALL-3 track R: can the resonance method lower-bound F1's recurrence set?
 
-2026-10-14 (header originally said 10-15; corrected). Track R of WALL-3 (lead: session e4). AI work by one agent; reviewed by bb (corrections applied, see "Review applied"). Not progress on RH.
+2026-10-14 (header originally said 10-15; corrected). Track R of WALL-3 (lead). AI work by one agent; reviewed by bb (corrections applied, see "Review applied"). Not progress on RH.
 conjecture1_proved = False.
 
 Labels: PROVED (argued here; same-session, so unverified), COMPUTED (script path), ARB, CITED-READ (read in the source
@@ -377,7 +377,7 @@ Euler factors p ≤ 97, log-series K = 3 to 2·10⁴; F1's setup, reproduced by 
 
 Scripts: `R/r_scan.py` (τ-scans → `out/scan_*.npz`, logs `out/scan_*.log`); `R/r_weights.py` → `out/weights.txt`;
 `R/r_model.py` → `out/model_q_EP5.txt`, `out/model_q_zeta.txt`, `out/model_markov.txt`; `R/r_arb.py` →
-`out/arb_rouche_new.txt`. BLAS pinned to 1 thread; at most 2 heavy processes; swap 0.
+`out/arb_rouche_new.txt`.
 
 ### 3.1 EP5 (must fire) and ζ (sanity), route 1
 
@@ -538,7 +538,7 @@ The smallest margins are about 1e12 times the float-rounding scale (1e−16 rela
 passes on every arc.
 
 These are finite instances of route 1 working for a charged object. As in F1, they need only acb Hurwitz zeta
-(python-flint, T's venv), through F1's `certify()` imported read-only. arb_fakes was not needed.
+(python-flint), through F1's `certify()` imported read-only. arb_fakes was not needed.
 
 ### 3.5 Which ingredient each step uses (KT14)
 

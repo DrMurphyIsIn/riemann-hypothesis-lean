@@ -151,7 +151,7 @@ is a statement about this family of arguments, not about the problem, whose trut
   V3 sign question: yes.
 - **G1 cut to the DEGENERATE step:** agreed.
 - **G3 targets the V2 windows:** yes, but under the KT branch that fits its class (§4). State which branch at the top of G3.
-- **Budget.** G4 at about 0.5 agent-day is reasonable. The monotonicity proof near 1/2 is the only part that is not mechanical.
+- **Budget.** The monotonicity proof near 1/2 is the only part of G4 that is not mechanical.
 
 ---
 
@@ -178,4 +178,4 @@ and _v1_8afbca26. The v1 → v1.1 change is one line in V3 ("the OPEN interval (
 - **Fix:** before the user's KT-G0 decision, edit G_PROGRAMME (with a pre-edit copy):
   - write the branch into §4;
   - add G4, and the G2 items, to §3;
-  - note the budget effect: G4 is about 0.5 agent-day. Is SG2's 3 agent-days still enough? That is the user's call.
+  - [internal operating detail omitted from this copy]

@@ -42,7 +42,7 @@ range.
   replay, and the rest by L1 = L2.
 - **HJKMP:** agreement is transitive only, through Jaswal Remark 4.1, and is consistency only. That is correctly labelled.
 - **Scope.** This confirms range (1) only. The record claim needs ranges (2)–(4) at N = 3500, the N = 3500 production run of
-  range (3) with `cover_check --runs p3/runs p35_ 3500`, and the §6 assembly. Nothing leaves the team without the user's word.
+  range (3) with `cover_check --runs p3/runs p35_ 3500`, and the §6 assembly.
 
 ## bb's files (scratch directory r1rep/)
 

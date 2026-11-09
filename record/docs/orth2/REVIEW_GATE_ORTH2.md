@@ -69,7 +69,7 @@ the qab cell gains "POST-REGISTRATION, after bb Q-2".
 - **G-5 (§4, the KT number).** By the rule as written, ORTH-2 = KT84 whether or not ORTH-1 is numbered first. KT_INDEX v.16 :27–30
   says "gate-closure order between rounds does not renumber", and ORTH-1 is the earlier round.
   - The draft's "KT83 is free unless ORTH-1 takes it" leaves the ORTH-2-first case ambiguous.
-  - State the two options for the user:
+  - State the two options:
     - KT84 now, with KT83 held for ORTH-1 (the rule);
     - KT83 now, as an exception to the rule.
 
@@ -102,7 +102,7 @@ the qab cell gains "POST-REGISTRATION, after bb Q-2".
   - Date the appended sentence as ORTH-2 content.
 - **pole MEMO d4aef521.** Line 5 ("not reviewed by bb") and §7 item 8 ("bb. Pending") are stale. The header is right.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-05): GATE_ORTH2 rev. 2 eb994510 (pre-edit copy GATE_ORTH2_a9ad14ed.md, md5 verified); PASS
 
@@ -128,6 +128,6 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
   - §2.5: the md5 line was only in the lead amendments, and pole also read them after its first run.
   - §4: make the CORE candidates conditional on a close, at CORE v18.5.
   - The tensor cell's "tautological over Spec ℤ" could read "in class T".
-- **Final: FIT for the user.** The verdict is NO, and every closure and record entry is scoped to its memo.
+- **Final: FIT.** The verdict is NO, and every closure and record entry is scoped to its memo.
 
 AI review by bb, NOT an operator read-back.

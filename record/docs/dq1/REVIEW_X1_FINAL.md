@@ -1,7 +1,7 @@
 # REVIEW_X1_FINAL: bb's final delta check of X1 after REVIEW_X1_S1517 (R-a, N-r, N-l, N-f, the §17 correction; new §18)
 
 2026-10-31. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. bb ran both upper bounds again from copies of
-X1's patched code in the scratch directory (x1up/), one core each, 666 and 768 CPU-s. No X1 file was written.
+X1's patched code in the scratch directory (x1up/). No X1 file was written.
 
 **Object.**
 - X1/memo.md **b90ee6a74977665d78b2c9f1b3181cea**, diffed against out/memo_pre_S1517fix_86d6801d.md (86d6801d); 107 changed lines.

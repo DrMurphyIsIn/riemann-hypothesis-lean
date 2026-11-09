@@ -81,13 +81,11 @@ Concentrate the brick into the smallest possible statement and test the one seri
 - conjecture1_proved = False. Label every claim PROVED / COMPUTED / CITED-READ / CITED-ABS / FROM MEMORY / HEURISTIC.
   Never present a conditional as proved. Numbers final before they go in a memo.
 - Read first: this file; wall7/gates/gate0.md; wall8/gates/gate0.md (DRAFT); the tag-team
-  synthesis tagteam/SYNTHESIS_2026-10-15.md §2–3; the files your brief names. Other wall directories are
-  READ-ONLY for you.
+  synthesis tagteam/SYNTHESIS_2026-10-15.md §2–3; the files your brief names.
 - Calibration discipline: every mechanism you consider is run, at least on paper, on the zoo (dictionary
   wall6/Q1/dictionary.md) plus the one-zero objects of track F.
-- No pushes to any git remote; no edits under [Arda checkouts] worktrees or the missions registry; no Lean builds (write the
-  statement and stop). Scripts and outputs under your track's out/. Papers via arxiv.org / doi.org; mark what you read.
-- Finish with a one-screen summary at the top of your memo (§0) and stop. Do not open new tracks.
+- No Lean builds (write the statement and stop). Papers via arxiv.org / doi.org; mark what you read.
+- [internal operating detail omitted from this copy]
 - Revisions after submission: before each edit, copy the memo to out/<memo>_pre_<edit>.md and report the new md5.
 
 [internal operating detail omitted from this copy]
@@ -95,7 +93,7 @@ Concentrate the brick into the smallest possible statement and test the one seri
 ## Closure
 bb reviews each memo; gate at wall9/gates/gate0.md written by the round lead; verdict NO unless a kill test is
 passed by a mechanism that also passes the calibration set in WALL-7's operational sense. KT numbers are assigned by the
-Riemann researcher at closure. Nothing merges, pushes or registers without the user's word.
+Riemann researcher at closure.
 
 ## Follow-up tracks (2026-10-15, approved by the user: a second audit pass for Zhang, and the two held-back items P and the Gabcke lever)
 - **Z2 (Zhang second pass).** Read line by line the parts the first pass did not: §§7 after (7.8), 8–9 integrals, 10 middle,

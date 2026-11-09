@@ -16,7 +16,7 @@ bb's closure audit (the #764 tool) passes, and its closure equals E6's `closure_
 kernel re-check can catch. On REPORT section 6, bb does not disagree with leaving the ten supporting declarations unmarked
 (section 6).
 
-## 0. Inputs (md5 -q, computed before quoting)
+## 0. Inputs (md5)
 
 | file (under elem/E6/) | md5 | as the lead stated |
 |---|---|---|
@@ -56,8 +56,8 @@ source_manifest_after.txt. So E6's before and after file lines are byte-identica
   and at the end (section 5).
 - **The lakefile is byte-identical** (ad55e547). bb's controls were added only AFTER the real run, as new files under the
   existing `ELEMNegControls.+` glob, so no lakefile change was needed.
-- **Own build.** `lake build ELEM.Main CN1Challenges.ClassNumberOne` under leanlock compiled **all 55 project modules from
-  source**, EXIT 0, in 67 s (logs/build.log 71ca7086). They are:
+- **Own build.** `lake build ELEM.Main CN1Challenges.ClassNumberOne` compiled **all 55 project modules from
+  source**, EXIT 0 (logs/build.log 71ca7086). They are:
   - 40 of the 42 ELEM modules, the 8 sieve chunks included (`decide +kernel`, kernel-checked again here). The two not
     built are the umbrella modules ELEM.Primes and ELEM.Divisibility, which ELEM.Main does not import.
   - 14 CN1 modules: all 15 vendored ones except CN1.Foundations.Ramified, which ELEM.Main does not import (as REPORT
@@ -77,8 +77,7 @@ source_manifest_after.txt. So E6's before and after file lines are byte-identica
   | nanoda_bin ([local path], commit 3a240721, clean worktree) | `0541475bc3f1fee820ca1ba0607db8cb` | `f6268f7a` ([local path]): a DIFFERENT build |
   | landrun ([local path] pass-through shim) | `8dcbbe46ece465bf5461e715c4d4a666` | `e9a9f8e2` ([local path] shim) |
 
-- **Chain.** run_replay.sh (`355fafe070dd043b56c947717357491c`). Every Lean and Comparator step ran inside
-  `ARDA_LEAN_SLOTS=1 leanlock`, and `/usr/bin/time -l` ran inside the slot, as in E6's
+- **Chain.** run_replay.sh (`355fafe070dd043b56c947717357491c`). Every Lean and Comparator step ran as in E6's
   run_comparator.sh. bb's configs/real.json is byte-identical to E6's real.comparator.json (bb5177e2).
 
 ## 2. KT (1) and (6): Comparator with both kernels, real pair: ACCEPT
@@ -100,7 +99,7 @@ Your solution is okay!
 EXIT 0
 ```
 
-E6's run took 148.14 s, with 6,298,402,816 bytes max RSS.
+[internal operating detail omitted from this copy]
 
 **Statement, as text (bb).** From the docstring through the set literal, ELEM/Main.lean and the challenge differ in one
 place only: the challenge's `:= by` (followed by `sorry`) against Main's `:=`. Comparator's own statement comparison is the
@@ -196,7 +195,7 @@ is." That tells a reader of Primes/LemmaTwo.lean why those files hold more than 
 
 ## 7. Caveats
 
-1. **Local and unsandboxed.** landrun is a pass-through shim (macOS has no landrun), and every session here runs as root.
+1. **Local and unsandboxed.** landrun is a pass-through shim (macOS has no landrun).
 2. **Shared binaries.** Comparator and lean4export are the same bytes E6 used. The Lean kernel is the same toolchain
    (v4.34.1), so the "Lean default kernel" half of this replay is not independent of E6's.
    - The independent kernel is nanoda, a separate implementation and a separate build (0541475b vs E6's f6268f7a).
@@ -210,7 +209,7 @@ is." That tells a reader of Primes/LemmaTwo.lean why those files hold more than 
 5. **T1 still holds.** bb never imported ELEM.Main together with the challenge or any control. Every control ran through
    Comparator, which builds and exports challenge and solution separately.
 
-## 8. Files of record (md5 -q)
+## 8. Files of record (md5)
 
 | file (under [auditor's tree]/review_cn1/elem/replay/) | md5 |
 |---|---|

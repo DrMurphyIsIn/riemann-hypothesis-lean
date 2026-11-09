@@ -80,7 +80,7 @@ The statement the diagnostic points to is this: *for L in the Selberg class, so 
 ## Reproduce
 
 ```
-cd gate0/dh_diagnostic; PY=[local engine dir]/venv/bin/python
+cd gate0/dh_diagnostic; PY=python
 $PY run_decomp.py   # sections 1, 3
 $PY run_cf.py 48; $PY run_cf.py 16
 $PY run_onset.py 16
@@ -88,4 +88,4 @@ $PY run_onset_low.py 16 0.30 1.20 0.025; $PY run_onset_low.py 32 0.30 1.20 0.05
 $PY run_gscan.py 16 2.0   # also 2.5, 3.0
 ```
 
-No lake was run. Nothing outside `gate0/dh_diagnostic*` was written.
+[internal operating detail omitted from this copy]

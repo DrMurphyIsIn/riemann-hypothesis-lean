@@ -21,7 +21,7 @@ Files (all under `twoleg/C/`):
 - `gate10_calib.py` → `out/gate10_calib.{txt,json}` (gate-10 calibration and the Hecke-graph test);
 - exploration scripts in `explore/`.
 
-BLAS is pinned to 1 thread in every module.
+[internal operating detail omitted from this copy]
 
 ---
 

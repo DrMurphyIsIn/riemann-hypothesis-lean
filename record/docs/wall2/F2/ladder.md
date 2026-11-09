@@ -23,7 +23,7 @@ Sources this track read or fetched:
 | `../X3/ominimal.md` | Bohr dichotomy, KT15, Gonek converse, Padgett–Speissegger | read §2.3, §3.2, §6 |
 | project memory: openai/math family 003; Liu arXiv:2610.12234 | ζ ≠ 0 for Re s > θ0 = (1507 − 2√921)/1653 ≈ 0.874957 | CITED-PROJECT (kernel-checked and replayed in this project; human refereeing status unknown to me) |
 
-Script: `f2_ff_fakes.py` → `out/f2_ff_fakes.txt` (single-threaded, < 1 s). The harness in `../H/` was not needed.
+Script: `f2_ff_fakes.py` → `out/f2_ff_fakes.txt`. The harness in `../H/` was not needed.
 
 
 > **Provenance tag † (added 2026-10-14 at the lead's request).** Every use of θ0 ≈ 0.874957 or of 7/8 as the

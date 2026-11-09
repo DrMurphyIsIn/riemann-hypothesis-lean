@@ -128,8 +128,7 @@ Lineage:
    not a refutation of Theorem 1." (18.2) is a located ERROR at l.5795, repairable on its own with the (9.5)–(9.6)
    prefactor correction, not a gap by itself. Weakest links: Lemmas 5.5–5.6 (no proof in the text), κ4 = ϰ2
    (CONJECTURED), the (8.25)/(8.26) steps (NOT VERIFIED), (8.11) (PLAUSIBLE; uniformity in x not shown, REVIEW_Z2 A2),
-   the ζ zero-free region at σ = 1 − 1/L, |t| ≤ D (PLAUSIBLE). Governance: nothing leaves the team's files without the
-   user's word; if the finding survives review, telling the author first is the user's decision. Nothing here moves the
+   the ζ zero-free region at σ = 1 − 1/L, |t| ≤ D (PLAUSIBLE). Nothing here moves the
    wall; KT53(b) remains the test.
 
 ---
@@ -662,10 +661,8 @@ and no script was re-run except `zarb_draft_lean.py`.
 
 zarb.md also reports that all 15 of the auditor's replicated numbers agree with its balls to the auditor's printed
 precision (§3.6), and a Telperion tooling finding (`sympy.nsimplify` applied to exact rationals; fixed by the lead on the
-local branch telperion/gram-inertia-exact; the PR is the user's call). Its governance sentence: the artefact stays in
-`wall9/Z/pass2/arb/`, not in the missions registry or Arda's lean_libs; any kernel check would be built in a scratch
-island there and only on the user's word; nothing leaves the team's files without the user's word, and telling the
-author first is the user's decision; the auditor reviews it before any gate states it, which REVIEW_ZARB §6 has now
+local branch telperion/gram-inertia-exact). The artefact stays in
+`wall9/Z/pass2/arb/`, not in the missions registry or Arda's lean_libs; the auditor reviews it before any gate states it, which REVIEW_ZARB §6 has now
 done. Per that record, the certificates are of a printed-formula inconsistency; they do not refute Theorem 1, and they
 do not say which of l.2744–2758 and l.2781 is in error. Nothing in §2.8 changes the outcome label of §2.4, which rests
 on REVIEW_Z2.
@@ -824,7 +821,7 @@ by at least one pass. The front matter (l.1–48) and the address (l.6463–6472
 `out/abs_2211.02515.html`, `out/crossref_query.json`, `out/openalex_work.json`, `out/openalex_citing.json`,
 `out/s2_citations.json`, `out/zbmath_900551194.json`; `out/cite_{2303.08093,2311.12470,2401.11139,2307.05594}.{pdf,txt}`;
 `out/c1c2_check.py` → `out/c1c2_check.txt` (`python3 out/c1c2_check.py`). Reproduce the text: `pdftotext -layout
-out/zhang_2211.02515v1.pdf`; line numbers are of that output on this machine (poppler, macOS).
+out/zhang_2211.02515v1.pdf`; line numbers are of that output (poppler).
 
 **Second pass (read only in revision 3; not edited).** `pass2/Z2a.md` (md5 148442f84e97b864770128d2c2c3daca) and its
 scripts and outputs in `pass2/out/` (Z2a §7: `b_integrals.*`, `Z2a_c12_variants.*`, `c12_probe.*`, `c12_slips.*`,

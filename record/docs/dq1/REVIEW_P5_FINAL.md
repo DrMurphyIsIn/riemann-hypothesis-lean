@@ -50,6 +50,6 @@ REVIEW_P5_A12. Its trust class is:
 - not Lean, no operator read-back;
 - FGMPS is an unrefereed preprint.
 
-It is ready for the user's release decision. The Lean build is optional, and I will review its report when it lands.
+The Lean build is optional, and I will review its report when it lands.
 
 conjecture1_proved = False. AI review by bb, NOT an operator read-back.

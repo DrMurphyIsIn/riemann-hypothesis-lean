@@ -2,7 +2,7 @@
 
 *AI review by bb, NOT an operator read-back.* Thu 2026-10-29.
 
-**Inputs.** GenStrip.lean, md5 8aa81558 (4346 bytes), decoded from the relay. bb built it on its own D1/D2a/D2b build (Mathlib
+**Inputs.** GenStrip.lean, md5 8aa81558 (4346 bytes). bb built it on its own D1/D2a/D2b build (Mathlib
 0493595e, Lean v4.35.0-rc3), with rc 0 and no sorry.
 
 ## Verdict: PASS (hypothesis form, CONDITIONAL on heven)

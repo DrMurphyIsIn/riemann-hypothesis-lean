@@ -79,5 +79,4 @@ non-published geometries.
 
 - §1.5's correction of δ* to 0.386638 and the literal counts: accepted as COMPUTED; not re-run by bb.
 - §2.3 O2 (5/6): fine as stated ("not re-derived beyond this check").
-- §5 (A4): the correction text is reasonable once item 1 is applied. Applying it to SEXTIC_BOTTLENECK and the explorer is the user's
-  word.
+- §5 (A4): the correction text is reasonable once item 1 is applied.

@@ -1,6 +1,6 @@
 # WALL-5 / D2: the archimedean place and the function-field / Q asymmetry
 
-2026-10-15. Track D2 of WALL-5 (lead: session e4; auditor: bb). All AI work, same-session, unreviewed.
+2026-10-15. Track D2 of WALL-5 (lead; auditor: bb). All AI work, same-session, unreviewed.
 conjecture1_proved = False. This is not progress on RH.
 
 Inputs read:
@@ -666,7 +666,7 @@ such as (d, q_F, θ_F) would be incomplete anyway: KP's invariants also include 
   None is known (TW and SYM break (ii)/(iii)).
 
 **Calibration of the periodic / non-periodic dichotomy** (COMPUTED, `d2_calib.py` → `out/d2_calib.txt`; double
-precision, BLAS pinned; about 3 min).
+precision).
 
 | object | d | frequency rank (primes in support, n ≤ 10⁴) | almost-periodicity class | off-line zeros |
 |---|---|---|---|---|
@@ -754,7 +754,7 @@ for the lead to fold into KT26:
 
 ```sh
 cd wall5/D2
-OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 d2_calib.py > out/d2_calib.txt
+python3 d2_calib.py > out/d2_calib.txt
 ```
 
 It uses wall2/H (harness, ff) read-only, together with mpmath and sympy.

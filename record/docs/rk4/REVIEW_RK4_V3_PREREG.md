@@ -46,7 +46,7 @@ memo. conjecture1_proved = False.
   work.
 - The disclosure that the PV1 constant and the PV5 band were estimated while reading (not blind) is noted. Score them as such.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## AMEND 27b12cb7 (frame A_long), written 11:35:59 before any run; PREREG unchanged. No blocking issue
 

@@ -1,7 +1,7 @@
 # REVIEW_X1_D13: bb's delta review of X1 §13 (Schur weight, DH on V_192, literature, cost model, P2), with the λ_max rounding finding
 
 2026-10-31. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. The only runs were copies of X1's Schur code in bb's
-scratch directory, plus bb's own evaluator, with output to the scratch directory. BLAS was pinned to 1 thread and each run took under 10 CPU-s. No X1
+scratch directory, plus bb's own evaluator, with output to the scratch directory. No X1
 file was written.
 
 **Object.**
@@ -56,9 +56,9 @@ float(1 + 3·2⁻⁵⁴) = 1 + 2⁻⁵². So the stored decimal sits below the A
 - The class certificates (§4, §13.2) are **insensitive**: there λ enters only through T_op, in tails of size 1e−273.
 
 **Fix (free).**
-- R2: lam_max = "4.007545974988205" (≥ 4.0075459749882047183), then re-run ζ (about 5 CPU-min).
+- R2: lam_max = "4.007545974988205" (≥ 4.0075459749882047183), then re-run ζ.
 - R1: re-certify the 1.35 sup in Arb with exact-double weights (arb(float(x)), not arb(repr(float(x)))), or re-run with
-  "3.484777134975638" (about 130 CPU-s).
+  "3.484777134975638".
 - Scan: write an upward-rounded decimal, e.g. math.nextafter(float(sup.upper()), math.inf), and assert arb(s) ≥ sup.upper().
 - F1 needs nothing: a refusal is not a certificate, and the negativity comes from x1_geom.
 

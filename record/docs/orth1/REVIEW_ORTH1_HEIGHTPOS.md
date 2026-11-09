@@ -11,7 +11,7 @@
   torsion_control_int.gp 1f11437d (17:43); check_predictions.py ce1586a4; gram_growth.py 81d987ac.
 - Outputs: resultants.txt 863930d2; torsion_control_int.txt a36dba88; check_predictions.txt 91462760; gram_growth.txt 8169c4c3.
 - bb's own checks: scratch directory/orth1/heightpos/bb_hp.gp → bb_hp.out. Independent division-polynomial recursion (no ellxn), exact
-  integers, 0.7 s.
+  integers.
 
 ## Verdict: NO CONFIRMED
 
@@ -113,7 +113,7 @@ ln B^g_k = ĥ_Sil([k]P) − Λ(k), with Λ(k) := λ_∞([k]P) + λ₂([k]P) + λ
 - **VERDICT_V2 scores ✓.** Items 3, 4 and 5 FAIL; 2 PASS (ĥ(P) > 0 is derived); 6 PASS with disclosure; 7 PASS.
   - The OPEN list (O_K ideal labels; h_K > 1 including S4; bad primes; the archimedean part; non-integral P) is right, except for
     non-coprime pairs (S2).
-- **(iii′) for SYNTHESIS note 2** is the user's call. If adopted, scope it to division-point families (Theorem HP); as worded ("a
+- **(iii′) for SYNTHESIS note 2.** If adopted, scope it to division-point families (Theorem HP); as worded ("a
   height-type construction") it generalises beyond the proved class.
 
 ## Required edits

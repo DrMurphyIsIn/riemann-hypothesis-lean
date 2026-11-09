@@ -225,4 +225,4 @@ integer weight, entire or polar k = 1, at q_F ≥ 2), OPEN otherwise; handed to 
 ## Hand-offs
 - To the Riemann researcher: KT-B1, KT-S1, KT-A1 as numbered by the lead (KT59, KT60, KT61), for the index; A's CORE :52–53 addition for a dated
   CORE version. The position_twist.md §Q-C correction is DONE (dated note 2).
-- Nothing merges, pushes or registers without the user's word.
+- [internal operating detail omitted from this copy]

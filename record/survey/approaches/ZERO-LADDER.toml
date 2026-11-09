@@ -29,7 +29,7 @@ scope = """kernel-checked, standard axioms; production must use segments of at m
 source = "am_ladder/G0_G4.md Verdict"
 
 [[established]]
-text = """The costing: 10⁶ is feasible on the current RS5 route (lines 137 CPU-h) after a checkpointed edge evaluator, a pin choice and more Lean slots; 10⁹ is not on this route (651 CPU-yr for the lines); 10¹³ has no kernel route (4.9·10⁸ CPU-yr)."""
+text = """The costing: 10⁶ is feasible on the current RS5 route after a checkpointed edge evaluator and a pin choice; 10⁹ is infeasible on this route at this scale; 10¹³ has no kernel route."""
 label = "NOT-A-PROOF"
 scope = """unit costs MEASURED on one host; the totals COMPUTED from a fit and ESTIMATE where stated"""
 source = "anduril/costing/COSTING.md §0. One-screen summary"
@@ -47,7 +47,7 @@ scope = """a design and an exact-integer Python prototype (22 validations agains
 source = "anduril/amortised/DESIGN.md §0. One-screen summary"
 
 [[open_items]]
-text = """For h280000: the agent's run of the reviewed closure_scan fc4985c6 and its own read-back numerics; the independent rebuild read-back; the nanoda second kernel and heavy judge; then the PR, registry edits and grant, which need the user's word."""
+text = """For h280000: the agent's run of the reviewed closure_scan fc4985c6 and its own read-back numerics; the independent rebuild read-back; the nanoda second kernel and heavy judge; then the PR, registry edits and grant, which are pending."""
 source = "am_ladder/REVIEW_bb.md §Delta 2026-11-08: step 5 confirmed"
 
 [[open_items]]
@@ -56,30 +56,30 @@ source = "anduril/costing/COSTING.md §6. Staged plan"
 
 [[evidence]]
 path = "am_ladder/G0_G4.md"
-md5_published = "e21440a5603debafa3d95a049f2bbf0e"
+md5_published = "80e17c9c40e0a16f735b0e79cce07a6d"
 md5_original = "1a30a8f405c20142fb230cf09258af77"
 
 [[evidence]]
 path = "am_ladder/PLAN.md"
-md5_published = "eb149da1ce20bed8a04f0fe82f433b6c"
+md5_published = "3b13674d6eb19e3670c37583bf61b302"
 md5_original = "14036918b1bccbc16e1bf061abecc630"
 
 [[evidence]]
 path = "am_ladder/STAGE45_PLAN.md"
-md5_published = "8587742465a225d9766c8358a7023188"
+md5_published = "ed202cc4a261f4dfc6f4ed438a09c91b"
 md5_original = "31e7dd4eb5befb8eab12205e1b0ae683"
 
 [[evidence]]
 path = "anduril/amortised/DESIGN.md"
-md5_published = "150f014f97a4b4bc1d0148945e81ee72"
+md5_published = "163ed46f31e73716257907dbeb3a542c"
 md5_original = "2a0006bc6f9a5f3748ee55897b5e9452"
 
 [[evidence]]
 path = "anduril/costing/COSTING.md"
-md5_published = "7dca7b57fdf3c6aabc2dc046c7b10d8f"
+md5_published = "5d46bc497d0f72c999b2ee5779dfba98"
 md5_original = "f81d763bc589bd651abed4bc1eaa48fd"
 
 [[reviews]]
 path = "am_ladder/REVIEW_bb.md"
-md5_published = "a2f8d9117078d36656b9de1650a81341"
+md5_published = "bcd95a84c4a5ef409a93b4e80a9d5832"
 md5_original = "137636abc28cae8d544998ccb2218ca5"

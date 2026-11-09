@@ -15,8 +15,7 @@ re-used unchanged); **PROVED** (argument written here, unreviewed); **COMPUTED**
 (python-flint balls, outward rounding, as-run code and md5 archived); **FROM MEMORY** (never load-bearing).
 
 Scripts and outputs: `dq1/Y3/scripts/` (md5 prefixes in §9). Superseded runs are in `scripts/superseded/`.
-Every job ran on one core, BLAS pinned to 1 thread. **Total compute ≈ 1.55 CPU-h**: the §4.0 defect probes added ≈ 3 CPU-min, and the C2 G1 re-run (§4.6) added 0.43 CPU-h at W = 6, the record setting the lead released (sweeps ≈ 0.67 CPU-h, of which 0.37 was
-two runs killed and re-targeted; calibration ≈ 0.3 CPU-h; probes ≈ 0.08 CPU-h). Largest single job 11.5 min.
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -29,7 +28,7 @@ two runs killed and re-targeted; calibration ≈ 0.3 CPU-h; probes ≈ 0.08 CPU-
 | 2b | Ladder (better constants in the middle range) | **WORKS, conditional on OAI.** Five certified bands. Values: 0.2724 at m = 60, 0.2616 / 0.2598 at m = 400 (even / odd), 0.2424 at 10⁴, 0.2139 at 10⁶, 0.1846 just below 10⁸ (§3.4). |
 | 2c | Unconditional (no OAI, no GRH) | **TWO new results.** (i) **Λ_χ ≤ 0.49330 < 1/2 for every real primitive χ.** This is uniform in m and does not use the 7/8 half-plane. It is new only in that class: with OAI's kernel-checked 7/8, the published paper's 9/32 already gives < 1/2 for every m. Without OAI, FGMPS improve ½ only for m ≤ 400 (§3.5, re-read at source). (ii) **C2's threshold lowered:** Λ_χ < 9/32 unconditionally for odd m ≥ 15 848 932 (10^{7.2}) and even m ≥ 36 307 806 (10^{7.56}). That is within 0.17 / 0.22 decades of the one-step limit in item 1 (§3.5). |
 | 3 | Calibration | Siegel rule: PASS (every bound is a constant ≥ 0.18, and no rate is o(1/log m)). FGMPS: consistent; we are better on χ₅, χ₋₇, χ₋₁₁ and worse on χ₋₃, χ₋₄, χ_{±8}; for 93 characters with m ≤ 400 FGMPS keep 9/32, and we improve all of them. Published 9/32: strictly below it everywhere. Direct (mpmath) S for six actual characters sits 0.030 above the certified floor everywhere sampled (§5). |
-| 4 | Soundness | **Four defects in P5's C2 certifiers: B1–B3 found by Y3, B4 found by bb (REVIEW_Y3 799a8fa8, which confirms all four).** Y3's patches are SOUND per bb. B4 was re-derived by Y3 and adopted (§4.5). **C2's LX re-run with B1–B4:** 3 069 boxes, 0 failed, worst −0.7689010122 (reproduces bb). **C2's G1 re-run with the B1 patch (§4.6): all four ledgers complete, 0 capped, 0 failed,** 67 679 leaves (the record had 440 993), worst ≥ −0.99999909, 0.43 CPU-h. So C2 is complete again (the lead's call). The B1 patch is not value-neutral: it never lowers a floor, but it raises some and certifies boxes P5 rejected (§4.0, corrected). Per-defect records are in §4.0. |
+| 4 | Soundness | **Four defects in P5's C2 certifiers: B1–B3 found by Y3, B4 found by bb (REVIEW_Y3 799a8fa8, which confirms all four).** Y3's patches are SOUND per bb. B4 was re-derived by Y3 and adopted (§4.5). **C2's LX re-run with B1–B4:** 3 069 boxes, 0 failed, worst −0.7689010122 (reproduces bb). **C2's G1 re-run with the B1 patch (§4.6): all four ledgers complete, 0 capped, 0 failed,** 67 679 leaves (the record had 440 993), worst ≥ −0.99999909. So C2 is complete again (the lead's call). The B1 patch is not value-neutral: it never lowers a floor, but it raises some and certifies boxes P5 rejected (§4.0, corrected). Per-defect records are in §4.0. |
 
 **The best all-m statement (Arb trust class; AI-written; unreviewed):**
 
@@ -96,7 +95,7 @@ from the trivial strip needs k ≥ 3.765, i.e. 4C/p − 8/(p² − 1) ≥ 3.765.
 | p = √5 | **not binding** | p = √5 is forced only by p² ≥ 5q₀ with q₀ = 1. The optimum is p ≈ 2.4–2.6 near 10^{7.5}. Re-tuning to p = 5/2 alone moves the certified threshold from 10^{7.83} to 10^{7.2} / 10^{7.56} (§3.5). |
 | certifier slack (CF = −1 in C2) | **costs about 0.5 decade** | C2 certified S − L/4 ≥ −1. The truth near the corner is about −0.6 to −0.85 at √5. At p = 5/2 Y3 certifies −0.55 (odd) and −0.76 (even), with measured worst values −0.538 / −0.756. |
 | the contact argument (P2′ / FIN) | **not binding** | Lemma Z′ holds for all 3 ≤ m ≤ 10⁸ (§3.2), and FGMPS Thm 2.7 covers m ≤ 4·10⁵ directly. |
-| the G1 domain | **not binding** | Re-parametrised and re-run for every band in under 2.5 min (§3). |
+| the G1 domain | **not binding** | Re-parametrised and re-run for every band (§3). |
 
 **Why q₀ = 1 is the wall (PROVED, elementary).** The one-step gain over de Bruijn is ∫_b^{q₁}[1/2 − 1/(2 + kq)]dq ≈ kq₀²/8 for
 small k. From q₀ = 1 the baseline is ½, and closing the gap to 9/32 needs a gain of 0.219, i.e. k ≈ 3.8. Since
@@ -178,11 +177,11 @@ height cap 8q/(p² − q) ≤ 8q/(p² − q₀) is used because q ≤ q₀ by th
 
 **Superseded (in `scripts/superseded/`, kept as records):**
 - u20 at t_hi = 0.5: LX failed only on the last slab, τ > 0.5, outside B3's domain guard. G1 was clean;
-- b38_a0 and b28_a0 at the first CF: killed after 11 min. b38_a0 failed only at τ > √(T/2), outside the needed domain;
+- b38_a0 and b28_a0 at the first CF: stopped. b38_a0 failed only at τ > √(T/2), outside the needed domain;
   b28_a0 failed at true-floor values ≈ −0.62. Both were re-targeted with t_hi = the needed T and a lower CF;
 - c25 at m_lo = 2.5·10⁷ / 4·10⁷: valid but weaker. Superseded by the c25 rows above.
 
-**Pilot cost against the estimate.** The measured cost is ≈ 0.011 s per box, 40–125 s per band and parity. This is far below
+**Pilot cost against the estimate.** The measured cost is far below
 P5's G1, which needed 440 993 leaves. At p ≥ 2.5 the corner where P5's margin was 0.136 does not occur, because CF is chosen
 from the measured worst value.
 
@@ -423,20 +422,20 @@ patched copy in memory.
   shows exactly that one line.
 - **Jobs:** the record's four, with the record's parameters: corner a0 and a1 at cap 300 s, rem a0 and a1 at cap 240 s, W = 6,
   K0 = 1, depth cap 30, budget 1 750 s per job; the same initial_boxes, seeded order and classify_rem drops. They ran
-  sequentially (run_all.sh e186b662), with BLAS pinned to 1 thread per worker.
+  sequentially (run_all.sh e186b662).
 - **Timestamps:** the run straddled the US DST fall-back (01:59 EDT → 01:00 EST on 2026-11-01). Files show 01:56–01:59 and then
   01:00; the order is corner a0, corner a1, rem a0, rem a1.
 
 **Result: PASS (G-3).** Every ledger is complete, attempted = completed = initial, capped 0, failed 0.
 
-| ledger | initial | attempted / completed | capped | failed | evaluations | certified leaves (record) | dropped out / stl / above / corner | worst | max depth | wall s |
-|---|---|---|---|---|---|---|---|---|---|---|
-| y3g1_corner_a0 | 320 | 320 / 320 | 0 | 0 | 5 538 | 2 929 (3 021) | 0 / 0 / 0 / 0 | −0.9999656033 | 10 | 12.6 |
-| y3g1_corner_a1 | 320 | 320 / 320 | 0 | 0 | 378 | 349 (383) | 0 / 0 / 0 / 0 | −0.9988738033 | 3 | 1.0 |
-| y3g1_rem_a0 | 4 576 | 4 576 / 4 576 | 0 | 0 | 74 495 | 37 065 (224 903) | 4 384 / 69 / 0 / 488 | −0.9999990867 | 17 | 152.9 |
-| y3g1_rem_a1 | 4 576 | 4 576 / 4 576 | 0 | 0 | 50 165 | 27 336 (212 686) | 0 / 69 / 0 / 0 | −0.9999363845 | 8 | 93.1 |
+| ledger | initial | attempted / completed | capped | failed | evaluations | certified leaves (record) | dropped out / stl / above / corner | worst | max depth |
+|---|---|---|---|---|---|---|---|---|---|
+| y3g1_corner_a0 | 320 | 320 / 320 | 0 | 0 | 5 538 | 2 929 (3 021) | 0 / 0 / 0 / 0 | −0.9999656033 | 10 |
+| y3g1_corner_a1 | 320 | 320 / 320 | 0 | 0 | 378 | 349 (383) | 0 / 0 / 0 / 0 | −0.9988738033 | 3 |
+| y3g1_rem_a0 | 4 576 | 4 576 / 4 576 | 0 | 0 | 74 495 | 37 065 (224 903) | 4 384 / 69 / 0 / 488 | −0.9999990867 | 17 |
+| y3g1_rem_a1 | 4 576 | 4 576 / 4 576 | 0 | 0 | 50 165 | 27 336 (212 686) | 0 / 69 / 0 / 0 | −0.9999363845 | 8 |
 
-- **Total ≈ 0.43 CPU-h** (wall × 6 workers), against 2.9 CPU-h for the record and a 3 CPU-h cap.
+- [internal operating detail omitted from this copy]
 - **Leaves:** 67 679 in total, against the record's 440 993. bb predicted fewer leaves (REVIEW_Y3 §1, G-3), and the cause is
   the B1 clamp: P5's near-pole Z_up on cells with lo u ∈ (1, u₀) forced deep bisection that the patched certifier does not need.
   bb's leaf spot-check saw the same, e.g. box 4002 went from 255 evaluations to 1.
@@ -519,7 +518,7 @@ y3_cert and these ledgers for row 4a, and y3_big2 (aafeba32) for row 4b.
 | O-Y2: at small m, k ≤ ≈ log(p/4)/p ≲ 0.06, so the gain is only ≈ 0.002 (§3.1) | (a) H-B's derivative kernel (Lemma 10 / Thm 12): k = 4(λC/p − μG − …), λ up to ≈ 1.9 at the cost of an upper bound G on ∂_pS | NOT RUN. At p = 20, ∂_pS ≈ ⅛ψ′ ≈ 0.02 is comparable to C/p ≈ 0.02, so the net is unclear | float pilot of k(λ, μ) at m = 3, then Bernstein / Arb on Φ ≥ 0 |
 | O-Y2 | (b) combine with FGMPS's per-character barrier for m ≤ 400: their pair at time t₀ gives q(t₀) ≤ y₀², and our contraction then runs from (t₀, y₀²) instead of (0, 9/16) | NOT RUN | needs FGMPS's (t₀, y₀) and an S-floor on [t₀, ·], both available. Combined bound ≤ min(FGMPS, Y3) and probably strictly below both |
 | O-Y2 | (c) smaller p, where S is larger but depends on zero locations | blocked: F − L/4 < 0 for p ≲ 3 at small m | needs zero input (Platt), i.e. FGMPS's route |
-| O-Y3: P5 B1 (G1 R-box) | clamp (B1) | patched; **C2 G1 re-run PASSES** (§4.6; 0.43 CPU-h) | P5's record to cite the new ledgers (lead) |
+| O-Y3: P5 B1 (G1 R-box) | clamp (B1) | patched; **C2 G1 re-run PASSES** (§4.6) | P5's record to cite the new ledgers (lead) |
 | O-Y4b: B4 (bb), the bulk/tail split in big2 | v-uniform gap term | re-derived and adopted; C2's LX re-run reproduces −0.7689010122 | — |
 | O-Y4: P5 B2, B3 (LX) | hi(g_s); three-region far tail plus Lemma Γ↓ | patched and re-run: LX unchanged | bb review of B3's derivation |
 | O-Y5: m ≥ 10⁸ in Theorem Y3 rests on C2 | could re-certify with Y3's band machinery at q₀ = 9/16, p ≈ 2.4, L ∈ [L₀, 4·10⁴] plus an STL analogue | NOT RUN (C2 suffices once B1 is re-run) | optional |
@@ -541,7 +540,7 @@ y3_cert and these ledgers for row 4a, and y3_big2 (aafeba32) for row 4b.
   tiny, and it is unconditional because it uses D = 1 pairs.
 - The obstruction is that FGMPS's pairs already land low (y₀² ≈ 0.01–0.03), and the S-floor contraction rate at small m is
   k ≲ 0.06 (K2).
-- **Cost: < 1 CPU-min of Arb arithmetic for all 242 characters, plus transcribing Table 10** (≈ 15 pages; must be read at source
+- **Cost: a small Arb computation for all 242 characters, plus transcribing Table 10** (≈ 15 pages; must be read at source
   and md5-committed, not relayed).
 
 **(B) Barrier-cap composition (the meaningful one; NOT costed precisely).**
@@ -559,10 +558,9 @@ y3_cert and these ledgers for row 4a, and y3_big2 (aafeba32) for row 4b.
 - **Cost:** this needs FGMPS's region-(a)/(b)/(c) verifier: the effective Riemann–Siegel approximation, Thm 4.3, pp.19–48; the
   barrier mesh, §6.8–6.9; Arb at 256 bits.
   - I found no public code location in the paper text I read. If the code is obtainable, the meshes they report (χ₋₁₁: 248 time
-    nodes × 1 321 spatial cells, M = 3 989-term sums with t-independent Taylor tables, plus 62 finite blocks) suggest 0.1–1 CPU-h
-    per character. That is ~25–250 CPU-h for all 242 characters. **This estimate is extrapolated from their mesh sizes, not
-    measured.**
-  - Re-implementing their §4–6 is a multi-session job.
+    nodes × 1 321 spatial cells, M = 3 989-term sums with t-independent Taylor tables, plus 62 finite blocks) set the scale, for
+    each of the 242 characters. **This is extrapolated from their mesh sizes, not measured.**
+  - Re-implementing their §4–6 is a large job.
 - **Recommendation:**
   - Do (A) as a free corollary: min(FGMPS, Y3) per character, plus the 2·10⁻⁶ strict refinement.
   - Do (B) only if FGMPS's verifier is available. Pilot it first on χ₋₃ and χ₋₇ (the best and the worst FGMPS pair among
@@ -579,7 +577,7 @@ y3_cert and these ledgers for row 4a, and y3_big2 (aafeba32) for row 4b.
 - A2. (U1) Λ_χ ≤ 0.49330 < ½ for every real primitive χ, with no half-plane, GRH or zero input. It is new only in that class
   (§3.5 novelty check): Y3/memo.md §3.5; u20_a0/a1.DONE.
 - A3. (U2) Unconditional Λ_χ < 9/32 for odd m ≥ 1.585·10⁷ and even m ≥ 3.631·10⁷: Y3/memo.md §3.5; c25_a0/a1.DONE.
-- A4. A p-general TL-floor certifier and sweep, 40–125 s per band: Y3/scripts/y3_sweep.py:1, y3_cert.py:13, y3_big.py:13.
+- A4. A p-general TL-floor certifier and sweep: Y3/scripts/y3_sweep.py:1, y3_cert.py:13, y3_big.py:13.
 - A5. P2′ (Lemma Z′) certified for 3 ≤ m ≤ 10⁸: Y3/scripts/p2z_small.py:58.
 - A6. Lemma Γ↓ (|Γ(x+iy)| ≥ Γ(x)e^{−π|y|/2}(1+4y²)^{−1/2}, x ≥ ½; PROVED): Y3/memo.md §4.3.
 - A7. The exact unconditional wall: k ≥ 3.765 from q₀ = 1, and 10^{7.03} / 10^{7.34} with the exact floor: Y3/scripts/f0_threshold.py:1.
@@ -599,7 +597,7 @@ y3_cert and these ledgers for row 4a, and y3_big2 (aafeba32) for row 4b.
 
 ---
 
-## 8. Lean statement layer (statements only; nothing built; for the lead via leanlock + Comparator)
+## 8. Lean statement layer (statements only; nothing built; for the lead via Comparator)
 
 These reuse the C2 namespace definitions of P5 §A.13.4 (H, S, Lc, parity, IsRealChar). Cited inputs enter as hypotheses or
 axioms, as in C2. The two pure-real-analysis items are the natural first targets.

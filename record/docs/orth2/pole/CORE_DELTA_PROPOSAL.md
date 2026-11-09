@@ -1,7 +1,7 @@
 # Proposed record entries from ORTH-2 pole (NOT applied anywhere)
 
 Source: pole/MEMO.md (this directory), revision 2 after bb REVIEW_ORTH2_POLE 680ac511 (P-1..P-3 and nits). AI work. Pre-edit copy:
-CORE_DELTA_PROPOSAL_e931bb8e.md. Proposed for the user's word only after the memo fixes (now applied).
+CORE_DELTA_PROPOSAL_e931bb8e.md. Proposed only after the memo fixes (now applied).
 
 1. CORE (Derived sign lost) (ii), Suzuki witness. Upgrade it from a θ = 2 certificate to a theorem, keeping the certificate as the
    instance. Proposed sentence to append after "...the Γ(s/2+1)-part alone stays positive there (bb CERTIFIED).":

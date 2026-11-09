@@ -299,4 +299,4 @@ positivity, vacuous on every class indexed by the dilation monoid.
   = 2 #ideals(k) for k <= 60 and r_{Q1} alone != at k = 2, 3, 7, 8, 10, 12, 15, 18).
 - scripts/cal_illustrative_v2.py; out/cal_illustrative_v2.txt (COMPUTED: N(psi^n - 1) = #E(F_{5^n}) for psi = -1 + 2i, n <= 6, by the
   zeta function from a_5 = -2; F1 support illustration on {1, pi, pi^2}).
-- Cost: < 1 CPU-min. No Arb, no Lean (nothing here is a numerical claim).
+- No Arb, no Lean (nothing here is a numerical claim).

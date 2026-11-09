@@ -36,7 +36,7 @@
 
 ### A.2 Build and static scan
 
-- **Build.** Plain `lean` through leanlock at rc3. All six files give rc 0, with warnings only:
+- **Build.** Plain `lean` at rc3. All six files give rc 0, with warnings only:
   - GaussCRT: one unused `ring`;
   - GaussPrime: deprecations (`Set.toFinset_setOf`, `if_pos`, `if_neg`), one unused variable and one unused simp argument.
 - **Static scan.** No hits in the six files for any of these: `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`,
@@ -124,14 +124,14 @@ Files: bb_gauss_numeric.py 87fdbf9a (out 5ef0d24b) covers S1 and S2; bb_gauss3_n
 ### B.1 Environment and port diff
 
 - **Environment.** Lean v4.34.1 with Mathlib d13f23b. It holds OpenAI's built openai/math @ adc7f124 ([local path] from the
-  10-07 replay), plus our chain built from source with plain `lean` through leanlock (build.sh b0edbe53).
+  10-07 replay), plus our chain built from source with plain `lean` (build.sh b0edbe53).
 - **The port diff is EMPTY for all 26 modules.**
   - The 7 island files are afd94c7 plus the 2 port lines already audited.
   - The 13 Gen files are at the audited md5s (REPORT_OAI_PORT.md 2010d4f8).
   - The **6 Gauss files are byte-identical to A.1**: `diff` of src/ against orig/ is empty, and the md5s match the bundle and the
     rc3 tree.
 - **Build** (log/progress.txt): all modules give rc 0.
-  - GaussQuad 70 s, GaussPrime 4 s, GaussCRT 82 s, GaussPow 4 s, GaussTwo 4 s, GaussSign 4 s.
+  - [internal operating detail omitted from this copy]
 
 ### B.2 The statement (BbOaiRealPrim.lean 4c569252)
 
@@ -220,7 +220,7 @@ our unchanged chain incl. Gauss's sign theorem, v4.34.1/d13f23b), axioms standar
 
 **Caveats.**
 - OpenAI's manuscript is unrefereed. The kernel-level trust in their part rests on the 10-07 replay plus these checkers.
-- The run was unsandboxed on macOS. It is not Comparator.
+- The run was unsandboxed. It is not Comparator.
 - The rc3 audit (Part A) and the v4.34.1 build (Part B) are separate builds of byte-identical sources, and both pass.
 - "Real primitive χ ≠ 1" is, classically, the Kronecker characters χ_D of fundamental discriminants. The theorem quantifies over
   Mathlib's `IsPrimitive` directly, so it does not rely on that correspondence.

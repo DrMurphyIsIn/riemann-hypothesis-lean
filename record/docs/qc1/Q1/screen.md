@@ -6,7 +6,7 @@
 Labels: PROVED (argument given here, elementary); COMPUTED (script named, double precision); CERTIFIED (python-flint /
 Arb ball arithmetic, `q1_arb.py`); CITED-READ (read in the file named); CITED-SECOND; FROM MEMORY; CONJECTURED.
 
-Scripts (all under `qc1/Q1/`, single-threaded, BLAS pinned): `q1_screen.py` (truncations, zero counting),
+Scripts (all under `qc1/Q1/`): `q1_screen.py` (truncations, zero counting),
 `q1_arb.py` (certificates), `q1_run.py OBJ` (the grid, `out/screen_OBJ.json|log`), `q1_qcc.py` (QC-c, `out/qcc.json`).
 Inherited code used read-only: `wall2/H/harness.py` (EP5 coefficients only).
 
@@ -553,11 +553,10 @@ here, since no mechanism exists to run on it; the default verdict NO stands. Thi
 
 ```sh
 cd qc1/Q1
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-for o in zeta chi5 chi5odd DH EP5 DH_zetaFE; do /usr/bin/python3 q1_run2.py $o > out/run2_$o.stdout; done  # 1-3 h each, one core
+for o in zeta chi5 chi5odd DH EP5 DH_zetaFE; do /usr/bin/python3 q1_run2.py $o > out/run2_$o.stdout; done
 /usr/bin/python3 q1_run2.py zeta 2 > out/run2_zeta_y2.stdout      # sensitivity run (PARTIAL at submission)
-/usr/bin/python3 q1_qcc.py > out/qcc.stdout                        # QC-c, ~15 min
-/usr/bin/python3 q1_box.py > out/box.stdout                        # box models and regimes, ~1 h
+/usr/bin/python3 q1_qcc.py > out/qcc.stdout                        # QC-c
+/usr/bin/python3 q1_box.py > out/box.stdout                        # box models and regimes
 /usr/bin/python3 q1_tables.py                                      # the tables of this memo from out/*.json
 ```
 `q1_run.py` (v1, near-box only) and `out/attempt*/` are the superseded first passes, kept for the record.

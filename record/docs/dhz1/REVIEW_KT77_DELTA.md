@@ -2,7 +2,7 @@
 
 2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH.
 
-Each file was diffed against its pre-edit copy, with md5 -q taken at review time.
+Each file was diffed against its pre-edit copy, with md5s taken at review time.
 
 | file | md5 | pre-edit copy (md5) | finding |
 |---|---|---|---|

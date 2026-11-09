@@ -4,7 +4,7 @@
 
 ## Inputs
 
-- **The bundle.** bbl.tar.xz, md5 09ec3e99, decoded from the relay; all 13 entries of its MD5SUMS check out. It holds:
+- **The bundle.** bbl.tar.xz, md5 09ec3e99; all 13 entries of its MD5SUMS check out. It holds:
   - IngZBound, IngPerron, IngPerron2, IngShift, Ingham and InghamCT;
   - the Challenge and Tamper files;
   - DHControl 004bbdbe;
@@ -14,7 +14,7 @@
   bb's own worktree (read-only; no checkout touched).
   - bb applied the one port line itself (`logDeriv_mul` → `logDeriv_fun_mul`, ZeroFreeBridge l.55).
   - Each brick imports only Mathlib or another brick.
-- **Build.** A plain-`lean` build on the CT pins (Mathlib 0493595e, Lean v4.35.0-rc3), leanlock with 1 slot (ingham/build.sh
+- **Build.** A plain-`lean` build on the CT pins (Mathlib 0493595e, Lean v4.35.0-rc3) (ingham/build.sh
   6a99a0cf).
   - All 16 modules returned rc 0, with no sorry (log/build_progress.txt 6022bfac).
   - MellinFace is the olean from bb's P2/P3 island build.

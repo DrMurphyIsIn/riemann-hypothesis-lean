@@ -66,7 +66,7 @@ outerness (M1 §23.1). Hence the three tests below are closures, not openings. G
 - COMPUTED (cl_check.out, mpmath, 60 and 120 digits, identical): Re[−ξ′(ρ₃₄)ξ(1+ρ₃₄)] = −5.389100507182945181443853·10^{−69},
   |ξ′(ρ₃₄)ξ(1+ρ₃₄)| = 6.13·10^{−68} (the real part is 9% of the modulus: not a cancellation artefact);
   Re[ξ(1+282i)/ξ(2+282i)] = −1.31957293372083·10^{−4}. Both Conrey–Li witnesses reproduce.
-- T2 RUN 2026-11-03 on the user's word (T2/MEMO.md af890db6; script 8e0fef94, out 920c7612; python-flint/Arb, 450 bits, 0.06 s):
+- T2 RUN 2026-11-03 on the user's word (T2/MEMO.md af890db6; script 8e0fef94, out 920c7612; python-flint/Arb, 450 bits):
   interval Newton certifies a unique zero t* ∈ 111.029535543169674524656450309944350415… ± 2.3·10⁻¹³² of Ξ(t) = ξ(1/2+it), and over
   the whole box Re[−ξ′(ρ)ξ(1+ρ)] ∈ −5.3891005071829451814438528723672085…·10⁻⁶⁹ ± 7.3·10⁻¹⁹⁹ < 0 (CERTIFIED), with
   Re[ξ(1+282i)/ξ(2+282i)] < 0 CERTIFIED too. So de Branges's (3.1) (Conrey–Li Thm 1) and (3.3) (Thm 2) are FALSE for ζ: closed row.
@@ -348,7 +348,7 @@ record did not yet hold. No candidate is left for which a first test could PASS.
   superseded). For ζ the floor is 0 iff RH;
   Telperion's certified cap at N = 7 is U₇ = 0.02439 (CITED-RECORD README:258), above every hypothetical floor.
 - What decides it: the proof; optionally the exact Gram of the DH family at N ≤ 7 to watch d_N^{DH} stall above 0.00917 (step
-  functions with algebraic values, exact arithmetic; ≤ 30 min). Not needed for the verdict.
+  functions with algebraic values, exact arithmetic). Not needed for the verdict.
 - Named failure on the zoo: the NB machinery runs unchanged on DH (no Euler product is used anywhere in Beurling's theorem) and
   fails THROUGH THE ZERO, with the explicit floor; it fails at no axiom. That is exactly KT39's "if it does not visibly break there
   [on DH] at the axiom, it is wrong" in the zero-detector direction. The Euler side (Möbius approximants, Báez-Duarte Cor. 3.1) is
@@ -357,7 +357,7 @@ record did not yet hold. No candidate is left for which a first test could PASS.
 - Outcome: CLOSED (C) for NB, Báez-Duarte, Noor-H², Burnol's K_λ, and (by the same Hadamard-product argument, search2/M1 §1) the
   LP/Hankel/Toeplitz families. The equality statements (Suzuki 2301.00421 Thm 1.2; Connes Thm 5) are the same family in equality
   form. DONE 2026-11-04: T3/MEMO.md (Prop N3 proved with the per-family hypothesis check; DH zero and floor Arb-certified;
-  per-family theorem and RH-entry table), script t3a 0.2 s.
+  per-family theorem and RH-entry table), script t3a.
 
 ## 5. KT-NIP1 v1 (draft kill test; KT73, KT1, KT39 and CORE's closure rule apply by reference)
 

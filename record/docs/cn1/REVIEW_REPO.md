@@ -2,7 +2,7 @@
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
 The user's instruction to make the repository public (2026-10-21) is relayed by the lead; bb did not see it typed. The repository is
-PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits, on the user's standing go for this repository.
+PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits.
 
 **What bb read.** The local clone [local path] at HEAD 88d64cf7a650680a9530ff1b91c4d652752388a0, git status clean.
 - Read in full:
@@ -30,13 +30,12 @@ PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits, on 
   - the 2^{s+1/2} correction is recorded and attributed to "an independent review".
 - **telperion/** is byte-identical to the BG repository's telperion/, apart from caches. The BG copy is clean and matches origin/main
   (last telperion commit cb5379a, 2026-10-02; pyproject version 0.1.6). So no code is newly disclosed.
-- **The commit** trailer is Co-Authored-By only, with no session URL, as the standing rule for public repositories requires.
+- [internal operating detail omitted from this copy]
 - **Licensing.**
   - LICENSING.md matches telperion/LICENSE. The Additional Use Grant covers "academic research, teaching, scholarly publication,
     personal experimentation, evaluation, and other noncommercial purposes"; the Change Date is three years per version; the Change
     License is Apache-2.0. NOTICE.md is right that openai/math is Apache-2.0 (its LICENSE checked) and not vendored.
-  - "Lemmas suitable for Mathlib can be upstreamed without friction" states what the license permits, not an intention. It does not
-    conflict with "Mathlib contributions only later, with Tao's blessing and the user's go".
+  - "Lemmas suitable for Mathlib can be upstreamed without friction" states what the license permits, not an intention.
 - **Credits** are consistent with Tao's 10-19 sketch post as summarised:
   - OpenAI's 7/8 and 11/12 quasi-RH preprints;
   - OpenAI's third preprint, which excluded Siegel zeroes directly;
@@ -71,9 +70,9 @@ PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits, on 
       soundness bugs in our own tools; they were fixed and disclosed (Arda #739, #740)";
     - and add a note, in the README or telperion/: "this vendored snapshot (v0.1.6) predates those fixes; CN-1 uses neither the
       winding-number nor the Báez-Duarte components";
-    - or vendor a fixed snapshot. Which to do is the user's call.
+    - or vendor a fixed snapshot.
 
-    The same old snapshot ships in the public BG repository, and syncing it is also the user's call.
+    The same old snapshot ships in the public BG repository.
 - **R4. "Every claim in this repository is either machine-checked or labelled with how it was obtained."** Three claims in "The
   argument in six steps" are unlabelled:
   - step 4's numbers (labelled only later, under "What is done today");
@@ -110,7 +109,7 @@ AI review by bb, NOT an operator read-back.
 ## Addendum 1 (2026-10-21): follow-up commit fef85b7 (README e4a3f611) delta-checked. R1–R4 and N1–N5 are applied. PASS, with one note
 
 - **The commit.** HEAD equals origin/main at fef85b71c9577a791210c1faada2ddaa663eab2d. The diff against 88d64cf touches README.md only
-  (+27/−13). The trailer is Co-Authored-By only, with no session URL. README.md md5 is e4a3f6113ec93b2fd216ab71c58e3fde. The diff was
+  (+27/−13). README.md md5 is e4a3f6113ec93b2fd216ab71c58e3fde. The diff was
   read in full.
 - **R1 RESOLVED.** "Once our formalization exists, that proof will sit inside its checked dependency closure".
 - **R2 RESOLVED.** "...with both kernels (Lean's and nanoda) on 7 October 2026, locally and without Comparator's sandbox".
@@ -126,7 +125,7 @@ AI review by bb, NOT an operator read-back.
   - The pole exception appears twice.
   - The 7/8 result is called an "unrefereed preprint, with a Lean proof".
 - **Note (does not block).** "A newer snapshot will replace it" is a public commitment, while the decision whether to re-vendor (here
-  and in the BG repository) is going to the user. If the user decides otherwise, soften it to "is planned to".
+  and in the BG repository) is open. If it goes otherwise, soften it to "is planned to".
 - **Verdict.** The public README at fef85b7 is ACCURATE against the record. conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
@@ -135,7 +134,7 @@ AI review by bb, NOT an operator read-back.
 
 - **What bb read.**
   - The clone was fetched; HEAD equals origin/main at 3e046e6ef8758f5004088107ce1b661bb9fa17b4. Both commit messages and full diffs
-    were read. Both trailers are Co-Authored-By only, with no session URL.
+    were read.
   - Files, md5s computed by bb:
 
     | file | md5 | read |
@@ -165,12 +164,12 @@ AI review by bb, NOT an operator read-back.
   - "An independent AI review session" is explained by the AI-use section ("several separate sessions: one does the work and another
     independently reviews it").
 
-**Binding (follow-up commit, on the user's standing go for this repository).**
+**Binding (follow-up commit).**
 - **P1. The kernel-checked lemma is cited but not in the repository.** formalization/README :18–19 says the review included "a
   kernel-checked lemma that the hypotheses are satisfiable for every squarefree m". That is true (bb_nonvacuity.lean 883f1b84), but
   a reader cannot check it. The repository's own aim (AI-use: "every claim here is either machine-checked or labelled with how it
   was obtained") calls for a label, as R4 did for the witness primes.
-  - Either add "(not yet in this repository)", or include the lemma, which is the user's call.
+  - Either add "(not yet in this repository)", or include the lemma.
   - Commit 7235448's message says "(checked in the kernel)" too. It is public history and should not be rewritten; the README label
     is enough.
 
@@ -184,8 +183,8 @@ AI review by bb, NOT an operator read-back.
   mathematics, not kernel-checked. bb's lemmas cover satisfiability for the ℚ[X]/(X²+m) model, and that the hypotheses force K to be
   imaginary, not the isomorphism. To match the labelling aim, add "(standard)", or keep the claim as it is with the lemma sentence
   labelled per P1.
-- **Verdict.** HEAD 3e046e6 is ACCURATE once P1 is applied. Item (0) stands for c162eee6. Including bb's lemma, credited, is the
-  user's call. conjecture1_proved = False.
+- **Verdict.** HEAD 3e046e6 is ACCURATE once P1 is applied. Item (0) stands for c162eee6. Including bb's lemma, credited, is
+  optional. conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
 

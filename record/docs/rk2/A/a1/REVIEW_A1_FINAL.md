@@ -67,7 +67,7 @@ bb recounted T2 from analysis.json with its own script (read-only).
 - T2-struct MISS: the memo attributes it to the fallback factors. Consistent with that, μ_up − ℓ is identical across a pattern (the
   identity is PROVED). Fine as reported.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO rev 4 fc255bf0 (pre-edit copy MEMO_9f149e8e.md verified); PASS
 

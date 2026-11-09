@@ -1,4 +1,4 @@
-# WALL-6 Gate 0 (lead, session e4), 2026-10-15. All four tracks CLOSED by bb; gate reviewed by bb (4 fixes applied); WALL-6 CLOSED
+# WALL-6 Gate 0 (lead), 2026-10-15. All four tracks CLOSED by bb; gate reviewed by bb (4 fixes applied); WALL-6 CLOSED
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH.
 - **Tracks.**

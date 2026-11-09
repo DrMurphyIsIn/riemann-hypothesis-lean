@@ -78,7 +78,7 @@ FROM MEMORY (never load-bearing).
    ≥ 2.14 in L). FC-3 PASS, weak (L_cert ≤ 1.484 for T ≤ 1.84·10³). FC-4 PASS. FC-ζ (i) PASS 48/48. FC-ζ (ii): the ζ half
    PASSES, 48/48 with W_T/ℓ ≥ 0.84; the aligned half PASSES, 16/16 negative; the Liouville half is a PARTIAL MISS, 5/16 cells
    still positive at L_ceil + ¼.
-8. **Cost.** law 3.9 s, ceilings 6 × 1.3 s, post 2.4 s + ~60 s, FC-ζ + DH ~60 s: under 5 CPU-min total. Outputs 172 KB.
+8. **Cost.** Far inside the registered budget.
    No process is left running.
 
 ---
@@ -397,7 +397,7 @@ Files: out/fczeta.json 8da0e555 and out/dh.json 4d5bf3bb.
 | 4 Detection | W1C Theorem A (valid 4.7/33.1), (Iso)/A′ CONDITIONAL. Lemma H6 bounds every Ξ̄-law below. Detection is not proved unconditionally; nothing is claimed from it |
 | 5 Calibration | §7 and §8: FC-1 (DH refused at the Euler-product input), FC-2 (and through the margin), FC-4, FC-ζ. Closure (i)–(v) by hypotheses. Liouville half a PARTIAL MISS |
 | 6 Known limits | §8: below classical/VK, consistent with Ω-results, AH, (Phase); density weaker than Ingham, Huxley, GM |
-| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK3_H0 5686710c. Nothing leaves the team without the user's word. |
+| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK3_H0 5686710c. |
 
 **Gate: NO.** Early stop (a), PROVED: the single-height window method (class 𝓛_T(κ)) is capped at L_ceil(T) =
 log log(T/2π) + O(0.12), and that is strictly below W1C detection at every η. **Early stop (b), KT1: not triggered** (no fitted per-T
@@ -465,5 +465,4 @@ parameter; E_κ is explicit).
   - dh.json 4d5bf3bb;
   - theoremR.out 56440228.
 - **Pre-registration.** PREREG.md 1a423e30. PREREG_LEAD.md dedab6e6 (unedited).
-- **Environment.** python-flint 0.9.0 ([local venv]), prec 128–320, BLAS threads 1, ≤ 2 concurrent workers. Disk
-  172 KB.
+- **Environment.** python-flint 0.9.0 ([local venv]), prec 128–320.

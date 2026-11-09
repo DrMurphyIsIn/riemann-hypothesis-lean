@@ -27,7 +27,7 @@ is an independent check, one normal form, and the gaps. Building on posted work 
 - **State the scope.** CMP-1 is the h = 1 upper bound D0. Name the thread's adjacent threads, and mark them out of
   scope (see (c)).
 
-**Discrepancies** go to the user first, and contact is the user's call, in the user's words. That is right.
+**Discrepancies** are reported internally first. That is right.
 
 ## (b) Is the attribution correct?
 
@@ -90,7 +90,7 @@ own N = 1, a Cureton–Thorner text if one exists, and the BMOR 2018 baseline.
 
 ## Next
 
-PLAN v3 can be written from §C with these changes. bb then delta-checks it, and KT-CMP1 goes to the user after that.
+PLAN v3 can be written from §C with these changes. bb then delta-checks it.
 
 ---
 
@@ -109,8 +109,8 @@ PLAN v3 can be written from §C with these changes. bb then delta-checks it, and
 - Stopple and twinheterodox 698578 under GRH;
 - our own posts as sub-rows, with Olivier 698668;
 - the finite-range tools listed separately;
-- discrepancies to the user first;
-- the six agents in §5, and the narrowed KT item 7.
+- [internal operating detail omitted from this copy]
+- the six groups in §5, and the narrowed KT item 7.
 
 **The artefacts, checked by bb:**
 - **The md5s:**

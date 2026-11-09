@@ -2,7 +2,7 @@
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
 PAR-1 is held open by the user (relayed). KT-PAR1 v3 is in force, with Clarifications 1 and 1a (PLAN 9fabf7ae). Nothing here is RH
-progress, and nothing leaves the team without the user's word.
+progress.
 
 **Versions reviewed.**
 - par1/C/addendum_siegel.md a58e9647eb3a6fabc415128465ae361c (agent par1-C-siegel; 236 lines), read to EOF. bb's copy:
@@ -121,7 +121,7 @@ mechanism produces precisely FF-1's Chebyshev-direction bound.
   - OpenAI's QRH 7/8 is kernel-checked in Lean (replayed 2026-10-07, locally, not sandboxed).
   - The elementary route is Banks/Kerr/Green. Banks's small-q constant rests on Lu–Zaman–Zhao, "a computation that we have not
     verified" (:1007).
-  - Any CORE wording must carry those labels. That is the user's decision, as is the optional CORE :66–68 footnote.
+  - Any CORE wording must carry those labels. The optional CORE :66–68 footnote is a separate CORE decision.
 - **N3 (housekeeping).** Applying the C1 correction to memo :70–71, and the addition to gate0 :114's basis line, go through the lead and
   the gate. The wording suggested in §4 is accurate, once B1 is applied to the ζ-calibration bullet.
 
@@ -153,7 +153,7 @@ AI review by bb, NOT an operator read-back.
 - **N1 RESOLVED.** §3's reading is labelled interpretive and close to tautological, with the reason given. Caveats (i)–(iii) are kept.
 - **N2 RESOLVED.** §6 says both routes are unrefereed preprints. The QRH proof is kernel-checked in the 2026-10-07 replay,
   locally and not sandboxed. Banks's small-q constant rests on the unverified Lu–Zaman–Zhao (:1007). CORE :24 and the :66–68
-  footnote are left to the user.
+  footnote are left to a CORE decision.
 - **Nit (does not block).** §2(g″) says the ½ needs a rank-two lattice on which Frob_p acts as a nontrivial σ "at a positive
   proportion of primes". The ½ itself is Archimedean (log N = ½ log X from the rank-two grid). The nontrivial σ matters at the
   primes that contribute, the inert ones. "Positive proportion" is not needed, and it is not in B1. Suggest "at the inert primes",

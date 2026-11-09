@@ -1,4 +1,4 @@
-# WALL-5 Gate 0 (lead, session e4), 2026-10-15. Reviewed by bb (six fixes applied)
+# WALL-5 Gate 0 (lead), 2026-10-15. Reviewed by bb (six fixes applied)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH.
 - **Tracks.**
@@ -114,4 +114,4 @@ conjecture1_proved = False. All the work is AI work. Nothing here is progress on
 ## Hand-offs
 - WALL-4 gate: waiting on track W's scans.
 - WALL-6 (quasicrystal lens) is running: Q1 and Q2 are reviewed (NO), and Q3 (moiré) is in progress.
-- Paper, registry and release are the user's call.
+- [internal operating detail omitted from this copy]

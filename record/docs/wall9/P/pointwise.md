@@ -365,7 +365,7 @@ MEMORY; the abstracts name the models without defining them.
 
 **Setup.**
 - `out/p_sup.py` (md5 18cb3a64f92bbbbcaff0974ec1d91445) → `out/p_sup.txt` (md5 6b4ace653c8a70fa82703ba181134aed). It reads
-  T's and D1's outputs read-only, with BLAS pinned.
+  T's and D1's outputs read-only.
 - sup_k = sup|N − Ax| on [2^k, 2^{k+1}) at x = 2^{k+1}. Residual slope b of log(sup_k/g(x_k)) against log x; pooled means
   a common slope with seed intercepts; se reflects scatter only. Log power λ: a pooled fit of
   log(sup_k/x^θ) = c_j + λ log log x.

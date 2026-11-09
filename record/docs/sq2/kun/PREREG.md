@@ -58,7 +58,7 @@ NO under KT81 + S1–S4: item 4 fails (Gram 0 or c·geometric, no convergence, k
 AND would be vacuous if met, S1 fails, item 6 fails (target-blind on ℚ(√−5)). The missing object, if P2 holds: an arithmetic Hodge index
 theorem in codim ≥ 2 (Gillet–Soulé / Beilinson positivity), which would still only govern a form that is identically 0 on this span.
 
-## Compute plan (after the literature read; python-flint 0.9.0, prec 200, single process, < 1 CPU-min)
+## Compute plan (after the literature read; python-flint 0.9.0, prec 200, < 1 CPU-min)
 
 scripts/kun_floor.py: (i) exact check of the scaling exponents and the translate count |[n]^{−1}Γ_{[α]} / Γ_{[α]}| = n^{2k} (sympy /
 integers); (ii) Arb floors as in P4–P5, with the rational annihilators printed; output out/kun_floor.json + MD5SUMS.

@@ -1,7 +1,7 @@
 # REVIEW_WB: bb's review of CN-1 W-B, the finite part and the converse (cn1-B-finite), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without the user's word.
+KT-CN1 v2 is in force (relayed). Not RH work.
 
 **Inputs.** All md5s recomputed by bb; they match B/DONE. Snapshots are in review_cn1/WB/as_received/.
 
@@ -95,7 +95,7 @@ bb's bb_wb_instances.py (687d5b13) parses every `theorem w_m : IsWitness m p y` 
 ## (d) Rebuild with the axiom check: PASS (bb's own build)
 
 - **The setup.** bb copied lakefile, toolchain, manifest, CN1/Finite/ and CN1/Foundations/Basic.lean (f66c291c) into
-  review_cn1/WB/build/. bb then ran `lake build CN1.Finite.Bridge` under leanlock.
+  review_cn1/WB/build/. bb then ran `lake build CN1.Finite.Bridge`.
 - **The result** is "Build completed successfully (8934 jobs)", EXIT 0. All 11 CN1 modules were compiled fresh in bb's copy:
   Params, Elementary, Converse, SplitPrime, Chunk1–4, Witnesses, Bridge and Foundations.Basic.
 - **Nothing in [local path] was written.** There are no newer .olean or .trace files and no root-owned files.

@@ -153,7 +153,6 @@ unconditional result supplies (D1). H-78 is killed (D4 points 1–3 and the Add.
 **The step from v2 to PLAN.md (f370817a)** changes only the header line, to "IN FORCE".
 
 **One stale line (low).** §4 item 4 still reads "KT-CMP2 is NOT in force until the user approves. Until then: notes and
-design only." Now that it is in force, reword it to "IN FORCE (the user, 2026-10-25); agents start after 2026-10-28
-16:00 ET". The agent start date is unchanged.
+design only." Now that it is in force, reword it to "IN FORCE (the user, 2026-10-25)".
 
 The pre-addendum review is kept as REVIEW_CMP2_PLAN_pre_add1_f72ab14f.md.

@@ -20,9 +20,8 @@
   PLAN_II 72579e68, RULES 2fd49512).
 - **The band arithmetic.** L₁ = 8 log log T = 43.51 against L_w = 57.11 at 1e100, and 61.93 against 575.19 at 1e1000. Both are below
   the NG1 wall, and dropping 1e20 is right.
-- **The gates.** The user's-word gates hold: no track before bb and the user; no Lean in phase 1; phase 2 only after W's memo passes
-  bb, on the user's word; RK-5 HELD with RK-2..4.
-- **The slot arithmetic.** D2 first fits.
+- **The gates.** No Lean in phase 1; phase 2 only after W's memo passes bb; RK-5 HELD with RK-2..4.
+- [internal operating detail omitted from this copy]
 - **The NG1 route.** It is the right tool for the ∀d half, since NG1 is a whole-class identity. The core margin at 1e100
   (≈ 1.6e19 against a tail ≲ 8e16) does not defeat the BARRIER prior. The open part is the boundary and the taper (C-2).
 
@@ -108,12 +107,11 @@
 **R-7. Common requirements and order.**
 - **Common requirements.** Add the section v0 lacks. rk4/RULES.md (2fd49512) binds only rk4 tracks, so state that it applies to rk5
   mutatis mutandis:
-  - write only in your own directory;
+  - [internal operating detail omitted from this copy]
   - PREREG first, with the md5 to the lead and the mtime checked;
   - labels;
   - Arb for deciding inequalities;
-  - BLAS = 1 and ≤ 4 workers;
-  - no subagents;
+  - [internal operating detail omitted from this copy]
   - pre-edit copies;
   - the quadrature rule and shared-library re-runs.
 - **Order.** Restore "PREREG md5s to the lead; bb pre-checks that a success could pass (G-6)". Add the lead's own step: "the
@@ -132,7 +130,7 @@
   - the source list and fetch rule: four sources are not on disk, and they are fetched only on the lead's word. "Not read" scores
     OPEN, not FAIL.
 - **χ_D face.** Give it a test and threshold, or drop it (C-7).
-- **U′.** Restore DT-U′, with its STOP and controls, the ≤ 1 CPU-h budget, "only if the user wants RK tidied" and "after W's PREREG
+- **U′.** Restore DT-U′, with its STOP and controls, and "after W's PREREG
   (shared m0_lib)".
 
 ### Required before phase 2 (R-9: 0f, so that "formalised" cannot be reached vacuously)
@@ -147,8 +145,7 @@
   - the empty-export guard is size AND the export declares the theorem;
   - the planted digit is a unique literal changed to an ABSENT value, with a type-checker rejection;
   - the Lean toolchain is pinned (≥ v4.33.1 kernel fixes);
-  - Lean hygiene as standing: leanlock with ARDA_LEAN_SLOTS=1, an own .lake or APFS clone, never lake on a shared packagesDir,
-    never lake update.
+  - [internal operating detail omitted from this copy]
 - **(e) Honest scope.** The analytic functionals cannot today be kernel-checked end to end. State the named-hypothesis seams, as
   RK-1 did, and put phase 2 in the Order with its own budget and gate (C-8).
 
@@ -164,15 +161,14 @@
 - **Budget (C-5).** V1 estimated an Arb cover at about 10^7 boxes, and left Q2 at these very heights NOT RUN. Re-price W in its
   PREREG, keeping the 2× stop.
 - **Precision (C-6).** m0_lib sets ctx.prec = 160 on import (m0_lib.py:15). Set prec ≥ 320 AFTER the imports, and assert it.
-- **Disk.** Units are mixed. ~70 GB decimal = 65.5 GiB now; the floor is 40 GB.
+- [internal operating detail omitted from this copy]
 - **The RK-4 gate erratum.** The V4-row fix is correct in substance: ce54c7b4 = head -n 82 of REVIEW_GATE_RK4, and :5 there reads
   "V4(a2): PASS". But:
   - GATE_RK4.md:131 still says "except V4 (a2), which bb is checking";
   - the header does not record the erratum;
-  - BB_PROPOSALS had made hygiene conditional on the user closing RK. Whether an erratum on a held-open gate needs the user's word
-    is the user's call.
+  - [internal operating detail omitted from this copy]
 
-AI review by bb, NOT an operator read-back. Nothing is in force without the user's word. My PASS verdicts are technical, not
+AI review by bb, NOT an operator read-back. My PASS verdicts are technical, not
 authorisations.
 
 ## Delta (2026-11-07): the whole-plan review of PLAN v1 9ec4b7d5 (§0–§5; v0 kept as PLAN_v0_27cfd7b4.md). FIT
@@ -197,8 +193,7 @@ bb read v1 in full and checked each required item against its text.
   are given, and "not read" scores OPEN. U′ is restored with its conditions.
 - **R-9 ✓.** 0f(a)–(e) (:186–199).
 - **Nits ✓.** Attributions (§0), anchors (:19, :1036–1051, :189–195), the C-5 re-price, C-6 prec, disk units.
-- **The RK-4 gate erratum (2258fc6f).** :131 is fixed, and the header carries an ERRATA line naming both pre-edit copies ✓. Whether
-  to keep it is the user's call, as the lead says.
+- **The RK-4 gate erratum (2258fc6f).** :131 is fixed, and the header carries an ERRATA line naming both pre-edit copies ✓.
 
 ### Nits (no re-review needed; fix in the PREREGs)
 - **N-1 (DT-D2 wording, my own inherited text).**

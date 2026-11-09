@@ -13,8 +13,8 @@ PROVED = an elementary argument written here; EXACT = a sympy symbolic/rational 
 Lean); COMPUTED = float; FROM MEMORY = never load-bearing; PROPOSED = a combination to attempt. Ids continue Y0's: blockers B113+,
 assets A115+, anti-combinations AC17+, third-order combinations T1–T13. The O-families keep Y0's numbers.
 
-**Process.** Desk only. One sympy script (Z0/z0_fr_check.py, 0.6 CPU-s, 1 core, no BLAS). No git, no Lean, no lake, no
-subagents, no external code, nothing under [local path] touched, nothing in /tmp. Read-only outside Z0/. One alphaXiv read (§6).
+**Process.** Desk only. One sympy script (Z0/z0_fr_check.py). No Lean, no lake, no external code. One alphaXiv read
+(§6).
 
 ---
 
@@ -93,12 +93,12 @@ Status as the source and its review label it. "bb" = REVIEW_Y<k>. Anchors are th
 | id | from | asset | status | anchor |
 |---|---|---|---|---|
 | A115 | Y1 A1 | the zero-free full-class chain: X1's band inequality with the low band read on the prime side, Q ≥ POLE + (β − η)‖g‖² + C(g), no zeros | PROVED (bb C1–C9 re-derived) | Y1/memo.md:99–130; y1_fz2.py:129 |
-| A116 | Y1 A2, A11 | zero-free full-class certificates at 0.5 … 1.75: λ ≥ 3.9736e−30 (1.0), 3.4663e−35 (17/16), 1.4208e−43 (1.15), 3.8649e−49 (1.2), 4.1678e−62 (1.3), 5.8947e−78 (1.4), 2.9648e−96 (1.495), **1.8266e−167 (1.75, Kaiser–Bessel kernel, ≈ 7.5 CPU-h, the DH rung; the same pipeline refuses DH at its head, certified indefinite −2.6897e−23 / −7.7812e−21)**. The KB pipeline's 2.4599e−96 at 1.495 against sinc^k's 2.9648e−96 is a design difference, not an error (bb) | CERT (Arb; bb REPRODUCED Z7s, Z6s_L1.4d; **1.75 CONFIRMED, REVIEW_Y1_L175 965a9b4c**) | Y1/memo.md:17–26, :879, §13; Z7s certificate.json 7694b4a0; L175_full/Z/certificate.json f3c527bf |
+| A116 | Y1 A2, A11 | zero-free full-class certificates at 0.5 … 1.75: λ ≥ 3.9736e−30 (1.0), 3.4663e−35 (17/16), 1.4208e−43 (1.15), 3.8649e−49 (1.2), 4.1678e−62 (1.3), 5.8947e−78 (1.4), 2.9648e−96 (1.495), **1.8266e−167 (1.75, Kaiser–Bessel kernel, the DH rung; the same pipeline refuses DH at its head, certified indefinite −2.6897e−23 / −7.7812e−21)**. The KB pipeline's 2.4599e−96 at 1.495 against sinc^k's 2.9648e−96 is a design difference, not an error (bb) | CERT (Arb; bb REPRODUCED Z7s, Z6s_L1.4d; **1.75 CONFIRMED, REVIEW_Y1_L175 965a9b4c**) | Y1/memo.md:17–26, :879, §13; Z7s certificate.json 7694b4a0; L175_full/Z/certificate.json f3c527bf |
 | A117 | Y1 A3 | ζ-positive / EP5-negative, full class, zero-free, at L = 1.495 > 1.493945 | CERT | Y1/memo.md §6.1 |
 | A118 | Y1 A4 | ζ ∈ [7.9431e−101, 8.0235e−101] / DH ≤ −2.2132e−23 (even), −7.1717e−21 (odd) on V_192 at 1.75, both zero-free | CERT (bb item 5) | Y1/memo.md §6.2; DH_L1.75_N192_v2.json 1ab67a51 |
 | A119 | Y1 A5 | zero-free class-Gram engine on V_N for ζ, DH, EP5, H, Gdiv (reproduces W1's witnesses to 12 digits) | CERT engine | y1_class.py:101, :155 |
 | A120 | Y1 A6 | rigorous Bernstein-ellipse quadrature for Weil-symbol integrands (digamma rectangle bound) | PROVED/Arb (bb R-box ✓) | y1_lib.py:125; y1_fz2.py:61–93 |
-| A121 | Y1 A7 | verified Cholesky at m ≈ 1850, 448 bits, ≈ 4 min | CERT method | y1_lib.py:273; y1_chol.py |
+| A121 | Y1 A7 | verified Cholesky at m ≈ 1850, 448 bits | CERT method | y1_lib.py:273; y1_chol.py |
 | A122 | Y1 A8 | **Lemma B**: a compactly supported symbol gives a PSD form on PW_L iff σ ≥ 0 a.e.; kills every separately certified band | PROVED (bb §3) | Y1/memo.md:309 |
 | A123 | Y1 A9 | λ_max(P_L) is twist-invariant under modulation | PROVED (bb §3) | Y1/memo.md:273 |
 | A124 | Y1 A10, A12 | cost laws, measured: CPU ≈ 5.0·(N/232)^2.24 s; margin slope 62 → 193 per unit L on [0.8, 1.495]; N_cut ≈ eLT♯/2, cut to 11 810 at 1.75 by the Kaiser–Bessel kernel (split distance ÷ e); next rung L ≈ 1.86 ≈ one order of magnitude more (COMPUTED extrapolation) | MEASURED | Y1/memo.md §4, §5.3, §13.4 |
@@ -110,11 +110,11 @@ Status as the source and its review label it. "bb" = REVIEW_Y<k>. Anchors are th
 | A130 | Y2 Thm I | P2's M3-iso with H discharged by P2's batch (67/67 chunks, floor 0.42617): η* = 0.4347 at (η₁, R) = (0, 1000) | CERT + PROVED (bb) | Y2/memo.md §3.1 |
 | **A131** | Y2 §11 | **FLINT ground-truth window**: every zero with ordinate in [10¹³, 10¹³ + 1000] is on the line and simple; 4471 zeros; N(10¹³) = 43 124 192 297 102. **FLINT trust class, LOCAL ONLY** (Amendment 1 F4): it says nothing outside the window | FLINT trust class (bb CONFIRMED; second driver) | Y2/memo.md:659–671; window_summary.json c98588d9 |
 | A132 | Y2 §5 | DH cluster calibration: 13 clusters, onsets η_max·log X ∈ [1.26, 2.51] | COMPUTED | Y2/memo.md §5 |
-| A133 | Y2 §8b.1 | direct Arb argument-principle boxes: ζ [0.51, 1.1] × [T, T + 1] winding 0 at T = 10⁶ (64 s) and 10⁸ (61 s); DH/EP5 controls winding 1; 10¹³ cost ≈ 3 CPU-h per unit box, EXTRAPOLATED | CERT pilot (bb reproduced) | Y2/memo.md:472–490 |
+| A133 | Y2 §8b.1 | direct Arb argument-principle boxes: ζ [0.51, 1.1] × [T, T + 1] winding 0 at T = 10⁶ and 10⁸; DH/EP5 controls winding 1; 10¹³ cost EXTRAPOLATED | CERT pilot (bb reproduced) | Y2/memo.md:472–490 |
 | A134 | Y3 A1 | Theorem Y3: Λ_χ ≤ 0.27912 < 9/32 for every real primitive χ, given OAI's kernel-checked 7/8 | **trust class T3** (Amendment 1 F5; Arb; bb PASS; m ≥ 10⁸ via C2) | Y3/memo.md §0, §3.4 |
 | A135 | Y3 A2 | U1: Λ_χ ≤ 0.49330 < ½ for every real primitive χ, no half-plane, GRH or zero input | **T3** (Arb; bb PASS; novelty checked) | Y3/memo.md §3.5 |
 | A136 | Y3 A3 | U2: Λ_χ < 9/32 unconditionally for odd m ≥ 15 848 932, even m ≥ 36 307 806 (margins 1.36e−4, 9.67e−6) | **T3** (Arb; bb PASS) | Y3/memo.md §3.5 |
-| A137 | Y3 A4 | p-general TL-floor certifier and sweep (40–125 s per band) | code | y3_sweep.py:1; y3_cert.py:13 |
+| A137 | Y3 A4 | p-general TL-floor certifier and sweep | code | y3_sweep.py:1; y3_cert.py:13 |
 | A138 | Y3 A5 | Lemma Z′ (P2′) for 3 ≤ m ≤ 10⁸ (76 800 boxes) | Arb (bb PASS) | p2z_small.py:58 |
 | A139 | Y3 A6 | Lemma Γ↓: \|Γ(x + iy)\| ≥ Γ(x)e^{−π\|y\|/2}(1 + 4y²)^{−1/2}, x ≥ ½ | PROVED (bb re-derived) | Y3/memo.md §4.3 |
 | A140 | Y3 A7 | the exact unconditional wall: from q₀ = 1 the one-step route needs k ≥ 3.765; with the exact floor it stops at 10^{7.03} (odd) / 10^{7.34} (even) | COMPUTED + PROVED (elementary) | Y3/memo.md §2; f0_threshold.py |
@@ -134,7 +134,7 @@ Status as the source and its review label it. "bb" = REVIEW_Y<k>. Anchors are th
 
 | id | from | blocker | face | letter | anchor |
 |---|---|---|---|---|---|
-| B113 | Y1 B1 | **SUPERSEDED (Y1 §13; bb REVIEW_Y1_L175):** full class at L = 1.75 cost ≈ 200 CPU-h as first built; the Kaiser–Bessel route certified it in ≈ 7.5 CPU-h (user-approved cap 16). What remains is the next rung, L ≈ 1.86, an order of magnitude more (COMPUTED) | P, cert | (b) | Y1/memo.md:594, §13 |
+| B113 | Y1 B1 | **SUPERSEDED (Y1 §13; bb REVIEW_Y1_L175):** full class at L = 1.75 was too costly as first built; the Kaiser–Bessel route certified it (user-approved). What remains is the next rung, L ≈ 1.86, an order of magnitude more (COMPUTED) | P, cert | (b) | Y1/memo.md:594, §13 |
 | B114 | Y1 B2 | **SUPERSEDED at X ≤ 8367 (Y1 §13):** adaptive exact-midpoint Bessel tables with Lipschitz radii are true enclosures (bb: no validation range is needed for rigour); the upward recurrence still fails at X ≈ 16 000, so Miller is needed only beyond the 1.75 rung | cert | — | Y1/memo.md:544, :595 |
 | B115 | Y1 B3 | band-local certificates cannot be PSD (Lemma B); a COUPLED multi-band certificate is needed to use the 54/54 positive local margins | P | — | Y1/memo.md §5.2(d) |
 | B116 | Y1 B4 | full-class twins for Γ_C / Γ_R(s+1) fakes need Δ_F with an archimedean multiplier (Ω_F − Ω), not built | cert | (b) | y1_controls.py:41 |
@@ -143,11 +143,11 @@ Status as the source and its review label it. "bb" = REVIEW_Y<k>. Anchors are th
 | B119 | Y2 | positivity wall at P2's band: slices at X ≤ 10⁷ cannot exclude MTY-edge clusters (W_s, W_m) | R | (c) | Y2/memo.md §3.3 |
 | B120 | Y2 | all-g at X = 10⁷: the cluster-free threshold over periodic adversaries is in [0.234, 0.494], open | R | — | Y2/memo.md §3.3, §4 O-Y2.3 |
 | B121 | Y2 | missing theorem: non-periodic, stable local rigidity of equality data above B = ½ log(t/2π) | R | — | Y2/memo.md §4 Level 3a |
-| B122 | Y2 §8b.1 | direct Arb boxes at 10¹³ ≈ 3000 CPU-h per 1000 units (extrapolated, probably low); Turing does it in 8.4 CPU-h with η* = 0 | cert | — | Y2/memo.md:485–492 |
+| B122 | Y2 §8b.1 | direct Arb boxes at 10¹³ ≈ 350× costlier than Turing per 1000 units (extrapolated, probably low); Turing does it with η* = 0 | cert | — | Y2/memo.md:485–492 |
 | B123 | Y2 | Theorem S for general configurations is SKETCH (Beurling-density lower bounds); X ≥ t/2π is infeasible at 10¹³ (1.6·10¹² terms) | R | — | Y2/memo.md:242–245 |
 | B124 | Y3 K2 | small conductor: the one-step S-floor bridge gives k ≲ 0.06, gain ≲ 0.003 | — | — | Y3/memo.md §3.1 |
 | B125 | Y3 K3 | the unconditional route cannot pass 10^{7.03} / 10^{7.34} in one step from q₀ = 1; the wall is Siegel-shaped (a real zero at height ≤ 1 keeps q₀ = 1) | D | — | Y3/memo.md §2 |
-| B126 | Y3 §6.1(B) | the barrier-cap composition with FGMPS needs their region-(a)/(b)/(c) verifier (no public code found); 25–250 CPU-h extrapolated from mesh sizes | cert | — | Y3/memo.md:559–565 |
+| B126 | Y3 §6.1(B) | the barrier-cap composition with FGMPS needs their region-(a)/(b)/(c) verifier (no public code found); large, by extrapolation from their mesh sizes | cert | — | Y3/memo.md:559–565 |
 | B127 | Y3 | Theorem Y3's m < 10⁸ half rests on OAI's 7/8; without it the uniform bound is 0.49330 | — | — | Y3/memo.md §0 |
 | B128 | Y4 B1 | Lemma K's infinite case with positive accumulation of Re ρ − ½ is SKETCH; KT76's "⇐" uses it (bb K-1) | S | — | Y4/memo.md:230; KT76_KT-LF.md |
 | B129 | Y4 B2 | HI needs an independent proof of ν₋(R) ≤ 1: a surface Riemann–Roch / Hodge index over ℤ (= CORE (Sign source over Z)) | S | (c) | Y4/memo.md:353 |
@@ -167,10 +167,10 @@ Status as the source and its review label it. "bb" = REVIEW_Y<k>. Anchors are th
 | B35 / CORE (Reach) | region B: γ > 3·10¹² + 4671 | plus γ ∉ [10¹³, 10¹³ + 1000] (A131; FLINT trust class, local only, F4). CORE delta §5.12 |
 | B69 (location-free vs sign) | located | Theorem NG (A142); KT76 numbered (A150); HI as the exact independent-bound shape (A144). The continuity clause is conditional (B134) |
 | B93 (banking) | "any certificate here is banking" (X1) | **REVERSED to L = 1.75 full class, the DH-discriminating rung**: Y1's certificates use no zero (A115–A116; bb CONFIRMED at 1.75). KT-SYN item 3 "without the zeros" now PASSES there. What remains is Y1 §7: zero-free, ζ-specific, not RH |
-| B94 (zero-free DH rung ~5·10⁴ modes) | estimate | **SUPERSEDED**: certified at 1.75 with N_cut = 11 810 (Kaiser–Bessel) in ≈ 7.5 CPU-h, Q ≥ 1.8266e−167 (A116); B113, B114 superseded at X ≤ 8367 |
+| B94 (zero-free DH rung ~5·10⁴ modes) | estimate | **SUPERSEDED**: certified at 1.75 with N_cut = 11 810 (Kaiser–Bessel), Q ≥ 1.8266e−167 (A116); B113, B114 superseded at X ≤ 8367 |
 | B92 / B26 (no inductive step) | exchange law "zeros to T_op, digits to −log λ*/2" | the zeros never bought reach; the operator bound did (Y1 §0.2). Exchange law now zero-free: "operator bound to T_op(L′), digits to −log λ*(L)/2", with the measured cost law A124. The no-induction verdict stands |
 | Q1 (Weil index) | PROPOSED | Y4 §11 folds K_Y0 and Lemma K; A151 is the calibrator; Z1 runs the staircase. Y0's (iv) reach bound stays SKETCH. NG1 adds the complementary fact: a window of half-support L sees no lattice adversary above T_wall(L) = 2πe^{4L} (T2 below) |
-| Q2 (Arb boxes at 10¹³) | PROPOSED | ANSWERED: piloted at 10⁶/10⁸ (A133); at 10¹³ boxes ≈ 3000 CPU-h vs Turing 8.4 (B122); Turing run and CONFIRMED (A131). Q2 is closed as "run as Turing" |
+| Q2 (Arb boxes at 10¹³) | PROPOSED | ANSWERED: piloted at 10⁶/10⁸ (A133); at 10¹³ boxes ≈ 350× costlier than Turing (B122); Turing run and CONFIRMED (A131). Q2 is closed as "run as Turing" |
 | Q5 (precision law) | 3 two-sided brackets | 8 zero-free LOWER bounds (A116) at 1.0 … 1.75, two-sided only ≤ 1.15 (X1's upper bounds). Fit = Z4's task |
 | Q6 (Lean psd replay) | PROPOSED | unchanged; Z1 emits at n = 16/32 |
 | Q7 (finite resolution) | PROPOSED | DONE here, §4 (Lemma FR) |
@@ -233,7 +233,7 @@ bound is proved for the adversary class, and the single-pair law stays open.
 
 **(C)** Face R. Not a route. **(E)** Z1's staircase gives the η-side certified on DH (κ_DH(L) for L ∈ [1.6, 2.0]); a height-side
 test needs a fake with a certified off-line zero above 10⁴ (DH's catalogue stops at 2·10⁴: a DH zero search at height ~10⁴ with
-η ≈ 0.3 would test the crossover). Desk + ≤ 0.5 CPU-h.
+η ≈ 0.3 would test the crossover). Desk plus a pilot.
 
 ### T3. Y1 A122 (Lemma B) × Y2 B120 (the open all-g interval) through Lemma P
 
@@ -242,7 +242,7 @@ the continuous statement that a band-LOCAL form is PSD only if its symbol is ≥
 version where T_K ⪰ 0 does not force the symbol ≥ 0, which is why W_g exists. The emptiness of the interval (0.234, 0.494) for all-g
 witnesses is an SDP-dual question per cell size N (Y2 O-Y2.3, NOT ATTEMPTED); Telperion `psd` / `sonc` can certify a dual
 witness exactly once one is found in float. **(C)** Calibration only. **(E)** per N ≤ 16: float dual search, then exact `psd`;
-ESTIMATE ≤ 1 CPU-h. Low payoff: it sharpens a wall, not a route.
+Low payoff: it sharpens a wall, not a route.
 
 ### T4. Y2 A131 (FLINT window) × CORE (Reach) / Y0 Q2 / P2 A73
 
@@ -283,8 +283,8 @@ KT76's calibrators this means the Blaschke index (COMPUTED) can only ever be cer
 
 **(D) PROVED (from A123 + A115).** The zero-free chain's operator bound λ_max(P_{L′}) is the same for every twist, and the prime data
 enter only through the head. So a zero-free twisted certificate at L costs Y1's measured ζ cost at L, times the complex-Hermitian
-doubling: a real-even run of 237 CPU-s at 1.15 (A116) becomes a 2n real form, ≈ 2^{2.24} ≈ 4.7× by A124, i.e. ≈ 19 CPU-min per
-twist end. Z4's five directions × two ends ≈ 3 CPU-h at 1.15 (ESTIMATE from measured scalings), against Y0's banking-based 3–6 CPU-h.
+doubling: a real-even run at 1.15 (A116) becomes a 2n real form, ≈ 2^{2.24} ≈ 4.7× by A124, per twist end, for
+Z4's five directions × two ends (ESTIMATE from measured scalings).
 Named for Z4; not run here.
 
 ### T9–T13 (one line each)
@@ -550,11 +550,10 @@ Reached by: as Y0, plus Z0 §4, §6. Status: instances PROVED; family located.
 
 > **(Exchange)** At window L the margin λ*(L), the phase tolerance θ*(L) ≈ 250λ*(L) and the reach T_op(L′) = Ω⁻¹(λ_max(P_{L′})),
 > L′ = L + ε/2 (the ε → 0 limit is Ω⁻¹(λ_max(P_L))), are one exchange. **The exchange is zero-free** (Y1): the zeros never bought
-> reach, the operator bound did; the zero-free rung costs the same as the banking rung (105 vs 324 CPU-s at 1.15) and is certified
+> reach, the operator bound did; the zero-free rung costs no more than the banking rung at 1.15 and is certified
 > to 1.495 (2.9648e−96, bb REPRODUCED) and to 1.75 (1.8266e−167, bb CONFIRMED): KWin2's DH-discriminating rung, reached zero-free,
-> with DH refused at the head by the identical pipeline. Measured: CPU ≈ 5.0(N/232)^2.24 s, N_cut ≈ eLT♯/2 (11 810 at 1.75 with the
-> Kaiser–Bessel kernel), the margin slope rises 62 → 193 per unit L on [0.8, 1.495]; the 1.75 rung cost ≈ 7.5 CPU-h (≈ 200 as first
-> built); each further rung is doubly exponential (N ∝ e^{λ_max(P_{L′})}, digits ∝ e^{2L}), so L ≈ 1.86 is an order of magnitude more
+> with DH refused at the head by the identical pipeline. Measured: cost ∝ N^2.24, N_cut ≈ eLT♯/2 (11 810 at 1.75 with the
+> Kaiser–Bessel kernel), the margin slope rises 62 → 193 per unit L on [0.8, 1.495]; each further rung is doubly exponential (N ∝ e^{λ_max(P_{L′})}, digits ∝ e^{2L}), so L ≈ 1.86 is an order of magnitude more
 > (COMPUTED extrapolation). The cost is set by the split wall D(δ) and the Bessel precision, not by a verification height. There is no inductive step; the zero margin in L is CCM's
 > μ_λ ↓ 0 under RH (Cor 3.8) [Y4-c5], not NG (d).
 
@@ -608,14 +607,14 @@ INFINITE but structured pole set (a lattice of poles on the line, as R_K has) ex
 
 Criteria as Y0 §6: payoff, plausibility, certifiability. None is an RH route.
 
-| rank | target | payoff | plausibility | certifiable | first attempt | cost |
-|---|---|---|---|---|---|---|
-| **1** | **Certified inertia staircase + Lean replay** (Z1's line continued): ν₋(R_L) = 1 for ζ zero-free (T1) against κ_DH, κ_EP5, κ_H ≥ 2 on a (N, L) ladder; `psd_form` at n = 16/32 | medium–high: the strongest certification story; a zero-free, location-free, certified off-line count on fakes; calibrates KT76 | high | Arb → Lean | T1's Rayleigh quotients; Y4 §11.2(3)'s q × q compression; L = 2.0 for DH (30 digits suffice, Y4) | ≤ 2 CPU-h + lead's Lean time |
-| **2** | **The mixed-datum calibration question** (B135, new): does any object outside P* (or RH-false) match prime-side data at L and any zero- or pole-side datum containing a neighbourhood of ½ (the W-B threshold is height 0, bb Z-4)? | medium: a proved emptiness would make X1's banking type a finite-resolution separation from every P*-outside object on record; a matcher would be a new calibrator | medium (degree-1 Raghunathan shapes are constrained; X2's E-nodes are the open set) | Arb winding on any candidate; Lean for the W-B height bound | desk: grafts at other primes/frequencies (pole lattices avoiding height < T are impossible for balanced single-prime grafts; prove or refute for multi-prime and unbalanced grafts); Y0 Q8's E-node search as the RH-false side | desk 2–4 h; ≤ 1 CPU-h |
-| **3** | **The visibility-length law** (T2 + Y1 A119): certify DH onsets κ_DH(L) on L ∈ [1.6, 2.0] and on a DH zero at height ~10⁴ to test L_vis ≥ max(¼ log(γ/2π), c/η) | medium: turns B131 into a two-sided certified law and quantifies O-II | medium–high | Arb class Grams | DH zero search near height 10⁴ (winding), then V_N Grams at the predicted onset | ≤ 2 CPU-h |
-| **4** | **Non-periodic local rigidity on the FLINT window** (Z2's line) | high if it works (a prime-side statement of a new kind); the only such on record | low–medium (B121 is the missing theorem; the cost floor X ≥ √(t/2π) is proved) | Arb on P2's batch | T11's null test first | desk; compute = P2's existing batch |
-| **5** | **Unconditional 9/32 ladder** (Z3's line): multi-step contraction from q₀ = 1; FGMPS composition (A) as a free corollary | high for the published record; AC17 says it must be Siegel-compatible; inherits trust class T3 (F5) | medium | Arb (Y3's certifiers), T3 | stepped H-B with C_i(t) rising in t (Y3 §6 row 2); composition (A) for the 242 characters | ≤ 1 CPU-h + FGMPS Table 10 transcription |
-| **6** | **Coupled multi-band certificate** (Y1 B3; Z4's line): block-tridiagonal LDLᵀ over overlapping bands using the positive local margins | medium: the DH rung is now certified (A116), so the payoff moves to the NEXT rung, L ≈ 1.86 (an order of magnitude by Y1's cost law); a coupled certificate is the one designed route that cuts the head size there | medium (Lemma B forbids the uncoupled version; the coupled one is undesigned) | Arb | design on the 1.15 band test (B3_L1.15_test), measure | ≤ 1 CPU-h pilot |
+| rank | target | payoff | plausibility | certifiable | first attempt |
+|---|---|---|---|---|---|
+| **1** | **Certified inertia staircase + Lean replay** (Z1's line continued): ν₋(R_L) = 1 for ζ zero-free (T1) against κ_DH, κ_EP5, κ_H ≥ 2 on a (N, L) ladder; `psd_form` at n = 16/32 | medium–high: the strongest certification story; a zero-free, location-free, certified off-line count on fakes; calibrates KT76 | high | Arb → Lean | T1's Rayleigh quotients; Y4 §11.2(3)'s q × q compression; L = 2.0 for DH (30 digits suffice, Y4) |
+| **2** | **The mixed-datum calibration question** (B135, new): does any object outside P* (or RH-false) match prime-side data at L and any zero- or pole-side datum containing a neighbourhood of ½ (the W-B threshold is height 0, bb Z-4)? | medium: a proved emptiness would make X1's banking type a finite-resolution separation from every P*-outside object on record; a matcher would be a new calibrator | medium (degree-1 Raghunathan shapes are constrained; X2's E-nodes are the open set) | Arb winding on any candidate; Lean for the W-B height bound | desk: grafts at other primes/frequencies (pole lattices avoiding height < T are impossible for balanced single-prime grafts; prove or refute for multi-prime and unbalanced grafts); Y0 Q8's E-node search as the RH-false side |
+| **3** | **The visibility-length law** (T2 + Y1 A119): certify DH onsets κ_DH(L) on L ∈ [1.6, 2.0] and on a DH zero at height ~10⁴ to test L_vis ≥ max(¼ log(γ/2π), c/η) | medium: turns B131 into a two-sided certified law and quantifies O-II | medium–high | Arb class Grams | DH zero search near height 10⁴ (winding), then V_N Grams at the predicted onset |
+| **4** | **Non-periodic local rigidity on the FLINT window** (Z2's line) | high if it works (a prime-side statement of a new kind); the only such on record | low–medium (B121 is the missing theorem; the cost floor X ≥ √(t/2π) is proved) | Arb on P2's batch | T11's null test first |
+| **5** | **Unconditional 9/32 ladder** (Z3's line): multi-step contraction from q₀ = 1; FGMPS composition (A) as a free corollary | high for the published record; AC17 says it must be Siegel-compatible; inherits trust class T3 (F5) | medium | Arb (Y3's certifiers), T3 | stepped H-B with C_i(t) rising in t (Y3 §6 row 2); composition (A) for the 242 characters |
+| **6** | **Coupled multi-band certificate** (Y1 B3; Z4's line): block-tridiagonal LDLᵀ over overlapping bands using the positive local margins | medium: the DH rung is now certified (A116), so the payoff moves to the NEXT rung, L ≈ 1.86 (an order of magnitude by Y1's cost law); a coupled certificate is the one designed route that cuts the head size there | medium (Lemma B forbids the uncoupled version; the coupled one is undesigned) | Arb | design on the 1.15 band test (B3_L1.15_test), measure |
 
 Lower: the all-g SDP dual (T3); Q8's E-node fakes; Y4 B3's CCM-on-DH test (Z5's); the Krein–Langer source read for Y4 §11's
 FROM-MEMORY classes (B136).
@@ -685,7 +684,7 @@ wave-6 ranking does not see Z1–Z5's results. Y1's post-review memo state (B137
 - memo.md (this file).
 - z0_fr_check.py, md5 401a45d3 (as run; the first version used a 14-term series and gave a truncated a(4¹⁰) = 1285; the series
   order was raised to 24 and the script re-run; only the growth lines changed).
-- z0_fr_check.out, md5 c81ae6bd (0.6 CPU-s, 1 core).
+- z0_fr_check.out, md5 c81ae6bd.
 
 conjecture1_proved = False.
 
@@ -704,7 +703,7 @@ threshold (§0, §4.2(vi), §4.3, §5.7, §7 rank 2, §8, §8a). Z-5: B137 RESOL
 md5 re-checked). Z-7: "one negative square unconditionally" holds globally; at fixed L it is COMPUTED (§5.12). No compute.
 
 **Rev 4 (2026-11-01): Z-2 (bb CONFIRMS Y1 §13, REVIEW_Y1_L175 965a9b4c) and Z-4b applied; pre-copy memo_pre_rev4.md = 123eed1c.**
-Z-2: A116 and T1 to L ≤ 1.75 (Q ≥ 1.8266e−167, ≈ 7.5 CPU-h, Kaiser–Bessel; DH refused at the head); B113 and B114 SUPERSEDED at
+Z-2: A116 and T1 to L ≤ 1.75 (Q ≥ 1.8266e−167, Kaiser–Bessel; DH refused at the head); B113 and B114 SUPERSEDED at
 X ≤ 8367 (the Bessel tables are true enclosures, no validation range needed); B117 partly resolved; B94 and B93 rows in §2; A124;
 Q5 row (8 data points); §5.1 and §5.9 O-IX (DH rung reached, next rung L ≈ 1.86 an order of magnitude, COMPUTED); §5.12 (Precision)
 delta to 1.75; §7 rank 6's rationale (payoff moves to the next rung); §8 row 6 and §8a T1. The KB-vs-sinc^k gap at 1.495

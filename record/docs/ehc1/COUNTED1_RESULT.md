@@ -6,7 +6,7 @@
 - **Command, exactly as pinned:** `run_kt.sh 7aeb5c3272939560aadb75bc846fb44f specs_ch3 bb696ba486aedf1660286798cf519b2a
   ehc1/lean 560fbda356eba90d77d10931292ab47a counted1 ehc1/lean/BoundariesOfClassChallenges/BoundaryV2.lean
   fc55db128ee8596029634ec52e9dea15`
-- **Run time:** 2026-10-25 06:54:42 to 08:33:10 EDT, starting with 46 GB free.
+- **Run time:** 2026-10-25 06:54:42 to 08:33:10 EDT.
 - **Steps:**
   - INPUTS VERIFIED (counted mode: ROOTS = the challenge's 28 theorems; 76 vendored sources checked);
   - GATE PASS;
@@ -21,8 +21,7 @@
   ok).
 - **md5s:** counted1/run_kt.log `6889a2ae7d9e8176a959e904a391dcc5`; the per-file list is audit/COUNTED1_MD5S.txt
   `9f7c354f16b61151ced793a62d631ddd` (69 files).
-- **Next:** bb's item-6 replay from its own verified copies. Nothing is published or pushed, and the public repo
-  boundaries-of-class is not created. Those need the user's word.
+- **Next:** bb's item-6 replay from its own verified copies.
 
 **What is proved, with these checks** (the 28 statements of BoundariesOfClassChallenges/BoundaryV2.lean, fc55db12),
 for imaginary quadratic K = ℚ(√−m):

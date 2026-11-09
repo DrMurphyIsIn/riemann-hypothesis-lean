@@ -3,8 +3,7 @@
 conjecture1_proved = False. All the work is AI work. Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs.
 Rev 2 follows bb's REVIEW_B3 (fc9fd7d6): B3's mathematics is RIGHT and rev 2 of it (4bb76d14) applies E1–E4 and N1. bb also passed
 B1d rev 3 (REVIEW_B1d b382a288). Pre-edit copies: gates/out/gate0_pre_rev2_473758a7.md, gates/out/gate0_pre_rev3_940c743b.md. Rev 3 applies bb's REVIEW_GATE0
-(3b1626df) G1–G3 and notes N1–N4; bb found rev 2 ACCURATE. Nothing here proves or disproves RH. Negative findings go to the user first; nothing leaves the team without
-the user's word.
+(3b1626df) G1–G3 and notes N1–N4; bb found rev 2 ACCURATE. Nothing here proves or disproves RH.
 
 ## Verdict (proposed)
 
@@ -26,7 +25,7 @@ to "the (R) of LV-1's external 39/17 claim (the V0 artefact)"); applied as a dat
 **Stop rule (PLAN §3, verbatim):**
 
 > **Stop rule.** The round stops at its gate when A's note, B's map and structured question (or its falsifier), and C's at-source table
-> are done, or earlier at a claimed candidate, which goes to the user first.
+> are done, or earlier at a claimed candidate.
 
 **Clause that fired:** the first.
 - A's note: A/note.md rev 4 f55b1060, with rs_source.md a6a750ba; bb PASS (REVIEW_A 578a22d2).
@@ -124,7 +123,7 @@ No face is SUPPORTED.
 
 ## What the round leaves (proposed)
 
-- **For CORE (the user's decision; not proposed as a CORE edit here).** "Parity is not the one wall": REFUTED on precision, and not
+- **For CORE (not proposed as a CORE edit here).** "Parity is not the one wall": REFUTED on precision, and not
   parity-shaped on phase (formally UNDECIDED). The two faces with findings point at ζ's own analytic data instead:
   - the precision of the prime coefficients at window scale;
   - large values of ζ's partial sums at density scale.
@@ -140,7 +139,6 @@ No face is SUPPORTED.
 ## Owed before this gate is FINAL
 
 1. Done: bb's review of rev 2 and delta of rev 3 (REVIEW_GATE0 6cc19f18, ACCURATE).
-2a. **The user held PAR-1 open on 2026-10-20**, to run B2 and/or certify the twin with the subagents after
-    2026-10-21 16:00 ET before closing. The PLAN wording fix the user approved is applied (PLAN 9fabf7ae).
+2a. **The user held PAR-1 open on 2026-10-20**, to run B2 and/or certify the twin before closing. The PLAN wording fix the user approved is applied (PLAN 9fabf7ae).
 2. The user's approval of the verdict.
 3. Not blocking: MT24 (TTY's Lemma 40 source), unread and not load-bearing; Ingham at source; Rosser–Schoenfeld 1962 and Montgomery–Vaughan at primary source.

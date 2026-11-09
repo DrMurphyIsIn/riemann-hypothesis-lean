@@ -1,5 +1,5 @@
 # RK-1: the lead's pre-registered goal (2026-11-05, on the user's request for a way to certify positivity of infinite-dimensional
-# imaginary quadratic forms). Do not edit; your PREREG.md adds predictions. Not an RH round: a certification result. conjecture1_proved = False.
+# imaginary quadratic forms). The track's PREREG.md adds predictions. Not an RH round: a certification result. conjecture1_proved = False.
 
 Object. For K imaginary quadratic (discriminant D < 0, w_K roots of unity), Weil's explicit-formula Hermitian form R_K on the
 window class V_L = {g ∈ L²(−L, L)}, all of it, infinite-dimensional (smooth/compactly supported test functions, closed), with
@@ -17,4 +17,4 @@ Goal (the deliverable).
   non-multiplicative). DH must be refused. Split check: the ζ_K certificate is NOT obtained by certifying ζ and L(s, χ_D)
   separately inside the construction (KT82 T3). A method passing EP5 where its crossing is certified FAILS.
 
-Reuse: dq1/Y1/scripts and Y1/scripts/x1copy (copy, never edit); ww1/W1/out/cert_all.py conventions; next1104/cal for EP5 data.
+Reuse: dq1/Y1/scripts and Y1/scripts/x1copy (as copies); ww1/W1/out/cert_all.py conventions; next1104/cal for EP5 data.

@@ -1,4 +1,4 @@
-# RK-3 track F (ONE memo): function-field positive control (lead, 2026-11-06; PLAN c3709403 §1 F; KT-RK3 IN FORCE). Do not edit.
+# RK-3 track F (ONE memo): function-field positive control (lead, 2026-11-06; PLAN c3709403 §1 F; KT-RK3 IN FORCE).
 Goal: show, for zeta functions over F_q(T) (and a quadratic extension, the analogue of R_K), that RK-type window positivity holds
 UNCONDITIONALLY, and name the exact geometric input (Weil's RH: Frobenius eigenvalues of modulus √q) that supplies the short-sum
 control missing over Spec ℤ.

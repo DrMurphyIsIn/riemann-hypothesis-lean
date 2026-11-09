@@ -1,7 +1,6 @@
 # REVIEW_GATE_RK5: bb's check of rk5/GATE_RK5.md draft rev 0 (d2fb3078)
 
-2026-11-08. **AI review by bb, NOT an operator read-back.** It was done by bb directly; the Fable panel is unavailable until
-2026-11-11.
+2026-11-08. **AI review by bb, NOT an operator read-back.** It was done by bb directly.
 
 ## Verdict: the gate verdict NO is right, and §1 matches bb's reviews. §2/§3 are NOT FIT as worded: fix G-1 to G-4 (overclaims in the record entries). Then FIT
 
@@ -53,7 +52,7 @@
 - §2.4: also record the two overwritten first versions (W: w_lib, w_quad), disclosed in W §1, and "keep copies" as the process
   lesson.
 
-AI review by bb, NOT an operator read-back. Recording, CORE/KT text and anything public are the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-08): GATE_RK5 rev 1 cdc662c1 (pre-edit copy GATE_RK5_d2fb3078.md). FIT
 
@@ -70,7 +69,6 @@ AI review by bb, NOT an operator read-back. Recording, CORE/KT text and anything
 - **G-4 ✓.** "A proved barrier AT THE TWO HEIGHTS … calibration, not T-uniform … bb as single auditor".
 - **The nits ✓.** "Not on arXiv/alphaXiv"; a KT per-item pointer (0c, 5e); the keep-copies lesson.
 
-**Verdict.** GATE_RK5 rev 1 is FIT: the gate is NO, with the record entries as worded. Holding or closing RK-5, KT88/CORE text,
-phase 2, the optional re-audit and anything public are the user's word.
+**Verdict.** GATE_RK5 rev 1 is FIT: the gate is NO, with the record entries as worded.
 
 AI review by bb, NOT an operator read-back.

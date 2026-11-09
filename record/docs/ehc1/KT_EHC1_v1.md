@@ -5,7 +5,7 @@ imaginary quadratic field, with its boundary corollary. The statements are lean/
 SCOPE.md. Drafted by ehc1-o on 2026-10-23, Phase 1.
 
 The draft has no force until bb has reviewed it and the lead or the user has approved it. Each item is a gate: if an
-item fails, the round's result is not claimed. Nothing leaves the team without the user's word. This is not RH work, and
+item fails, the round's result is not claimed. This is not RH work, and
 conjecture1_proved = False.
 
 Labels are COMPUTED, CITED-READ (file:line) or FROM MEMORY. FROM MEMORY is never load-bearing.
@@ -131,11 +131,7 @@ Kill: any mismatch that is not explained in writing.
 
 ## 7. Governance
 
-- No pushes, PRs, posts, Zenodo, or contact with anyone outside the team without the user's word.
-- Nothing is modified in [local path] or hcn/lean.
-- Lean runs only via `ARDA_LEAN_SLOTS=1 leanlock`. There is no `lake update`, and no git stash.
-- Free disk space is checked before every build, and we STOP below 40 GB.
-- md5s are computed with `md5 -q` before they are quoted.
+- [internal operating detail omitted from this copy]
 - Attribution in every artefact: OpenAI's 7/8 theorem (openai/math); LemmaLab's class-sum extension in Tao's thread; the
   lead's Theorem A.
 - The REPORT says plainly what is and is not proved. In particular, (U) is weaker than the classical bound, and nothing is
@@ -150,6 +146,6 @@ Stop work and report to the lead, without patching around the problem, on any of
   statement, and that goes back to bb before any further build;**
 - (iii) any need to modify the HCN tree, [local path], or the Comparator configuration;
 - (iv) a PARI or Lean fact contradicting SCOPE's mathematics, such as a bracket in numerics §1 failing;
-- (v) disk space below 40 GB, a permission prompt, or a stalled build.
+- [internal operating detail omitted from this copy]
 
 A STOP is reported with the failing item, the evidence (log path and md5), and a proposed remedy that is not applied.

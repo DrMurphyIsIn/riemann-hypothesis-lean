@@ -178,5 +178,4 @@ exists exactly on the proved half-plane range, d > 0.7499141 today, and for all 
 ## Citation status
 
 Checked: Lagarias 2005, Liu, Goldštein-Grigutis (arXiv abstracts); Cureton-Thorner (local text). Via citing papers:
-Lagarias 1999. From memory: Trudgian 2014, Davenport ch. 12, VK bounds, Saias-Weingartner, Platt-Trudgian. WebSearch
-quota exhausted; arXiv API used directly.
+Lagarias 1999. From memory: Trudgian 2014, Davenport ch. 12, VK bounds, Saias-Weingartner, Platt-Trudgian. arXiv API used directly.

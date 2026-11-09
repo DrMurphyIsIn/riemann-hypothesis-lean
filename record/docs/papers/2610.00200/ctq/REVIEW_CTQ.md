@@ -11,8 +11,7 @@ Cureton–Thorner's `DedekindZetaZeroFree.main ℚ`. bb had listed three checks:
 
 ## Inputs
 
-- **The file.** It came in the contrarian's message (md5 and `cat` printed by one command). The relay HTML-escaped `<` and `>`
-  and turned `⟨ ⟩` into `&lt; &gt;`. bb rebuilt the bytes: of 24 candidate decodings, exactly one hashes to
+- **The file.** From the contrarian. bb reconstructed it: of 24 candidate decodings, exactly one hashes to
   20d8d72e74c5c1047c0c5a367bbe1bb3. So bb holds the file byte for byte.
   - reconstruct.py aaedad36 / reconstruct.out 599622a2; relayed_raw.txt 3930e70e.
 - **Upstream.** AxiomMath/DedekindZetaZeroFree at 09afbb4ce657, which is origin HEAD ("add Hecke zero-free corollary",
@@ -20,8 +19,7 @@ Cureton–Thorner's `DedekindZetaZeroFree.main ℚ`. bb had listed three checks:
   - Solution/DedekindZetaSolution.lean 87c46452, Challenge/DedekindZetaChallenge.lean 1b4c9117.
   - comparator.json names `main` and `heckeCorollary`, with the three standard axioms permitted.
 - **Mathlib.** Mathlib 0493595e and its dependencies. Every rev equals the DedekindZetaZeroFree repository's manifest at 09afbb4. bb used the oleans built in the
-  lead's 10-12 replay ([local path]), through LEAN_PATH only, with no lake. Lean v4.35.0-rc3 (commit 470d5ce1),
-  run under leanlock with 1 slot.
+  lead's 10-12 replay ([local path]), through LEAN_PATH only, with no lake. Lean v4.35.0-rc3 (commit 470d5ce1).
 
 ## Verdict
 
@@ -68,7 +66,7 @@ Cureton–Thorner's `DedekindZetaZeroFree.main ℚ`. bb had listed three checks:
   - the repository's Challenge statement of `main` at 09afbb4 becomes the hypothesis of `bb_ctq_main_implies_zeta`. It is stated in the
     Challenge's own context: noncomputable section, `open scoped NumberField Classical`.
   - The conclusion is `∀ s : ℂ, 31/32 < s.re → s ≠ 1 → _root_.riemannZeta s ≠ 0`.
-  - Exit 0 in 10 s, 6.1 GB RSS. `#print axioms` gives [propext, Classical.choice, Quot.sound].
+  - Exit 0. `#print axioms` gives [propext, Classical.choice, Quot.sound].
   - bb's own closure walk over 62,768 constants finds exactly the same three, agreeing with collectAxioms.
   - Output: BbCTQCheck.out ddb97b6a.
 - **BbCTQTamper.lean (9a4dc19c)** contains the same verbatim block plus two controls. Both are REJECTED, and there are exactly two
@@ -101,8 +99,7 @@ are checked, and it replays in two kernels.
   and 09afbb4 adds `heckeCorollary`.
 - **Strength.** For ζ, 31/32 is weaker than openai/math's 7/8 and Liu's 0.874957. The value of this corollary is a second formal
   library, independent as a check but not as a method.
-- **Relays mangle Lean.** For future relays of Lean source, use a file under the internal tree or base64. The relay mangled ⟨⟩ (above),
-  and the reconstruction worked only because exactly one decoding matched the md5.
+- [internal operating detail omitted from this copy]
 
 ---
 
@@ -119,7 +116,7 @@ axioms). The verdict lines, as relayed:
 - Lean default: accepts;
 - then "Your solution is okay!".
 
-Exit 0, after 4 h 04 m with about 12.9 GB peak RAM. The log (md5 c3709899) is in the contrarian's cloud scratch directory. bb does not
+Exit 0. The log (md5 c3709899) is held by the contrarian. bb does not
 hold it and has not re-hashed it.
 
 **What "okay" implies.** bb read the toolchain's Lake/CLI/Check.lean (md5 5b6cc8e9), without running anything (CITED-READ):
@@ -157,4 +154,4 @@ hold it and has not re-hashed it.
 3. Result: riemannZeta s ≠ 0 for every s with 31/32 < Re s and s ≠ 1, with no openai/math module in the closure.
 
 **The open item is CLOSED, as RELAYED** (bb does not hold the log). For ζ this is weaker than 7/8. Its value is a second formal
-library, independent as a check but not as a method. Any use outside the team is the user's call.
+library, independent as a check but not as a method.

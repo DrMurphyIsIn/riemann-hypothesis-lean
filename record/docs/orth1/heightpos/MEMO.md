@@ -34,7 +34,7 @@ NO against KT-ORTH1 v1 (PLAN §3), at items 3, 4(N1 reading), 5 and 6, with one 
   plus one new theorem-grade fact (HP).
 - Calibration: the construction has no test-function form and no object on DH / EP5 / W / W_T (F6 UNDEFINED, PREREG §3): KT-ORTH1
   item 5 cannot be met by it. Nothing is certified in the Arb sense (exact integer arithmetic in gp + python Fractions; no floats
-  in any pass/fail). Cost ≈ 0.05 CPU-h.
+  in any pass/fail).
 
 ## 1. Record and sources
 
@@ -212,7 +212,7 @@ out of scripts/ellxn_convention.gp); torsion control: integral primitive divisio
 scripts/resultants.gp → out/resultants.txt (55 pairs; valuations at p ≤ 200, the gcd-remainder test, log₁₀|R|);
 scripts/torsion_control_int.gp → out/torsion_control_int.txt (10 pairs, factored parts prime to 10);
 scripts/check_predictions.py → out/check_predictions.txt (exact Fractions; no floating point in any pass/fail);
-scripts/gram_growth.py → out/gram_growth.txt (COMPUTED illustration, not pre-registered). Wall time < 2 min, single gp process.
+scripts/gram_growth.py → out/gram_growth.txt (COMPUTED illustration, not pre-registered).
 
 Results (all COMPUTED in exact integer/rational arithmetic; none Arb-certified — nothing here is a real-number inequality):
 - P1 (support): PASS on all 55 pairs — the good part of R(m, n) divides a power of B_{n−m}B_{n+m} (remainder 1 after iterated gcd
@@ -297,9 +297,7 @@ hypotheses.
   statement independently of the proof.
 - Nothing is Arb-CERTIFIED: every decided statement is an identity between integers (resultants, valuations) computed exactly in
   gp and checked with python Fractions; the only real numbers (ĥ(P), the ln-ratios) are COMPUTED illustrations.
-- Cost: ≈ 0.05 CPU-h (gp < 2 min; python seconds). Two gp processes briefly sat idle at the REPL (gp enters interactive mode after
-  a script unless stdin is closed; fixed with `< /dev/null`); both have since exited (harness-terminated, exit 144). No process
-  of this track remains.
+- [internal operating detail omitted from this copy]
 
 Files: PREREG.md (2afce905), PREREG_AMEND.md, scripts/{probe_curve.gp, ellxn_convention.gp, resultants.gp, torsion_control_int.gp,
 check_predictions.py, gram_growth.py}, out/{resultants.txt, torsion_control_int.txt, check_predictions.txt, gram_growth.txt, DONE}.

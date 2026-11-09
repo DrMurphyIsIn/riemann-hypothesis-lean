@@ -1,6 +1,6 @@
 # WALL-6 Q4: Turing-certified moiré holes
 
-Track Q4 of WALL-6 ("moiré meets Turing"), 2026-10-15. Lead: session e4. Auditor: bb, via the lead. All of
+Track Q4 of WALL-6 ("moiré meets Turing"), 2026-10-15. Auditor: bb, via the lead. All of
 this is AI work, and none of it has been audited yet. **conjecture1_proved = False.** This is **not progress on RH.**
 Turing's method certifies finite heights only, and section D says exactly why it cannot do more.
 
@@ -201,7 +201,7 @@ no shift was needed. All counts are ARB.
 - History worth recording: main's earlier node-sampling issue (commit 5f7cf159c) had only 4 off-line zeros and
   missed 0.8695 + 240.405i. The deficit pipeline catches it with no seed list, because deficit = 2 in [240, 250].
 
-**DH, T ≤ 2000** (`certs/turing_deficit_DH_2000.json`, ARB; 200 bands, 5073 s):
+**DH, T ≤ 2000** (`certs/turing_deficit_DH_2000.json`, ARB; 200 bands):
 - Totals: N = 2029, S = 1861, R = L = 84, deficit 168 = 2 × 84.
 - Every band passes all four checks: exact accounting S = M; N = N_rvm; R = L; and R equals the float off-line
   count (harness list). No grid refinement was needed anywhere.

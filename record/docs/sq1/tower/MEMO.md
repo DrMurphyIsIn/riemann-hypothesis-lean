@@ -178,7 +178,7 @@ is why the tower limit sits at the same distance from ζ and from W (§4, P4).
 
 ## 4. Window test (K = 12; PREREG P1, P2, P4, P5)
 Scripts: scripts/tower_hecke.gp (PARI 2.17.4, exact integer traces, 20 levels: primes 11…2003 and composites 15…1001,
-labels coprime to N; 90 s), scripts/weng_zeros.py (Arb prec 200, 201 certified sign changes of ξ_W on Re s = ½ for
+labels coprime to N), scripts/weng_zeros.py (Arb prec 200, 201 certified sign changes of ξ_W on Re s = ½ for
 0.5 < t < 200, grid 0.05; first five 7.76908011158, 11.0190040157, 13.1107983282, 15.5805258185, 17.0736709291 = the
 record's values), scripts/tower_window.py (Arb prec 120 on the tower side; the harness targets are COMPUTED floats),
 scripts/tower_gz.gp (P5). Outputs in out/, md5s in §7.
@@ -234,7 +234,7 @@ dilation-structured tower and belongs to track habiro. conjecture1_proved = Fals
 ## 7. Files (all under sq1/tower/; md5s in out/MD5SUMS.txt)
 PREREG.md (unchanged after writing); scripts/tower_hecke.gp, scripts/weng_zeros.py, scripts/tower_window.py,
 scripts/tower_gz.gp; out/hecke_traces.txt (exact integers), out/weng_zeros.txt, out/tower_window.txt, out/tower_gz.txt.
-Cost: ~0.03 CPU-h (PARI 90 s + Arb 3 s), one worker.
+[internal operating detail omitted from this copy]
 
 ## 8. Addendum 1 (2026-11-05, after KT-SQ1 v2.1 and track growth's Lemma W): the limit theorem in the required terms
 

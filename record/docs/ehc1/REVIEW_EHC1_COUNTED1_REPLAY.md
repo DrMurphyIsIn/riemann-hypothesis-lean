@@ -5,7 +5,7 @@
 - it compared the results with the lead's counted run;
 - it reran every control suite.
 
-Every md5 below is bb's own `md5 -q`.
+Every md5 below is bb's own.
 
 ## Verdict: REPLAY PASS. Counted run 1 is reproduced.
 
@@ -15,7 +15,7 @@ Every md5 below is bb's own `md5 -q`.
   Comparator and LEAN_PATH-pin controls.
 - With this, KT-EHC1 v2 item 6 is satisfied for counted run 1.
 
-What leaves the team (the public boundaries-of-class repo, any deposit, any announcement) is still the user's word.
+[internal operating detail omitted from this copy]
 
 ## What was checked first
 
@@ -40,7 +40,7 @@ What leaves the team (the public boundaries-of-class repo, any deposit, any anno
       560fbda356eba90d77d10931292ab47a [auditor's tree]/review_cn1/ehc1/replay_counted1/bb_replay1
       ehc1/lean/BoundariesOfClassChallenges/BoundaryV2.lean fc55db128ee8596029634ec52e9dea15
 
-**The run** went from 2026-10-25 08:35:11 to 10:10:44 EDT, with 45 GB free at the start and 44 GB at the end. The
+**The run** went from 2026-10-25 08:35:11 to 10:10:44 EDT. The
 log is bb_replay1/run_kt.log `80463c0290be9536f0c7a31dacdd33da`.
 - **The early stages:**
   - INPUTS VERIFIED: counted mode, 28 roots = the challenge's theorems, 76 vendored sources;
@@ -143,12 +143,11 @@ included:
 - **Independent tooling.** bb's harness copy is byte-identical to the lead's by design (that is what pinning means).
   So a bug in the pinned harness would be shared. The defence against that is the controls above, and bb's earlier
   reviews of every harness file (REVIEW_EHC1_V2 Add.1–Add.9, REVIEW_COMPARATOR_LAKEFREE).
-- **An independent machine or package tree.** Same Mac, same toolchain (v4.34.1), same shared [local path] packages.
+- **An independent machine or package tree.** Same machine, same toolchain (v4.34.1), same shared [local path] packages.
 - **Refereeing of the mathematics.** The proofs use OpenAI's 7/8 zero-free region (openai/math, not refereed) through
   exactly one edge, at real points only. They are kernel-checked, with axioms {propext, Classical.choice,
   Quot.sound}.
 
-An outside replay, such as a fresh machine and clone running the same pinned command, would close the first two. That
-can wait until the user decides on the public repo.
+An outside replay, such as a fresh machine and clone running the same pinned command, would close the first two.
 
 [internal operating detail omitted from this copy]

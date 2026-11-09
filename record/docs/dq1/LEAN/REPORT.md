@@ -1,4 +1,4 @@
-<!-- Assembled by the lead from dq1_LEAN's 8 messages (the subagent could not write files); text verbatim. -->
+<!-- Assembled by the lead from dq1_LEAN's 8 messages text verbatim. -->
 
 # DQ-1 Lean statement layers: build report
 
@@ -35,33 +35,30 @@
 
 ## 1. Build
 
-**Environment.** I used only the private env [local tools]/lean-env: Lean v4.35.0, Mathlib v4.35.0, `import Mathlib`.
-- No `lake` was run, [local path] and the shared packages dirs were not touched, and no git was used.
-- Each file was built on its own, with plain lean through the machine-wide lock, in the foreground, one at a time:
+**Environment.** Lean v4.35.0, Mathlib v4.35.0, `import Mathlib`.
+- [internal operating detail omitted from this copy]
+- Each file was built on its own, with plain lean.
 
-    P=[local tools]/lean-env/.lake/packages
-    LP=$(ls -d $P/*/.lake/build/lib/lean | tr '\n' ':')
-    cd dq1/LEAN && ARDA_LEAN_SLOTS=1 LEAN_PATH="$LP" leanlock \
-      [local path] DQ1_<memo>.lean
+    [internal operating detail omitted from this copy]
 
 **Final builds** of the files in this directory, as copied here:
 
-| file | md5 | lines | exit | errors | warnings (all linter) | `#print axioms` lines | elapsed |
-|---|---|---|---|---|---|---|---|
-| DQ1_S1.lean | 53c7acbdaf079ef73e7f0dcb2dea625e | 340 | 0 | 0 | 1 | 12 | 12 s |
-| DQ1_S2.lean | 5e2407ee963b57fbcd62d8615b380c51 | 454 | 0 | 0 | 5 | 12 | 6 s |
-| DQ1_S3.lean | c3d5450056ec9843b9d1bd8b514eae66 | 499 | 0 | 0 | 3 | 10 | 6 s |
-| DQ1_S4.lean | 9c63775a8de6170f34fba24add16bae4 | 205 | 0 | 0 | 1 | 14 | 6 s |
-| DQ1_P1.lean | 7251e42eac35ef53fe23c7cc6ee5b2ec | 392 | 0 | 0 | 4 | 14 | 6 s |
-| DQ1_P2.lean | 20ed14dc416cef662cd497f09ed6473c | 218 | 0 | 0 | 2 | 6 | 5 s |
-| DQ1_P3.lean | 5a5099a819277055c6b67de9db504451 | 242 | 0 | 0 | 2 | 3 | 7 s |
-| DQ1_P4.lean | ac8224396b2da363f400fe021ffc0e22 | 247 | 0 | 0 | 0 | 12 | 6 s |
-| DQ1_X1.lean | 30c18982d90ab04f27789d88111538e0 | 292 | 0 | 0 | 2 | 5 | 6 s |
-| DQ1_X2.lean | 65787521d1d9af4b082de32540e3fd89 | 334 | 0 | 0 | 8 | 8 | 6 s |
-| DQ1_X3.lean | 4d4ee699235f24df663667ef05bdfad6 | 102 | 0 | 0 | 1 | 9 | 5 s |
-| DQ1_X4.lean | 50700f42f69d5239e0b8cb6a24720560 | 85 | 0 | 0 | 1 | 11 | 5 s |
+| file | md5 | lines | exit | errors | warnings (all linter) | `#print axioms` lines |
+|---|---|---|---|---|---|---|
+| DQ1_S1.lean | 53c7acbdaf079ef73e7f0dcb2dea625e | 340 | 0 | 0 | 1 | 12 |
+| DQ1_S2.lean | 5e2407ee963b57fbcd62d8615b380c51 | 454 | 0 | 0 | 5 | 12 |
+| DQ1_S3.lean | c3d5450056ec9843b9d1bd8b514eae66 | 499 | 0 | 0 | 3 | 10 |
+| DQ1_S4.lean | 9c63775a8de6170f34fba24add16bae4 | 205 | 0 | 0 | 1 | 14 |
+| DQ1_P1.lean | 7251e42eac35ef53fe23c7cc6ee5b2ec | 392 | 0 | 0 | 4 | 14 |
+| DQ1_P2.lean | 20ed14dc416cef662cd497f09ed6473c | 218 | 0 | 0 | 2 | 6 |
+| DQ1_P3.lean | 5a5099a819277055c6b67de9db504451 | 242 | 0 | 0 | 2 | 3 |
+| DQ1_P4.lean | ac8224396b2da363f400fe021ffc0e22 | 247 | 0 | 0 | 0 | 12 |
+| DQ1_X1.lean | 30c18982d90ab04f27789d88111538e0 | 292 | 0 | 0 | 2 | 5 |
+| DQ1_X2.lean | 65787521d1d9af4b082de32540e3fd89 | 334 | 0 | 0 | 8 | 8 |
+| DQ1_X3.lean | 4d4ee699235f24df663667ef05bdfad6 | 102 | 0 | 0 | 1 | 9 |
+| DQ1_X4.lean | 50700f42f69d5239e0b8cb6a24720560 | 85 | 0 | 0 | 1 | 11 |
 
-(The first cold build of each file took 20–40 s, which is Mathlib .olean loading.)
+[internal operating detail omitted from this copy]
 
 **Axioms.** All 116 `#print axioms` outputs fall into three groups:
 - 114 are exactly `[propext, Classical.choice, Quot.sound]`;
@@ -292,7 +289,7 @@ The columns are memo | name | status | file:line | axioms | faithfulness note. A
 
 ## 4. Files
 
-Everything is in dq1/LEAN/: DQ1_S1 … DQ1_X4.lean (md5s in §1), DQ1_P5.lean (see the P5 addendum) and REPORT.md, saved by the lead from these parts. The md5 of REPORT.md is computed when it is saved, since a file cannot carry its own md5. The work copies, the per-file build logs (final_*.log) and faith.py are in the builder's session scratch directory dqlean/.
+Everything is in dq1/LEAN/: DQ1_S1 … DQ1_X4.lean (md5s in §1), DQ1_P5.lean (see the P5 addendum) and REPORT.md, saved by the lead from these parts. The md5 of REPORT.md is computed when it is saved, since a file cannot carry its own md5.
 
 **Inputs read (md5).**
 - Memos: S1 117d576a, S2 7802741e, S3 f60377f1, S4 bed7b9c5, P1 c3fb1a42, P2 b6f9cfc7, P3 bc247d4c, P4 93035d9e, X1 445bcfff, X2 194b3384, X3 c75f2257, X4 c9cfae36, P5 92cb55ec.
@@ -304,7 +301,7 @@ conjecture1_proved = False.
 
 ## P5 (memo §A.13.4, memo.md 92cb55ec; REVIEW_P5_FINAL 9ae4f16c notes 1–3)
 
-**Build.** DQ1_P5.lean: md5 01a24ec68592020eb4c33192cfb91b9d, 346 lines, exit 0, 0 errors, 18 s.
+**Build.** DQ1_P5.lean: md5 01a24ec68592020eb4c33192cfb91b9d, 346 lines, exit 0, 0 errors.
 - 1 linter warning: the auto-included section variable [NeZero m] is unused in C2bound_lt_9_32. It is harmless and comes from the memo's own `variable` line.
 - 5 `#print axioms` lines, all std.
 - No sorry and no axiom. The §A.13.4 shared definitions (parity, IsRealChar, xi, H, S, Lc, L0, tmin, bC2, kC2, TC2, C2bound, InDomain) are verbatim. The block is identical in memo_pre_final2 (1994d136); only two table caveats differ.

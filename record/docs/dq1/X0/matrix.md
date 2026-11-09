@@ -210,7 +210,7 @@ m_L(t) = (1/π) Σ_{n ≤ e^{2L}} Λ(n) n^{−1/2} cos(t log n) (only n ≤ e^{2
 - **Output:** POS(L) as a theorem from certified zeros up to H(L) ≈ T₂(L), with an explicit exchange law between verification height
   and window: T₂(L) = 2π exp(2Σ_{n≤e^{2L}} Λ(n)/√n) ≈ 2π exp(4e^{L}).
 
-**First numbers (COMPUTED, X0/scripts/x0_m1_numbers.py 58e99e83 → x0_m1_numbers.out 22791446; 1500 zeros by mpmath, 280 s, 1 core).**
+**First numbers (COMPUTED, X0/scripts/x0_m1_numbers.py 58e99e83 → x0_m1_numbers.out 22791446; 1500 zeros by mpmath).**
 
 | L | e^{2L} | S_L | T₂(L) | Nyquist height 2πe^{2L} | π/L | last gap ≥ π/L among zeros ≤ 1981 |
 |---|---|---|---|---|---|---|
@@ -590,7 +590,7 @@ X4: M5 (literature) + M6.
 ## 7. Telperion statement layer (for the lead; nothing built; no lean or lake run here)
 
 Only the pure-Python CLI's help was run (`telperion.cli --help`, from research-main) to confirm the verb names (`psd`, `hunt`,
-`margins`, `prove`). Candidate exact statements, Mathlib-style, for the lead's leanlock build:
+`margins`, `prove`). Candidate exact statements, Mathlib-style, for the lead's build:
 
 ```lean
 import Mathlib

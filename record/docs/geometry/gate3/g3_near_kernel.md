@@ -172,7 +172,7 @@ The ζ spectrum is a near-geometric ladder. ln λ_{j+1} − ln λ_j ≈ 6–7.5,
 
 ## Reproduce
 
-Run everything in `gate3/nearkernel/` with `PY=[local engine dir]/venv/bin/python`. BLAS is pinned to 1 thread.
+Run everything in `gate3/nearkernel/`.
 
 ```
 $PY nk_eig.py {zeta|dh} L N prec          # spectra + eigenvectors -> out/eig_*.json (runjobs.sh jobs.txt 6)

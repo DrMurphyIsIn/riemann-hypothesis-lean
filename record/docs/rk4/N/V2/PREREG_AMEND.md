@@ -28,4 +28,4 @@ is changed; this adds one deciding run and one prediction.
     consistency check with Turán's theorem). FAIL if violated (a transcription error).
 - **Consequence registered.** If D3 holds, the T^{c(1−σ)} cost of (R2) at σ = 1 − c/log log T is a BARRIER (an admissible
   configuration attains it up to the constant). It is not merely a loss in Turán's theorem.
-- Budget unchanged (≤ 1 CPU-h).
+- Budget unchanged.

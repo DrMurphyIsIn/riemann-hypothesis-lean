@@ -281,7 +281,7 @@ integration; (9) the tail bound for the far sites against direct sums. And rk4/M
 
 - So no T is dropped. The cover's infeasibility is why the continuum must be handled by bounds uniform in (φ, v); a witness certified
   only on samples is never read as ∃∀ (R-3a).
-- **Budget:** ≤ 2 CPU-h; predicted use ≤ 0.5 CPU-h; stop and report at 4 CPU-h. ≤ 4 workers, BLAS threads 1. Disk < 20 MB.
+- **Budget:** ≤ 2 CPU-h; predicted use ≤ 0.5 CPU-h; stop and report at 4 CPU-h.
 
 ## 7. DT-W scoring, STOP rules, and my registered prediction
 

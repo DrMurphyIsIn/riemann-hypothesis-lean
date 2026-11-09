@@ -61,7 +61,7 @@ adds, on the lead's instruction:
 - No Comparator, control or closure result counts before then (K12).
 - The Lean files written so far are preparatory and count for nothing until then (confirmed by the lead).
 
-Not RH work. conjecture1_proved = False. Nothing leaves the team without the user's word.
+Not RH work. conjecture1_proved = False.
 
 **Naming.**
 - Public repository (planned): DrMurphyIsIn/boundaries-of-class.
@@ -105,7 +105,7 @@ Rev 2's description follows; its S4 line now reads `∃!`.
   rev 2. N = 20 (X = 241300) is built on the solution side for h3-o but is not a challenge statement.
 - **(T):** three point values, d ≥ X ⇒ h ≥ N, with (2·10⁹, 1101), (1.98·10¹⁰, 3007) and (2⁴⁰, 17450).
 - **Compile (rev 3, bb S8):** compile_challenge.sh writes BoundaryV2_compile.log with the file's md5, the exact command,
-  the date, the free disk, the full output and the exit code; the expected result is exit 0, exactly 28 `sorry`
+  the date, the full output and the exit code; the expected result is exit 0, exactly 28 `sorry`
   warnings and no other Lean diagnostic (lake's "repository has local changes" lines for the shared OAI package
   directory are not Lean diagnostics). The log's md5 is sent with this revision. The rev 2 log is kept as
   BoundaryV2_compile_rev2.log (`617c5806`).
@@ -789,9 +789,9 @@ type scan (3(d)), the `of_decide_eq_true` listing (3(e)), the edge pass with pri
 `unsafe`/`partial` queries (5(c)), and **`check_duplicate_declarations`** (5(b)). The final specs are frozen with the
 REPORT and their md5s pinned. telperion-o's runs so far are DRY RUNS and count for nothing (K12).
 
-**The pinned audit harness (revision 5, bb V2, V3, V4, K-L6, K-L9; built by the lead during the usage pause, 2026-10-24).**
+**The pinned audit harness (revision 5, bb V2, V3, V4, K-L6, K-L9; built by the lead, 2026-10-24).**
 This replaces the "audit tool" paragraph above for every COUNTED run. Everything lives in ehc1/audit/.
-telperion-o, to whom the KT assigned this part, was paused at the weekly limit; the lead built it, and bb reviews it.
+The lead built it, and bb reviews it.
 
 - **V3, pinning.**
   - The audit code is the git archive of Telperion commit `2d26f03f843c2029f7e934219f825a335f1375dd` (tp_2d26f03f8.tar,
@@ -876,10 +876,10 @@ telperion-o, to whom the KT assigned this part, was paused at the weekly limit; 
     route unavailable in the scanned sources. The audit environment imports only those sources, Mathlib and the
     pinned packages.
 - **Dry run dry1 (NOT COUNTED, K12).** `run_kt.sh specs_dry ehc1/lean dry1` ran from 09:23:46 to 10:50:55 EDT,
-  2026-10-24, starting with 53 GB free.
+  2026-10-24.
   - Results: GATE PASS; all 29 roots `ok = true` and POSTCHECK PASS; final line `KT AUDIT PASS`. run_kt.log md5 is
     `1030af6d9957d9fbbff0864ac502e831`.
-  - The lower roots took 239–275 s each, with closures of 128,798–128,908. The CNF and PV roots took 42–78 s each.
+  - The lower roots have closures of 128,798–128,908.
   - Every lower root has exactly the one OAI edge
     (`CN1.LFunction_ofReal_re_pos_of_seven_eighths_lt → OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re`).
     The CNF and PV roots have none.
@@ -1257,7 +1257,7 @@ Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
   - [local path] is a plain-cp root-owned copy of v4.34.0 with its own .lake/packages. It has ONE
     patched hunk, in safeLakeBuild: it refuses unless the prebuilt olean exists.
   - `git diff v4.34.0` = that hunk plus the toolchain bump.
-  - Built once in the copy (49 s, no delete or clone lines; the shared packages untouched). Binary md5
+  - Built once in the copy. Binary md5
     2da1112fb2c112fcff9ab5adbc4b7a3a.
   - run_comparator.sh runs, in order:
     - refuse on an inherited LEAN_PATH;
@@ -1277,8 +1277,7 @@ Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
     - (e) a stale challenge olean: C1 REFUSED;
     - (f) sorry: "Illegal axiom detected: 'sorryAx'";
     - (g) an inherited LEAN_PATH: wrapper REFUSED.
-  - **A first standalone run on the 28 theorems** (cmp_dry2): both kernels accept, "Your solution is okay!", about
-    8 minutes.
+  - **A first standalone run on the 28 theorems** (cmp_dry2): both kernels accept, "Your solution is okay!".
 - **C7, the sandbox.** landrun on macOS is the pass-through shim, so lean4export and the replays run unsandboxed. That
   is acceptable only because the static gate, the olean extension backstop (initializers, elaborators, instances) and
   G3 all run first, and the run aborts if any of them fails.
@@ -1486,7 +1485,7 @@ bb's replay:
   (PV_FACTS `7780c7c3`, §2 identical to `552a8169`). Primitivity/Field.lean is `c0a903909ddbafb22ca7f89d6eda823c`; its last change from `986f22fe`
   is docstring-only (PV_FACTS). pv-o's duplicate CNF copies are not used, and the superseded
   challenge drafts are not copied.
-- **They build in the main tree:** five dependency-ordered groups of at most 4 modules, all exit 0, 242 s
+- **They build in the main tree:** five dependency-ordered groups of at most 4 modules, all exit 0
   (build_merge1.log, md5 `82f83bc61d0162537f9de311e66d2987`; script build_merge.sh).
 - Each root is declared once: `classNumber_le_sharp` only at ClassNumberFormula/Main.lean:147. The solution main
   (Phase 2b, not yet written) imports ClassNumberFormula.Main, PolyaVinogradov.ClassNumber and Primitivity.Field and
@@ -1507,21 +1506,15 @@ Kill: any mismatch not explained in writing.
 ## 7. Governance (unchanged from v1, plus)
 
 As in v1:
-- no pushes, PRs, posts, Zenodo or outside contact without the user's word;
-- [local path] and hcn/lean are never modified (`git archive` reads are allowed);
-- leanlock only; no `lake update`; no git stash;
-- check df and STOP below 40 GB;
-- md5s computed with `md5 -q` before they are quoted;
+- [internal operating detail omitted from this copy]
 - attribution: OpenAI, LemmaLab, Chowla–Selberg.
 
 New:
-- **Public-facing text.** Lean docstrings and comments in `BoundariesOfClass*` carry no internal names or paths. Public
-  commit trailers are Co-Authored-By only. The licence is Apache-2.0.
+- **Public-facing text.** Lean docstrings and comments in `BoundariesOfClass*` carry no internal names or paths. The licence is Apache-2.0.
 - **Attribution in the internal REPORT.** The d^{3/8} bound is credited to LemmaLab (Tao-thread comment 698484) as
   prior and primary. The lead's Theorem A is recorded as an independent derivation. The per-class minimum route is
   recorded as BEST.md's (ehc1-best-o), and the comparison with comment 698561 and the Zenodo record it links as in BEST.md §1. The public files credit OpenAI, LemmaLab and Chowla–Selberg.
-- **Trust-base sentence (K10).** The REPORT names the patched third-party modules in the closure, with their patch md5s
-  (computed here with `md5 -q`):
+- **Trust-base sentence (K10).** The REPORT names the patched third-party modules in the closure, with their patch md5s:
   - PrimeNumberTheoremAnd: patch [local path]
     md5 `2c0006d38407269b5978eda656db89ec`. The checkout is at c39a7511, and `git diff HEAD` has md5
     2f584140ec89a48b61f8b6bbdd7d9939 plus 47 files created by the patch.
@@ -1547,7 +1540,7 @@ Stop and report to the lead, without patching around the problem, on any of thes
   Comparator config;
 - (vi) any need to modify the vendored modules, [local path] or the Comparator configuration;
 - (vii) a PARI or Lean fact contradicting SCOPE's mathematics;
-- (viii) disk below 40 GB, a permission prompt, or a stalled build;
+- [internal operating detail omitted from this copy]
 - (ix) any item-5 result produced before this KT is in force. Such a result is void, and is reported as void.
 
 **STOP additions (from KT_CNF and KT_PV):**

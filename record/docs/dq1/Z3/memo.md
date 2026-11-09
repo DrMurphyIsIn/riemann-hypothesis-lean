@@ -14,8 +14,7 @@ Labels: **CITED-READ** (read at source this session, page given); **PROVED** (ar
 (float/mpmath, or a coarse-grid Arb value that is not a cover); **CERTIFIED (Arb)** (python-flint balls, outward rounding,
 0 failures, complete cover, as-run code and md5 archived); **FROM MEMORY** (never load-bearing).
 
-Scripts and outputs: `dq1/Z3/scripts/` (md5s in §9). Every job ran on one core, BLAS pinned to 1 thread, at most two
-jobs at a time, longest job 7 min. **Compute total ≈ 1.6 CPU-h** (1.35 in completed ledgers, §9).
+Scripts and outputs: `dq1/Z3/scripts/` (md5s in §9).
 
 ---
 
@@ -30,8 +29,7 @@ jobs at a time, longest job 7 min. **Compute total ≈ 1.6 CPU-h** (1.35 in comp
 | 5 | calibration on FGMPS's χ above 9/32 | χ₋₁₁ (0.28605, their worst small one) and the 106 reference pairs above 9/32: under (B), 0.2740 for m = 11 (band [10, 12]) and ≤ 0.27462 for all; consistency: their region (a) IS hypothesis (B) with a different box (§2.3, §5.1). Siegel rule PASS (every bound ≥ 0.264; the t = 0 floor never sees zeros). |
 | 6 | soundness checklist | R-ball: big2's v₀ ≥ 2500 guard and B3 constants are v₀-generic (§3.1); R-dir: floors used as lower bounds, 8/(p² − q_i) with q ≤ q_i, L_lo rounded down, T upper ends; R-tail: B3's three regions unchanged (larger v₀ only helps); R-split: band edges shared, t-seams overlap (asserted in z3_stepped_bound), x: G1 [x_min, 10⁴] ∪ LX [10⁴, ∞) or LX [4v₀, ∞) with 4v₀ ≤ x_min; R-asrun: md5s in §9; R-label: pilots and measurements are COMPUTED, only 0-failure covers are CERTIFIED. One soundness slip caught and quarantined: a depth-0 pass-1 "floor" of −10⁴ on 12 even bands made bogus one-step rows (k < 0); they were redone (`scripts/superseded/`). |
 
-Compute: 1.35 CPU-h in completed ledgers + ≈ 0.25 CPU-h in pilots, measurements and aborted runs ≈ 1.6 CPU-h (cap 4), never
-more than two workers, longest job 7 min.
+[internal operating detail omitted from this copy]
 
 **Trust classes (WAVE5 Amendment 1, F5).** Everything here built on Y3/P5/U1 machinery (the Gaussian-tilt identity, the G1/LX
 certifiers with B1–B4, the transfer Planat Thm 2.1 + Prop 2.3 + H-B Thm 9 transposed to L(s, χ), the landing) **inherits
@@ -169,7 +167,7 @@ s₁ ≥ 2500 Gaussian domination, the IIa restart (v₀ − R)/2 + 1/log v₀) 
 §3): they only get easier as v₀ grows. The (R, τ) parametrisation and R-cover are y3_sweep's (R = σ′ + τ²L/2, four-corner
 hull, contiguous τ-slabs). I copied the LX loop of y3_sweep.py into `z3_outer_sweep.py` with v₀ as a parameter and no G1 part.
 
-**Pilot (`pilot_outer.py` → `pilot_outer_p25.out`, COMPUTED per box, 0.011 s per box):** at p = 5/2 on the band
+**Pilot (`pilot_outer.py` → `pilot_outer_p25.out`, COMPUTED per box):** at p = 5/2 on the band
 3 ≤ m ≤ 400, S − L/4 ≥ 1.37 (v₀ = 2500, small t) rising to 2.87 (10⁶), 3.44 (10⁷), 3.67 (2.5·10⁷) at small t, and higher at
 larger t (3.65 at 10⁷, t ≈ 0.26). Against ¼log(4v₀) = 4.38 at 10⁷ the slack is ≈ 0.9: ½Z(1.75) = 0.50 (the Euler-product
 worst case at σ′ = 1.75) + γ/4 = 0.14 + K/2 ≈ 0.2 + the coarse R-box. The parity dependence vanishes at large v₀ (the ψ(ũ)
@@ -379,7 +377,7 @@ end.
 
 **4.2 Measurement (COMPUTED lower bounds on a fixed grid; `z3_slab_measure.py` → `slab_p24_a1_m5e6.json`, odd, p = 2.4,
 band [5·10⁶, 10⁸], 136 τ-slabs of ratio 1.03, x-boxes of width 0.25 for 0 ≤ x ≤ 16 and LX at v₀ = 2500; 22 945 box
-evaluations, 289 s).** The binding region is always x ∈ [0, 0.25] at the band's lower L. The certified corner floor is −0.571
+evaluations).** The binding region is always x ∈ [0, 0.25] at the band's lower L. The certified corner floor is −0.571
 at t = 10⁻⁴ (the exact F − L/4 at p = 2.4 is ¼ψ(1.35) + ½ζ′/ζ(1.7) ≈ −0.57: the certifier is tight at t ≈ 0), then it FALLS to
 −0.623 by t ≈ 0.05 and only passes −0.57 again at t ≈ 0.12, reaching −0.245 at t = 0.29. The truth (P5 A.4: inf_x S
 non-decreasing in t; the tilt centre R = σ′ + tL/4 moves right, so ½ζ′/ζ(R) shrinks) rises from −0.57 to about −0.05 at
@@ -434,7 +432,7 @@ whole range [m_lo, 10⁸]. Conductors m ≥ 10⁸ are covered by C2 (published v
 Against the published Remark U2 (odd 15 848 932, even 36 307 806; one step at p = 5/2): the thresholds move by 0.22 and 0.24
 decades, to 10^{6.98} and 10^{7.32}. Against the exact-floor one-step limit (10^{7.03} / 10^{7.34}, Y3 §2): the stepped route
 is now slightly BELOW the one-step wall for both parities, with the certifier's corner slack (§4.2) still in it. This changes
-the published record's Remark U2 and is reported to the lead, not published (§0). Compute: 12 + 12 slab sweeps, 4.4 CPU-min.
+the published record's Remark U2 and is reported to the lead, not published (§0). Compute: 12 + 12 slab sweeps.
 Checks: p² = 6.76 ≥ 5q_i and k_i > 0 asserted per slab; CF_i are the floats the sweeps compared against; L_lo of each ledger
 ≤ the statement's L (asserted); t-seams overlap (asserted); m-edges rounded outward in y3_sweep.
 
@@ -460,8 +458,8 @@ below the present wall: ≈ 4.8·10⁶ odd (m < 1.585·10⁷) + 1.1·10⁷ even 
 needs NO region (b)/(c) (Theorem Z3-B replaces them by the floor). They ran 242 characters. **Request to make (the user's
 call): ask the FGMPS authors to run region (a) on the Polymath-shaped box for their 242 characters; with the §3.2 floor every
 one of them drops to ≤ 0.2747 < 9/32, including the 106 above 9/32 and the 93 at the strip bound.** For 400 < m ≤ 4·10⁵
-(2.4·10⁵ characters, M = √(mX/4π) ≈ 2500–4000 terms each) the same code at ~0.1–1 CPU-h per character is 10⁴–10⁵ CPU-h: a
-cluster project. Re-implementing their Thm 4.3 (pp.19–48) is a multi-session job; the alternative evaluator for m > 2·10⁴
+(2.4·10⁵ characters, M = √(mX/4π) ≈ 2500–4000 terms each) the same code, run per character, is a
+cluster project. Re-implementing their Thm 4.3 (pp.19–48) is a large job; the alternative evaluator for m > 2·10⁴
 (X < 10⁴) is the theta integral (FGMPS (1.2)–(1.3)) by rigorous quadrature, which P5/Y3's codes do not contain.
 
 **5.2 The derivative kernel (H-B Thm 12) on top of Theorem Z3-B (COMPUTED potential; `pilot_derivkernel.py`).** With an
@@ -472,7 +470,7 @@ p = 3.05: 4.02 → 4.81, 0.2549; at p = 3.5: 3.80 → 5.12, **0.2481**. So the d
 Theorem Z3-B, which would put every m ≤ 4·10⁵ below FGMPS's best individual value (0.26 for χ₋₄). It needs (a) a certifier
 for ∂_pS = −Re (H′_t/H_t)′ at x ≥ X (the LX machinery bounds Re(D′/D); ∂_p needs D″, a moderate extension of big2), (b)
 Bernstein certificates of Φ ≥ 0 for A² = 1 and B = p² (H-B's are for A² ≤ 9/16, B = (61/20)²; Telperion `prove` or exact
-rationals). One session.
+rationals).
 
 **5.3 The uniform wall below 10⁷: what it needs.** §4.2 locates the slack in floor_box at the corner for t > 0 (0.1–0.2). The
 next attempt is P5's A.9.4 "version 2 in the corner" and, better, a corner-specific floor: at x ≤ 0.25 the (R, τ, x) box is
@@ -492,7 +490,7 @@ majorants. If the slack were 0.03 everywhere the stepped wall would be 10^{6.6} 
 | O-Z4 (= Y3 K3): the uniform wall 10^{7.03}/10^{7.34} | per-step p and q-dependent 8/(p² − q_i) (PROVED admissible), with measured per-slab floors | threshold 10^{7.255} → 10^{7.00} (COMPUTED design at p = 2.4, odd); certified bands in §4.4 | the corner slack of floor_box for t > 0 (§5.3) |
 | O-Z5 (= Y3 K2 / U1): U1 = 0.4933 at m = 3 | q-adapted p; t-dependence | within 10⁻³ of the floor-only limit 0.4926 (COMPUTED) | only (B) moves it: 0.275 under Theorem Z3-B |
 | O-Z6: FGMPS Thm 2.7 (finiteness, needed for attainment) is stated for m ≤ 4·10⁵ | Lemma Z′ (Y3 p2z_small, 3 ≤ m ≤ 10⁸) gives compactness for every m ≤ 10⁸ | Theorem Z3-B extends to m ≤ 10⁸ given (B) and a GRH check to height (X+1)/2 | per-character small-height verification (§5) |
-| O-Z7: no evaluator of H_t(x + iy) for a specific χ in the strip (needed for (B) at any m) | theta-integral quadrature for X ≤ 10⁴ (m ≥ 2·10⁴); FGMPS Thm 4.3 for larger X | NOT BUILT (out of this session's envelope) | a session; pilot on χ₋₃ at X = 480 and on a conductor ~10⁶ at X ≈ 100 |
+| O-Z7: no evaluator of H_t(x + iy) for a specific χ in the strip (needed for (B) at any m) | theta-integral quadrature for X ≤ 10⁴ (m ≥ 2·10⁴); FGMPS Thm 4.3 for larger X | NOT BUILT (out of this round's envelope) | a pilot on χ₋₃ at X = 480 and on a conductor ~10⁶ at X ≈ 100 |
 
 **Reassortment (WAVE5 §1):** Y3's K2/K3 blockers × Y2's "far-field control" idea (bb N-1: a compactly supported change is
 visible at any band) appears here in a different guise: the barrier IS far-field control of the zero set, and it is what the
@@ -600,7 +598,7 @@ certified range (t ∈ [10⁻⁴, 0.28], |x| ≥ 4v₀ of the band, m in the ban
 |---|---|---|
 | y3_big.py aa232458, y3_big2.py aafeba32, y3_cert.py 5b375c5b, y3_sweep.py 129799ab, y3_bounds.py 628c43bd, p2z_small.py b3753b2f, f0_threshold.py 418fe562 | — | Y3's certifiers, copied unchanged (md5-identical to Y3/scripts) |
 | z3_outer_sweep.py 921037db | — | the outer-floor sweep: LX at v₀ = ⌊x_min/4⌋ (x_min ≥ 10⁴) or G1 on [x_min, 10⁴] + LX at 2500; a measurement mode (§3.5) |
-| z3_outer_bands.py f4e9b19f | outer_p25_table.json 3d4850ed; 103 band ledgers outer_p25_m{lo}_{hi}_a{a}.DONE/.json (+ _pass1); memo_table_onestep.md 821f0588 | the one-step cover of §3.2 (p = 5/2, t ∈ [10⁻⁴, 0.28], 52 bands × 2 parities, 57 195 boxes, 924 s); run logs outer_p25_bands_run1.log, _run3.log |
+| z3_outer_bands.py f4e9b19f | outer_p25_table.json 3d4850ed; 103 band ledgers outer_p25_m{lo}_{hi}_a{a}.DONE/.json (+ _pass1); memo_table_onestep.md 821f0588 | the one-step cover of §3.2 (p = 5/2, t ∈ [10⁻⁴, 0.28], 52 bands × 2 parities, 57 195 boxes); run logs outer_p25_bands_run1.log, _run3.log |
 | z3_outer_stepped.py 02857ff7 (+ run_ostep_a0.sh 06eca76c, run_ostep_a0_model.sh c8c8cad2) | ostep_p25_m{lo}_{hi}_a0_s{1..4}.DONE and _bound.json: 97f1710f (100000), 7eb3afc2 (130000), f52cf10c (160000), 7204dc36 (200000), 6d280e43 (250000), fddf0be7 (32000), c697f653 (320000) | the time-stepped even bands of §3.5 |
 | z3_stepped_bound.py 71b639ae | stepped_bound_a1_m9500000.json 30ab0bf0, stepped_bound_a0_m21000000.json d2e85994 | the Arb stepped landing (Theorem Z3-U, §4.4; also used by z3_outer_stepped) |
 | run_stepped_a1.sh 55e1ec7f, run_stepped_a0.sh 7f3d2c10, run_stepped_a1_v2.sh de28eea2, run_stepped_a0_v2.sh 7ef6cd82 (drivers of y3_sweep.py) | st26_a1_s{1..6}.DONE (first iteration, m ≥ 10⁷; s1 2302ee6b), st26_a0_s{1..6}.DONE (m ≥ 2.2·10⁷; s1 1a5734ab); **st26v2_a1_s{1..6}.DONE 835c63d1 27257560 2394e2a1 ed41e80d bf33a10d e3f1abc6 (m ≥ 8.5·10⁶); st26v2_a0_s{1..6}.DONE 3e31d82a 97d75186 a28135e3 9200371a 6a31fe11 b5b48a59 (m ≥ 1.8·10⁷)** | the stepped uniform certificates (§4.4); the v2 ledgers are the record |
@@ -611,4 +609,4 @@ certified range (t ∈ [10⁻⁴, 0.28], |x| ≥ 4v₀ of the band, m in the ban
 | pilot_derivkernel.py 71178d7a | pilot_derivkernel.out 87c63d85 | derivative-kernel potential (§5.2, COMPUTED; the first run had the sign of ψ₂ wrong and was discarded) |
 | superseded/ | 12 even one-step bands with bogus depth-0 floors (k < 0), redone; ostep_pass1_flawed/: the first stepped runs of [32000, 40000] and [100000, 130000] (valid but weak) | records only |
 
-Total compute: 1.35 CPU-h in completed ledgers (322 DONE files) + ≈ 0.25 CPU-h in pilots, measurements and aborted runs.
+[internal operating detail omitted from this copy]

@@ -166,9 +166,8 @@ The step "d log q/dU ≥ rate on (−∞, U_MIN)" is false for U ≲ −v₀p/τ
   - capped 0, failed 0.
   - Report evaluations, leaves, worst, dropped counts, and the md5s of the json, DONE, log and driver copy.
   - Fewer leaves than 3 021 / 383 / 224 903 / 212 686 is expected (§1) and is not a red flag. Any failure is.
-- **G-4 hygiene:** one core per worker with BLAS pinned to 1 thread; no Lean or lake; writes only in the run directory.
-  Expected ≤ 3 CPU-h, about 15 min wall per rem job at W = 6. Whether that is inside the user's C2 envelope is the lead's call; I
-  cannot see the approval.
+- [internal operating detail omitted from this copy]
+  Expected ≤ 3 CPU-h, about 15 min wall per rem job at W = 6.
 - **G-5 LX:** B1–B3 are already re-run (Y3, d0f05b64). Re-run once more with the adopted B4 term (§4) for the record. This is
   independent of G1 and takes 35 s.
 - **G-6 status:**
@@ -216,7 +215,7 @@ The step "d log q/dU ≥ rate on (−∞, U_MIN)" is false for U ≲ −v₀p/τ
 - H-B 2610.12803 is about ζ only (abstract, §1.1).
 - So Y3's corrected framing is accurate: (U1) is the first all-m bound below ½ that uses no half-plane, no GRH and no zero
   verification. It rests on C2 for m ≥ 10⁸.
-- Any external use of this is the user's call.
+- [internal operating detail omitted from this copy]
 - **Optional (Y3-2).** FGMPS's unconditional D = 1 values for χ₋₃ (0.26967) and χ₋₄ (0.26) are below Y3's. Taking the min per
   character would lower the uniform conditional constant from 0.27912 to Y3's m = 5 even value, 0.27832. That would rest on
   FGMPS's tables, which are CITED and not reproduced by us.

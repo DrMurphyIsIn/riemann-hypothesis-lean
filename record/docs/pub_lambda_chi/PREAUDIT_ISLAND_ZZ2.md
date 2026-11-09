@@ -3,7 +3,7 @@
 *AI review by bb, NOT an operator read-back.* 2026-10-31.
 
 **What bb did.** It cloned the public repositories into its scratch directory and *read* them, with no build and no `lake`, and used the
-GitHub API. **Nothing was run.** The run itself waits on the lead's go and the user's direct approval to the runner.
+GitHub API. **Nothing was run.** The run itself waits on approval.
 
 ## Verdict
 

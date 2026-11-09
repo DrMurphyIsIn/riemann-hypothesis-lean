@@ -62,8 +62,8 @@ Known constraints that must not be re-derived:
 - **Otherwise** record the sharpened obstruction.
 
 ## Rules
-- No Lean, no git. Write only under twoleg/.
-- Pin BLAS threads; use mpmath where needed.
+- [internal operating detail omitted from this copy]
+- Use mpmath where needed.
 - Labels: PROVED / COMPUTED / CITED (with arXiv id and theorem) / CONJECTURED, plus UNVERIFIED for anything not read.
 - Do not repeat gate 9's candidates without new input; cite them.
 

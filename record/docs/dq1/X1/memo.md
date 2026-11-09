@@ -32,28 +32,27 @@ alphaXiv tools (page given). RECORD = a team file, quoted with file:line. FROM M
       - This is the first certified full-class window past Liu's 17/16, and past H's certified crossing 1.129493.
       - Paired control, same run, identical parameters: ζ passes, H is refused, and H is certified negative at L = 1.15 at
         −0.311100 (geometric side).
-      - Cost: 330 CPU-s, 186 s wall, 1.0 GB for ζ; 407 CPU-s and 3.9 GB for the H run. An earlier attempt with 40-point quadrature
+      - An earlier attempt with 40-point quadrature
         refused itself: its quadrature radii of 8e−44 were too wide for a 1e−43 margin.
-      - This is banking (it uses RH to 11 000), not RH progress. Release is the user's decision.
+      - This is banking (it uses RH to 11 000), not RH progress.
 000. **Staged validation R0/R1 and controls F1–F3 (§15).** All pass. Everything below is CERTIFIED, full class, for all complex g.
      - **R0, L = 0.8:** Q ≥ 1.1220e−17‖g‖². That lies **inside Zhu's certified enclosure [8.9e−18, 2.27e−17]** and is sharper than
-       Zhu's lower bound. Odd sector ≥ 1.122e−14, inside Zhu's odd [8.21e−15, 2.35e−14]. Cost: 11.7 CPU-s.
+       Zhu's lower bound. Odd sector ≥ 1.122e−14, inside Zhu's odd [8.21e−15, 2.35e−14].
      - **R1, L = 17/16:** Q ≥ 3.7558e−35‖g‖², against Liu's 2⁻⁴⁹¹⁶² ≈ 10⁻¹⁴⁷⁹⁹. Combined with a new geometric-side certified upper
-       bound 7.5211e−35, this gives **3.7558e−35 ≤ λ*(17/16) ≤ 7.5211e−35** (bounds rounded outward; §18). Cost: 128.5 CPU-s, 83 s wall, 0.97 GB.
+       bound 7.5211e−35, this gives **3.7558e−35 ≤ λ*(17/16) ≤ 7.5211e−35** (bounds rounded outward; §18).
      - **F1:** H is certified negative on the full class (−0.170514 at L = 1.14).
      - **F2:** the input verifier accepts 221/221 genuine zeros and refuses 75/75 of H's FF-row ordinates. Bypassing it would
        "certify" 1.68e−10 at L = 0.8, above Zhu's certified upper bound. So **input integrity is load-bearing** (bb N-f, §17).
      - **F3:** zeros rounded to 18 digits are refused at both R0 and R1, because the Arb balls explode.
-     - **Measured total, all runs to date: about 22 CPU-minutes.** Extrapolated R2 (L = 1.15): about 4–6 CPU-minutes, 3–4 minutes
-       wall, ~1.5 GB. **R2 is NOT approved and NOT run.**
+     - **R2 (L = 1.15) is NOT approved and NOT run.**
 00. **PILOT (§14, approved by the user 2026-10-31): a FULL-CLASS certificate at L = 1.0.**
     - **Q(g) ≥ 4.2169·10⁻³⁰‖g‖² for every complex g ∈ C_c^∞(−1, 1).** By sector: even ≥ 4.2169e−30, odd ≥ 1.0592e−26.
     - Combined with W1/gate0's certified upper bound 6.283e−30, this gives 4.2169e−30 ≤ λ*(1.0) ≤ 6.283e−30, a factor of 1.49. Zhu's
       reference value is 5.88e−30.
-    - Measured cost: 56 CPU-seconds, 32 s wall at 8 workers, peak RSS 0.54 GB.
+    - [internal operating detail omitted from this copy]
     - Built-in H control at L = 1.14: the same pipeline refuses H, and its proposal yields a CERTIFIED full-class witness
       Q^H(v)/‖v‖² = −0.170514 < 0 from an independent geometric evaluator.
-    - Extrapolated cost at L = 1.15: ~5 CPU-minutes. The L = 1.15 run is NOT approved and has not been run.
+    - The L = 1.15 run is NOT approved and has not been run.
     - Same-session AI work, not yet reviewed by bb.
     - bb's REVIEW_X1 (864097ed) fixes K1, K2 and C1–C3 are applied. The pre-edit copy is out/memo_pre_bbfix_e7469e23.md.
 0. **CORRECTION (§13.3, after reading Zhu and Liu in full): the operator-norm lever in item 2 is NOT new.**
@@ -108,8 +107,8 @@ alphaXiv tools (page given). RECORD = a team file, quoted with file:line. FROM M
    - Neither is load-bearing any more: the class certificate drops all zeros it does not use.
 6. **The obstruction that remains is precision, i.e. full-class completion at a margin of ~10⁻⁴³** (§7). Going from V_N to all of
    L²[−L, L] needs a head resolving frequencies to T♯ ≈ T_op + D(margin), with N ≈ eLT♯/2 modes. With §3 this is ≈ 2.8·10³ modes at
-   L = 1.15, against ≈ 2·10⁴ for Zhu's reduction at L = 1.19. That is a 10–30 CPU-hour certificate, outside this wave's 30-minute
-   limit. It is the single best next step (§9).
+   L = 1.15, against ≈ 2·10⁴ for Zhu's reduction at L = 1.19. At ≈ 2.8·10³ modes it is beyond this wave's limits.
+   It is the single best next step (§9).
 7. **What POS(L) means** (§8):
    - Window positivity at fixed L is a finite fragment, not RH. Our derivation *uses* RH to 11 000, so it is banking: KT-SYN item 3's
      "without the zeros" fails, exactly as X0 said.
@@ -484,15 +483,15 @@ Honest reading:
   N ≈ e·1.15·1800/2 ≈ 2.8·10³ (1.4·10³ per parity).
   - Zhu needs T♯ ≈ 1.2·10⁴, N ≈ 2·10⁴ at L = 1.19.
   - A tighter Schur weight (T_op → 77) would cut N by another ~30%.
-- These are COMPUTED estimates, not runs. Zhu's 950-mode, 70-digit run took 10 CPU-hours (CITED-READ p. 17); scaling as N³ puts
-  ours at ~30 CPU-hours, beyond this wave's limits.
+- These are COMPUTED estimates, not runs. Zhu's 950-mode, 70-digit run took 10 CPU-hours (CITED-READ p. 17); scaling as N³ (≈ 950 → ≈ 1.4·10³ modes per parity) puts
+  ours beyond this wave's limits.
 - The zero side helps exactly here. The 10⁻⁴³-sensitive low-frequency block becomes a finite sum over FLINT zeros, known to
   300 digits: no digamma quadrature at 45 digits, and no KWin2-style minorant.
   The continuous weight is needed only on [T_op, T♯], where local margins are O(1). There a crude piecewise-constant minorant of
   ψ²(log(t/2π) − 1/t − λ_max) suffices (Zhu Lemma 3.1, CITED-READ p. 11).
 - **Outcome: PARTIAL (reduction PROVED, cost estimated, certificate not run).**
 
-**Level 2, if the ~30 CPU-hour head is refused or fails.**
+**Level 2, if the full-class head is refused or fails.**
 - (a) Two-block prolate decoupling. A K₁ × K₁ high-precision block of prolate (Slepian) functions for [−R₀, R₀] (R₀ ~ 200, K₁ ~ 150
   at 60 digits), plus a double-precision block with interval error bounds on [R₀, T♯], where local margins are O(1).
   - Coupling: zeros deep inside [−R₀, R₀] see the second block only through prolate leakage √λ_K, which is super-exponentially small.
@@ -569,7 +568,7 @@ operator norm, is not an expression in `hunt`'s grammar, and it is not needed.
 | push L up the ladder | **WORKS (class) to 1.495**; reach no longer binding to L ≈ 2 | §3 table; §4 | DH rung (FLINT T₀ = 74 920 needed: T_op(1.8) = 6187) |
 | M7 effective Kronecker / Baker | **FAILS-as-needed (moot)** | §3(b): λ_max is the twist-invariant constant, sharp as t → ∞; M7 would only move T_op from 165 to ≥ 77 | none |
 | T1 precision = reach + short large values | **PARTIAL** | the join holds, but its "short large values" clause is dominated by an operator norm, a band-limited Perron value, not a sup of m_L on a line. PAR-1's "opposite pull" read as LENGTH: confirmed in that the short object's effective size is λ_max(P_L) ≈ 0.35·A_L, set by window length | state T1 as "precision = reach(T_op) + margin(λ*)", §7 O-X1.3 |
-| full class POS(1.15) | **OPEN (PARTIAL)** | reduction PROVED (§7 level 1); cost ≈ 2.8·10³ modes, ~30 CPU-hours estimated | **single best next step**, below |
+| full class POS(1.15) | **OPEN (PARTIAL)** | reduction PROVED (§7 level 1); cost ≈ 2.8·10³ modes | **single best next step**, below |
 | AC1 converse (detection law) | not attempted | — | — |
 
 **Single best next step.** Run the §7 level-1 full-class certificate at L = 1.15:
@@ -579,7 +578,7 @@ operator norm, is not an expression in `hunt`'s grammar, and it is not needed.
 - Zhu's Thm 1.1 tail-coupling bound;
 - a verified-Cholesky residual. Telperion `psd` cannot take a matrix this size through argv.
 
-It needs the lead's approval to exceed the 30-minute, 2-core limit (estimated 20–40 CPU-hours). Cheaper first: a tighter Schur test,
+It exceeds this wave's limits at ≈ 2.8·10³ modes. Cheaper first: a tighter Schur test,
 to bring the rigorous λ_max(P_{1.35}) from 4.43 toward 3.46 and so shrink T♯.
 
 ---
@@ -664,7 +663,7 @@ theorem high_band_scalar_135 (t lam : ℝ) (ht : 206 ≤ t) (hlam : lam ≤ 3484
 end DQ1.X1
 ```
 
-`head_L115_even_posdef` refers to a data constant that has to be emitted from the rational file. The lead's leanlock build would emit
+`head_L115_even_posdef` refers to a data constant that has to be emitted from the rational file. The lead's build would emit
 it; KWin2-style chunked sums are needed at 64×64 with 60-digit entries.
 
 ---
@@ -712,7 +711,7 @@ it; KWin2-style chunked sums are needed at 64×64 with 60-digit entries.
 
 ---
 
-## 13. Cheap steps requested by the lead (each run under 30 minutes, 1 core)
+## 13. Cheap steps requested by the lead
 
 ### 13.1 A tighter Schur weight: the new rigorous T_op
 
@@ -851,22 +850,8 @@ The tail coupling is Zhu's (13): |ĝ_n(t)| ≤ √(2L(2n+1))(Lt)^n/(2n+1)!!, whi
 for a pure-Python pipeline" (CITED-READ p. 17). The smooth split plus λ_max needs about 2.5·10³ orders: 6–8 times fewer, which is
 roughly 200–500 times less dense linear algebra. Zhu's actual 950-even-mode, 70-digit run took 10 CPU-hours in mpmath.
 
-**Wall-clock at L = 1.15** (784 per parity, about 240 bits; estimated, not measured):
-
-| item | method | estimate |
-|---|---|---|
-| (i) Bessel tables | Miller backward recurrence in Arb, 650 zeros plus about 1600 band nodes × 1566 orders; precision raised with x (see the §13.2 note) | ≤ 5 CPU-min |
-| (ii) Z_S | arb_mat product, 784 × 650 × 784 per parity | ≤ 5 CPU-min |
-| (iii) B_{T♯} | closed-form Lommel entries, 784² per parity | ≤ 10 CPU-min |
-| (iv) verified Cholesky | midpoint LDLᵀ (784³/6 ≈ 8·10⁷ Python-level arb ops ≈ 3 CPU-min) plus Arb residual via arb_mat_mul | ≤ 10 CPU-min per parity |
-| (v) tail constants ε_D, ε_B | Zhu §5.3 style | seconds |
-
-- **Total about 1 CPU-hour** for ζ (both parities), and the same again per control below.
-- **Wall-clock at 8 workers:** about 15–30 minutes, with the parities and controls in parallel. **Memory:** about 784² × 4 matrices ×
-  ~150 B ≈ 0.4 GB per worker.
-- This revises my earlier 20–40 CPU-hour estimate down. That figure assumed 1400 modes per parity, mpmath linear algebra and the
-  looser T_op. Treat the new figure as unvalidated until the dress rehearsal below has run.
-- L = 1.4939 is about 5000 per parity at 115 digits: of order 100 times more, ~1–3 CPU-days. That is the scale of Zhu's §16 (vi)
+[internal operating detail omitted from this copy]
+- L = 1.4939 is about 5000 per parity at 115 digits: of order 100 times more. That is the scale of Zhu's §16 (vi)
   remark.
 
 **Staged plan, cheapest first, each stage gated on the previous one:**
@@ -913,8 +898,8 @@ What follows from this:
 
 ## 14. The approved PILOT at L = 1.0: full-class certificate, measured cost, H control, extrapolation
 
-**Approval** (lead, relaying the user, 2026-10-31): the pilot first, then a decision. At most 8 workers, BLAS pinned to 1,
-at most 4 CPU-hours, background run with a DONE file and foreground polling. The full L = 1.15 run is NOT approved and has NOT been run.
+**Approval** (lead, relaying the user, 2026-10-31): the pilot first, then a decision.
+The full L = 1.15 run is NOT approved and has NOT been run.
 
 ### 14.1 What is certified
 
@@ -942,8 +927,7 @@ odd sector ≥ 1.0592e−26.
 - Zhu's reference floor λ*(1.0) = 5.88e−30 (Table 1, CITED-READ). The certified lower bound is 72% of it.
 - W1/gate0's certified Rayleigh upper bound is 6.282776e−30 (ww1 gate0, RECORD). So the two-sided certified enclosure is
   **4.2169e−30 ≤ λ*(1.0) ≤ 6.283e−30**, a factor of 1.49. Zhu's L = 0.8 enclosure has a factor of 2.6.
-- Liu's Theorem A at the same window certifies 2⁻¹⁵¹ ≈ 3.5e−46 (CITED-READ). This certificate is 16 orders of magnitude stronger,
-  at 56 CPU-seconds.
+- Liu's Theorem A at the same window certifies 2⁻¹⁵¹ ≈ 3.5e−46 (CITED-READ). This certificate is 16 orders of magnitude stronger.
 - The window is not new: Liu reaches 17/16 > 1.0.
 
 **Method** (scripts/x1_pilot.py, run as out/x1_pilot_as_run_L1.0.py 583c9eda; library out/x1_pilot_lib_as_run_L1.0.py baad6871;
@@ -995,14 +979,9 @@ kernel-checked 3.5e−7. Lommel agrees with quadrature there to 1e−148.
 
 ### 14.2 Measured cost
 
-| run | CPU | wall | peak RSS | notes |
-|---|---|---|---|---|
-| pilot, L = 1.0 | **56.3 CPU-s** | **32.0 s** at 8 workers | 0.54 GB (main) + 0.03 GB per worker | both parities, full ladder |
-| H control, L = 1.14 | 160 CPU-s | 122 s | 0.96 GB | |
-| geometric-evaluator validation | 96 CPU-s | 1 core | | |
-| smoke runs | ~6 CPU-s | | | |
+| [internal operating detail omitted from this copy] |
 
-The total is well under the 4 CPU-hour cap. The earlier estimates (20–40 CPU-hours in §9, then ~1 CPU-hour in §13.4) were far too
+The earlier cost estimates (§9, then §13.4) were far too
 pessimistic. The linear algebra is small: 380 per parity, where the crude-tail design of §13.4 would have needed ~480 at L = 1.0
 (out/x1_pilot_design.jsonl), because the exact kernel tails replace the (aD)^{−k} bound. Python-flint's C-level arb_mat products also do the heavy lifting.
 
@@ -1046,7 +1025,7 @@ Scaling from the measured pilot (380 per parity, X = 430):
 - About 1.5× more ladder steps.
 - Precision: prec 320 bits covers a 1e−43 margin; HIPREC 2048 covers the Bessel recurrence at X ≈ 810.
 
-**Estimate: about 5 CPU-minutes, 2–3 minutes wall at 8 workers, ~1.5 GB peak.**
+[internal operating detail omitted from this copy]
 
 Risks:
 - (i) the 1.15 margin, ~2e−43, sits 13 orders below 1.0's. The ladder needs precision headroom, which 320 bits give, and its range
@@ -1055,13 +1034,13 @@ Risks:
   in place.
 - (iii) It still rests on the ARB Schur bound λ_max(P_{1.45}) ≤ 4.0075 (my code). With the PROVED chain bound alone, the best choice
   is ε = 0.4 (chain(1.35) = 5.5375, T_op = 1596), giving T♯ ≈ 2.1·10³, X ≈ 2.45·10³ and N_cut ≈ 3.4·10³ (1.7·10³ per parity). That is
-  about 20× the Cholesky cost and 8× the tables: ~1–2 CPU-hours (estimate).
+  about 20× the Cholesky cost and 8× the tables (estimate).
 
 **What a 1.15 success would mean** (bb §6, unchanged):
 - the first certified full-class window past Liu's 17/16 and past H's certified crossing 1.129493;
 - banking (it uses RH to 11 000);
 - not RH progress;
-- release outside the team is the user's call.
+- [internal operating detail omitted from this copy]
 
 ### 14.5 Soundness notes for bb's review of the pilot
 
@@ -1093,7 +1072,7 @@ Risks:
 
 ## 15. Staged validation R0 and R1, controls F1–F3, measured costs, extrapolated R2
 
-The lead's instruction of 2026-10-31: R0 and R1 replace the single pilot; same limits (≤ 8 workers, BLAS = 1, ≤ 4 CPU-hours total);
+The lead's instruction of 2026-10-31: R0 and R1 replace the single pilot;
 "if R0 misses Zhu's enclosure, STOP". **R0 landed inside, so I proceeded.** R2 is not approved and was not run.
 
 **Code.** scripts/x1_pilot.py (current dccdb9be; the L = 1.0 as-run copy is out/x1_pilot_as_run_L1.0.py) and scripts/x1_pilot_lib.py
@@ -1121,7 +1100,7 @@ The lead's instruction of 2026-10-31: R0 and R1 replace the single pilot; same l
 | **certified (full class)** | **even ≥ 1.1220e−17, odd ≥ 1.1220e−14** |
 | reference (CITED-READ, Zhu Thm 1.2, Thm 6.2, Table 1) | even: 8.9e−18 ≤ λ ≤ 2.27e−17 (floor 1.65e−17); odd: 8.206e−15 ≤ λ ≤ 2.347e−14 (floor 1.57e−14) |
 | **gate** | **PASS**: both sectors inside Zhu's enclosures. Our even lower bound is 26% above Zhu's certified lower bound |
-| cost | 11.7 CPU-s, 5.1 s wall, 0.17 GB |
+| [internal operating detail omitted from this copy] |
 
 Files: out/R0_L0.8/params.json 88b0ec1d → pilot_result.json 17229bf2.
 
@@ -1140,7 +1119,7 @@ Files: out/R0_L0.8/params.json 88b0ec1d → pilot_result.json 17229bf2.
 | Liu Thm B (CITED-READ in full) | Q ≥ 2⁻⁴⁹¹⁶²‖g‖² ≈ 10⁻¹⁴⁷⁹⁹ (sharp-band split; constant set by the band-complement estimate δ = 2⁻⁴⁹¹⁵⁸) |
 | certified upper bound (new) | λ*(17/16) ≤ **7.5211e−35** (7.52103e−35 ± 4.1e−41, recomputed after bb's R-a fix; §18), see below |
 | enclosure | **3.7558e−35 ≤ λ*(17/16) ≤ 7.5211e−35** (factor 2.0). Zhu's Table 1 log-interpolation between 1.0 and 1.1 gives ≈ 3e−35; that is not a bound |
-| cost | 128.5 CPU-s, 83 s wall at 8 workers, 0.97 GB |
+| [internal operating detail omitted from this copy] |
 
 **The certified upper bound** (scripts/x1_upper.py e1e68607 → out/R1_L17_16/upper_bound.json 3052d351):
 - Proposal: the even bottom eigenvector of the zero-side class Gram (N = 128, 2000 zeros; zero-side value 4.98e−35). A proposal needs
@@ -1148,7 +1127,7 @@ Files: out/R0_L0.8/params.json 88b0ec1d → pilot_result.json 17229bf2.
 - Evaluation: x1_geom.Q_geom on the geometric side at 400 bits, with no zero data and the [0, δ] archimedean piece bounded
   analytically with δ = 1e−45.
 - Result: Q(v)/‖v‖² = 7.52103e−35 ± 4.0e−41. After bb's R-a fix (§18): ± 4.05e−41, rounded-up string 7.521027119668286e−35.
-- Cost: 658 CPU-s on 1 core (one 11-minute job). This is the most expensive single step so far. A degree-128 polynomial makes each
+- A degree-128 polynomial makes each
   h(x) evaluation O(n²).
 
 **Comparison with Liu.**
@@ -1176,31 +1155,16 @@ balls (radius ~1e−600) meet it with an enormous margin.
 
 ### 15.4 Measured costs, and the extrapolated R2
 
-| run | L | modes per parity | CPU-s | wall-s (8 workers) | peak RSS |
-|---|---|---|---|---|---|
-| R0 | 0.8 | 190 | 11.7 | 5.1 | 0.17 GB |
-| pilot | 1.0 | 380 | 56.3 | 32.0 | 0.54 GB |
-| R1 | 17/16 | 490 | 128.5 | 83.2 | 0.97 GB |
-| R1 upper bound (1 core) | 17/16 | 64 (deg < 128) | 657.6 | 661 | — |
-| F1 (H control) | 1.14 | 490 | 159.6 | 121.7 | 0.96 GB |
-| F2 verifier | — | — | 0.5 | 0.5 | — |
-| F2(c) | 0.8 | 190 | 16.1 | 10.1 | 0.19 GB |
-| F3 R0 / R1 | 0.8 / 17/16 | 190 / 490 | 14.4 / 116.5 | 8.5 / 73.1 | 0.07 / 0.27 GB |
-| smoke, geometric validation, Schur scans | — | — | ~150 | — | — |
-| **total** | | | **≈ 1310 CPU-s ≈ 22 CPU-min** | | |
-
-That is about 9% of the 4 CPU-hour budget.
+| [internal operating detail omitted from this copy] |
 
 **Extrapolated R2** (L = 1.15; the exact-tail design of §14.4: ε = 0.6, k = 40, T♯ ≈ 704, X ≈ 810, N_cut = 1224, 612 per parity;
 margin ~2e−43, η target 1e−49):
-- Measured scaling from R0 → pilot → R1 (190 → 380 → 490 per parity: 11.7 → 56 → 128 CPU-s) is about m^{2.3–2.5}, not m³; the
+- Measured scaling from R0 → pilot → R1 (190 → 380 → 490 per parity) is about m^{2.3–2.5}, not m³; the
   Cholesky is not yet dominant.
-- 490 → 612 therefore gives **≈ 230–280 CPU-s, ≈ 2.5–3.5 minutes wall at 8 workers, ≈ 1.5 GB**. Allow a factor of 2 for a longer
-  ladder (the margin at 1.15 is 1e−43; set the ladder to [1e−40, 1e−46]): **≤ 10 CPU-min**.
-- An optional matching certified upper bound (the x1_upper.py route) costs ~11 CPU-min per run at degree 128.
+- [internal operating detail omitted from this copy]
 - Still to be validated at R2: the Bessel recurrence at X ≈ 810 up to n = 1224 (radius guard in place), and the 1.15 margin's ladder
   at 320 bits.
-- With the proved chain bound alone, in place of the ARB Schur bound, estimate ~1–2 CPU-hours (§14.4).
+- With the proved chain bound alone, in place of the ARB Schur bound, the cost rises (§14.4).
 
 ### 15.5 What R0/R1 establish and do not establish
 
@@ -1213,7 +1177,7 @@ margin ~2e−43, η target 1e−49):
   - any window beyond Liu's 17/16. R2 at 1.15 would be the first, and it is unapproved;
   - independence: superseded, see §17 (bb re-ran the pilot and checked L′ = 1.3; the bounds at 1.2/1.35/1.45 are my code only);
   - anything about RH. These certificates consume RH to 11 000, so they are banking. KT-WW1 (no inductive step) is untouched.
-- **Release outside the team** (the R1 constant, the 17/16 enclosure) is the user's decision (bb §6).
+- [internal operating detail omitted from this copy]
 
 ---
 
@@ -1303,7 +1267,7 @@ Trust chain:
 - With the pilot's 40-point rule, the disk remainder was 8.1e−44 per diagonal entry. Entry radii reached 5.8e−41, and the residual
   floor was c − n·max|r| ≈ −3.6e−38 at every shift. So the pipeline **refused itself**: the precision budget binding, as F3 predicts.
 - Raising the rule to 80 points (4⁻¹⁶⁰) fixed it.
-- That attempt cost 705 CPU-s.
+- [internal operating detail omitted from this copy]
 
 ### 16.3 The paired H control at L = 1.15 (certificate-grade, identical parameters, same code)
 
@@ -1336,18 +1300,7 @@ Run: out/R2_L1.15_H/params.json 668a5264 (the 16.2 parameters plus obj = H) → 
 - **What it does not do.** It says nothing about EP5 (crossing 1.4939) or DH (1.75), and nothing about RH. KT-WW1 (no inductive step)
   is untouched.
 
-### 16.5 Measured cost (this stage)
-
-| run | CPU-s | wall-s | peak RSS |
-|---|---|---|---|
-| F1 re-runs at L = 1.14 (current library; then with the FF fix) | 159 + 197 | 120 + 158 | 0.96 / 2.5 GB |
-| R2 attempt 1 (40-point; refused itself) | 705 | 635 | 1.05 GB |
-| **R2 certificate (80-point)** | **330** | **186** | **1.0 GB** |
-| **R2 paired H control** | **407** | **304** | **3.85 GB** (FF matrix at 2048 bits) |
-| total this stage | **≈ 1800 CPU-s ≈ 30 CPU-min** | | |
-
-All runs so far total ≈ 52 CPU-minutes. My §15.4 extrapolation for R2 (4–5 CPU-min, ≤ 10 with a long ladder) was right for the
-successful run (5.5 CPU-min). It missed the need for 80-point quadrature.
+[internal operating detail omitted from this copy]
 
 ### 16.6 For bb (if re-run is wanted)
 
@@ -1391,10 +1344,10 @@ successful run (5.5 CPU-min). It missed the need for 80-point quadrature.
 
 **Re-runs.** Same as-run code, out/asrun_L1.15/ (x1_pilot.py 33baaad5, lib 83476f99). Only the λ_max string changed.
 
-| run | params | result json | certificate (full class) | CPU-s / wall-s / RSS |
-|---|---|---|---|---|
-| **R2 fixed**, L = 1.15, λ = "4.007545974988206" | 4d605019 | **5f3a64dd** | **even ≥ 1.4125375446227544e−43, odd ≥ 7.079457843841379e−40** | 324 / 185 / 1.0 GB |
-| **R1 fixed**, L = 17/16, λ = "3.484777134975638" | cc9ea99f | **971c9fb1** | **even ≥ 3.7558298909019706e−35, odd ≥ 1.41253728994755e−31** | 132 / 84 / 0.9 GB |
+| run | params | result json | certificate (full class) |
+|---|---|---|---|
+| **R2 fixed**, L = 1.15, λ = "4.007545974988206" | 4d605019 | **5f3a64dd** | **even ≥ 1.4125375446227544e−43, odd ≥ 7.079457843841379e−40** |
+| **R1 fixed**, L = 17/16, λ = "3.484777134975638" | cc9ea99f | **971c9fb1** | **even ≥ 3.7558298909019706e−35, odd ≥ 1.41253728994755e−31** |
 
 **Note on bb's "parity 0 None 258.2".** That line is from out/R2_L1.15_attempt1_gl40_quaderr (the 40-point attempt, §16.2), whose
 quadrature radii were too wide. With the 80-point rule the even sector certifies in both the void and the fixed runs.
@@ -1407,7 +1360,7 @@ quadrature radii were too wide. With the 80-point rule the even sector certifies
 9d1f8f9d):
 - Proposal: the even bottom vector of the zero-side class Gram (N = 128, 2000 zeros; zero-side value 2.74e−43).
 - Certification: geometric side, Arb at 448 bits, δ = 1e−52 for the analytic [0, δ] piece. Q(v)/‖v‖² = **4.81176e−43 ± 8.4e−49**. After bb's R-a fix (§18): ± 8.39e−49, rounded-up string 4.811768384939995e−43.
-- Cost: 766 CPU-s, 1 core (the R-a re-run: 777 CPU-s).
+- [internal operating detail omitted from this copy]
 - **Superseded record (final-delta nit).** out/R2_L1.15_fixed/upper_bound.json (9d1f8f9d), the pre-R-a run, is SUPERSEDED by out/R2_L1.15_fixed/upper_bound_Ra.json (0fcaaffa), which is the record of the bound quoted here. The old certified upper 4.811768364894258e−43 and the new 4.811768384939995e−43 differ by 2.0e−51, slightly more than the radius R-a adds (1.53e−51, bb's figure). So the old run was apparently made under slightly different settings, and it is not a pure "same run minus the boundary term" comparison. Nothing depends on it: the bracket uses 0fcaaffa only.
 - **Bracket: 1.4125e−43 ≤ λ*(1.15) ≤ 4.8118e−43** (factor 3.4). The R1 bracket at 17/16 is factor 2.0; the pilot's at 1.0 is factor 1.49.
 
@@ -1437,8 +1390,7 @@ v ∈ L²[−L, L] that are not in C_c^∞(−L, L).
 - bb's §13 delta check PASSED (REVIEW_X1_D13 f739878a), apart from the rounding.
 - My §15.5 statement "bb has not re-run x1_pilot.py" is superseded.
 
-**Cost of this section:** R2 fixed 324, R1 fixed 132, upper bound 766, scans 12. About 1234 CPU-s ≈ 21 CPU-min. **All runs to date:
-≈ 73 CPU-min.**
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -1457,12 +1409,12 @@ v ∈ L²[−L, L] that are not in C_c^∞(−L, L).
   g = 1 + u/L at L = 1.0 and 1.15. In all four cases the x1_geom ball contains an independent mpmath dps-50 evaluation, done with a
   whole-interval tanh-sinh quadrature and no δ split, to 20 digits (e.g. 0.10668224834371133793 at L = 1, g = 1).
 
-**Recomputed upper bounds** (1 core each, run concurrently, under 30 minutes each):
+**Recomputed upper bounds**:
 
-| L | result | json | CPU-s | rounded up |
+| L | result | json | rounded up |
 |---|---|---|---|---|
-| 17/16 | 7.52103e−35 ± 4.05e−41 | out/R1_L17_16_fixed/upper_bound_Ra.json d087d68d | 657 | **λ* ≤ 7.5211e−35** (bb: 7.521031e−35) |
-| 1.15 | 4.81176e−43 ± 8.39e−49 | out/R2_L1.15_fixed/upper_bound_Ra.json 0fcaaffa | 777 | **λ* ≤ 4.8118e−43** (bb: 4.8118e−43) |
+| 17/16 | 7.52103e−35 ± 4.05e−41 | out/R1_L17_16_fixed/upper_bound_Ra.json d087d68d | **λ* ≤ 7.5211e−35** (bb: 7.521031e−35) |
+| 1.15 | 4.81176e−43 ± 8.39e−49 | out/R2_L1.15_fixed/upper_bound_Ra.json 0fcaaffa | **λ* ≤ 4.8118e−43** (bb: 4.8118e−43) |
 
 - The H witnesses (−0.17051 at 1.14, −0.31110 at 1.15) were computed with the old bound at δ = 1e−15.
 - The omitted term adds at most 2(Σ|d_j|)²δ/(1.9L) ≤ 2·(N²/2)‖g‖²δ/(1.9L) ≈ 2e−12‖g‖² for N = 64.
@@ -1495,8 +1447,6 @@ table.
 negative at the same L" is **supported**.
 - It is banking: it consumes RH to 11 000, and H's FF rows at height 1.18 lie below that.
 - "First" is relative to the literature read in §13.3: Zhu, Liu, Suzuki, Desogus and two alphaXiv searches.
-- Release is the user's decision.
-
-**Cost of this round:** 1434 CPU-s for the two upper bounds, plus about 10 CPU-s of checks. **All runs to date: about 97 CPU-min.**
+- [internal operating detail omitted from this copy]
 
 conjecture1_proved = False.

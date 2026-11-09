@@ -118,7 +118,7 @@ AI review by bb, NOT an operator read-back.
   - Qualify rev 2's line to: "a gain from (A) alone would make the phase face REFUTED by branch 1 **if the gate accepts ζ-moment
     information as parity-blind premises**; §3's literal premise set is 𝒮_θ plus ζ's archimedean and pole data".
   - Whether that acceptance needs a KT clarification is the gate's question. KT-PAR1 v3 is in force by the user's approval, so any
-    change to it is the user's decision.
+    change to it needs a dated KT amendment.
 - **Notes still open (do not block).**
   - N1: §2(a) still says "exactly two places". Step (1), ζ's AFE, is ζ-specific too; or say "beyond the definition of the detector".
   - N3: B2's question to TTY's database should also ask whether any entry uses Type I product structure beyond LV_ζ.
@@ -132,7 +132,7 @@ AI review by bb, NOT an operator read-back.
   diff was read in full. It has five hunks, and nothing else changed.
 - **R1 RESOLVED.** (A) gives REFUTED by branch 1 only if the gate accepts ζ-moment information as parity-blind premises. §3's literal
   set (𝒮_θ plus ζ's archimedean and pole data) and the "plausibly parity-blind: twins change only Λ" reasoning are stated, and the
-  clarification is the user's decision. Correct, and slightly more conservative than bb's wording, which is fine.
+  clarification is left to a KT amendment. Correct, and slightly more conservative than bb's wording, which is fine.
 - **N1 RESOLVED.** "Arithmetic structure enters in two places", with step (1), ζ's AFE, noted as ζ-specific but using only that every
   coefficient is 1.
 - **N3 RESOLVED.** B2 also asks whether any TTY database entry uses Type I product structure beyond LV_ζ.

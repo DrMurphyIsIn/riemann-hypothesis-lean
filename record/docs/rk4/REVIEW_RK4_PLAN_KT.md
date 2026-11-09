@@ -4,7 +4,7 @@
 
 **Objects** (md5s verified; read to EOF):
 - rk4/PLAN.md **c50e61cf**;
-- rk4/RULES.md 98de8c73. It is rk3/RULES.md 0db83922 with the round name, the date, the user quote and "KT-RK4" changed; nothing else
+- rk4/RULES.md 98de8c73. It is rk3/RULES.md 0db83922 with the round name, the date, the opening request and "KT-RK4" changed; nothing else
   differs;
 - M/PREREG_LEAD.md 996a3420 and N/PREREG_LEAD.md 46a11e2a.
 
@@ -134,7 +134,7 @@ A track that mixes the frames must say where each inequality comes from.
 
 - KT-RK3 v1.1 items 0–7 and the early stops are as cited (rk3/PLAN.md §4).
 - RULES is unchanged apart from the round renames.
-- The tracks are on Fable, at most 3 concurrent. The disk floor of 40 GB is respected with 44 GB free, and there is no Lean.
+- There is no Lean.
 - The stop rule: no automatic next round.
 - **Governance.** The user's request for another honest attempt is relayed by the lead. bb treats it as covering internal steps only.
 
@@ -145,7 +145,7 @@ A track that mixes the frames must say where each inequality comes from.
 
 In frame (B), the result is the classical region re-derived, pole-carried and DMV-capped.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-07 ~10:20): PLAN v1.1 0b7f782a + M/PREREG_LEAD_AMEND 285257f0 + N/PREREG_LEAD_AMEND 56783fc5. PASS, with two nits
 

@@ -58,8 +58,7 @@ Read the relevant ones before scoring.
 ## Rules for every agent
 - **Literature:** read at source wherever possible (the alphaXiv tools are available). Mark each cited claim CITED-READ (read
   this session, with page or section) or FROM MEMORY. Nothing FROM MEMORY may be load-bearing.
-- **Computation:** small and local only: Python/mpmath, under 2 CPU cores and under 30 minutes. The REC-1 sieve holds 8 cores. No
-  Lean or lake, and no external code run (read only).
+- [internal operating detail omitted from this copy]
 - **Output:** dq1/R<k>/memo.md, containing:
   - (i) a literature map with sources;
   - (ii) 2–5 concrete candidates, each with an exact statement, how it uses or relates to the de Bruijn strip-contraction machinery,

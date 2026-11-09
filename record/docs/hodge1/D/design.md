@@ -8,7 +8,7 @@ Agent `arch-ineq-design`, 2026-10-12. `conjecture1_proved = False`. No Lean was 
 - ESTIMATE: a cost extrapolated from KWin/KWin2's measured costs, not measured.
 
 **Numerics.**
-- float64, Legendre basis P_{2k+par}(x/L), BLAS pinned to one thread. mpmath is used for the tail constants and the
+- float64, Legendre basis P_{2k+par}(x/L). mpmath is used for the tail constants and the
   Gram eigenvalues. The margins below are >= 1e-4, so float64 (about 1e-13) is adequate.
 - Validation:
   - My Fourier-side archW matrix converges to B's 60-digit e9 K. At L = 0.45, λ_min(K - w2Π|H) is 0.060484 against
@@ -64,7 +64,7 @@ p_o = sinh, which is exactly this class. The direct route of §3(b) is also on H
 | reach | **0.389** (B's split, strip version). 0.420 with the k-side surplus of -E. Both are VERIFIED-NUMERICALLY. | **0.47** in practice (T = 40). Its limit is the truth L1 = 0.4775. |
 | at L = 0.45 | fails: even S - w2Π on H is -0.142, and with the k-surplus -0.080 | certified floor **0.0375** (even), 0.348 (odd), at T = 24, N = 16/15 |
 | what remains after the conceptual steps | a certificate for S + cV*V - w2Π on H, a form containing the ε kernel: strictly harder than Route 2 | the certificate itself |
-| Lean cost | χ on [0, 2L], a new ArchS11-size K_I family at \|I\| = 2L, and a new 3-kernel certificate pipeline | about KWin2_Cert25: ~40 s and a few GB per sector (ESTIMATE). It reuses Par25's Ψ minorant verbatim. |
+| Lean cost | χ on [0, 2L], a new ArchS11-size K_I family at \|I\| = 2L, and a new 3-kernel certificate pipeline | about KWin2_Cert25's (ESTIMATE). It reuses Par25's Ψ minorant verbatim. |
 
 **Recommendation: Route 2 at L* = 9/20.**
 
@@ -301,12 +301,12 @@ lives in the strips, at the endpoints ±L: there it is large and its transform d
 
 ### 2.4 Cost (ESTIMATE, scaled from main's measured KWin/KWin2 certificates)
 
-| certificate (main) | N even/odd | Mt | T | checker | measured |
+| certificate (main) | N even/odd | Mt | T | checker | build |
 |---|---|---|---|---|---|
 | KWin (2L = log 2) | 12/10 | | 20 | exact LDL | default target (cheap) |
-| KWin2_Cert25 (L = 2/5) | 16/14 | 20 | 24 | exact LDL | **~40 s per sector** (file header); default target |
-| KWin2_Cert920 (L = 9/20) | 22/19 | 26 | 30 | exact LDL | ~6 min, **17 GB peak** (heavy) |
-| KWin2_Cert12 (L = 1/2) | 31/29 | 36 | 40 | psdCertR R = 70 | ~50 min CPU, **19 GB peak per sector** (heavy) |
+| KWin2_Cert25 (L = 2/5) | 16/14 | 20 | 24 | exact LDL | default target |
+| KWin2_Cert920 (L = 9/20) | 22/19 | 26 | 30 | exact LDL | heavy |
+| KWin2_Cert12 (L = 1/2) | 31/29 | 36 | 40 | psdCertR R = 70 | heavy |
 
 **H45 is KWin2_Cert25's shape:** N = 16/15, Mt = 21, T = 24.
 - Ψ minorant: the identical one, Par25's brks, degTab, nS = 24 and Nser = 400 on [0, 24] reused verbatim. The minorant
@@ -317,9 +317,9 @@ lives in the strips, at the endpoints ±L: there it is large and its transform d
   - the leakage Bm = Πm Ginv Πm, about N^3 = 4k products of ~100-digit rationals, negligible against the head's
     N^2·Mt^2 ≈ 1.1e5;
   - a margin 10^3 to 10^4 times KWin2's, which allows exact LDL or psdCertR at R ≈ 40.
-- **Expected: under 1 min and a few GB per sector. It can be a default target like Cert25.**
+- **Expected: light, like Cert25. It can be a default target.**
 
-**Compared with the lead's reference** (L = 1/2: N = 31, 19 GB):
+**Compared with the lead's reference** (L = 1/2: N = 31):
 - Our margin of 0.037 (against 4.5e-7) buys a smaller T: 24 against 30 at the same L = 9/20. Hence N = 16 against
   22, and Mt = 21 against 26.
 - It also buys the cheap minorant (Nser = 400 against 1200, γ <= a_16).
@@ -327,8 +327,8 @@ lives in the strips, at the endpoints ±L: there it is large and its transform d
   Gram conditioning: λ_min(G_mono) = 7.7e-32 at N = 22. The margin moves R by only log10(1e5) = 5 digits.
 - The real savings come from N (cost about N^2·Mt^2) and from the minorant.
 
-H47 (stretch) has N = 27/26, Mt = 32, T = 40. That is larger than Cert920, so expect ~10 to 30 min and ~17 GB per
-sector (heavy, not in defaultTargets).
+H47 (stretch) has N = 27/26, Mt = 32, T = 40. That is larger than Cert920, so expect a heavy build
+(not in defaultTargets).
 
 ### 2.5 Risks
 
@@ -346,9 +346,7 @@ sector (heavy, not in defaultTargets).
 5. **Kernel memory.** H45 should be light. If the exact LDL grows (as at 9/20), switch to psdCertR with R = 40.
    Lesson from #699 ([owner]-23): peak memory is set by the largest single `decide +kernel` declaration. So split
    the checks into many small theorems (per row block or per LDL stage) rather than lowering precision. Heavy
-   certificate modules go in a sequential CI job outside defaultTargets; the template is rvm-bridge-arch-heavy,
-   arch_heavy_modules.txt and ArchHeavy_Guard. macOS RSS overcounts compared with the Linux runner, so the GB figures
-   here, scaled from local runs, are upper-side.
+   certificate modules stay outside defaultTargets.
 
 ---
 
@@ -388,7 +386,7 @@ Source: `out/direct_route.txt`, `out/direct_cost.txt`. M = 1000.
 **Theorem this would give:** 0 <= Re weilForm(autocorr g) for PoleFree2 g with L <= 0.5493. That covers the whole
 window (log 2)/2 < L < (log 3)/2. It is the Phase-1 target with L1 at the window's end, not 0.4775.
 
-- **Cost:** about KWin2_Cert12, i.e. heavy at ~30 to 50 min and 15 to 19 GB per sector (ESTIMATE). It has the same
+- **Cost:** about KWin2_Cert12, i.e. heavy (ESTIMATE). It has the same
   N, Mt and T, a margin 10^3 larger, and a cheaper minorant allowed.
 - **Lean delta over Route 2:**
   - no strip or leakage, and no archW sector lemma;
@@ -427,11 +425,10 @@ New modules (rvm_bridge island, `Hodge1_*`, appended to lakefile.toml, nothing o
   - run the LDLᵀ / psdCertR pre-check in Python (it must agree with the kernel);
   - print the head eigenvalue and the negative-control λ.
 
-**Expected time and memory (ESTIMATE).**
-- 1b-A: H45 certificates about 1 min and ≤ 5 GB per sector. Generalisation modules are ordinary builds (minutes).
+**Expected size (ESTIMATE).**
+- 1b-A: H45 certificates are light, and the generalisation modules are ordinary builds.
   Total Lean work about 2,300 lines.
-- 1b-B: about 30 to 50 min and 15 to 19 GB per sector. Run one sector at a time through leanlock with
-  ARDA_LEAN_SLOTS = 1, and stop if swap exceeds 8 GB. Not a default target (mirror KWin2_BridgeHeavy/GuardHeavy).
+- 1b-B: heavy, one sector at a time. Not a default target (mirror KWin2_BridgeHeavy/GuardHeavy).
 
 **Order.**
 1. HPar and the generator, with Python pre-checks of H45.
@@ -445,7 +442,7 @@ New modules (rvm_bridge island, `Hodge1_*`, appended to lakefile.toml, nothing o
 
 ## Reproduction
 
-    cd hodge1/D/src; PY=[local engine dir]/venv/bin/python
+    cd hodge1/D/src; PY=python3
     $PY validate.py                       # conventions vs B's 60-digit K (out/validate.txt)
     $PY cert_scan.py kwin2                # reproduces KWin2_Par920/Par12 head eigenvalues (out/cert_scan_kwin2.txt)
     $PY sonin_route.py 0.36,0.38,0.39,0.40,0.42,0.45,0.47     # Route 1, splits A and B (out/sonin_route.txt)

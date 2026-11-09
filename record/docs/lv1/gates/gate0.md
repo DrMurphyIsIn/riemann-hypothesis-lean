@@ -1,8 +1,7 @@
 # LV-1 gate 0: large values and zero density (lead, [session id], 2026-10-18) — FINAL (= recorded draft v5 51706a2a; recorded by bb, REVIEW_GATE0_LV1 08e2f640)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH: a zero-density bound, however sharp, never gives
-N(σ, T) = 0 (CORE's (W)). Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs. GOVERNANCE (KT-LV1 v2 §D): nothing
-in this gate leaves the team without the user's word; results are stated about the artefact at the pinned commit, never about its
+N(σ, T) = 0 (CORE's (W)). Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs. GOVERNANCE (KT-LV1 v2 §D): results are stated about the artefact at the pinned commit, never about its
 author; no contact; the external code is AGPL-3.0-only and none of it enters our repositories.
 
 ## Gate (a): the external 39/17 claim
@@ -72,7 +71,7 @@ beating the mean-value theorem just below σ = 9/13, the only route below 39/17;
   Bourgain polytope 6 has rho-coefficient 0 and bounds nothing (the issue already HELD on the record by the user's ruling); at the
   three decisive points where L1's best bound is Bourgain's, the intended row gives the same value — kernel-checked at (13/17, 3/2) (T1); identical rows at
   τ = 3/2 give the same at the other two, (17/22, 3/2) and (41/53, 3/2) (bb, exact; not kernel-checked; ANTEDB's own evaluation
-  is left to L2) — so L1's values stand; none of these points is in the 39/17 window. All sandboxed; one typecheck ran with ARDA_LEAN_SLOTS=2 before the lead's reminder (recorded, T1 §3.3).
+  is left to L2) — so L1's values stand; none of these points is in the 39/17 window. All sandboxed.
 - Two upstream issues in the Tao–Trudgian–Yang exponent database (literature.py :812, a Bourgain row that bounds nothing;
   zero_density_estimate.py :447, a sign error), both checked by bb, HELD on the record by the user's ruling.
 

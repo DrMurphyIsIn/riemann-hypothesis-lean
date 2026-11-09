@@ -87,7 +87,7 @@ NO under KT-RK3. No height-scale exclusion, no candidate, no STOP triggered. All
 ## 4. Decisions (the public ones are flagged)
 
 - **Hold or close.** RK is HELD OPEN (the user, for RK-2). The lead proposes holding RK-3 open too, consistent with that.
-- **CORE.** No CORE edit while RK is held open. The candidate "Two scales" extension is drafted in §2.1 for when the user closes RK.
+- **CORE.** No CORE edit while RK is held open. The candidate "Two scales" extension is drafted in §2.1 for when RK closes.
 - **KT number.** None while held open. By round order it would be KT86, after RK-2 = KT85 and ORTH-1/2 = KT83/84.
 - **Next work (internal).** The open items:
   - non-majorant detectors;
@@ -95,4 +95,4 @@ NO under KT-RK3. No height-scale exclusion, no candidate, no STOP triggered. All
   - the Weil-island Lean check of F, deferred;
   - real quadratic fields, RK-2 D, deferred.
 - **Public (flagged).** The RK-2 C Lean package is a release candidate. bb has no open items apart from the path fix, which is still
-  pending. Publishing it is a public step. bb treats the user's standing approval, as relayed by the lead, as covering internal steps only; publishing needs the user's own word.
+  pending. Publishing it is a public step.

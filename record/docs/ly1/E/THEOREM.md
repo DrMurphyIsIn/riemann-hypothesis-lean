@@ -76,6 +76,6 @@ By conjugation symmetry the same holds at −t.
 - **Main theorems:** ZX_ne_zero, ZX_ne_zero_of_abs (any t ≠ 0), and the instance ZX_two_ne_zero (X = 2, y = 2/5,
   t ≥ 1000).
 - **Supporting lemmas:** L1 norm_eulerX_one_sub_le, L2 norm_chiM_le (needs only t ≠ 0), L3 LamX_monotoneOn.
-- **Lead rebuild** of the single target (with leanlock): success. `#print axioms` on the 4 headline theorems gives
+- **Lead rebuild** of the single target: success. `#print axioms` on the 4 headline theorems gives
   [propext, Classical.choice, Quot.sound]. No sorry, native_decide, admit or axiom in the file.
 - **Not yet done:** the full AxiomGuardDBN run, and the Comparator judge.

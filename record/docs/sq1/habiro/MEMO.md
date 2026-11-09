@@ -29,7 +29,7 @@ confirmed; H1 checked by hand; 12 cells and the witness reproduced); fixes Q1, E
 
 ## 1. Control: W2 s4 reproduced
 
-`control/scripts/` = copy of twoleg/W2/scripts (md5s in s6), run unchanged with [local engine dir]/venv (its original venv) into
+`control/scripts/` = copy of twoleg/W2/scripts (md5s in s6), run unchanged into
 `control/out/`: the output file is byte-identical to twoleg/W2/out/w2_2_harness_witt.txt (md5 8a3de532cac2b71e778bf04c4488fe44
 both). The s4.2 numbers: zeta, Habiro rule: F1 (N1-12, s = .04) lam_min -2.243e-01 (11,0,1); F2 (3-smooth <= 72, s = .05)
 -1.258e+00 (14,0,4); F3 (N1-24, s = .025) -3.341e-01 (22,0,2); Weil closure to 2000 zeros 3.0e-15 / 7.0e-15 / 8.8e-15.
@@ -351,7 +351,7 @@ R*_+, contradicting H1(a) for the Adams flow; it would have to use a different f
 | scripts/arbgram.py | d74c7db78461b0b3ffa3314865595a5b | the Arb engine (tables, assembly, certification) |
 | scripts/check.py | a268ea0ef174565d84c2373a72f35048 | float validation (W2 Grams, zero sides) |
 | scripts/render.py | 5c32e684fbef1b1ef86baba2edfb5e91 | table rendering |
-| scripts/run_all.sh | 761abbc6694054a943db734baaa9ae77 | the chain (4 workers) |
+| scripts/run_all.sh | 761abbc6694054a943db734baaa9ae77 | the chain |
 | out/tables.json | f12d44bfab8139d46bbd8c019359d2a9 | all integrals as exact (mantissa, exponent) balls |
 | out/results.json / results.txt | bb53ab7bd82b6c64046b047b63c3e0a7 | every cell: lo, hi, lmax, inertia, e, radii |
 | out/checks.txt | 1765e85ee01bfcaaf69e107761159025 | validation lines (s3.5) |
@@ -359,6 +359,5 @@ R*_+, contradicting H1(a) for the Adams flow; it would have to use a different f
 Record files read: twoleg/W2/witt_surface.md 53157e30; next1104/esc1/GATE_ESC1.md 17d43f9f; next1104/cal/WENG_ZOO_DRAFT.md
 ce46af09; [local engine dir] w8 formula_check.md aa18ac73; ww1/W1/out/wobjects.py 39228e11; twoleg/C/harness.py 3d8d6547;
 sq1/telp/out/t3_instance.json (witness). PLAN.md v2.1 29e839d7 (KT-SQ1 v2.1); RULES.md 22f84669.
-Cost: tables for zeta/chi5/DH/EP5 (7188 integrals) 987 s x 4 workers = 1.1 CPU-h; W Corr (IBP form) 2694 s x 4 = 3.0 CPU-h; W_T
-2046 s x 4 = 2.3 CPU-h (mostly non-convergent); assembly, checks, development ~0.6 CPU-h. Total ~7 CPU-h of the 12 budgeted.
+Computed: tables for zeta/chi5/DH/EP5 (7188 integrals); W Corr (IBP form); W_T (mostly non-convergent).
 

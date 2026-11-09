@@ -1,33 +1,25 @@
 # DHZ-1 P0 pre-flight + F0 statements: report (2026-11-02)
 
-By the DHZ-1 P0/F0 agent, for the lead. conjecture1_proved = False. Nothing here is progress on RH. Nothing pushed,
-nothing public; all new files are under dhz1/ (scope v1/v2 files untouched). Every md5 below was computed
-with `md5 -q` before it was quoted.
+By the DHZ-1 P0/F0 agent, for the lead. conjecture1_proved = False. Nothing here is progress on RH. All new files are under dhz1/ (scope v1/v2 files untouched).
 
 Scope of this gate: KT-DHZ1 v2 (0) pre-flight P0-a/b/c (EP5 part) and the F0 statement draft, per the user's
 2026-11-02 decisions (EP5 ONLY; DH deferred; FE to be PROVED). Tracks A/B/G/V/Z/X were NOT started.
 
 Inputs read to EOF: DHZ1_SCOPE.md v2 (md5 c99850b4f3a346edc383c3ae0b066a18, 933 lines), REVIEW_DHZ1_SCOPE.md (bb),
-progress.md, probe/ContractionZero.lean (+ .out), probe/port/port_probe.py (+ run1/run2 logs),
-[local path], leanlock.
+progress.md, probe/ContractionZero.lean (+ .out), probe/port/port_probe.py (+ run1/run2 logs).
 
-## Governance / method
+## Method
 
-- Lean ONLY through `lean/bin/dhzlean.sh` (md5 da8ab43ac59099ffaf82850281539068): a copy of boclean.sh with
-  `ARDA_LEAN_SLOTS=1` (boclean.sh hard-codes 2), plain `lean` v4.34.1, LEAN_PATH = this project's build +
-  [local path] root + package builds (Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612), 40 GB disk guard.
-  **No lake command of any kind was run** (U2). boclean.sh itself was not edited.
-- `df -g /` before every build: 121 GB free throughout.
-- No git command. The source commit of [Arda checkout] was verified by reading
-  `[Arda worktree git dir]/HEAD` (the worktree's `.git` file points there):
+- [internal operating detail omitted from this copy]
+- Lean v4.34.1, plain `lean` with an explicit LEAN_PATH (Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612). The source commit of [Arda checkout] is
   `af4fde8972eb6d4e78c7d9a95933b18b81adf52d` ✓.
-- Numerics: Python only (the bit-exact evaluator mirror, mpmath), BLAS pinned to 1 thread; longest job 1 s.
-- No job exceeded 30 min (longest Lean job: 90 s for the whole P0-b build).
+- Numerics: Python only (the bit-exact evaluator mirror, mpmath).
+- [internal operating detail omitted from this copy]
 
 ## P0-a: contraction lemma at the pin — PASS
 
 - File: lean/P0/ContractionZero.lean, md5 82ad11086644a13266f9e82f0f837f8a (byte-identical to the 10-23 probe).
-- Lean v4.34.1 / Mathlib d13f23b ONLY (U1; the v4.32.0 pin is dropped). Exit 0; 34.5 s wall.
+- Lean v4.34.1 / Mathlib d13f23b ONLY (U1; the v4.32.0 pin is dropped). Exit 0.
 - Output (logs/P0a_ContractionZero.out, md5 2458e3c0343f5a8b2e2fda950aa9ba26, identical to the probe's):
   `'DHZ1Probe.exists_unique_zero_of_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]`.
 - This is the general lemma of route C (scope §2.3). It is PROBED → now RE-RUN under the round's rules; still
@@ -43,7 +35,7 @@ progress.md, probe/ContractionZero.lean (+ .out), probe/port/port_probe.py (+ ru
   8567fcd36b6610fad081c7d5d8dbdfec → vendored 9899886f6f3c6730b2d5cf57fbe62226. Default heartbeats everywhere else
   (the 10-23 probe had used a global `-DmaxHeartbeats=1000000`; this is narrower).
 - Build (lean/bin/build_vendored.sh, log logs/P0b_build.log md5 ed41349473b34859f8a8086f0bdf8a93): **18/18 exit 0,
-  0 errors, 90 s total** (longest: Probes/ArbEconomics_Sound 17 s, EMZetaOfflineCheck 12 s, EMZetaComplex 11 s).
+  0 errors**.
   Only linter/deprecation warnings. Oleans in lean/.lake/build/lib/lean/.
 - Kernel version: this is the first time the island (proved in Arda CI at Lean v4.32.0, before the v4.33.1 kernel
   soundness fixes) is checked by a FIXED kernel, v4.34.1 (bb U1). Recorded here as that check.
@@ -64,16 +56,16 @@ Instance: lean/P0/P0c_Eval180.lean (md5 b17170f0dd9c24912e9fa8c37ca1d34a), GENER
 then 1 step, both by `decide +kernel`, then `OValid` (`decide +kernel`), `valid64`, and the invariant chain
 `chunkO_sound`/`initO_sound` to `InvO … 180 s_N`.
 
-| run | result | wall (real) | user | note |
-|---|---|---|---|---|
-| import-only baseline (EMZetaOfflineSound + EMZetaHighCheck) | – | 1.92 s | 0.89 s | startup + olean load |
-| **N = 180, p = 0** (the EP5 budget) | exit 0; `inv_N` axioms standard | **2.64 s** | 1.05 s | ≈ 0.2 s user above baseline |
-| N = 1000, p = 0 (scaling point) | exit 0; axioms standard | 2.32 s | 1.34 s | ≈ 0.45 s above baseline |
-| negative control: s_N.acc[0].reP + 1 | **FAILS** at chunk_N ("decide proved … is false") | 2.06 s | | logs/P0c_NegControl.out |
-| negative control: s_1.acc[0].reP + 1 | **FAILS** at chunk_1 (kernel type mismatch) | 2.45 s | | logs/P0c_NegControl1.out |
+| run | result | note |
+|---|---|---|
+| import-only baseline (EMZetaOfflineSound + EMZetaHighCheck) | – | startup + olean load |
+| **N = 180, p = 0** (the EP5 budget) | exit 0; `inv_N` axioms standard | |
+| N = 1000, p = 0 (scaling point) | exit 0; axioms standard | |
+| negative control: s_N.acc[0].reP + 1 | **FAILS** at chunk_N ("decide proved … is false") | logs/P0c_NegControl.out |
+| negative control: s_1.acc[0].reP + 1 | **FAILS** at chunk_1 (kernel type mismatch) | logs/P0c_NegControl1.out |
 
 - **Risk R3 (q = 179 Newton amplitude brackets, 11,457-bit `oneQ`) is NOT a cost problem:** the two point
-  evaluations of the certificate (2 × ~180 terms) project to well under one minute of kernel time against the
+  evaluations of the certificate (2 × ~180 terms) project far below the
   2-hour K-3 ceiling. Fallback σ's (153/164, 14/15) are not needed for time.
 - **One real finding for track V's generator:** with Arda's default `nfuel = 64` the Newton root loop does NOT
   converge for the small terms at q = 179 (15 of 179 terms fall back to the sound-but-useless bracket
@@ -96,7 +88,7 @@ then 1 step, both by `decide +kernel`, then `OValid` (`decide +kernel`), `valid6
   `F_no_euler_product`, `F_differentiableOn`, `F_residue_one`, `F_functional_equation` (20^{s/2} Γℝ(s) Γℝ(s+1),
   s ∉ ℤ), `zetaCoeff_spec`, `zetaLikeNoEP_zeta`, `zetaLikeNoEP_F`, `barrier`.
 - Compile at the pin: exit 0, **22 `declaration uses 'sorry'` warnings (one per stub), no other diagnostics**
-  (logs/F0_STATEMENTS.out md5 6af078fa3e04a3fcce4a24cd21b163ee; 26 s). Not built into lean/.lake (no olean written).
+  (logs/F0_STATEMENTS.out md5 6af078fa3e04a3fcce4a24cd21b163ee). Not built into lean/.lake (no olean written).
 - lean/F0_NOTES.md, md5 **ff09a46bc9593ad2969c05229994b064**: one explanation per statement, the Mathlib names
   (grep-checked at d13f23b) each proof will use, the s ∉ ℤ guard and the Γℝ junk values, the b 0 = 0 point, the
   shape check of the FE, the "refutes / does not refute" summary, and five points for bb.
@@ -106,20 +98,20 @@ then 1 step, both by `decide +kernel`, then `OValid` (`decide +kernel`), `valid6
 
 ## Kill-condition signals
 
-- **K-3 (kernel time > 2 h at every fallback σ): NO signal** — 180 terms at σ = 167/179 cost ≈ 0.2 s of kernel work.
+- **K-3 (kernel time > 2 h at every fallback σ): NO signal** — 180 terms at σ = 167/179 are far below it.
 - **K-4 (`ZetaLikeNoEP` cannot admit ζ): NO signal** — the class statement elaborates, and its four fields have
   named Mathlib routes for ζ (F0_NOTES §5); bb's b 0 = 0 witness correction is built in. Provability is still to be
   shown in track X; this gate only certifies the statement.
 - K-1/K-2/K-5: not exercised at this gate (K-5 is DH-only and DH is deferred).
 
-## Files (all under dhz1/, md5 by `md5 -q`)
+## Files (all under dhz1/)
 
 | file | md5 | what |
 |---|---|---|
 | lean/F0_STATEMENTS.lean | ded2981d53857946613e0b266c85764e | F0 statements (22 sorry stubs), not in the tree |
 | lean/F0_NOTES.md | ff09a46bc9593ad2969c05229994b064 | the explanations for bb |
 | lean/VENDORED.json | add31b21e5f4b1467f6a9b5eb98238f8 | 18 md5s, the one diff, build record |
-| lean/bin/dhzlean.sh | da8ab43ac59099ffaf82850281539068 | one-slot plain-lean wrapper (boclean.sh copy) |
+| lean/bin/dhzlean.sh | da8ab43ac59099ffaf82850281539068 | plain-lean wrapper |
 | lean/bin/vendor.sh / build_vendored.sh | 1abbb4ec193d547c0c4393de901a1013 / de3115b64c02b5808205765d0416f37e | vendoring and build scripts |
 | lean/P0/ContractionZero.lean | 82ad11086644a13266f9e82f0f837f8a | P0-a (= probe) |
 | lean/P0/P0b_Axioms.lean | 7a2ca93098d58d70016d93c42ec556c1 | cached `#print axioms` on the island's targets |
@@ -132,6 +124,6 @@ then 1 step, both by `decide +kernel`, then `OValid` (`decide +kernel`), `valid6
 | logs/P0c_Eval180.out / P0c_Eval1000.out | a63974e99cd9ea5622ce6eb1ccb3a7c0 (both; same one-line output) | P0-c axioms |
 | logs/P0c_NegControl.out / P0c_NegControl1.out | ba658418cacb579d68513df491747ee1 / 20fb107a5d4371918f8e97ca5964c93d | refusals |
 | logs/F0_STATEMENTS.out | 6af078fa3e04a3fcce4a24cd21b163ee | 22 sorry warnings, nothing else |
-| logs/*.time | – | `/usr/bin/time -p` records |
+| [internal operating detail omitted from this copy] |
 
 Next (not started, awaiting bb's F0 review and the lead): tracks A ∥ G, then B ∥ V, Z, X, per scope §6.

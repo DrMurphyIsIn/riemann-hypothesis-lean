@@ -94,7 +94,7 @@ here excludes any zero of ζ. conjecture1_proved = False.
 
 The proposed record sentence is fit after R-1. Its "a bound at norm ≍ genus⁴" should read "bounds at every norm ≥ genus⁴".
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO 33cfbdd6 (pre-edit copy MEMO_c6b223ba.md verified); PASS
 

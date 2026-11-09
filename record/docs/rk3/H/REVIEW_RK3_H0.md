@@ -123,7 +123,7 @@ that the law/ceil code was unchanged by the later post and dh edits (h0_run.py m
 
 The proposed record sentence (§9) is fine as written: it does not use the §8 claim.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO rev 2 aaec161f (pre-edit copy MEMO_3dc97b9a.md verified); PASS
 

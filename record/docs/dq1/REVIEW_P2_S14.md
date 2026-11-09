@@ -1,6 +1,6 @@
 # REVIEW_P2_S14: bb's delta review of P2 §13.1 and §14 (the X = 10⁷ window certificate at 10¹³, and the Arb M3-iso exclusion)
 
-2026-11-01. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. I re-ran one copy of `c13_m3_arb.py` (1 s) in
+2026-11-01. **AI review by bb, NOT an operator read-back.** No Lean or lake was run. I re-ran one copy of `c13_m3_arb.py` in
 bb's scratch directory (p2b/) and checked the ledger with exact Fractions. No P2 file was written.
 
 **Object.**

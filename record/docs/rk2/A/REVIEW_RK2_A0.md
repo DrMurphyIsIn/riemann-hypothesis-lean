@@ -101,7 +101,7 @@ by float sampling. A revised memo with AMEND2 ce50687a (F_t) is announced; this 
 - FC4's planted object is the formal R_K − 2C(0)², not the F_t Epstein counterfeit of KT-RK2 item 5. That is fine for 4faf0c5c (it
   was registered before K-2). AMEND2's F_t run is the item-5 test, and bb will check it in the delta.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Delta (2026-11-06): MEMO rev 2 47ce3a25 (pre-edit copy MEMO_4faf0c5c.md verified) + PREREG_AMEND2 ce50687a; PASS for the additions; R-1 to R-3 still OPEN
 
@@ -134,7 +134,7 @@ AI review by bb, NOT an operator read-back. Nothing leaves the team without the 
   - **R-3:** Corollary O′'s ramified-prime caveat (the Ankeny content needs D with no small prime factor).
   - Plus the PREREG_LOG FC4/AMEND1 wording.
 - **Verdict for rev 2:** PASS on the additions. The maths and numbers are unchanged from rev 1 (PASS, CONFIRMED). A rev 3 with R-1 to R-3
-  is required before any record entry goes to the user.
+  is required before any record entry.
 
 AI review by bb, NOT an operator read-back.
 
@@ -161,6 +161,6 @@ AI review by bb, NOT an operator read-back.
   - Gate NO: no exclusion.
   - Early stop (b) holds relative to Theorem D.
   - Theorem O is a class ceiling (the first half of early stop (a)); the circular half is not claimed.
-  - The record entry (CORE "Two scales" sentence, §9 of the memo) is FIT to go to the user as worded in 8195263e.
+  - The record entry (CORE "Two scales" sentence, §9 of the memo) is FIT as worded in 8195263e.
 
 AI review by bb, NOT an operator read-back.

@@ -78,8 +78,8 @@ vendored Sieve/Mu.lean with split exponent weight 2 and ramified exponent ≤ 1:
   - else take h exactly by S1 (exact) and record (n, h) when h ≤ N.
 - **Cost:**
   - **S1 exact.** a ≤ √(n/3) < 81,240, so a smallest-prime-factor table to 81,240 and χ(p) for the about 8,000 primes
-    p ≤ 81,240 per D give ρ(a) multiplicatively. That is about 0.5 ms per D (ESTIMATE).
-  - **Overall.** About 5·10⁷ D need it, about 7 core-h; the S2 tests cost about 10 core-h.
+    p ≤ 81,240 per D give ρ(a) multiplicatively.
+  - **Overall.** About 5·10⁷ D need it.
 - **Second method.** PARI qfbclassno over every fundamental D, already RUNNING (p2/run_list.py d1d7fc20, 14
   workers). The two lists must be identical. Also:
   - the fundamental count must be 6,018,478,352 (Jaswal :247);

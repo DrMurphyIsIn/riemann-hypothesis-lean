@@ -11,7 +11,7 @@ step by step earlier (certify_p27 `1ef9b3eb` = Jaswal's Prop. 2.7 chain), range 
 h(D) ≥ 3562 > 3500 for every fundamental D with |D| ≥ e^35.0131.
 
 It rests on these CITED inputs, and nothing else:
-- (K), Kimura's Thm 1, second part, "Lean-checked according to its author" (R1; the replay is deferred to the user);
+- (K), Kimura's Thm 1, second part, "Lean-checked according to its author" (R1; not replayed here);
 - the classical representation count Σ_j r_{Q_j}(n) = w·a(n), for fundamental D < −4 (Dirichlet; Landau);
 - Poisson summation for positive definite binary forms.
 
@@ -58,5 +58,5 @@ They agree to |diff| ≤ 3·10⁻²⁹ in all 15 cases. At s = 0.7 and 0.95, Λ 
 
 ## Formalization
 
-The stronger option, a Lean proof of steps 1–4 via HCN/Epstein, remains open and is the user's call. It is not needed
+The stronger option, a Lean proof of steps 1–4 via HCN/Epstein, remains open. It is not needed
 for the plan's footing.

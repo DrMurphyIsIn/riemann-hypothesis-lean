@@ -87,8 +87,7 @@ load-bearing). Symbols: ℓ := log|D| (D < 0 fundamental), V_L = C_c^∞(−L, L
      - Certification REFUSES it at the Euler-product input: 36 class-C violations on n ≤ 100, e.g. c_t(6) = 0.526 ≠ 0.
      - Detection FIRES: R_{F_t}(g_η) = −241.8 and −105.3 at 1.001·L_det^F (Arb).
    - Validation V1: the position-space archimedean formula agrees with the frequency side to 3e−7 (COMPUTED).
-7. **Cost.** All Arb runs together took under 6 CPU-min (a0_law 25 s, a0_det about 40 s, a0_fc4 about 12 s wall on 3 workers, a0_ft about 2 min,
-   a0_fc3 about 30 s), far inside the 6 CPU-h budget. Outputs total 200 KB. No process is left running.
+7. **Cost.** All Arb runs stayed far inside the registered budget.
 
 ---
 
@@ -485,10 +484,10 @@ scale (log|D|)² |
 | 4 Detection proved | CONDITIONAL (bb K-3). W1C Theorem A is quoted verbatim as printed, "ηL ≥ max{ 2, ½ log(4.69·log(γ₀/2π) + 33) }" (W1C :10–12). The valid outward-rounded form is 4.7/33.1 (REVIEW_W1C :37–44). Theorem D re-derives its own height-0 constants and uses no W1C closed constant. Proved at height 0 with explicit constants: Theorem D under (Iso_K); D′ with the named count and the threshold h₀ ≈ 3–8 ℓ for η ≥ 0.45. The far field below h₀ is a HYPOTHESIS, not proved |
 | 5 Calibration | §7: closure (i)–(v) by hypotheses; minimal pair: both laws fail EP5 at the prime side; planted zero refused (FC4); bb's F_t counterfeit refused by certification at the Euler-product input, with detection firing (§6.6); Beurling/BDR outside C |
 | 6 Known limits | §8: consistent with Deuring–Heilbronn, Siegel and CI |
-| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK2_A0 da87f008. Nothing leaves the team without the user's word. |
+| 7 Governance | bb: PASS (CONFIRMED), REVIEW_RK2_A0 da87f008. |
 
 Gate (exclusion): **NO**. Record entry proposed: QUANTIFIED GAP (Theorem G) plus the class ceiling (Theorem O), for a CORE
-"Two scales" sentence on the user's word. Proposed text, for the lead, not applied:
+"Two scales" sentence. Proposed text, for the lead, not applied:
 
 > RK-2 A0: a D-uniform certification of R_K (class C, no χ-cancellation) reaches e^L ≈ log|D|/3, and no class-uniform law passes
 > e^L ≈ log|D| (all-inert / all-split counterfeits, pole-limited). Theorem D's sufficient height-0 detector of a real zero of
@@ -557,4 +556,4 @@ Gate (exclusion): **NO**. Record entry proposed: QUANTIFIED GAP (Theorem G) plus
   (unedited).
 - **F_t run:** a0_ft.py 5b586f4d → a0_ft.out 2581a0b0, a0_ft.json c9c473d0.
 - **Pre-edit memo:** MEMO_4faf0c5c.md.
-- **Environment:** python-flint 0.9.0 ([local venv]), prec 192–256, BLAS threads 1, at most 3 workers. Disk: 200 KB.
+- **Environment:** python-flint 0.9.0 ([local venv]), prec 192–256.

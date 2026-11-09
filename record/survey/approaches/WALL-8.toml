@@ -53,30 +53,30 @@ source = "wall8/gates/gate0.md Verdict item 3"
 
 [[evidence]]
 path = "wall8/A/finite_rank.md"
-md5_published = "92df9a32aafd8b1d30962d1307819cfb"
+md5_published = "74e1d89c184512a45a0c460f5836e4ef"
 md5_original = "f5b9ddab00ed7a07527b8d1ecbe0d351"
 
 [[evidence]]
 path = "wall8/B/divisor_positivity.md"
-md5_published = "29d69b2d585a9d935f1376a03b8f5638"
+md5_published = "599b491d46261c7823056c54a0db16c9"
 md5_original = "f5b966e55adca450e425804a71fec204"
 
 [[evidence]]
 path = "wall8/PLAN.md"
-md5_published = "3e483d754bf4aaa63a7a7e30c0f3df66"
+md5_published = "473f96ccad512f4adbce39d599af2aa4"
 md5_original = "c88569423c6bae570cb85cfd388533a8"
 
 [[evidence]]
 path = "wall8/S/siegel_first.md"
-md5_published = "7095ef539452c877f97cedb51708ea5e"
+md5_published = "f3be9b80bf44808904f6b00853fffc15"
 md5_original = "8ad49221315dcf1f9a7bafa51247b740"
 
 [[evidence]]
 path = "wall8/T/pp_check.md"
-md5_published = "30530fca604fc7f9e03bf803df1bb1cb"
+md5_published = "5282f22b4255b6ea4e9d8e5ad391698f"
 md5_original = "90fc728b0e991fd3b10b806fb3eab0ef"
 
 [[evidence]]
 path = "wall8/gates/gate0.md"
-md5_published = "b87710c6938fe375b8051393664ed93a"
+md5_published = "806ae336a4a03240ceedfbe41756d0eb"
 md5_original = "c4d54427a229b343c4e7f3ea82ea1b96"

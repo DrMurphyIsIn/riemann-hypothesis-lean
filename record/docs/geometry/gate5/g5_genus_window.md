@@ -164,14 +164,14 @@ staircase of §5.
 
 ## Reproduce
 
-Run in `gate5/genus` with `[local engine dir]/venv/bin/python` (BLAS threads pinned to 1):
+Run in `gate5/genus`:
 
-* `wtrace.py` (about 3 s)
-* `wtrace_ff.py` (about 6 s)
+* `wtrace.py`
+* `wtrace_ff.py`
 * `tate_rr.py`
 * `ff_genus.py`
 * `arch_index.py`
-* `arch_jumps.py` (about 15 min)
+* `arch_jumps.py`
 * `nk_index.py`
 
 Outputs go to `out/`. No Lean, no repository edits, and [local path] auditor's tree is untouched.

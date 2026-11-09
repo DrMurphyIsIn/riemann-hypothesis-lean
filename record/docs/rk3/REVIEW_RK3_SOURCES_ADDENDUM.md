@@ -33,4 +33,4 @@ accepted on the agents' word. conjecture1_proved = False.
 
 - DH-1 to DH-6 and the gate's "≤ 0.05, vacuous for q ≤ 3.4·10⁶" hold under BGTZ's B = 100, as cited.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.

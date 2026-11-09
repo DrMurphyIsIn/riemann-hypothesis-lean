@@ -1,6 +1,6 @@
 # ORTH-1 track "convex": geodesic convexity as a sign source. MEMO (2026-11-05)
 
-Agent orth1-convex (Fable). RULES.md 21e04f36, PLAN.md 653a920c, lead's gate PREREG_LEAD.md dbf545c6 bind. Own
+Agent orth1-convex. RULES.md 21e04f36, PLAN.md 653a920c, lead's gate PREREG_LEAD.md dbf545c6 bind. Own
 pre-registration PREREG.md 45bfad6b (written before any computation; unchanged). Script tc1.py ed86cbd3, output tc1.out
 6fe00940 (python-flint Arb, 512 bits, record engine weil_arb.py read-only). conjecture1_proved = False. Not RH progress.
 Rev. 2 (2026-11-05): bb REVIEW_ORTH1_CONVEX.md 582da725 C-1, C-2 and the section 1.6 nit applied; pre-edit copy MEMO_ae5e4a3a.md.
@@ -37,7 +37,7 @@ invariant jump structures on the dilation line (Lemma C5), and early stop (b) fo
 definition). Theorem C6 is the generic N1 equivalence (any PSD form is a Gram form) and closes nothing by itself (bb C-1). A
 convexity source on a non-LSV space whose convexity theorem itself carries Euler-product data (a curvature bound that is a theorem
 about a prime-built space, not free) is OPEN: no candidate is known or proposed. Verdict under KT-ORTH1 (v2 scoring in
-VERDICT_V2.md): NO. Cost: < 1 CPU-minute.
+VERDICT_V2.md): NO.
 
 ## 1. The N1 gate
 
@@ -254,4 +254,4 @@ OPEN, no candidate. (v2 scoring, items 0-8: VERDICT_V2.md.)
 MEMO.md (this, rev. 3), PREREG.md 45bfad6b, PREREG_LEAD.md dbf545c6 (lead's), tc1.py ed86cbd3, tc1.out 6fe00940,
 VERDICT_V2.md (the v2 item scoring; supersedes MEMO_ADDENDUM.md 75edeb87, kept as MEMO_ADDENDUM_75edeb87.md and marked
 superseded), pre-edit copies MEMO_ae5e4a3a.md, MEMO_48b4e932.md, VERDICT_V2_adfcaaef.md, VERDICT_V2_48ccf0ea.md. bb reviews:
-orth1/REVIEW_ORTH1_CONVEX.md (582da725 first pass; 2528437c delta). No other directory written. No subagents. No git.
+orth1/REVIEW_ORTH1_CONVEX.md (582da725 first pass; 2528437c delta).

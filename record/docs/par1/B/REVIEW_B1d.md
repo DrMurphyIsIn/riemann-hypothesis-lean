@@ -64,7 +64,7 @@ The memo's own small-l step shows the same problem. Its "total weight O(x log lo
     (≪ x/z).
   - Then the twin satisfies the PDW-type estimate with main term x/φ(q) at level x^{1/2}(log x)^{−B}, which is 𝒮_{1/2}. It still has
     zero mass on primes, so it keeps the wrong parity.
-  - **Alternative (a KT change, the user's decision):** redefine 𝒮_θ's main term as the comb's own coprime mass divided by φ(q). bb
+  - **Alternative (a KT change):** redefine 𝒮_θ's main term as the comb's own coprime mass divided by φ(q). bb
     does not recommend it, because roughness is the natural sieve condition and the KT is in force.
 - **D2. Status line.** Replace "enough for B3 to state 𝒮-premise arguments with this twin" with: "B3 may state 𝒮-premise arguments,
   which need no twin. The (Λ⋆Λ)/log twin is not in 𝒮_{1/2} as defined (REVIEW_B1d). No twin calibration until a rough, normalized twin's

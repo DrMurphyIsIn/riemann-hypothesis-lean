@@ -1,6 +1,6 @@
 # WALL-6 / Q1: the quasicrystal dictionary for the calibration fakes
 
-2026-10-15. Track Q1 of WALL-6 (lead: session e4; auditor: bb, through the lead). All AI work, by one
+2026-10-15. Track Q1 of WALL-6 (lead; auditor: bb, through the lead). All AI work, by one
 agent, same-session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.**
 
 Labels: PROVED (argued here, elementary or standard, with the argument given); COMPUTED (script named); ARB (from the
@@ -15,7 +15,7 @@ Not read here, and left to track Q2 so as not to duplicate it: Meyer's own paper
 quasicrystals with unit masses*, Alon–Cohen–Vinzant and Alon–Kummer–Kurasov–Vinzant, and Dyson's *Birds and Frogs*.
 Anything I say about them is FROM MEMORY or CITED-SECOND (through Kurasov–Sarnak).
 
-Script: `q1_dictionary.py` → `out/q1_dictionary.txt` (about 30 s, one process, BLAS pinned; it uses the harness read-only).
+Script: `q1_dictionary.py` → `out/q1_dictionary.txt` (it uses the harness read-only).
 
 ---
 
@@ -627,8 +627,8 @@ satisfies only under RH, and (i) for every structural property. **NO.**
 
 ```sh
 cd wall6/Q1
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-python3 q1_dictionary.py > out/q1_dictionary.txt    # ~30 s; harness read-only; numpy + mpmath
+[internal operating detail omitted from this copy]
+python3 q1_dictionary.py > out/q1_dictionary.txt    # harness read-only; numpy + mpmath
 ```
 
 No Lean, no git. No harness, Telperion or fake-library file was modified; the fake library was only read, from branch

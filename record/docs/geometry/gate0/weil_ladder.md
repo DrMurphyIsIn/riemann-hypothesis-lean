@@ -106,12 +106,12 @@ Curves: `gate0/weil_ladder/lambda_min_vs_L.png` and `decomposition_at_minimiser.
 ## Reproduce
 
 ```
-cd gate0/weil_ladder; PY=[local engine dir]/venv/bin/python
+cd gate0/weil_ladder; PY=python
 $PY t_validate.py 256; $PY t_explicit.py; $PY t_f64.py        # validation
 $PY dh_zeros.py 230; $PY hp_zeros.py                          # DH zeros, zeta zeros to 38 digits
-NZ=300 $PY run_zeta.py <L> 768                                # grid, per L (about 2 min)
+NZ=300 $PY run_zeta.py <L> 768                                # grid, per L
 $PY run_dh.py grid <L>; $PY run_dh.py scan <K> <gamma>; $PY run_dh.py big <L>
 $PY run_fine.py 48 leg; $PY run_fine0.py; python3 analyze.py  # fine scans, fits, plots
 ```
 
-No lake was run; nothing outside `gate0/` was modified.
+[internal operating detail omitted from this copy]

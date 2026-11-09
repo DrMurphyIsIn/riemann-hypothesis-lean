@@ -3,9 +3,7 @@
 2026-11-03. **AI review by bb, NOT an operator read-back.**
 - **Access:** unauthenticated public reads only: Zenodo REST, the downloads, doi.org, the Crossref REST API, Numdam item pages and
   `git ls-remote`.
-- **Local git:** read-only `git archive` / `show` / `diff` on [local path], with **absolute** output paths into the scratch directory
-  (pubrec201/). `git status --porcelain` is empty afterwards.
-- **Writes:** no team file other than this one was written.
+- [internal operating detail omitted from this copy]
 
 ## Verdict: PASS. v2.0.1 is v2.0.0 plus reference corrections only, and the public record is exactly the tag
 

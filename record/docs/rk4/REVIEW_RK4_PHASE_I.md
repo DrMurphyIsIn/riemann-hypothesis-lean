@@ -67,7 +67,7 @@ So "(Iso) ⇒ the target has 1 − β ≫ 1/log log γ" is the classical de la V
   candidate only if it beats those consequences."
 - Both STOPs then resolve mechanically.
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.
 
 ## Part 2: the audit of M0 rev 1 (7d28c576) and N rev 1 (43576acc; bb read an intermediate save a949c021 nine seconds earlier, which differs by 16 bytes in §10; the full diff from the pre-edit copy MEMO_f171aa45.md, 47 lines, was re-read). Both PASS
 

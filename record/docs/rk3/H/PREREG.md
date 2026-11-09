@@ -113,5 +113,4 @@ sign (they never supply it), so the construction is not a prime-derived sign and
 
 ## 5. Budget
 
-Under 1 CPU-h predicted (Λ̄ recompute ~1 min; ρ(L) sums ≤ ~3·10⁶ Arb terms; FC-2 1149 rows; FC-ζ 96 cells), ≤ 4 workers,
-outputs ≤ 2 MB. Sources (alphaXiv/arXiv) read after this file is hashed; reading decides nothing by itself.
+Under 1 CPU-h predicted (Λ̄ recompute ~1 min; ρ(L) sums ≤ ~3·10⁶ Arb terms; FC-2 1149 rows; FC-ζ 96 cells). Sources (alphaXiv/arXiv) read after this file is hashed; reading decides nothing by itself.

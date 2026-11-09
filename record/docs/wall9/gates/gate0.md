@@ -144,8 +144,7 @@ test the one serious modern claim on the necessary intermediate target of every 
 ## Hand-offs
 - To the Riemann researcher: KT-Z1 and KT-F1 for numbering, in closure order (KT62, KT63); the Zhang status paragraph as
   a dated record (Tao 2022; NSR 2025).
-- To the user: whether the unread parts (§§7–17, Appendices A–B) warrant a second audit pass; not started without your
-  word.
+- [internal operating detail omitted from this copy]
 
 ## Dated addendum (2026-10-16): follow-up tracks approved by the user (2026-10-15): a second audit pass for Zhang, and the two held-back items
 
@@ -163,7 +162,7 @@ This addendum adds records; it changes nothing above. Plan: wall9/PLAN.md "Follo
   κ4 is undefined in the text), (2.32) fails for every ι (minimum 0.0249 > 0.001); with the tabulated value and the
   0.504 → 0.5 prefactor correction it holds (0.00068). Independently replicated by bb's agents from page images. (18.2) is a
   located ERROR at l.5795, repairable on its own. This supersedes the Z verdict line above ("gap not located within scope"),
-  which described the first pass. Nothing goes to the author or is posted without the user's word.
+  which described the first pass.
   [Dated note 2026-10-17: the revision-5 pointer in this bullet is dated history. The current version of record of the Z
   track is the merged memo revision 6, md5 ba3aca9d21e9253b1b72c3996cd2f9af (976 lines), with chain revision 6, md5
   309ac64bbd53373cfc1d3a96ec23d183 (172 lines), RECORDED by bb in REVIEW_Z2.md §9 (file md5 e9770f9b…). The outcome label

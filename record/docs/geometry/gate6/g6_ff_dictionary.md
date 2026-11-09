@@ -238,10 +238,10 @@ analogue (exp1 §7; g5 genus memo).
 
 ## Reproduce
 
-Run with `[local engine dir]/venv/bin/python` in `gate6/ffdict/`, BLAS pinned to one thread:
+Run in `gate6/ffdict/`:
 
 ```
 curves6.py; t1_ns.py; t2_cs.py; t3_debranges.py; t4_window.py
 ```
 
-Each step takes under 20 s. No Lean, no repository edits, nothing in `[local path] auditor's tree` touched.
+No Lean.

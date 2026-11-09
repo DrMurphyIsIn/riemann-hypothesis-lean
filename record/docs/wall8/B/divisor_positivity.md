@@ -1,7 +1,6 @@
 # WALL-8 / B: positivity control of a relative divisor. Aramata–Brauer, Heilbronn characters, and the Beurling question
 
-2026-10-15. Track B of WALL-8 (round lead: Research Partner [session ref]; auditor at closure: bb). One agent (Fable 5.1,
-session 016MHXfy), same-session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.**
+2026-10-15. Track B of WALL-8 (round lead: Research Partner [session ref]; auditor at closure: bb). One agent (session [session ref]), same-session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.**
 Revision 1: bb's binding note B1–B3 applied (§2.1′, §3.6, §4.1); pre-edit copy `out/divisor_positivity_pre_bbnote.md`,
 md5 769c8398db551480aba4bea557e9da4a. Revision 2: bb's nits B-N1–B-N6 ([auditor's tree]/review_wall8/REVIEW_B.md,
 PASS on 769c8398 and 5e8e787a) applied; pre-edit copy `out/divisor_positivity_pre_bbnits.md`, md5

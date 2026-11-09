@@ -86,5 +86,5 @@ P2 fails with P1 holding. It is VOID (pipeline error) if T1 fails.
 
 ## 5. Cost plan
 
-gp 2.17.4, single process, ≤ 1 CPU-h expected (resultants of degree ≤ 169 × 121 with large integer coefficients; the torsion pair
+gp 2.17.4, ≤ 1 CPU-h expected (resultants of degree ≤ 169 × 121 with large integer coefficients; the torsion pair
 (11, 21) is 60 × 192). Outputs: out/nontorsion_resultants.txt, out/torsion_control.txt, out/check_predictions.txt (python).

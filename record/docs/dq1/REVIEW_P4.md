@@ -225,8 +225,8 @@ R ≺ T^{2−8σ−τ} + T^{2−1/k−(10−6/k)σ−((k−1)/2k)τ} + T^{1−(2
 
 ## 11. Process
 
-- P4 disclosed two read-only `git log -1` runs (research-main and the expdb clone). Nothing was written.
-- The expdb clone was only read. L0's earlier sandboxed run of expdb code is L0's own, already disclosed.
+- [internal operating detail omitted from this copy]
+- The expdb clone was only read. L0's earlier run of expdb code is L0's own, already disclosed.
 - No action is needed from bb.
 
 **Not checked by bb:**

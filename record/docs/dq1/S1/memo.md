@@ -138,7 +138,7 @@ here, elementary), COMPUTED (mpmath float, non-certified; scripts in `S1/scripts
 
 ---
 
-## 2. Computations (COMPUTED; mpmath, single thread, float, non-certified)
+## 2. Computations (COMPUTED; mpmath, float, non-certified)
 
 Scripts and outputs are in `dq1/S1/scripts/`: s1_moments.py/.out, s1_weng_toy.py/.out, s1_weng_sweep.py/.out,
 s1_weng_sweep2.py/.out and s1_dh_coshflow.py/.out. No external code was run.
@@ -592,7 +592,7 @@ Lemma F. The edge (0,t) is the de Bruijn–Newman region.
 **Why the fakes fail it.** At h = 0 the region is the dBN region (EP5: Λ > 0.26; DH: its own Λ_DH). At t = 0 it is the strip (DH:
 h_c ≈ 0.295, certified above).
 
-**Next concrete step.** With the Arb winding counts that are already working (1–17 s per box):
+**Next concrete step.** With the Arb winding counts that are already working:
 - map the certified boundary of {(h,t) : A_h(H_t) has no off-line zero near DH's ρ₀ = 0.8085 + 85.70i} on a grid;
 - do the same for planted pairs in ξ;
 - test whether the boundary curve satisfies a law such as h² + c·t = D² (a guess, from the quadratic model: heat adds −2t to the
@@ -639,7 +639,7 @@ or the Polymath15 effective approximation. That is a half-day build, not done in
 
 Status of C1's homotopy (R1.1): open, with a clean calibration and a named level-2 obstruction (S(x) unbounded).
 
-## Telperion statement layer (for the lead: leanlock build + Comparator; nothing here was built)
+## Telperion statement layer (for the lead's build and Comparator check; nothing here was built)
 
 ```lean
 import Mathlib
@@ -1125,9 +1125,9 @@ Labels in the Outcome column:
 | §G.2 | First ζ collision | Direct scan 1500 → 10⁴ (grid 0.05), plus a Lehmer-pair fine check | FLOAT: none on (0, 10⁴] (≈ 10,100 zeros); the Lehmer pair at 7005 is a harmless positive bump (+0.0045) | Pólya–Rosser scan (§G.7) |
 | §G.3–4 | Calibration of ER | Certified collision boxes, Newton excursion tracking on DH and EP5; χ₅ control | CERT (Bessel-K ξ*, no heuristic tail): DH 0→1 on t ∈ (0.80, 0.85], EP5 0→1 on (0.68, 0.72]; FLOAT tracking: every departure (DH 1, EP5 7) lands on a fake's off-line zero and never returns; ledger balances (54 − 39 = 2·7 + 1); χ₅ P = M = 0 | — |
 | §G.5 | (c): is ER weaker than RH? | Variant hierarchy | ER-global ⇔ RH (PROVED under CH; F7). ER-density ⇔ "100% on the line" (weaker, open). ER-local is stronger than RH. ER-vacuous is eventually false (O1.2) | a pairing mechanism (open) |
-| §G.7 | First ζ excursion beyond 10⁴ | Pólya–Rosser rule (Z at ξ*-zeros plus quartiles; count-type events only) | FLOAT: no count-type event on [10⁴, 15620.8] ∪ [19000, 23143.8] (12,163 ξ*-intervals); N_Ξ − N_ξ* ∈ [0, 1]; gap [15620.8, 19000] not scanned (one 30-min job, 2 cores) | scan the gap, then beyond 2.3·10⁴ (≈ 0.3 s per zero) |
+| §G.7 | First ζ excursion beyond 10⁴ | Pólya–Rosser rule (Z at ξ*-zeros plus quartiles; count-type events only) | FLOAT: no count-type event on [10⁴, 15620.8] ∪ [19000, 23143.8] (12,163 ξ*-intervals); N_Ξ − N_ξ* ∈ [0, 1]; gap [15620.8, 19000] not scanned | scan the gap, then beyond 2.3·10⁴ |
 
-## F.2 Telperion statement layer, consolidated (for the lead: leanlock build + Comparator; nothing here was built)
+## F.2 Telperion statement layer, consolidated (for the lead's build and Comparator check; nothing here was built)
 
 - **Emitted by Telperion `prove`** (pure-Python, from research-main 49f930b):
   - `LagariasShiftFactor.lagariasshiftfactor`, which states 0 ≤ 4*p*q;
@@ -1229,21 +1229,20 @@ theorem homotopy_double_zero_iff (f g : ℝ → ℝ) (x t f' g' : ℝ) (ht : 0 <
 with return time and maximal |Im| controlled by local data of ρ." It must fail for DH (DH's pair does not return). It is the
 bookkeeping form of R1.3.
 
-**Concrete next step and cost.**
+**Concrete next step.**
 1. **Find the first ζ collision.** Extend the ρ scan, `s1_polya_homotopy_hi.py` with grid 0.02, from 1500 upward.
-   - Measured cost is ≈ 6–8 ms per grid point, i.e. ≈ 0.35 s per unit height at height ~10³. Height 10⁴ therefore costs ≈ 60–70
-     CPU-minutes: three or four 30-minute jobs on 1–2 cores.
+   - [internal operating detail omitted from this copy]
    - Predicted location (HEURISTIC): the first height where |N_Ξ − N_ξ*| exceeds 1. Up to 1500 it stays in [−1, 1].
 2. **Certify it.**
    - Count zeros with an Arb winding box on H_t just above t_c. Build ξ* by `acb.integral` of Φ*·cos, with the integrand scaled as in
      `s1_arb_heat.py` to avoid the absolute-tolerance trap; Ξ via the flint series.
-   - Cost ≈ 1–5 min per box (the measured heat-integral counts took 1–7 min each).
+   - [internal operating detail omitted from this copy]
 3. **Track the excursion.** Newton continuation of the departing pair over t ∈ (t_c, 1], recording the return time t_r, max |Im| and
-   the local ρ data. Cost < 5 min per excursion (as in `s1_two_param.py`).
+   the local ρ data (as in `s1_two_param.py`).
 4. **Calibrate.** Run the same bookkeeping on DH at x = 85.68 (expected: no return), on EP5's off-line zero at 29.98, and on χ₅ (any
    excursion must return).
 
-**Total:** ≈ 2–3 CPU-hours across ≤ 30-minute jobs. Python and mpmath with flint only; no Lean.
+Python and mpmath with flint only; no Lean.
 
 ## F.4 Files
 
@@ -1253,8 +1252,8 @@ bookkeeping form of R1.3.
   - s1_arb_certs, s1_arb_certs2, s1_arb_certs3, s1_cosh_converse, s1_arb_wave2;
   - s1_polya_homotopy, s1_polya_homotopy_hi, s1_polya_homotopy_chi5;
   - s1_two_param (_A, _B, _C, _D2), s1_arb_heat, s1_arb_heat2.
-- Telperion was used only from `[Telperion checkout]` (49f930b), with pure-Python verbs and the arb_winding library. No
-  lean or lake was run, and there were no island or mission writes.
+- Telperion (49f930b) was used with pure-Python verbs and the arb_winding library. No
+  lean or lake was run.
 
 conjecture1_proved = False.
 
@@ -1266,8 +1265,7 @@ This is a delta on the closed memo (5197f92b, which bb holds). The pre-edit copy
 conjecture1_proved = False. Nothing here is progress on RH.
 
 How the jobs were run:
-- Every job ran sequentially in the foreground with an explicit timeout, on ≤ 2 cores, with OMP/OPENBLAS/MKL threads = 1.
-- One scan chunk overran the 10-minute tool timeout and finished in the background inside the 30-minute job limit.
+- [internal operating detail omitted from this copy]
 - No lean or lake was run.
 
 Scripts and outputs: s1_g_scan.py with g_scan_01…06.out and g_scan_lehmer7005.out; s1_g_calib.py/.out; s1_g_arb.py/.out;
@@ -1417,11 +1415,12 @@ sign changes. P = M = 0, as GRH predicts.
 
 **Find ζ's first excursion.**
 - O1.2 forces one eventually. Under RH it must come in a leave/return pair.
-- The direct mpmath scan costs ≈ 0.45 s per unit height at 10⁴, so it is infeasible to 10⁶ and beyond.
+- The direct mpmath scan's cost grows linearly with the height, so it is infeasible at 10⁶ (100× the height scanned)
+  and beyond.
 - **Cheaper method (proposal): a "Pólya–Rosser rule".** Only the signs of Ξ at the zeros of ξ* (the Pólya points) and the interval
   types (−,−) / (+,+) / mixed are needed: by §G.2's corrected analysis these force the zero count per interval. So evaluate
   Riemann–Siegel Z only at Pólya points, plus an interior check only in (−,−) intervals.
-  - Cost is ≈ 1–2 Z-evaluations per zero: about 20× cheaper, i.e. roughly 10⁶ zeros in ~30 CPU-minutes with mpmath's
+  - Cost is ≈ 1–2 Z-evaluations per zero: about 20× cheaper with mpmath's
     Riemann–Siegel.
 - Then Arb-certify the first excursion with s1_g_arb.py's pipeline (with ζ's Ξ* from Bessel K), and track whether it returns before
   t = 1. RH predicts it does.
@@ -1446,10 +1445,9 @@ conjecture1_proved = False.
 
 ---
 
-## §G.7 Pólya–Rosser rule scan (one 30-minute job, 2 cores; 2026-10-31)
+## §G.7 Pólya–Rosser rule scan (2026-10-31)
 
-**Method** (`scripts/s1_polya_rosser.py`; outputs `g_rosser_A.out` and `g_rosser_B.out`; float, mpmath; BLAS/OMP threads = 1;
-self-terminating deadline 1740 s per process; two processes run as one job).
+**Method** (`scripts/s1_polya_rosser.py`; outputs `g_rosser_A.out` and `g_rosser_B.out`; float, mpmath).
 - **Pólya points.** The zeros p_n of ξ* are found by Newton on the leading Bessel phase arg[Γ(9/4 + ix/2)π^{−9/4−ix/2}] ≡ π/2 mod π,
   then a secant refinement on ξ* itself.
 - **Classifying each interval (p_n, p_{n+1}).** Take σ = sign ξ* at the midpoint and the end-signs of ρ (sign Ξ(p) = −sign Z(p),
@@ -1481,9 +1479,8 @@ self-terminating deadline 1740 s per process; two processes run as one job).
   12,200 further zeros.
 - **ζ's first excursion is not found.** It lies beyond 23,143.8, or in the gap, or it is shape-only below these heights (that kind is
   undetectable by this rule).
-- **Cost, measured:** ≈ 0.26–0.33 s per zero on one core. That is ≈ 3× cheaper than the 0.05-grid scan, not the 20× proposed in §G.6;
-  Riemann–Siegel Z costs ≈ 25 ms per call at these heights.
-- **Next (not run):** scan the gap; then continue above 2.3·10⁴ at ≈ 0.3 s per zero, i.e. about 10⁴ zeros per 30-minute core-job. Any
+- **Cost, measured:** ≈ 3× cheaper than the 0.05-grid scan, not the 20× proposed in §G.6.
+- **Next (not run):** scan the gap; then continue above 2.3·10⁴. Any
   event found is certified with `s1_g_arb.py` (ζ's ξ* via Bessel K) and tracked with `s1_g_calib.py`'s Newton continuation.
 
 ## §G.8 bb REVIEW_S1 fixes applied (pre-edit copy `scripts/memo_pre_reviewfix_36b3f573.md`)

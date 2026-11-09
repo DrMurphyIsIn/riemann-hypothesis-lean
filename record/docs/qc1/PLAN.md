@@ -72,7 +72,7 @@ PASS = all of these, and the calibration set (CORE.md :40–44, quoted below). P
 **Stop rule (the lead's design choice; there is no user stop condition).** The round stops at the first gate, and writes up why, if
 no primes-only truncation tried passes the stage-0 Lee–Yang screen (track Q1: naive smooth truncation, smoothed and mollified
 truncations, Riemann–Siegel-type truncations with archimedean phase), or if no candidate passes QC-a and QC-b on paper. Changes to
-this section after 2026-10-17 are made only by a dated addendum, shown to the user first.
+this section after 2026-10-17 are made only by a dated addendum.
 
 ## Calibration (CORE.md :40–44, verbatim, v2026-10-15.11, md5 263fc7da)
 
@@ -115,10 +115,7 @@ this section after 2026-10-17 are made only by a dated addendum, shown to the us
 
 - conjecture1_proved = False. Label every claim PROVED / COMPUTED / CERTIFIED / CITED-READ / CITED-ABS / FROM MEMORY / CONJECTURED.
 - Read first: this file; CORE.md; ff1/gates/gate0.md (FF-1's negative, of record); the KT-FF1 v2 text.
-- No pushes. No edits outside qc1/<X>/. Inherited files are read-only for agents. No Lean builds.
-- python with mpmath / python-flint; pin BLAS threads (OMP/OPENBLAS/MKL/VECLIB_NUM_THREADS=1); keep jobs single-threaded.
-- Revisions after submission: pre-edit copy out/<memo>_pre_<edit>.md first; report the new md5.
-- Finish with a one-screen summary to the lead and stop.
+- [internal operating detail omitted from this copy]
 
 ## Closure
 

@@ -25,7 +25,7 @@ So this round attacks at three places the record has not tried:
   whose limit constrains Re ρ?
 - **(C) ORTH-1 defect's open class O1.** Non-Galois-invariant archimedean weights on ℚ^ab: Theorem L's case (iii) beyond D-fam.
 
-## 1. Tracks (Fable agents; RULES.md binds; at most 3 concurrent; each reports once)
+## 1. Tracks (RULES.md binds)
 
 - **pole (FULL track).** Lead file pole/PREREG_LEAD.md.
 - **tensor (one-memo gate).** Lead file tensor/PREREG_LEAD.md.
@@ -58,11 +58,4 @@ Calibration addition (bb O-2): the full closure-rule zoo, INCLUDING BDR-deletion
 RH-false). Any construction whose positivity uses only λ ≥ 0 plus a Γ-part positivity must say how it fails there.
 Gate default: NO.
 
-## 4. Resources and stop rule
-
-- **Theory first.** Arb numerics with at most 4 workers per track; about 20 CPU-h for the round.
-- **Agents.** At most 3 concurrent, all on Fable (the user's choice).
-- **Disk guard.** Free disk is 41 GB (96% used). No Lean in this round; no output file over 50 MB; stop and report if free disk
-  falls below 40 GB (the user's threshold, 2026-11-05).
-- **At a NO close.** The lead reports and proposes the record entries for the user's word. It does not launch another sweep unless
-  the user asks.
+[internal operating detail omitted from this copy]

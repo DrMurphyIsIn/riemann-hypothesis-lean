@@ -4,7 +4,7 @@
 
 ## Inputs
 
-- **The bundle.** bbr.tar.xz, md5 65febfe2, decoded from the relay; all 9 entries of its MD5SUMS check out.
+- **The bundle.** bbr.tar.xz, md5 65febfe2; all 9 entries of its MD5SUMS check out.
 - **The generator scripts.** bb read regen.py, transform.py and addK.py in full before running them. They are pure text transforms:
   - they read the island files and write only under the output directory;
   - they make no network calls, and the only deletion is of `_tmp.lean` in that directory.
@@ -15,7 +15,7 @@
   - GenM1Approx 23f22b65
   - GenM1Parametric 99f5dfdc
 - **Build.** bb built the hand-written GenFourier, GenScale and GenTheta together with the regenerated files: plain `lean`, Mathlib
-  0493595e, Lean v4.35.0-rc3, leanlock with 1 slot (gen/build.sh dbae7db0). All 7 modules returned rc 0 with no sorry
+  0493595e, Lean v4.35.0-rc3 (gen/build.sh dbae7db0). All 7 modules returned rc 0 with no sorry
   (log/build_progress.txt c35438f4).
 
 ## Verdict: PASS

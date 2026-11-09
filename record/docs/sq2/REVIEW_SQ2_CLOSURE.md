@@ -26,6 +26,6 @@ The user approved closing SQ-2 at NO, the CORE note and KT82 (relayed by the lea
   history line is present ✓.
 - **Anchors.** The insertion adds 10 lines after :88. Every bare CORE anchor in KT_INDEX (:3, :1–37, :8–12, :8, :31–37, :65, :52–53)
   lies above :88, so none shifts ✓.
-- **Pre-edit copies** are owned by [owner]:staff ✓ (the earlier nit is resolved).
+- [internal operating detail omitted from this copy]
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

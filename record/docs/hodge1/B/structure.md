@@ -3,8 +3,7 @@
 Agent `one-prime-structure`, 2026-10-12. This is a numerical search. **Nothing here is PROVED unless an
 argument is written out next to the claim.** `conjecture1_proved = False`. Every number comes from a script in
 `B/src/`, with outputs in `B/out/`. Unless a line says otherwise, the setup is: Legendre basis P_{2k+par}(x/L)
-with N = 24 functions per sector, 60-digit mpmath, eigenvalues M-normalised (units of ||g||^2), BLAS pinned to
-one thread. The CC kernels are float64 (about 1e-12).
+with N = 24 functions per sector, 60-digit mpmath, eigenvalues M-normalised (units of ||g||^2). The CC kernels are float64 (about 1e-12).
 
 Notation (e9's, from `common.py`):
 - K = ARCH - CONST is W_inf on g*g~, with no pole terms.
@@ -276,7 +275,7 @@ L = 0.45.
 
 ## Reproduction
 
-    cd hodge1/B/src; PY=[local engine dir]/venv/bin/python
+    cd hodge1/B/src; PY=python3
     $PY anchors.py 24                      # floor 9.37e-7 @0.5, rho at 0.549 (Legendre)
     $PY spline_anchor.py 240               # lead's spline anchors -1.00000005701 / 0.999102555
     $PY cc_kernels.py                      # prolates, eps'(1+) = 22.99647568387 (ArchS10: ...387053)

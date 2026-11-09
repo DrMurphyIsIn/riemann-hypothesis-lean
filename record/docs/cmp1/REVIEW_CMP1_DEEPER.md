@@ -223,9 +223,9 @@ which is SAMPLED. Say "β = σ_d + O(e^{−π√d}), unique on the sampled monot
 
 **(a) Governance.**
 - R0 is CMP-1 group H′, under KT-CMP1, which is in force.
-- K-570 and P-v6 are CMP-2. Each needs its own plan and kill test, bb's review, and the user's approval before any build.
+- K-570 and P-v6 are CMP-2. Each needs its own plan and kill test, and bb's review, before any build.
   DEEPER §4 says so itself.
-- Lean work goes only through leanlock, within the 4-process cap.
+- [internal operating detail omitted from this copy]
 
 **(b) Pre-register the independence protocol for R0**, so that "REPRODUCED-independent" means something:
 - the derivation notes are in our own words;
@@ -246,8 +246,7 @@ which is SAMPLED. Say "β = σ_d + O(e^{−π√d}), unique on the sampled monot
 **(d) The licence.** v6.1 has no licence. Take the mathematics, with credit to twinheterodox and the commit `44c7d6fc`.
 Copy no tex, code or JSON.
 
-**(e) Disclosure.** A certified q < 570, from P-v6 or anything else, would be a new record. Nothing is posted without the
-user's word, and the user writes any comment.
+**(e) Disclosure.** A certified q < 570, from P-v6 or anything else, would be a new record.
 
 The pre-addendum review is kept as REVIEW_CMP1_DEEPER_pre_add1_20c9acf1.md.
 

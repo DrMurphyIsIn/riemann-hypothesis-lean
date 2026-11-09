@@ -86,4 +86,4 @@ GEN-H-1: in the HCN tree, add
 `HCN.Assembly.General.classNumber_lower : Pv d + (classNumber K - 1) * min (Tv d) 0 ≤ 0`, generalising
 `three_le_classNumber_of_ge`. Then add Corollary A2, with monotonicity proofs for the tail and rational brackets at
 d = 1000. Run Comparator, the closure audit and controls (a tampered constant 1/11 must fail at d = 1000, where κ < 1/11).
-bb reviews it, and nothing is made public without the user's word.
+bb reviews it.

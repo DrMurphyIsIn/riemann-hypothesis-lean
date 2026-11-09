@@ -2,10 +2,9 @@
 
 2026-11-02. **AI review by bb, NOT an operator read-back.**
 - I read F0_STATEMENTS.lean, F0_NOTES.md and P0_F0_REPORT.md to EOF and hand-checked every statement.
-- **I independently re-typechecked the statement file:** a scratch directory copy (dhzf0/), plain `lean` v4.34.1 through
-  `ARDA_LEAN_SLOTS=1 leanlock.sh`, LEAN_PATH = [local path] root and package builds, **no lake, no olean written**.
+- **I independently re-typechecked the statement file:** a scratch directory copy (dhzf0/), plain `lean` v4.34.1, LEAN_PATH = [local path] root and package builds, **no olean written**.
 - I checked z₀ and the boxes in mpmath.
-- No team file other than this one was written.
+- [internal operating detail omitted from this copy]
 
 **Objects.**
 - lean/F0_STATEMENTS.lean **ded2981d53857946613e0b266c85764e**.
@@ -15,7 +14,7 @@
 
 ## Verdict: **PASS.** The build tracks may start. Three notes go to the close (non-blocking)
 
-**bb's typecheck.** Exit 0 in 34 s. There are **exactly 22** `declaration uses sorry` warnings, at the 22 theorem lines (40–48,
+**bb's typecheck.** Exit 0. There are **exactly 22** `declaration uses sorry` warnings, at the 22 theorem lines (40–48,
 69, 74, 79, 85, 92, 98, 103, 107, 116, 146, 152, 156, 162), and **no other diagnostic**. The definitions are sorry-free. This
 matches logs/F0_STATEMENTS.out.
 
@@ -82,6 +81,6 @@ generator must set it explicitly, and control (2f) / the bb replay should confir
 fallback is sound but would silently weaken the margin.
 
 **P0 ✓ as reported:** P0-a re-run at v4.34.1 only; P0-b 18/18 with one narrow heartbeat diff (the island's first fixed-kernel
-check); P0-c ≈ 0.2 s per 180 terms, with both corruptions refused; U1–U4 honoured (no lake, v4.34.1 only).
+check); P0-c far below the K-3 ceiling at 180 terms, with both corruptions refused; U1–U4 honoured (v4.34.1 only).
 
 No RH-facing claim. conjecture1_proved = False. AI review by bb, NOT an operator read-back.

@@ -9,10 +9,10 @@ Tracks C, D and R are DEFERRED (R is stale: the record has moved twice). The ord
 **v1.1 (lead, 2026-10-26, at the user's request):** adds section 7. It gives the round an explicit downstream target (T-565:
 sigma0 < 0.8600, which would beat the released cutoff q < 565) and a new Track Q (a real-zero-free
 strip for quadratic characters only). Sections 0-6 are unchanged from v1 (pre-edit copy Q78_SCOPE_v1_86fc9125.md). Section 7
-is a PROPOSAL under the same execution gate and needs bb's review and the user's approval like the rest. v1.2-v1.5 (same day):
+is a PROPOSAL under the same execution gate and needs bb's review and approval like the rest. v1.2-v1.5 (same day):
 corrections and bb's review REVIEW_Q78_SCOPE_S7.md (c2e07e77) applied; see progress.md.
 
-Author: q78-scope-o (scoping agent for the lead). Status: a PROPOSAL, planning only; no execution before Wed 2026-10-28 16:00 ET (section 5). Nothing in this file is in force, and nothing is built,
+Author: q78-scope-o (scoping agent for the lead). Status: a PROPOSAL, planning only, under the execution gate of section 5. Nothing in this file is in force, and nothing is built,
 until bb has reviewed it and the user has approved it. The kill test in section 6 is **KT-Q78 v1 (proposed)**.
 
 Scoping only. conjecture1_proved = False. This is not RH work: a zero-free half-plane Re s > sigma0 with sigma0 > 1/2 says
@@ -35,7 +35,7 @@ Sources pinned today:
   - `.../The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex`, 3,988 lines, md5 3b401f5da164b527a48f0fb7e6a5f845.
     Cited as `paper2.tex:N`.
 - **The Lean.** `[local path]`, the replayed tree at adc7f124, read only. Cited as `DL/...`.
-- **Arda main.** A fresh detached worktree `[Arda checkout]` at origin/main af4fde897 (2026-10-22, the #766 merge).
+- **Arda main.** `[Arda checkout]` at origin/main af4fde897 (2026-10-22, the #766 merge).
 - **The programme's prior work on this exact question:**
   - `C/loss_ledger.md`, md5 09bd652403fec7911a5330dea7dae0cf, with Addenda 1 and 2;
   - `gates/gate0.md`, md5 c851adc49afe2d14aa1ec734a6fc7c87;
@@ -100,14 +100,13 @@ Read the table this way:
 
 **Recommendation: GO on a bounded round, framed honestly as a "why 7/8" bottleneck round. Build no Lean until a candidate
 exists.**
-- **Track A (memo):** first, about 2 agent-days. It also classifies the crowd's records by which constraint each relaxes.
-- **Track B (the dual-length wall and its falsifier):** the scientific core, about 3 agent-days.
-- **Track C (high-side ceiling and its LV-1 links):** literature and model only, about 1 agent-day.
-- **Track R (replay of the current external record):** optional, and the user's call.
+- **Track A (memo):** first. It also classifies the crowd's records by which constraint each relaxes.
+- **Track B (the dual-length wall and its falsifier):** the scientific core.
+- **Track C (high-side ceiling and its LV-1 links):** literature and model only.
+- **Track R (replay of the current external record):** optional.
 - **No improvement claim** until KT-Q78 passes and the user has read it back.
 - **The realistic output** is the memo, which gives a precise ceiling for every counting route and names the one input
-  that would be needed below it. It answers the question asked on Tao's thread (an Anonymous comment, 10-19). Whether it
-  is ever shared is the user's decision alone.
+  that would be needed below it. It answers the question asked on Tao's thread (an Anonymous comment, 10-19).
 
 ---
 
@@ -300,7 +299,7 @@ its own beside the vendored closure (`[local path]` at 7d10420, counted today). 
 SEXTIC_BOTTLENECK §8 on main says: "within k = 6 ... the optimum is Liu's 0.874957, a two-sided vertex ... nothing in it
 reaches 0.87". The explorer and the artifact carry the related "optimum of OpenAI's method" wording, scoped on 10-15 only to
 kappa = 3/4 (FROM MEMORY). Twenty-two verified public records now lie below 0.874957, so the honest scope is "the optimum with
-OpenAI's own lemmas". Recommendation: a dated correction note, to be decided by the user. Nothing is edited by this agent.
+OpenAI's own lemmas". Recommendation: a dated correction note. Nothing is edited by this agent.
 
 ---
 
@@ -392,7 +391,7 @@ kernel-checked record is `B_L` (Liu). Each route below names the constraint it r
 **Execution gate (the user's decision, relayed by the lead on 2026-10-23).** This round is planning only. Nothing below is
 executed before bb's review and the user's approval. Until then: no Lean or lake probes and no long numerical jobs; a few short mpmath estimates are allowed.
 
-The model scripts in `scripts/` were short grid runs of a few minutes each, made before this decision. They are not re-run.
+The model scripts in `scripts/` were short grid runs, made before this decision. They are not re-run.
 
 **First build tasks, in order, for after the gate:**
 1. **B2/E-B, the H-DUAL falsifier** (section 4.2). First pre-register the N-range, weights and fitting rule with bb, then
@@ -401,42 +400,39 @@ The model scripts in `scripts/` were short grid runs of a few minutes each, made
    name the constraint that differs.
 3. **A3, reading the leaderboard records.** Source only: no build.
 4. **B4, pricing an L2 relaxation** with a parametrised model, only if E-B says "structure".
-5. **Track R, a Comparator replay of Collet's record.** Only on the user's word. This is the first Lean use, through
-   `ARDA_LEAN_SLOTS=1 leanlock`, with `df -g /` checked first.
+5. **Track R, a Comparator replay of Collet's record.** This is the first Lean use.
 
-Every track writes only under `q78/`. Lean is not needed until a candidate exists. If a probe is needed, it runs only
-through `ARDA_LEAN_SLOTS=1 leanlock`, with `df -g /` checked first; never `lake update`, and never touch
-`[local path]`.
+Lean is not needed until a candidate exists.
 
-- **Track A, the "why 7/8" memo (about 2 agent-days; first).**
+- **Track A, the "why 7/8" memo (first).**
   - A1: a referee-quality, line-anchored account of sections 1 and 4, with every number reproduced by an exact script.
   - A2: settle the 0.86685 versus 0.8690 model disagreement at `delta0 = 1/1000`.
   - A3: read the top 5 leaderboard records (Collet #69, Gao five-step, ArviFoxy two-level, timbalud, Levy). Classify which
     constraint each relaxes, and check each against O1. Source reading only: no build, no contact, no PR or comment.
   - A4: write the dated-correction text for §2.3, as wording only.
   - Output: `A/WHY_7_8.md`, sent to bb.
-- **Track B, the dual-length wall (about 3 agent-days; the core).**
+- **Track B, the dual-length wall (the core).**
   - B1: read `paper.tex:1648-3313` (completed reflection, unmarked row energy) and `:7249-8060`. Write the exact
     reflected-dual-energy statement whose extension to `M + ell > 1` would relax L2, with its quantifiers.
   - B2: run E-B, the falsifier, under a pre-registered protocol (N-range, weights, fitting rule).
   - B3: the literature on large sieves for theta coefficients and quadratic twists of cubic Gauss sums (Heath-Brown-Patterson;
-    Dunn-Radziwill §5; DDHL; dFDH). The session's web-search budget is exhausted, so this needs a fresh session or the user.
+    Dunn-Radziwill §5; DDHL; dFDH).
   - B4: if E-B says "structure", re-run the MODEL with a parametrised L2 relaxation to price it.
   - Output: `B/DUAL_WALL.md`.
-- **Track C, the high-side ceiling and LV-1 (about 1 agent-day).**
+- **Track C, the high-side ceiling and LV-1.**
   - Map the detector row-count problem onto LV-1's large-values language. The counts are large values of Möbius and plain
     polynomials of length D over a family of sextic Hecke twists. Is any LV-1 input (the Lewko (R) estimate, KT70; the
     (Phase) obstruction, KT71) family-transferable? The answer is literature plus MODEL only.
   - Do not compete with the leaderboard on R2 unless Track A finds that the crowd has missed a structural lever.
-- **Track R, replay of the current external record (optional; the user's call; about 1 agent-day plus a build).**
+- **Track R, replay of the current external record (optional; needs a build).**
   - Comparator plus nanoda in our own sandbox at Collet's source commit ac76d5ef, as for Liu: own blind challenge, closure
     audit, tampered control.
   - It gives the programme a verified record without competing. The licence is Apache-2.0 according to the catalogue; check
     the repo itself.
-- **Track D, a symbol-order literature refresh (0.5 agent-day; optional).** Look only for an explicit quartic Möbius
+- **Track D, a symbol-order literature refresh (optional).** Look only for an explicit quartic Möbius
   absorption.
 
-**Total:** about 6 to 7.5 agent-days with R and D, or about 6 without.
+[internal operating detail omitted from this copy]
 
 **Risks (top first):**
 1. **Hair chasing.** The temptation to formalise gains of 1e-5. KT-Q78 (8) bars this.
@@ -448,11 +444,10 @@ through `ARDA_LEAN_SLOTS=1 leanlock`, with `df -g /` checked first; never `lake 
 5. **Lean cost.** If a candidate appears: a 383-file-scale fork with 87 files carrying 7/8 literals, and the
    namespace-squatting hazard (Liu's `namespace OAI`).
 6. **Collapse.** A conditional theorem whose hypothesis is equivalent to the conclusion (the Mori ProbesIffDemo lesson).
-7. **Literature blindness.** The web-search budget is exhausted this session; the leaderboard was found by direct fetch.
+7. **Literature blindness.** The literature search is incomplete; the leaderboard was found by direct fetch.
 8. **Calibration gap.** A kernel-checked DH zero with real part above sigma0 is needed for KT-Q78 (4b). DHZ-1 may build only
    the 0.8085 zero (below).
-9. **Governance.** Contact with the leaderboard, Tao or the authors is outward. It is the user's word only, as is any Zulip
-   or blog post (Lean Zulip AI policy).
+9. [internal operating detail omitted from this copy]
 
 ---
 
@@ -525,8 +520,7 @@ candidate's own pin is replayed as for Liu.
   - or a gain of **at least 1e-3** below the as-of external record.
 
   Anything smaller is recorded in the memo and not built.
-- **(9) Governance.** Nothing public without the user's word: no push, PR, registry node, Zenodo deposit, arXiv paper,
-  leaderboard PR, blog comment, Zulip post, or contact with OpenAI, Liu, Mori, Collet, the tracker or Tao. The word
+- **(9) Governance.** The word
   "improvement" appears in no message until (0)-(8) pass AND the user has read it back. AI read-backs come only from another
   session, never under the user's identity, and never as a self-audit.
 
@@ -617,7 +611,7 @@ discriminant, 564, needs sigma0 < 0.8598448. All rows were reproduced by bb (bb_
     h(-d) != 1, by the zero-location corollary of rcs_curve.py, so it would restate the cutoff: a collapse, KT-Q78 (5).
 - **How T-565 enters the KT.** It does not change KT-Q78. It is a reporting target: any sigma0 the round reaches is reported
   with its D0 from this table. A sigma0 < 0.8600403 that passes (0) (or (0Q) for Track Q) and (1)-(9) would give the tenth-discriminant problem a second,
-  independent route below 570. It would be released only on the user's word (KT-Q78 (9)).
+  independent route below 570.
 
 ### 7.2 Track Q: a real-zero-free strip for quadratic characters only (PROPOSAL; INFERRED unless labelled)
 
@@ -688,14 +682,14 @@ REJECTED.
   different idea. bb agrees (review section 4): Track Q currently has no named method.
 
 **Questions, in order. Each ends in a written verdict.**
-- **Q1, specialisation (source reading plus MODEL; about 1 agent-day; after Track A).** Re-run Track A's constraint table
+- **Q1, specialisation (source reading plus MODEL; after Track A).** Re-run Track A's constraint table
   (section 1.6) with the target restricted to a REAL zero of a QUADRATIC character. Two things to decide:
   - (a) Does any constraint L1-L3 or H1-H3 depend on the zero being non-real, or on the character's order? Candidates
     (INFERRED): the high side's witness bins, through the symmetry s <-> conj(s); and the family supremum beta_* in the
     continuation principle (`paper.tex:378-387`). If beta_* must range over ALL Hecke characters for the bootstrap to close,
     restricting the target buys nothing, and Q1 closes NO.
   - (b) If something loosens, price it in the MODEL against T-565.
-- **Q2, positivity (literature plus a short note; about 0.5 agent-day).** zeta_K = zeta * L(s, chi) has nonnegative
+- **Q2, positivity (literature plus a short note).** zeta_K = zeta * L(s, chi) has nonnegative
   coefficients. The classical uses of this give only one exceptional real zero near 1 (Landau, Page) and Deuring-Heilbronn
   repulsion: `1 - c/log q` shapes, not strips (FROM MEMORY). The question to settle in writing: is there a known reason
   positivity alone cannot give a fixed strip? Expected answer: yes, the parity barrier. CORE (Phase) and PAR-1 apply, since
@@ -703,7 +697,7 @@ REJECTED.
   - bb: Q2(i), positivity without the factorisation, is already answered by the principal-form Epstein controls above,
     which is a stronger obstruction than "the parity barrier" (COMPUTED). Q2(ii) (Landau, Page, Deuring-Heilbronn) gives at
     most one exceptional zero.
-- **Q3, moments (literature only; about 0.5 agent-day).** Conrey-Soundararajan (2002, FROM MEMORY; to be read at source) prove
+- **Q3, moments (literature only).** Conrey-Soundararajan (2002, FROM MEMORY; to be read at source) prove
   that a positive proportion of quadratic L(s, chi_{8d}) have no real zero in (0, 1), by mollified moments. Settle whether
   any moment method can reach ALL d. Expected: no, since moments control proportions. Record the obstruction precisely.
   - bb: the Conrey-Soundararajan family is chi_{8d} with d > 0, i.e. EVEN characters (FROM MEMORY). The problem needs ODD
@@ -728,10 +722,9 @@ REJECTED.
 - **S-Q2.** A candidate does not fail on the Bateman-Grosswald Epstein functions or on EP5/EPQ2 at a named Euler-product
   step. Kill it.
 - **S-Q3.** Budget: 1 agent-day for Q1-Q3 combined, as an obstruction memo, unless a specific non-OpenAI method is named
-  before the gate (bb's recommendation; the user may extend it to 2). Stop and report.
+  before the gate (bb's recommendation). Stop and report.
 
-**Effort and order.** Track Q runs after Track A, which it needs (the constraint table). It may run beside Track B. The total
-rises by about 1 agent-day (2 if the user extends S-Q3), to about 7-9.5 with R and D.
+**Effort and order.** Track Q runs after Track A, which it needs (the constraint table). It may run beside Track B.
 
 **Honest framing.** Neither T-565 nor Track Q is RH or GRH. A uniform real-zero-free strip for quadratic characters below
 0.875 would be a new theorem. It would also be the widest uniform real-zero-free strip for quadratic characters yet, and the prior is low: the classical

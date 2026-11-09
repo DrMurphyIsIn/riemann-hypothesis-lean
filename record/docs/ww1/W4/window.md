@@ -16,7 +16,7 @@ No existing module edited; lakefile.toml carries one appended `[[lean_lib]] KWin
 
 1. (Brief) extend KWin2's full-class window 2L <= 1 toward 2L <= log 3 = 1.0986; feasibility plan first.
 2. (Addendum 1 / lead) the decision governs: no monolithic certificate at 2L <= 1.098; FIRST re-emit L = 1/2 in a split
-   form and compare peak memory with the existing 19 GB / 50 CPU-min certificate; measure minorant and head cost apart.
+   form and compare peak memory with the existing monolithic certificate; measure minorant and head cost apart.
 3. (KT-WW1 v2 / lead) before any extension past L ~ 0.53, a tighter Psi_0 minorant with gap well below 5.6e-8; if chunked
    sums cannot deliver it, say so and stop.
 
@@ -74,8 +74,8 @@ did not start it; the decision's bar for it is the lead's call (section 5).
 `windowFloor12` / `weil_positivity_window_half`, proved by a new route in new files only.
 
 **Route (the split).** The memory of KWin2_Cert12E is spent computing the head matrix (the minorant's moments and the
-moment-transform matrix WB), not in the final LDL^T; HODGE-1 (PR #710, Hodge1_KPenM / KPenW) cut its 36 GB monolith to
-<= 10 GB per declaration by passing exact rational DATA between kernel stages. KWin3_Staged is that split for KWin2's
+moment-transform matrix WB), not in the final LDL^T; HODGE-1 (PR #710, Hodge1_KPenM / KPenW) cut its monolith's memory
+per declaration by passing exact rational DATA between kernel stages. KWin3_Staged is that split for KWin2's
 own pole-bearing head matrix `headMat` (`headMat_eq_W` is `rfl`; `headPSD_of_staged` feeds KWin2_Window's
 `windowFloor_of_cert` unchanged):
 * stage 1, MINORANT: KWin3_Rows12 (data: 11 pieces x 72 moments per sector), Rows12E / Rows12O (one `decide +kernel`
@@ -88,30 +88,17 @@ own pole-bearing head matrix `headMat` (`headMat_eq_W` is `rfl`; `headPSD_of_sta
   through the new route);
 * KWin3_Window12S: structural checks, side conditions, `2L <= log 3` from the kernel-checked `expUp (1/2) 20 ^ 2 <= 3`.
 
-**Cost** (this Mac, `lake build <module>` one module at a time under the lock, /usr/bin/time -l max RSS of the
-process tree, wall clock; the import baseline is ~5.5 GB; out/probe12_costs.txt):
+**Cost** (measured module by module; out/probe12_costs.txt):
 
-| stage | module | wall | max RSS |
-|---|---|---|---|
-| data | Rows12 / WB12 / B12 | 44 s / 24 s / 16 s | 5.4-5.5 GB |
-| minorant | Rows12E (11 pieces, even) | 114 s | 8.21 GB |
-| minorant | Rows12O (11 pieces, odd) | 154 s | 8.29 GB |
-| head | Cert12E (5 WB blocks + 4 B blocks) | 447 s | 8.30 GB |
-| head | Cert12O | 555 s | 8.07 GB |
-| head | Cert12N (4 B blocks, control) | 44 s | 7.09 GB |
-| LDL^T | Ldl12E / Ldl12O / Ldl12N | 30 s / 26 s / 8 s | 9.27 / 8.61 / 5.49 GB |
-| window | Window12S | 40 s | 9.05 GB |
-| total | (sequential) | ~24 min | peak 9.3 GB |
+| [internal operating detail omitted from this copy] |
 
-Reference: KWin2_Cert12E monolithic ~50 CPU-min, ~19 GB (Par12 header). So the staged route reproduces the L = 1/2
-theorem at a peak of 9.3 GB (3.8 GB above the import baseline) against 19 GB, in about half the time. Minorant cost
-and head cost separately: ~2.8 GB / 2-2.5 min per sector for the minorant rows; ~2.8 GB / 7-9 min per sector for the
-head (WB + B blocks); LDL^T ~3.8 GB above baseline, 30 s.
+So the staged route reproduces the L = 1/2 theorem at well under the peak memory of the monolithic KWin2_Cert12E.
+The minorant rows and the head (WB + B blocks) carry most of the time; the LDL^T stage is quick but sets the staged peak memory.
 
 **On the decision's own three-step form** (LDL^T of M on the pole hyperplane, tail, one Schur scalar): it changes only
 the LDL^T stage (a comfortable 1e-3 margin would allow a shallower rounding than R = 70) and needs a new soundness
 lemma (bordered-form Schur complement over ℝ with rational data); it cannot touch the moment / WB cost, which is where
-the memory is. Measured, the LDL^T stage is 30 s and 3.8 GB above baseline, so that split is not worth building. The
+the memory is. So that split is not worth building. The
 staged data-passing is the split that matters; it is what section 2 delivers.
 
 **Axiom guard** (KWin3_Guard, `lake build`): certE12S, certO12S, cert12S_negative_control, side12S, windowFloor12S,
@@ -140,18 +127,14 @@ weil_positivity_window12S all `[propext, Classical.choice, Quot.sound]`. No sorr
 * `KWin3.windowFloor2140S : WindowFloor (21/40) (21/500000000)`, `weil_positivity_window2140S` (every L <= 21/40):
   KWin2_Par12's data with l = 21/40, Cp = 1.0351, Mt = 38, lamE = 44e-9, lamO = 25e-6, R = 70; `2L <= log 3` from the
   kernel-checked `expUp (21/40) 20 ^ 2 <= 3`. Guard lines all standard axioms. (Built as part of `lake build
-  KWin3_Guard` in parallel with the probe, max RSS 10.2 GB; this preceded the lead's "minorant first" order, which
-  arrived while it was building.)
+  KWin3_Guard`; this preceded the lead's "minorant first" order.)
 * `KWin3.windowFloor1072S : WindowFloor (107/200) (49/10^9)`, `weil_positivity_window1072S` (every L <= 107/200): the
   deep minorant (Nser = 4800 through KWin3_Chunk, gamma_le64), l = 107/200, Cp = 1.0366, Mt = 38, lamE = 52e-9,
   lamO = 18e-6, R = 70. PROVED: chain finished 2026-10-17 16:52; guard lines certE1072S, certO1072S,
   cert1072S_negative_control, side1072S, windowFloor1072S, weil_positivity_window1072S all `[propext,
   Classical.choice, Quot.sound]` (out/guard_1072.txt). This is the minorant deliverable evaluated in the kernel: the
   even head eigenvalue at L = 0.535 is -5.0e-8 with Par12's Nser = 1200 minorant and +5.95e-8 with the deep one.
-  Cost (out/w1072_costs.txt; sequential, max RSS incl. ~5.5 GB baseline): Rows1072E 278 s 10.9 GB, Rows1072O 244 s
-  10.9 GB (the deep minorant costs 2.4x the time and +2.7 GB of the Nser = 1200 rows), WB/B data 17 s / 9 s,
-  Cert1072E 197 s 8.8 GB, Cert1072O 185 s 8.7 GB, Cert1072N 63 s 7.4 GB, Ldl1072E/O/N 38 / 29 / 8 s (10.0 / 9.3 /
-  5.5 GB), Window1072S 51 s 9.6 GB; peak 10.9 GB, ~22 min. (A first launch failed in 8 s on a missing
+  Cost: out/w1072_costs.txt (the deep minorant rows are the most expensive stage). (A first launch failed on a missing
   `import KWin3_Chunk` in the generated Rows modules, out/w1072 attempt 1; fixed in the generator.)
 
 Both new windows are numerically far below the truth (2.72e-7 at 0.525, 1.53e-7 at 0.535): the T = 40 cut takes the
@@ -159,15 +142,14 @@ rest (section 1b).
 
 ## 5. Does (c) clear the decision's bar, and what about 0.549?
 
-The staged route reproduces the L = 1/2 theorem at 9.3 GB peak (well under 19 GB) and ~24 min; the minorant tightens to
+The staged route reproduces the L = 1/2 theorem at well under the monolith's peak memory; the minorant tightens to
 ~8e-9 by chunking and the kernel accepts it (section 4). So the decision's two preconditions for "the 0.549 extension
 becomes cheap enough" are met for memory and for the minorant. What remains is the T-cut (section 1b): at T = 40 even
 the deep minorant leaves L = 0.549 at -4.7e-9; T = 60 gives +1.8e-8, T = 80 gives +2.6e-8 before rounding and tail
 losses. A 2L <= 1.098 certificate is therefore a T >= 60 certificate (N ~ 48, Mt ~ 54, 15 pieces, comb polynomial of
 degree ~170, four or five more row-block lemmas in KWin3_Staged), estimated 3-5x the data of the L = 1/2 build per
-stage: feasible in memory on this Mac by the staged route, hours of kernel time, floor ~1e-8. It carries no information
-about the zeros. **The lead APPROVED it (message of 2026-10-17, after the 1072 result), at lower priority than the M0 and
-edge-chunk probes under the same lock.**
+stage: feasible in memory by the staged route, floor ~1e-8. It carries no information
+about the zeros. **The lead APPROVED it (message of 2026-10-17, after the 1072 result).**
 
 **Design (COMPUTED, `kwin3_gen.py win1098`, all pre-check mirrors true: parCheck, brkCheck, pieceCheck, minCheck,
 combCheck, sideCheck, tailCond both sectors).** l = 549/1000; T = 60 with beta0 = 1.2594 <= betaStar(0.549, 60) =
@@ -198,5 +180,4 @@ out/build_seq.sh, out/probe12_costs.txt, out/w1072_costs.txt. Generator: telperi
 (`probe12`, `win2140 --emit`, `win1072 --emit`, `guard --with1072`); design pre-checks (head eigenvalue, tailCond, Cp
 side condition, psdCert true/true/false) are printed before any file is written.
 
-Rules kept: builds only via ARDA_LEAN_SLOTS=1 leanlock.sh; df checked before each build (122 GB free throughout);
-perl-alarm caps (20-90 min); no process killed; no push; no bare stash; no registry edits; no emoji in code.
+[internal operating detail omitted from this copy]

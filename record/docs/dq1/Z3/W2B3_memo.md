@@ -16,8 +16,8 @@ Labels as in W2M: CITED-READ, PROVED, COMPUTED, **CERTIFIED (Arb)** (0-failure c
 once bb has reviewed) with Arb certificates (T2) and unrefereed preprints (T4; H-B 2610.12803 is a "working draft", unrefereed);
 Lemma Z′ beyond 4·10⁵ carries both labels ("FGMPS Thm 4.3/Prop 4.18 for every m: our reading, auditor-checked only").
 
-Files: `dq1/Z3/w2b3_*` (md5s §9). One core per job, BLAS pinned, ≤ 4 workers, longest job 10.5 min, max RSS < 60 MB.
-**Compute: ≈ 1.1 CPU-h** (W2B3) + 0.9 (W2M) = 2.0 of the 4 CPU-h budget. No Lean, no lake, no git, no external code, nothing published.
+Files: `dq1/Z3/w2b3_*` (md5s §9).
+No Lean, no lake, no external code, nothing published.
 
 ---
 
@@ -198,10 +198,10 @@ v₀ = 2500 for x ≥ 10⁴ (depth cap 16); a box passes iff S ≥ CF_i AND G �
 t-ranges overlap at every seam: asserted by w2b3_bound). Targets: CF_i = (measured slab minimum, w2b3_measure.py f3b36538 on x ≤ 16 at
 0.25 steps + LX, 136 fine τ-slabs, R-cells ≤ 0.02) − 0.004, CG_i = (measured slab maximum) + 0.004.
 
-| parity | band | slabs | boxes certified (evaluations) | failed | wall | ledgers OF RECORD (F1 code; md5 of the 39 DONE files concatenated in slab order) |
-|---|---|---|---|---|---|---|
-| odd | [1 650 000, 10⁸] | 39 | 4 926 (6 078) | **0** | 126 s | w2b3_cov2_a1_m1650000_s{0..38}.DONE → 696148f1 |
-| even | [3 700 000, 10⁸] | 39 | 5 925 (8 076) | **0** | 166 s | w2b3_cov2_a0_m3700000_s{0..38}.DONE → 0be5d4cf |
+| parity | band | slabs | boxes certified (evaluations) | failed | ledgers OF RECORD (F1 code; md5 of the 39 DONE files concatenated in slab order) |
+|---|---|---|---|---|---|
+| odd | [1 650 000, 10⁸] | 39 | 4 926 (6 078) | **0** | w2b3_cov2_a1_m1650000_s{0..38}.DONE → 696148f1 |
+| even | [3 700 000, 10⁸] | 39 | 5 925 (8 076) | **0** | w2b3_cov2_a0_m3700000_s{0..38}.DONE → 0be5d4cf |
 
 (Pre-F1, superseded: w2b3_cov_* with 4 868 (5 962) / 5 888 (8 002), d496a4f8 / feb27a07, in superseded_w2b3/prefix_F1/ledgers/.)
 Every ledger: `complete` true, `n_failed` 0, CF/CG the exact floats the boxes were compared against, m-edges rounded outward (L_lo
@@ -241,7 +241,7 @@ even: | 0 | 0.0001 | −0.34252 | 0.25610 | 1001/1000 | 8/5 | 16/25 | 0.99980 | 
 
 **The plain comparison from the same ledgers does not land** (float replay of the k_plain column: q = 0.037 / 0.032 at t = 0.29).
 Design thresholds (COMPUTED, w2b3_design_a{1,0}_final.out): 1.587·10⁶ / 3.599·10⁶; the certified m_lo were chosen above them for
-margin. The ledgers could be re-swept at lower m_lo (2–3 min per parity) if a thinner margin is wanted; not done.
+margin. The ledgers could be re-swept at lower m_lo if a thinner margin is wanted; not done.
 
 ---
 
@@ -257,7 +257,7 @@ margin. The ledgers could be re-swept at lower m_lo (2–3 min per parity) if a 
 | R-round | CF_i, CG_i exact floats; L_lo rounded down; A²_i, λ_i, μ_i exact rationals; the bound is the upper end of an Arb ball at 128 bits |
 | R-asrun | every script and output has an md5 (§9); the certifiers were edited only before the measurement runs of record (the superseded first-measurement outputs are in superseded_w2b3/) |
 | R-label | CERTIFIED only for 0-failure covers + exact certificates + Arb landing; the measurement and design files are COMPUTED |
-| process | live-copy check (ps, not pgrep loops) before every launch; ≤ 4 workers (2 + 2 for the sweeps); DONE files; foreground bounded waits; no /tmp |
+| [internal operating detail omitted from this copy] |
 
 **7.6 For bb, in order:** (i) §2.2 identity and the tail expansion of (f − m)²; (ii) §2.3 the by-parts boundary terms (signs, the
 factor 5, IIb's absorption); (iii) §2.4 the LX boundary term's v-monotonicity (R − u_s ≥ ½); (iv) §2.5 δ = ½; (v) §3 the r₀/z term;
@@ -288,6 +288,4 @@ test had passed them (§4): the grid test is not a certificate, and the plans of
 | w2b3_bound.py 4b4ca675 → **w2b3_bound2_a1.json 87e26183, w2b3_bound2_a0.json 55c37c93** (F1 ledgers; byte-identical to the archived pre-F1 landings) | the Arb landing (§6) |
 | w2b3_negctl/ | the tampered copies of §8 |
 
-Compute: measurements of record 1 222 s + superseded measurements 1 729 s + sweeps 286 s (pre-F1) + 292 s (F1 re-issue) + designs
-≈ 1 500 s + checks ≈ 200 s ≈ 5 200 s ≈ **1.45 CPU-h** (W2B3); with W2M's 0.90, 2.35 CPU-h of the 4 CPU-h budget. Peak 4 workers;
-longest job 632 s; max RSS < 60 MB.
+[internal operating detail omitted from this copy]

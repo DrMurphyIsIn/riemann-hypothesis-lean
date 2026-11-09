@@ -15,7 +15,7 @@
 - **Ran, in bb's scratch directory (bbw2b3/), on copies only:**
   - my own exact Bernstein checker (bb_phi.py);
   - my own landing (bb_land.py, mpmath 50 digits);
-  - a fixed-code copy of the certifier with all 78 slab sweeps re-run (2 workers, BLAS pinned; ≈ 8 CPU-min);
+  - a fixed-code copy of the certifier with all 78 slab sweeps re-run;
   - a v-monotonicity scan.
 
 No team file other than this one was written.
@@ -51,7 +51,7 @@ of record were produced by the unsound accumulator.
 
 **Required.**
 1. Apply the one-line fix.
-2. Re-sweep both parities as the record, about 3 minutes each.
+2. Re-sweep both parities as the record.
 3. Re-run w2b3_bound on the new ledgers.
 4. Archive with md5s.
 5. Label the old ledgers superseded.

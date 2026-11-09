@@ -21,8 +21,7 @@ companion is cited by repository, path and commit only; the handle is not named 
 ## The project
 - **Location.** elem/lean/, a Lake project.
 - **Pins.** Lean v4.34.1, and Mathlib commit d13f23b723b8a846827a245b89c10fc7d3f11612 required DIRECTLY, never through openai/math.
-- **Reuse the built packages.** Set packagesDir to the already-built package tree at [local replay tools]/.lake/packages,
-  which has Mathlib d13f23b and its dependencies built. Never fetch or rebuild Mathlib.
+- [internal operating detail omitted from this copy]
 - **Vendored modules.** CN1/Foundations/* and CN1/Finite/* are copied verbatim from
   [local path] (the public, reviewed tree). Keep their module names.
 - **The statement.** CN1Challenges/ClassNumberOne.lean is copied unchanged from
@@ -33,18 +32,10 @@ companion is cited by repository, path and commit only; the handle is not named 
   CN1.ChowlaSelberg, CN1.Numerics or CN1.Assembly.Positivity.
 
 ## Binding rules
-- **Lean.** Every Lean or lake command runs ONLY through `ARDA_LEAN_SLOTS=1 leanlock <cmd>`. There is one slot,
-  and other work shares it. Prefer `lake env lean <file>` on single modules for iteration.
-- **Disk.** Run `df -g /` before builds. Stop if free space would go below 40 GB.
-- **Waiting.** Poll your own DONE files, never with `while pgrep -f`. If you go idle waiting on a background job, say which file
-  you are waiting for.
+- [internal operating detail omitted from this copy]
 - **No shortcuts.** No sorry, admit or native_decide, and no new axiom, in anything you report as done. Never weaken a statement
   to make it compile. If a constant from the source fails under formalization, STOP and report: that is KILL clause (8). Never
   patch a constant silently.
 - **Verify before claiming.** Every theorem you report as done must have its `#print axioms` output (standard three only) in
   your progress file. Remember that `#print axioms` reads a cache; the final audit will be closure-based.
-- **Hygiene.** No emoji. Run `chown -R [owner]:staff` on everything you write. Compute every md5 with `md5 -q` in its own
-  step before quoting it.
-- **Nothing public.** Nothing is pushed, posted or committed to any public repository. All work stays in elem/.
-
-[internal operating detail omitted from this copy]
+- [internal operating detail omitted from this copy]

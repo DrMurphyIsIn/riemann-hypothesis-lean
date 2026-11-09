@@ -6,7 +6,7 @@ CORE.md v18.4 (066f9c35) incl. (Derived sign lost); KT_INDEX.md v.16. Record rea
 orth1/REVIEW_ORTH1_DEFECT.md 70e4b514, orth1/PLAN.md 3952943d §3.
 Pre-registration: PREREG.md **e8881b36** (19:15:01) before any proof reported here and before every run; PREREG_AMEND.md **0f7b9b35**
 (19:21:03; A1 a conjugation fix in the Euler factor of P1(c), A2 the exact Haar kernel of the design, A3 an exactness check), also
-before the first run. Script scripts/qab_run.py **506aeabb** → out/qab_run.txt **ca3c4444** (flint 0.9.0, 1 process, 0.7 s).
+before the first run. Script scripts/qab_run.py **506aeabb** → out/qab_run.txt **ca3c4444** (flint 0.9.0).
 conjecture1_proved = False. Nothing here is progress on RH.
 
 ## 0. Summary
@@ -179,7 +179,7 @@ with B as in H3.
   - a KeyError at a display line, because (1, 7) is a pp row.
 - v2 drops the dependent column (exact reparametrisation, same span) and changes the display pair to (1, 15). No threshold and no
   design changed.
-- Cost: ≈ 2 s CPU in total; budget 2 CPU-h.
+- [internal operating detail omitted from this copy]
 
 **Procedural deviation.** The lead's amendment asked for the PREREG md5 to be sent before the first deciding run. It was not sent,
 because the amendment was not seen in time. The mtimes still order PREREG (19:15:01) < AMEND (19:21:03) < run (19:21:38–39). The md5
@@ -278,7 +278,7 @@ The memo above was scored against the DRAFT. Changes under the in-force text (pr
   RH-false from the RH-true. This is consistent with (i) and (iv) failing.
 - **4′:** unchanged. The class targets R (a ζ-indexed object), so "out of scope" does not apply. Recorded as avoiding neither (i)
   nor (ii).
-- Disk: 41 GB free at re-scoring; this track's outputs total < 100 KB.
+- [internal operating detail omitted from this copy]
 
 ## 9. bb review (REVIEW_ORTH2_QAB 5eac9657): NO CONFIRMED; early stop (a) for Q0 CONFIRMED on mtime evidence (6″ md5 NOT MET, recorded)
 

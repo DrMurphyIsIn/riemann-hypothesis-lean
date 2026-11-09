@@ -53,9 +53,9 @@ numerically verified with a stated margin, and which fails as it should on the c
 Otherwise record the obstruction precisely (which step fails, by how much, at which L).
 
 ## Rules
-- No Lean builds, no git commits or pushes, no edits under [Arda checkouts]; write only under hodge1/.
-- Python: pin BLAS threads (OMP/OPENBLAS/VECLIB/MKL_NUM_THREADS=1 before numpy). Use mpmath for any
-  quantity below 1e-10. [local engine dir]/venv/bin/python has numpy/mpmath.
+- [internal operating detail omitted from this copy]
+- Python: use mpmath for any
+  quantity below 1e-10.
 - Every number in a deliverable must come from a script saved next to it.
 - Mark each claim PROVED (with argument), VERIFIED-NUMERICALLY (with margin and precision) or
   CONJECTURED. Never present a numerical observation as a proof.
@@ -92,8 +92,8 @@ This is the Connes-Consani Theorem 1 analogue with the first prime inside. It is
 it also holds for fake q near 2. The prime-specific content sits in the pole scalar, which is reassessed after this.
 
 **Two steps.**
-1. Reduction, provable now with no numerics (Lean agent `hodge1-lean`, worktree [Arda checkout], branch
-   hodge1/one-prime-pole-free, new modules Hodge1_*.lean on rvm_bridge):
+1. Reduction, provable now with no numerics (Lean agent `hodge1-lean`, new modules Hodge1_*.lean
+   on rvm_bridge):
    - (a) strip lemma: for L < log 2, Q2(g) = 2 Re autocorr g (log 2) <= integral of |g|^2 over the two strips;
    - (b) for 2L < log 3 the prime side of autocorr g is exactly the n = 2 term;
    - (c) on the pole-free class the pole terms vanish;
@@ -102,11 +102,7 @@ it also holds for fake q near 2. The prime-specific content sits in the pole sca
    agent `arch-ineq-design`, conceptual (Sonin) route versus certificate route (KWin2-style, pole-free class
    via a penalty term), with cost and reach. Output -> D/design.md.
 
-**Rules for Phase 1.** Lean builds one target at a time through leanlock with
-ARDA_LEAN_SLOTS=1. Never a plain `lake build` of the island. Stop if swap exceeds 8 GB. Commit locally on
-hodge1/one-prime-pole-free; no pushes. Do not edit lakefile.toml's existing entries, defaultTargets or
-AxiomGuardRvMBridge.lean. New lean_lib stanzas go only at the end of lakefile.toml (coordinate with
-[owner]-23 at merge). Every theorem is checked with #print axioms: standard three only, no sorry,
+**Rules for Phase 1.** Every theorem is checked with #print axioms: standard three only, no sorry,
 no native_decide.
 
 ## More sources (from [owner]-23, 2026-10-12)

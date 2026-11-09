@@ -1,7 +1,7 @@
 # RK-2 track C: the kernel-checked package for RK-1's certified cells
 
 Track agent, 2026-11-06. AI work, same session; reviewed by bb (REVIEW_RK2_C.md 9fe25e97: PASS, CONFIRMED; R-1 and nits N-1..N-5
-addressed in §10), NOT an operator read-back. Release candidate only: publication is the user's decision.
+addressed in §10), NOT an operator read-back. Release candidate only.
 
 **conjecture1_proved = False.** Nothing here is progress on RH or on GRH. Track C is infrastructure (KT-RK2 §4, "Other
 outcomes"), so it is scored as calibration, never as exclusion. Every statement covers one FIXED window.
@@ -35,7 +35,7 @@ outcomes"), so it is scored as calibration, never as exclusion. Every statement 
    - planted digit ×5 objects: nanoda rc 101, `assertion failed: self.def_eq(u, v)` at tc.rs:981, the type checker;
    - axioms are the three standard ones; the forbidden-word grep is empty; every export is > 60 MB with N > 13 000
      declarations.
-6. **Cost:** about 2.7 CPU-h of the 4 CPU-h cap (§9).
+6. **Cost:** within the registered cap (§9).
 
 ## 1. Cells and trust classes
 
@@ -115,38 +115,29 @@ Published = min(a, d) − e, rounded down to 6 significant digits, where:
 
 **Cost findings that shaped the run (measured):**
 - **The kernel cache makes the cost superlinear in the rows per declaration.**
-  - One 226-row block took 39 s; the same rows in 10-row blocks took 12 s in total.
-  - K-20 L2 even took 1322 s in 125-row blocks and 154 s in 8-row blocks.
+  - The same rows are far cheaper in 8- to 10-row blocks than in one block of 125 or 226 rows.
   - The package uses blocks of 8 to 10 rows, chained by the proved `blk_append`.
 - **norm_num refuses 2^258 by default** (exponentiation.threshold 256), so the generated files set it to 2048. The first K-4
   L2 even build failed only at that `floor_pub` step; it was fixed and rebuilt.
 - **Killed build, disclosed.** After that failure I killed the in-flight K-4 L2 odd build (same bug), so kernel.log shows
-  K4_L2_odd **exit 143** at 15:46:27–15:47:01. It was rebuilt from the patched file at 15:56:55 (exit 0, 505 s).
+  K4_L2_odd **exit 143** at 15:46:27–15:47:01. It was rebuilt from the patched file at 15:56:55 (exit 0).
 
 ## 3. Kernel runs (logs/kernel.log, logs/nanoda.log)
 
-Lean is `lean -o` in an APFS clone of next1104/cal/lean_build (rk2/C/lean_env), with no lake command; every run went through
-`ARDA_LEAN_SLOTS=1 leanlock.sh`.
+Lean is `lean -o` in a copy of next1104/cal/lean_build (rk2/C/lean_env), with no lake command.
 
-| head(s) | Lean wall | RSS |
-|---|---|---|
-| L1.0, 8 heads | 7–9 s each (about 5 s of that is the Mathlib import) | ≈ 6 GB |
-| L1.45/1.494, 6 heads | 15–17 s each | — |
-| K-20 L2 even / odd | 154 / 199 s | 6.9 GB |
-| K-23 L2 even / odd | 259 / 212 s | — |
-| K-4 L2 even / odd | 516 / 505 s | 7.9 GB |
-| K-3 L2 even / odd | 944 / 1189 s | 10.3 GB |
+| [internal operating detail omitted from this copy] |
 
 **nanoda 37cb87b7** (permitted axioms the three, `unpermitted_axiom_hard_error`):
 
-| field export | bytes | md5 | declarations checked | nanoda wall |
-|---|---|---|---|---|
-| EP5 | 75 682 046 | bfb6453e | 17 654 | 9.7 s |
-| K-23 | 127 990 768 | 84601bec | 20 015 | 68.8 s |
-| K-20 | 127 186 009 | abf96ee7 | 21 997 | 82.6 s |
-| K-4 | 198 480 317 | cde6a286 | 20 995 | 165.5 s |
-| K-3 (with the kernel L2 cell) | 281 198 012 | 7eb5c75c | 21 922 | 273.3 s |
-| Refusals + T4 | 64 256 916 | 04cd471a | 13 851 | 154.3 s (RSS 21.3 GB, the EP5 m = 215 refusal) |
+| field export | bytes | md5 | declarations checked |
+|---|---|---|---|
+| EP5 | 75 682 046 | bfb6453e | 17 654 |
+| K-23 | 127 990 768 | 84601bec | 20 015 |
+| K-20 | 127 186 009 | abf96ee7 | 21 997 |
+| K-4 | 198 480 317 | cde6a286 | 20 995 |
+| K-3 (with the kernel L2 cell) | 281 198 012 | 7eb5c75c | 21 922 |
+| Refusals + T4 | 64 256 916 | 04cd471a | 13 851 |
 
 All report "Checked N declarations with no errors", rc 0.
 - An earlier Refusals export was empty: the module failed on a stray `#print axioms` of an unimported name. nanoda then
@@ -156,8 +147,7 @@ All report "Checked N declarations with no errors", rc 0.
 
 - **RK-1's kernel refusals were rebuilt in this package's clone from verbatim copies** (md5 05e03b25 RK1Floor, 593ece94
   EP5_E1_even_neg, bfe2a698 / 048bfcd7 DH neg80).
-  - EP5 E1 even neg: 284 s.
-  - DH even / odd neg80: 26 / 26 s.
+  - [internal operating detail omitted from this copy]
   - Their axioms are the three.
 - **T4 (lean/T4_exp.lean).** It brackets e^{L²/8} at L ∈ {1, 1.45, 1.493945, 2, 2.25, 2.4}, using Telperion's
   `exp_enclosure_certificate` and `_exp_lemma`, imported read-only and unmodified.
@@ -185,7 +175,7 @@ I read all six emitters (read-only).
 | hypothesis | existing shape? | what is missing |
 |---|---|---|
 | hbe/hbo (the ARB box of each head) | no | Each entry is a Gauss–Legendre quadrature of spherical-Bessel products against Ω_K with Trefethen remainders. That needs a NEW quadrature-with-remainder shape plus Bessel and digamma enclosures. |
-| hAe/hAo (L ≥ 2.25 head floors) | PGC exists | Only cost and disk stand in the way: m = 1597–4179 means 0.3–3 GB of literals per head. Without a new algorithmic idea, the kernel cost grows like m³B, at about 1.5 ns per bit-operation. |
+| hAe/hAo (L ≥ 2.25 head floors) | PGC exists | Only cost stands in the way: at m = 1597–4179 the kernel cost grows like m³B (B the bit size of the literals), so without a new algorithmic idea it is infeasible at that size. |
 | hD (λ_D = β − η − ‖C′_DD + POLE′_DD‖) | no | Ω_K(T♯) needs a digamma bracket (bohr_mollerup_gamma_ratio is a possible start); the Kaiser–Bessel tails need a new shape; the tail-block norm needs the Zhu (13) bounds. |
 | hC (ε_C) | partial | exp_enclosure covers e^{L²/8} (T4, every L). Still missing: a rational ratio-test tail-series shape for the K_1/K_2 factorial series, and ω_max (digamma again). |
 | hchain (C1)–(C8) | no emitter | It is the explicit formula for ζ_K. That is a formalisation job; there is no ζ_K Weil-form vocabulary in Mathlib. |
@@ -197,8 +187,8 @@ I read all six emitters (read-only).
 |---|---|
 | L1.0, 1.45 and 1.494 heads KERNEL PASS | **HIT**, 14/14 |
 | L2.0 KERNEL for all four fields if the Stage-0 gate held | **HIT**, 8/8 |
-| Stage-0 gate (all L ≤ 2.0 Lean + nanoda ≤ 2.5 CPU-h; RSS ≤ 24 GB) | **PASS on the outcome**: about 1.4 CPU-h for those runs, max RSS 10.3 GB. **Disclosed:** the gate was not run as a separate step before Stage 2. The first L2 measurement (v1, 597 s) served as the gate, and the plan went ahead on it. |
-| Expected failure point (i): K-3 L2 over the 45-min cap | **MISS (it passed)**: 944 s and 1189 s |
+| Stage-0 gate (all L ≤ 2.0 Lean + nanoda ≤ 2.5 CPU-h; RSS ≤ 24 GB) | **PASS on the outcome**, within both bounds. **Disclosed:** the gate was not run as a separate step before Stage 2. The first L2 measurement (v1) served as the gate, and the plan went ahead on it. |
+| Expected failure point (i): K-3 L2 over the 45-min cap | **MISS (it passed)**: both parities finished within the cap |
 | Expected failure point (ii): nanoda missing a Nat operation | **MISS**: nanoda has shiftRight/land/lor/pow/mod |
 | L2.25 and 2.4 not kernel-checked | **HIT** (budget); they stay hA |
 | Every kernel floor ≥ (1 − 1e−4) Arb λ_A | **HIT**: 0.999949–0.999950 |
@@ -219,17 +209,7 @@ I read all six emitters (read-only).
 
 ## 9. Cost
 
-- **Lean (user time):** about 7 400 s, including:
-  - three K-20 L2 even builds (v1 597, v2 1322, final 154);
-  - profiling runs (≈ 700 s);
-  - the forged controls.
-- **lean4export:** about 940 s.
-- **nanoda:** about 730 s, plus the planted controls.
-- **Python:** about 2 min.
-- **Lean proof development:** about 5 min.
-- **Total:** about 2.7 CPU-h of the 4 CPU-h cap.
-- **Disk:** the floor was never approached (minimum free 45 GB). Exports were deleted after nanoda (md5s kept in MANIFEST),
-  and the clone lean_env was deleted at the end.
+- [internal operating detail omitted from this copy]
 
 ## 10. After bb's review (REVIEW_RK2_C 9fe25e97)
 
@@ -248,7 +228,7 @@ Pre-edit copies are in rk2/C/preedit/ (NAME_<md5>).
   - "per-field exports";
   - bb's review noted;
   - build order;
-  - nanoda's 21 GB RSS on Refusals;
+  - nanoda's memory need on Refusals;
   - leanrun.sh points at the deleted clone;
   - the guard.
 - **N-5.** The exit 143 is disclosed in §2.

@@ -64,7 +64,7 @@ With bb's earlier reviews, item (5) is now complete:
   re-verified file by file against the manifest (0 mismatches) before the build, after the real run, and at the end.
 - **The lakefile is byte-identical** (b257b15c). bb's controls were added only after the real run, as new files under the
   existing `HCNNegControls.+` glob.
-- **Own build.** `lake build HCN.Main HCNChallenges.ClassNumberLeTwo CN1.Main` ran under leanlock: EXIT 0, 234.7 s wall,
+- **Own build.** `lake build HCN.Main HCNChallenges.ClassNumberLeTwo CN1.Main` ran: EXIT 0,
   logs/build.log `7fde8703bec7f6996399c5d212ebd474`.
   - **75 project modules were compiled from source:** all 34 HCN modules (the 15 certificate chunks and their
     `decide +kernel` checks included), 40 CN1 modules and the challenge. The one CN1 module not built is
@@ -74,7 +74,7 @@ With bb's earlier reviews, item (5) is now complete:
   - **Determinism.** bb's `.lake/build/lib/lean/HCN/Main.olean` has md5 `cacb2862445996451c9592d114e07570`
     (logs/olean_md5.txt). That is byte-identical to V's olean of record and to the one bb reviewed.
 - **Dependencies, unchanged from the lakefile.** OAI comes from the path [local path] using its .oleans, and Mathlib
-  d13f23b and the other packages come from the SHARED packagesDir [local path] None was rebuilt.
+  d13f23b and the other packages come from the SHARED package tree [local path] None was rebuilt.
   Comparator's export re-checks every exported closure constant with both kernels, OAI's 26,740 and Mathlib's included.
 - **Tools.**
 
@@ -85,8 +85,7 @@ With bb's earlier reviews, item (5) is now complete:
   | nanoda_bin ([local path], commit 3a240721, clean worktree) | `0541475bc3f1fee820ca1ba0607db8cb` | `f6268f7a`: a DIFFERENT build |
   | landrun ([local path] pass-through shim) | `8dcbbe46ece465bf5461e715c4d4a666` | `e9a9f8e2` |
 
-- **Chain.** run_replay.sh, `70d5b1d3e99c2f460e4b3996b955cd32`. Every Lean and Comparator step ran in one leanlock slot,
-  with `/usr/bin/time -l` inside the slot. configs/real.json is byte-identical to V's real.comparator.json (5d11bb06).
+- **Chain.** run_replay.sh, `70d5b1d3e99c2f460e4b3996b955cd32`. configs/real.json is byte-identical to V's real.comparator.json (5d11bb06).
 
 ## 2. Comparator with both kernels, real pair: ACCEPT
 
@@ -98,12 +97,11 @@ Building HCN.Main
 nanoda kernel accepts the solution
 Lean default kernel accepts the solution
 Your solution is okay!
-      652.43 real       783.36 user        37.64 sys
-         23962173440  maximum resident set size
+      [internal operating detail omitted from this copy]
 EXIT 0
 ```
 
-V's run took 660.2 s.
+[internal operating detail omitted from this copy]
 
 ## 3. The closure audit on bb's build: PASS
 
@@ -179,7 +177,7 @@ nanoda and by the Lean kernel. It is not a reading of what the .oleans claim.
    - The independent kernel is nanoda: a separate implementation, and a separate build (0541475b vs f6268f7a).
    - The independent build covers the project .oleans.
 3. **Shared dependencies.** OAI's .oleans ([local path] an unversioned local path; T3) and the packages in the shared
-   packagesDir were not rebuilt. That includes the two patched closure packages PrimeNumberTheoremAnd (c39a7511, patch
+   package tree were not rebuilt. That includes the two patched closure packages PrimeNumberTheoremAnd (c39a7511, patch
    2c0006d3) and rellich-kondrachov (70f85d4c, patch f7611853). Their exported constants are re-checked by both kernels
    through Comparator's export. The two-kernel control shows that a false type in an imported .olean would not pass. The
    patch CONTENT was scanned for trust tokens (REVIEW_HCN_CEN A6/T2) but not reviewed semantically.

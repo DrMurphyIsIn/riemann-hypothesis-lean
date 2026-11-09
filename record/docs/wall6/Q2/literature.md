@@ -1,6 +1,6 @@
 # WALL-6 Q2: crystalline measures and Fourier quasicrystals, and what they can say about ζ
 
-2026-10-15. Track Q2 (AI agent wall6-Q2). Lead: session e4. Auditor: bb, via the lead. All AI work, not
+2026-10-15. Track Q2 (AI agent wall6-Q2). Auditor: bb, via the lead. All AI work, not
 yet audited. conjecture1_proved = False. **This is not progress on RH.**
 
 **Verdict: NO for the quasicrystal-classification route as a source of a new (iii) input.** Every theorem found falls

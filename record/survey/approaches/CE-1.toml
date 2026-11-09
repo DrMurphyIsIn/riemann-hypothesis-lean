@@ -31,40 +31,40 @@ source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answer
 
 [[evidence]]
 path = "ce1/PLAN.md"
-md5_published = "89775a60e7c2c8ebd28fcd7ddb21f4b1"
+md5_published = "369aa855da5920bf3477fae46362ed0c"
 md5_original = "1ad9c95f9a9233da8d9faed958186e7c"
 
 [[evidence]]
 path = "ce1/gates/gate0.md"
-md5_published = "1f9ffc789b07ee12eb8c242c4bc6f5d9"
+md5_published = "f73239349ab36548de6000667c57abf6"
 md5_original = "7d48a44173d4e793d88830ed92b87fab"
 
 [[evidence]]
 path = "ce1/incoming/2026-10-19/CE1_MEMO.md"
-md5_published = "89bdeebeaf25037be46bd846be616f1f"
+md5_published = "99b12d93b603ad1e813189c81d40143e"
 md5_original = "2479f4973ccc96ae07bafcc145fc6c2a"
 
 [[evidence]]
 path = "ce1/lean_rerun/report.md"
-md5_published = "f67b641a136bffa0f181869e5c04545c"
+md5_published = "b76192635d9567f14e96030c9cb421c8"
 md5_original = "8c0041e02cbe7c2dd27ef9da715fe27f"
 
 [[evidence]]
 path = "ce1/turing_constant/memo.md"
-md5_published = "8f3684235f5c62e7ff1d6f88c79c462d"
+md5_published = "e3526f4c6685f5ec6db708cad3fae325"
 md5_original = "c85377f58a4bee129cc93ac8e0c8a7dc"
 
 [[reviews]]
 path = "ce1/paper/REVIEW_v3.md"
-md5_published = "b5fae17657ed81451c2e85e7ea8c396c"
+md5_published = "3eebdb482b0b81d0a50fb932c91b9d29"
 md5_original = "37c61977dc58c3846c4064fb12d635ae"
 
 [[reviews]]
 path = "ce1/paper/REVIEW_v3_delta.md"
-md5_published = "4b9958577a0d139f56eae8ceba88cc55"
+md5_published = "33797acbd4ed4a1fc32b651fbf3ff013"
 md5_original = "f3e0921ce0fc22e79617342c1cc1b187"
 
 [[reviews]]
 path = "ce1/paper/REVIEW_v3_deposit.md"
-md5_published = "862ddfac29d5d5cf44924aefe73ca548"
+md5_published = "3513d6100bf4bc9417b1143e73d82532"
 md5_original = "49b354f9114d822482a75ea1ef063510"

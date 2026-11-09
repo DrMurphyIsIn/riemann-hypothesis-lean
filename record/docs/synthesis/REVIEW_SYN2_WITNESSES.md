@@ -149,10 +149,9 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   Spec ℤ)."
 - **The note's heading** "(ii) Destroyed at the archimedean place" should then read something like "(ii) Destroyed by the completion
   (the pole factor, or the archimedean place)". Its refutation clause ("survives the archimedean factor") should be adjusted to match.
-  This is the lead's and the user's call.
 
 **Status of SYNTHESIS note 2's witnesses: all three are now bb-verified**, subject to the wording edits W-1 (normalisation in (i))
-and W-2 (pole, not Γ, in (ii)). Promotion is the user's call.
+and W-2 (pole, not Γ, in (ii)).
 
 AI review by bb, NOT an operator read-back.
 
@@ -221,6 +220,6 @@ W-2 (pole, not Γ, in (ii)):
 - (ii) EXOTIC #1, now CERTIFIED in laneB/b1;
 - (iii) DYSON #1 / Sra / cal.
 
-(ii′) GATE_ESC1 A1 is additionally verified at source. Promotion is the user's call.
+(ii′) GATE_ESC1 A1 is additionally verified at source.
 
 AI review by bb, NOT an operator read-back.

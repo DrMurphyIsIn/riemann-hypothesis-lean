@@ -12,7 +12,7 @@ read-back. conjecture1_proved = False; this is not RH work.
   E3a/PROBE.md.
 - **The source** for comparison: companion proof.tex at 64694aae (sha256 53b62592…), the companion's §2–§5 lines for Lemma 2,
   (6)–(9), the §4 matrix, (11), (12)–(14) and (15)–(17).
-- **The Lean checks** ran under leanlock in elem/lean, where the oleans are newer than their sources. Evidence is in
+- **The Lean checks** ran in elem/lean, where the oleans are newer than their sources. Evidence is in
   [auditor's tree]/review_cn1/elem/:
 
   | file | md5 |

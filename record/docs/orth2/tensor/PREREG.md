@@ -104,6 +104,6 @@ inside class T. If found: report and stop. Expected outcome: NONE; gate verdict 
 
 ## 5. Budget and method
 
-Theory first. Numerics: Arb (python-flint 0.9.0, [local Python]), ≤ 0.1 CPU-h: (n1) certify the
+Theory first. Numerics: Arb (python-flint 0.9.0), ≤ 0.1 CPU-h: (n1) certify the
 λ-optimised constant κ(c_0, c_*, M) for the dlVP triple, Fejér P_k (k ≤ 64), Sym^k × Sym^k (k ≤ 64), showing κ_k log-scaled
-decreasing; (n2) DH sign-mixing check on the first 60 log-coefficients (CERTIFIED signs). No Lean. No subagents.
+decreasing; (n2) DH sign-mixing check on the first 60 log-coefficients (CERTIFIED signs). No Lean.

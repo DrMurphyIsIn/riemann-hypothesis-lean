@@ -1,7 +1,7 @@
 # FF-1 gate 0: the function-field route, Bombieri–Stepanov over Spec Z (lead, session e4, 2026-10-17)
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH. Reviews are AI reviews by bb (the Riemann
-Auditor), NOT operator read-backs; several were done by bb alone without referees (account weekly agent limit), and are scoped
+Auditor), NOT operator read-backs; several were done by bb alone without referees, and are scoped
 as stated in each record.
 
 ## Verdict

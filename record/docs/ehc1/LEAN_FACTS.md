@@ -26,7 +26,7 @@ Last updated 2026-10-23, at the end of Phase 2a.
   HCN.Assembly.LowerBound. Lower and Upper use the unconditional `HCN.Epstein.exists_classReps`,
   `IsHermite.one_le_formA` and `IsHermite.formA_le_absNorm` directly (bb K4).
 - **Docstrings.** They are scrubbed for the public repository: no internal names, paths or round labels.
-- **Build.** Full rebuild after the re-vendor: build_boc.sh, 167 s wall. The challenge library is 8,925 jobs, exit 0,
+- **Build.** Full rebuild after the re-vendor: build_boc.sh. The challenge library is 8,925 jobs, exit 0,
   with exactly three `sorry` warnings (Boundary_compile_714363e8.out). The solution library is 11,914 jobs, exit 0.
   `#print axioms` on the five headline theorems still gives the standard three (probe/Axioms2a_boc.out).
 - **Size.** BoundariesOfClass is now 1,307 lines. Line ranges in the tables below are from before the rename. They
@@ -56,33 +56,17 @@ d ≥ 2981. Second, Comparator, the closure audit and the controls.
   - This supersedes the earlier copy from the internal tree hcn/lean (copy_md5s.txt), which differed from
     the release in comments and docstrings.
 - **Lakefile.** The libraries are `BoundariesOfClassChallenges`, `CN1`, `HCNChallenges`, `HCN`, `BoundariesOfClass`
-  (the default target) and `BoundariesOfClassNegControls` (declared, still empty). The OAI dependency is a local path
-  with a shared packagesDir, so no package is fetched.
+  (the default target) and `BoundariesOfClassNegControls` (declared, still empty). The OAI dependency is a local path.
   - Release checklist (Phase 2b): a fresh-clone build of the public layout `formalization/`, with the published-style
     lakefile (OAI git dependency + `scripts/apply_oai_patches.sh`, as in v1.2.0), then Comparator and the controls on
     that build.
-- **Full rebuild after the re-vendor** (build_boc.sh; df checked first, 64 GB free; 167 s wall in total):
+- **Full rebuild after the re-vendor** (build_boc.sh):
   - `BoundariesOfClassChallenges`: 8,925 jobs, exit 0, exactly three `sorry` warnings (Boundary_compile_714363e8.out,
     md5 712022ae49e85824e1a34c1bfaf1a4ec);
   - `BoundariesOfClass`: 11,914 jobs, exit 0 (build_boc.log md5 bc3c84d7c483869d2c48b33217a584ae).
   - The vendored modules recompiled because their docstrings changed. The BoundariesOfClass modules needed no proof
     changes. The only edits were the rename, the docstrings, and the K4 refactor (no `EFacts`).
-- **Earlier timing.** A clean rebuild of the then-`EHC` library alone took 59 s wall over 11,915 jobs, with the
-  per-module times below. That was before the rename, against the internal-tree copy.
-
-| module | time |
-|---|---|
-| Analytic.ZetaNearOne | 23 s |
-| Assembly.Common | 23 s |
-| Numerics.Uniform | 23 s |
-| Analytic.GammaNearOne | 24 s |
-| CS.RealSigma | 5.4 s |
-| Assembly.PerClass | 6.2 s |
-| Assembly.Lower | 9.8 s |
-| Assembly.Upper | 10 s |
-| Assembly.Cutoff | 5.0 s |
-
-  The first four ran in parallel, and most of their 23–24 s is loading the imports.
+- [internal operating detail omitted from this copy]
 - **Size and hygiene.** No `sorry`, no `native_decide`, no new axiom. `#print axioms` gives the standard three for
   the five headline theorems (probe/Axioms2a_boc.out). That is supporting evidence only.
 
@@ -279,7 +263,7 @@ ADIST (leading-coefficient distribution) is designed in ADIST_DESIGN.md and not 
 
 ## Update, 2026-10-23 night: the v2 route (per-class floor, R2), (T) built, the CNF and PV merge, statements v2 rev 2
 
-**What is built** (0 `sorry`; each module built under leanlock; supporting evidence only until KT v2 is in force).
+**What is built** (0 `sorry`; supporting evidence only until KT v2 is in force).
 
 | module (md5) | declarations | content |
 |---|---|---|

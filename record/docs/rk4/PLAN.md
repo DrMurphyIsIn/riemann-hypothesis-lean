@@ -32,7 +32,7 @@ user's standing approval of 2026-11-06, an internal step). conjecture1_proved = 
   odd φ, and the j = 0 term is ζ's height-0 form, certified only to L = 1.495 (Y1). A positivity supplied by the pole is clause (ii)'s
   "kept sign that carries no prime" (Bost–Charles) shape.
 
-## 1. Tracks (Fable; at most 3 concurrent including the Telperion overlay agent; RULES as rk3/RULES.md, adapted)
+## 1. Tracks
 
 - **M (FULL track): multi-height window laws.**
   - **M0 (theory).**
@@ -96,7 +96,5 @@ the classical region". It is recorded as a theorem.
 
 ## 5. Resources
 
-- **Agents:** Fable, at most 3 concurrent, the Telperion overlay agent included.
-- **Compute:** Arb with at most 4 workers per track; about 8 CPU-h for M1 and 2 CPU-h for N.
-- **Disk:** floor 40 GB; about 44 GB is free now, so no Lean.
+- **Compute:** Arb, within a registered CPU budget per track; no Lean.
 - **Stop rule:** no automatic next round.

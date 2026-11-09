@@ -27,7 +27,7 @@ Labels: PROVED (argument given here, or an elementary standard fact), COMPUTED (
   - §9: h⁰(L) on arithmetic surfaces, with no h¹.
 - **Plan and published map.** PLAN.md; obstruction paper.tex: 'What an analogue over Q must supply' (items (i)–(v)), the RR-square collapse theorem, the guard definitions, the gate 10–12 subsections, and 'The sharpened missing piece and the kill tests' (M1, kill tests 1–11). CITED-READ.
 - **Two-leg memos.** twoleg/B/local.md (model Γ_{a,b} = q^{min}Γ_{b−a}; (K)/(E)/(H); FK5) and twoleg/C/harness.md with harness.py. CITED-READ; the harness was imported read-only.
-- **Lean.** `RRSquare.lean` on Arda origin/main, read with `git show`. Fields used: `h0_nonneg`, `h1_nonneg`, `rr`, `eff`, `compat`, `bound`, `domain`. CITED-READ.
+- **Lean.** `RRSquare.lean` on Arda origin/main. Fields used: `h0_nonneg`, `h1_nonneg`, `rr`, `eff`, `compat`, `bound`, `domain`. CITED-READ.
 - **Prior notes, cited and not redone.**
   - scale1/J/jacobian.md C2: Bost theta gives genus 0.
   - [Arda checkout]/research_notes/…/arakelov_positivity.md: Faltings–Hriljac.
@@ -217,11 +217,11 @@ None of these is progress on RH. No Lean and no git were used; the plan's gate i
 
 ## Files (all under `bridge/B1/`)
 
-- `common.py`: helpers; BLAS pinned to 1 thread.
+- `common.py`: helpers.
 - `t1_ff_calibration.py` → `out/t1_ff_calibration.{txt,json}` (FF, run first).
 - `t2_theta_rank1.py` → `out/t2_theta_rank1.txt`.
 - `t3_theta_rank2.py` → `out/t3_theta_rank2.txt`.
-- `t3b_epstein_zeros.py` → `out/t3b_epstein_zeros.txt`. The 453 s grid scan that located the zeros was run once from the scratch directory with the same `Z`; this script re-verifies all 18 zeros and does the independent theta-side check.
+- `t3b_epstein_zeros.py` → `out/t3b_epstein_zeros.txt`. The grid scan that located the zeros was run once from the scratch directory with the same `Z`; this script re-verifies all 18 zeros and does the independent theta-side check.
 - `t4_graded_P1.py` → `out/t4_graded_P1.txt`.
 - `t5_delta2_cinf.py` → `out/t5_delta2_cinf.txt`.
 - `t6_q_harness.py` → `out/t6_q_harness.{txt,json}`.

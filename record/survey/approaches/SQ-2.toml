@@ -84,22 +84,22 @@ source = "sq2/GATE_SQ2.md §4"
 
 [[evidence]]
 path = "sq2/GATE_SQ2.md"
-md5_published = "3451332427f0707b104d224c418638ca"
+md5_published = "6348169258ce35290b1dc72a78fc8037"
 md5_original = "383be2447336807fd151d0b6cfd31366"
 
 [[evidence]]
 path = "sq2/PLAN.md"
-md5_published = "e0af33f127c6f08c4295e9566250fb24"
+md5_published = "1c049a2714ec89a38e234cd0429cc859"
 md5_original = "28d27d8d10b3d54ce588d9b7baba3ac9"
 
 [[evidence]]
 path = "sq2/RULES.md"
-md5_published = "6da786502a2353a8581506a016f58d5f"
+md5_published = "944d73089a357d791273285c05b28f8c"
 md5_original = "eac63f881aa71e396b0578230514683e"
 
 [[evidence]]
 path = "sq2/cal/MEMO.md"
-md5_published = "6752f36e5661f22d7070579e5412dbf1"
+md5_published = "5063821539aedf23ff27ac95ea90034e"
 md5_original = "5b522c2e44a091b1836071ba2a1475aa"
 
 [[evidence]]
@@ -114,7 +114,7 @@ md5_original = "50df77274d8f45dc23865c2fe35885b5"
 
 [[evidence]]
 path = "sq2/cm/MEMO.md"
-md5_published = "c3dd946071f48a75c1ea32c0b4ee9c1a"
+md5_published = "0b61db5abcac09dcb524dacde56d8187"
 md5_original = "13e597742f92825614d34014d238ba51"
 
 [[evidence]]
@@ -144,7 +144,7 @@ md5_original = "6db7d90ff1137fe5bb7a83210bef9e6b"
 
 [[evidence]]
 path = "sq2/kun/MEMO.md"
-md5_published = "c5e971d42443f7b9569d9654fe3ec290"
+md5_published = "7ec3ff87a24417ef8465b16f3a81bded"
 md5_original = "334dd0c9e558c6a3e082dba9e82fb0e9"
 
 [[evidence]]
@@ -154,12 +154,12 @@ md5_original = "c370cfbb20b53a5c5a8fe17199a4d3ec"
 
 [[evidence]]
 path = "sq2/kun/PREREG.md"
-md5_published = "c7eb56e5a2dc20dc1f06809dd3cc69fb"
+md5_published = "5a1d54cf06db7761563cd976b0050971"
 md5_original = "c7eb56e5a2dc20dc1f06809dd3cc69fb"
 
 [[evidence]]
 path = "sq2/lam/MEMO.md"
-md5_published = "2ecd6b0008ea877bd808af18f0dd5ac4"
+md5_published = "67d66cbd5ab71f9c1748972c1c6468da"
 md5_original = "73246f3489704851f3e01c6ac9cd30ad"
 
 [[evidence]]
@@ -169,7 +169,7 @@ md5_original = "15ff9fe4f448f8fab37cd6def97d509f"
 
 [[evidence]]
 path = "sq2/ltower/MEMO.md"
-md5_published = "5d011d5c283e273900dcb7ea369de254"
+md5_published = "ed60ab34ed8f094d5cdb41eba53b4177"
 md5_original = "310ccfa2f9dc2cc9b62d712722ee2d3f"
 
 [[evidence]]
@@ -184,12 +184,12 @@ md5_original = "6923e1546c61abb629bbbcd752de300e"
 
 [[evidence]]
 path = "sq2/metric/MEMO.md"
-md5_published = "45478283007bbeeb6a64e7555dc67ef9"
+md5_published = "ded2b6b13e9b2dc24d39ca9ee87790ca"
 md5_original = "45478283007bbeeb6a64e7555dc67ef9"
 
 [[evidence]]
 path = "sq2/metric/PREREG.md"
-md5_published = "3eafbf591f9b5f6c88236a550738360b"
+md5_published = "8e00c4ecc2fbd9fcb4076e7b86da6c10"
 md5_original = "3eafbf591f9b5f6c88236a550738360b"
 
 [[evidence]]
@@ -199,7 +199,7 @@ md5_original = "17fb998a1a777770ad63a2e8b7789caa"
 
 [[reviews]]
 path = "sq2/REVIEW_GATE_SQ2.md"
-md5_published = "57a46b969c75f68d38e608e467966d6e"
+md5_published = "0a96171c00cb930aad895bc6bbea50df"
 md5_original = "5c9c04bdc7e706ceef89a67fc44bd323"
 
 [[reviews]]
@@ -209,7 +209,7 @@ md5_original = "4f779d54f62be85accc922ff83c6b8fa"
 
 [[reviews]]
 path = "sq2/REVIEW_SQ2_CLOSURE.md"
-md5_published = "6aef78361ce0dd40cebe30eca2b6be1b"
+md5_published = "aa995634e5e8a8432b001002c64895fd"
 md5_original = "bcb6b0c515669e86ebc9dc4ee5cfb811"
 
 [[reviews]]

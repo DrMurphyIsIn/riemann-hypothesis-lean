@@ -29,8 +29,8 @@
 | 6 | **Lemma R (periodic rigidity of equality data for K ≥ N/2 + 1)** | **PROVED ✓ (re-derived)** under a_{N/2−1} ≠ 0 and **N even** (state the odd-N variant, or the assumption). K = ⌊0.5737N⌋ ≥ N/2 + 1 holds iff N ≥ 14 ✓. Y2-L4 is true as stated |
 | 7 | **FLINT 200-zero probe** | **Not load-bearing, as labelled.** Cross-check: FLINT's counts agree with θ(T)/π + 1 at all three heights to within \|S\| < 0.52 (§4) ✓ |
 | — | Lean layer (§9) | Y2-L1 (needs V injective ⇔ Vᴴ onto), Y2-L2 (Poisson with B < 2π/s, φ(0) = 1) and Y2-L4 are all **true** |
-| — | Process | 5 CPU-h, past the 4 CPU-h line (self-stopped), and one pgrep waiter. Both are noted by the lead; neither affects soundness |
-| 8b.1 | **Direct Arb boxes (arb_fakes.certify_zero_box)** | **CERTIFIED ✓, reproduced from copies.** DH Spira winding 1 (32/52 segments), EP5 winding 1, ζ [0.51, 1.1] × [10⁶, 10⁶ + 1] winding 0 (1214/1149), all identical. certify_zero_box raises unless both precisions agree *and* equal `expected`, so a success at 0 is a real 0. The 10¹³ cost (≈ 3 CPU-h per box, ≈ 3000 CPU-h per window) is an **extrapolation**: the per-jet cost is measured, but the segment counts are taken from 10⁸. Label it an estimate. It is probably low, since denser on-line zeros near σ = 0.51 need more segments |
+| [internal operating detail omitted from this copy] |
+| 8b.1 | **Direct Arb boxes (arb_fakes.certify_zero_box)** | **CERTIFIED ✓, reproduced from copies.** DH Spira winding 1 (32/52 segments), EP5 winding 1, ζ [0.51, 1.1] × [10⁶, 10⁶ + 1] winding 0 (1214/1149), all identical. certify_zero_box raises unless both precisions agree *and* equal `expected`, so a success at 0 is a real 0. The 10¹³ cost is an **extrapolation**: the per-jet cost is measured, but the segment counts are taken from 10⁸. Label it an estimate. It is probably low, since denser on-line zeros near σ = 0.51 need more segments |
 | 8b.2 | **Route verdicts and the "cost floor"** | The **length floor** X ≥ √(t/2π) for a cluster-proof prime-side method follows from NG1 ✓, with §1's far-field qualifier. The **cost comparison** ("never cheaper than direct evaluation by more than constants") is **heuristic, not PROVED**. Odlyzko–Schönhage amortises Riemann–Siegel to t^ε per point, and prime sums can be amortised too. Label it heuristic |
 | 8b.3 | **Krein index as a cluster tool** | **Consistent ✓.** κ_a(pair lattice) = 0 for 2a < ½ log(t/2π) is NG1. The DH consistency check (2·1.75 > ½ log(t/2π) ⇔ t < 2πe⁷ ≈ 6.9·10³) ✓. "X1's Grams are empty at 10¹³" ✓. The "localized windowed index 0 at 10¹³" for W_g needs O-Y2.2's caveat (next row) |
 | O-Y2.2 | **W_g caveat (periodic model vs embedded patch)** | **The caveat is correct, and I re-derived it.** For g in an H¹ ball, \|FT(h·cosh)(v)\| ≲ ‖g′‖₁²/v², so the patch-edge tail is O(‖g‖²_{H¹}/R′) uniformly. Positivity then transfers to classes where the L² and H¹ norms are equivalent (a finite smooth class). **But it is not applied wherever W_g is used.** It appears only at :294. Add "(periodic model; for an embedded patch only on localized classes, O-Y2.2)" at :41 (§0), :198/:203 (§3.3), :241 (§3.5), :262, :335 (§6 table), :390 and :493 (§8b.3 says "at 10¹³", which is the embedded reading) |
@@ -114,7 +114,7 @@ FLINT's counts are …297 102, …297 302 and …301 573, so S(T) ∈ (−0.52, 
 - **N-4.** §3.1: E_out is 0.0189, not ≤ 10⁻².
 - **N-5.** Lemma R: state N even, or give the odd-N form.
 - **N-6.** Carry the O-Y2.2 W_g scoping to every W_g use (see the table).
-- **N-7.** §8b.1: the 3000 CPU-h box cost is an extrapolation (likely a lower bound), not a measurement. §8b.2: the cost comparison
+- **N-7.** §8b.1: the box cost at 10¹³ is an extrapolation (likely a lower bound), not a measurement. §8b.2: the cost comparison
   is heuristic.
 
 ## bb's files (scratch directory y2/)

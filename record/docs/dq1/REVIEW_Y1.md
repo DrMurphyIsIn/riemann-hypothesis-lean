@@ -21,7 +21,7 @@
 | 5 | **Class level at 1.75 on V_192** | **Consistent with REVIEW_Y4:** DH even ≤ −2.2132e−23 and odd ≤ −7.1717e−21 in Q-orthogonal parity sectors give κ_DH(1.75) ≥ 2, now reproduced by Y1's own zero-free code. ζ even ∈ [7.9431e−101, 8.0235e−101] (verified Cholesky / certified Rayleigh quotient) |
 | 6 | **Lemma B and twist invariance** | **Both PROVED ✓ (re-derived; §3).** Nit: the Lean name `psd_compact_symbol_iff_nonneg` states only the ⇒ direction |
 | R | **Independent rerun of Z7s_L1.495** | **REPRODUCED from copies** (§4). Every constant, the head blocks and λ_A in both parities are identical. The final c = [2.96488828090390e−96 ± 4.86e−111] overlaps Y1's ball and rounds to the same 2.9648e−96 |
-| — | **Overall** | **PASS. The zero-free full-class rung to L = 1.495 is sound in the Arb trust class** (same-session code; checks as listed). Two nits (§2 N-1, N-2) and a Lean naming nit. Release and any outside use are the user's |
+| — | **Overall** | **PASS. The zero-free full-class rung to L = 1.495 is sound in the Arb trust class** (same-session code; checks as listed). Two nits (§2 N-1, N-2) and a Lean naming nit. |
 
 **Detail for item 1 (1.15 vs X1's banking value).** Y1's 1.4208e−43 sits above X1's 1.4125e−43, and **this is expected, not a flag**:
 - X1's low band is a *truncated* zero sum of non-negative terms, so its value is ≤ the exact low band.
@@ -104,8 +104,8 @@
 **Setup.**
 - Copies of y1_fz2 94276e2c and y1_lib 5c9279db, with Z7s's params unchanged except skip_chol = false (Cholesky in-process, so
   the split-job JSON path is not used).
-- 4 workers. The Gauss rules at 4096 bits were **recomputed from scratch** (no cache copied).
-- Cost: 2267 CPU-s, 1115 s wall, peak RSS 11.1 GB main and 12.0 GB children.
+- The Gauss rules at 4096 bits were **recomputed from scratch** (no cache copied).
+- [internal operating detail omitted from this copy]
 
 **Results.**
 

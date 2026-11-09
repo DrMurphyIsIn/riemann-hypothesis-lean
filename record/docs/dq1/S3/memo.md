@@ -333,7 +333,7 @@ New on the record (all small, all unreviewed):
 
 ## Computation record
 
-All runs are local mpmath on one core under nice, each under 10 minutes. Directory dq1/S3/calc/.
+All runs are local mpmath. Directory dq1/S3/calc/.
 
 - s3_modelset_zeta.py: lattice, θ, Λ_F, the direct sum, the ideal enumeration and the Hecke-family decomposition. Output s3_checks.out.
 - s3_zeros.py: line sign changes for t ∈ [0.5, 50], and the argument principle on [0.52, 4] × [1, 50]. Output s3_zeros.out. The final grid
@@ -353,8 +353,8 @@ For each obstruction this section gives:
 - the attempt actually made: a derivation, a computation or a Telperion/Arb certificate;
 - the outcome, then the next level, two or three levels deep where the budget allowed.
 
-The labels are as above. Telperion was used only from [Telperion checkout] (HEAD 49f930b), as pure-Python modules: arb_winding
-and emit_algebraic_bracket. No lean or lake ran, nothing was written to an island or mission, and every Lean text produced is collected
+The labels are as above. Telperion (HEAD 49f930b) was used as pure-Python modules: arb_winding
+and emit_algebraic_bracket. No lean or lake ran, and every Lean text produced is collected
 under "Telperion statement layer" for the lead.
 
 ### T. Certificate-shaped steps that were run
@@ -370,7 +370,7 @@ under "Telperion statement layer" for the lead.
 - **T2 (ATTEMPTED, blocked): Arb certification of "no off-line zeros of Λ_F in [0.51, 1.2] × [2, 30]".**
   - **Obstruction.** Λ_F, evaluated by the incomplete-gamma theta split, cancels O(1/t) terms down to e^{−πt/4}.
     - Over a ball of radius 0.01, Arb overestimates |Λ_F| about 40× (radius 0.03: about 300×).
-    - The fixed-radius Cauchy jet therefore forces segments of about 10⁻⁴, an estimated 20 min per 4-unit box.
+    - The fixed-radius Cauchy jet therefore forces segments of about 10⁻⁴.
     - Record: calc/s3_arb_strip_attempt.out.
   - **Repair (not done).**
     - Either an exact parameter-derivative jet for X^{−a}Γ(a, X), i.e. ∫₁^∞ log u · u^{a−1}e^{−Xu}du (not in python-flint 0.6);
@@ -532,7 +532,7 @@ under "Telperion statement layer" for the lead.
    - The natural candidate is the *two-point* quantity Σ_{a/q′} |a_y(a/q′)|²·e(·), i.e. the diffraction of the twisted crystal at a fixed
      frequency shift. It must be computed explicitly first (a Ramanujan-sum product, as in C2(ii)), then tested for monotonicity in y.
 3. **Computation.** For χ = χ_{−4} and χ₅, and w ∈ {0.55, 0.6, 0.75} (+ it at a few t), compute E_y(w, χ) for y ≤ 10⁸ against
-   Conrad's ψ(x, χ) criterion, and Q_y once defined. This is small (numpy, one core).
+   Conrad's ψ(x, χ) criterion, and Q_y once defined. This is small (numpy).
 4. **Telperion.** Once Q_y is explicit, its finite-y monotonicity steps are rational-function inequalities in p^{−w} (for real w and
    integer-valued χ) and so are certificate-shaped for `prove` / `sharpen`. The finite identities (L3, L5 below) go to the lead.
 
@@ -576,7 +576,7 @@ under "Telperion statement layer" for the lead.
   found at level 2: the AH obstruction is precisely that correlation data cannot exclude Meyer order. Logged. R2* does not use correlations,
   so it avoids F8.
 
-### Telperion statement layer (for the lead: leanlock + Comparator; NOT built here)
+### Telperion statement layer (for the lead's build and Comparator check; NOT built here)
 
 ```lean
 -- L1 (emitted by Telperion AlgebraicBracketEmitter, research-main 49f930b; sympy-certified, negative controls refused)
@@ -640,7 +640,7 @@ md5s (first 8 hex digits):
 This section is appended; the sections above are unchanged, and the pre-append copy is calc/memo_pre_repairs_v2.md (561687d8). The labels
 are as above.
 - Telperion: research-main 49f930b, pure-Python modules only (arb_winding, emit_algebraic_bracket). The CLI has no verb for these two
-  shapes, so I called the modules directly from that worktree.
+  shapes, so I called the modules directly.
 - No lean or lake ran.
 
 ### T5. Telperion/Arb certificates, all CERTIFIED
@@ -985,7 +985,7 @@ both; S4 §12.2 row 12).
 | 11 | The Gaussian fake's row at Re ≈ 4.09 (FE-compatible windows are self-dual, so unbounded, so frequencies unbounded below) (§N item 4) | Move the window to the finite adeles: the ray-class mod-7 window with the DH phase | Row gone (leading coefficient). **Certified** in-strip off-line zeros. WORKS (calibration) | add to the zoo (F.3) |
 | 12 | Arb's Γ(a, z) with a ball parameter returns radius ≈ 0.1 whatever the value (T2) | Rotated theta contour (PROVED) + term-wise derivative bounds with exact parameters (T5) | Resolved: the strip count is certified to t = 100 | — |
 
-### F.2 Consolidated Telperion statement layer, L1–L9 (for the lead's leanlock + Comparator build; nothing built here)
+### F.2 Consolidated Telperion statement layer, L1–L9 (for the lead's build and Comparator check; nothing built here)
 
 ```lean
 -- L1 (EMITTED by Telperion AlgebraicBracketEmitter, research-main 49f930b; sympy-certified; negative controls refused)

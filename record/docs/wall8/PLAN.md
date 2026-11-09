@@ -99,16 +99,15 @@ relative divisor). Three tracks, one agent each, memos under wall8/<X>/.
 - conjecture1_proved = False. Label every claim PROVED / COMPUTED / CITED-READ (you read the source) / CITED-ABS /
   FROM MEMORY / HEURISTIC. Never present a conditional as proved. Numbers final before they go in a memo.
 - Read first: this file; wall7/gates/gate0.md; tagteam/SYNTHESIS_2026-10-15.md; the files your
-  brief names. Other wall directories are READ-ONLY for you.
+  brief names.
 - Calibration discipline: every mechanism you consider is run, at least on paper, on DH, EP5, TW, G, N8/ζ_A,
   BDR-deletion, PT2 (dictionary: wall6/Q1/dictionary.md).
-- No pushes to any git remote; no edits under [Arda checkouts] worktrees or the missions registry; no Lean builds (write the
-  statement and stop). Scripts and outputs under your track's out/. Papers via arxiv.org / doi.org; mark what you read.
-- Finish with a one-screen summary at the top of your memo (§0) and stop. Do not open new tracks.
+- No Lean builds (write the statement and stop). Papers via arxiv.org / doi.org; mark what you read.
+- [internal operating detail omitted from this copy]
 - Revisions after submission: before each edit, copy the memo to out/<memo>_pre_<edit>.md and report the new md5.
 
 ## Closure
 bb reviews each memo; gate at wall8/gates/gate0.md written by the round lead; verdict NO unless a kill test is
 passed by a mechanism that also passes the calibration set in WALL-7's operational sense (fails each zoo fake at
 exactly the axiom it breaks, step named; consistent with the Platt/Watkins/Lu–Zaman–Zhao verified ζ_K zeros).
-KT numbers are assigned by the Riemann researcher at closure. Nothing merges, pushes or registers without the user's word.
+KT numbers are assigned by the Riemann researcher at closure.

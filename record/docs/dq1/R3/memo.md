@@ -294,7 +294,7 @@ cheapest falsifier is already run. ζ(s)ζ(s+0.1) passes the cone exactly as ζ 
 ## Files
 
 All scripts and outputs are in the internal tree/dq1/R3/scripts/. I wrote all of the code (no external code was run).
-Single core, mpmath/numpy, total under 20 CPU-min.
+mpmath/numpy.
 
 | file | content |
 |---|---|

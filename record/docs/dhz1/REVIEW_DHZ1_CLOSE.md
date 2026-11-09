@@ -2,7 +2,7 @@
 
 2026-11-05. **AI review by bb, NOT an operator read-back.** Nothing here is progress on RH. conjecture1_proved = False.
 
-**Objects** (md5 -q, re-taken at review time; all unchanged since the lead's request):
+**Objects** (md5, re-taken at review time; all unchanged since the lead's request):
 
 | file | md5 |
 |---|---|
@@ -19,10 +19,9 @@
 | lean/X/CONTROLS.md | 0e4fa4e7 |
 
 **What bb did.** Everything ran from copies in bb's scratch directory (dhz1rep/, dhz1x3/, dhz1num/).
-- Lean ran only as plain `lean` v4.34.1 through `ARDA_LEAN_SLOTS=1 leanlock.sh`, with an explicit LEAN_PATH.
+- Lean ran only as plain `lean` v4.34.1, with an explicit LEAN_PATH.
 - The Mathlib d13f23b oleans were read-only from [local path]
-- No lake of any kind, no git, and `df -g /` was checked before each build (68 → 61 GB free).
-- No team file other than this one was written.
+- [internal operating detail omitted from this copy]
 
 ## Verdict: PASS. KT-DHZ1 item (6) is complete and items (1)–(5) and (7) are met. The round is ready for the closing read-back (item (8)) and a KT number
 
@@ -34,7 +33,7 @@ There are no blocking findings. Four precision notes follow (F1–F4); none affe
 
 bb copied the 36 frozen sources and F0_STATEMENTS (each md5 equal to FROZEN.md) and compiled them in X/build_order.txt order
 into an empty directory.
-- **All 36 modules exit 0, in 205 s.** A module's olean is written only on success, and the directory started empty.
+- **All 36 modules exit 0.** A module's olean is written only on success, and the directory started empty.
 - **All 36 oleans are byte-identical** to lean/.lake/build_frozen (36/36), and all 37 match X4/oleans_md5.txt. The 37th line,
   for F0_STATEMENTS, carries an annotation in its file name.
 - **The challenge olean** F0_STATEMENTS.olean is 24a28260 (identical), with exactly 22 `sorry` stubs.
@@ -45,7 +44,7 @@ bb ran a copy of run_x4.sh; the only change is the log directory.
 - **Pinned tools**, md5-checked by the script: comparator-nolake 2da1112f, lean4export b8b81a76, nanoda fe6d48cf (checkout HEAD
   37cb87b7), landrun shim e9a9f8e2.
 - **Result: ACCEPT.** "nanoda kernel accepts the solution", "Lean default kernel accepts the solution", "Your solution is
-  okay!", EXIT 0 (110 s, 6.2 GB RSS).
+  okay!", EXIT 0.
 
 ### 1.3 Standalone exports
 
@@ -201,7 +200,7 @@ The "refutes" list is logically right:
     give "REFUSED: no prebuilt olean", a reject for the wrong reason.
   - **Fix for future runs:** capture `rc=$?` first, and assert that the control olean's md5 ≠ the base's before running the
     Comparator. bb's own first control hit exactly this (§1.4).
-- **F2 (barrier wording; the user's call, as a dated scope note).**
+- **F2 (barrier wording, as a dated scope note).**
   - In "does not refute" (b), "By CORE's degree-1 theorem (Kaczorowski–Perelli, CITED-SECOND), the class then shrinks to {ζ}"
     needs one clause. K–P's degree-1 classification is for S#, which includes finite order (S2's growth clause), and
     ZetaLikeNoEP omits finite order (item (c)).
@@ -219,13 +218,12 @@ The "refutes" list is logically right:
     that DH 1936 gives infinitely many zeros of class-number > 1 Epstein functions in σ > 1. That is consistent with sentence 2
     ("zeros off the critical line").
   - The strip zero at 0.933 is this round's numerics.
-  - Check both sources before any public use. Nothing is public now.
+  - Check both sources before any public use.
 - **Disclosed deviation (KT (1) U3), for the read-back.** macOS has no landrun/bwrap. The X4 runs and bb's replay were NOT
   sandboxed (pass-through shim, as for the Q78 CT re-runs). This is defence-in-depth only: the code is the team's own, and
-  both kernels re-check the exported terms. The user should accept it at the read-back, or ask for a Linux `--cap-drop ALL`
-  run.
+  both kernels re-check the exported terms.
 - **Nit (file only).** `#dhz1_audit` walks 7 of the 22 targets. The other 15 are covered by the Comparator's axiom gate over
-  the exported closure of all 22 and by the guard. Auditing all 22 would cost about a minute.
+  the exported closure of all 22 and by the guard. Auditing all 22 would be cheap.
 
 ## 7. KT-DHZ1 v2 status (EP5 only; DH and 2j deferred by the user)
 
@@ -239,6 +237,6 @@ The "refutes" list is logically right:
 | (5) barrier | ✓ (§5; F2 is a wording precision) |
 | (6) bb's independent work | ✓ this review |
 | (7) framing | ✓ (F3 nit) |
-| (8) governance | the user's read-back and the KT number; nothing pushed or public |
+| (8) governance | the user's read-back and the KT number |
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.

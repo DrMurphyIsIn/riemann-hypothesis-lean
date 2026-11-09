@@ -370,7 +370,7 @@ invariance M is committed to the same output for every unimodular completely mul
 **EP5** (`wall2/H/README.md` §1: EP5 = ζL(χ_{−20}) + L(χ_{−4})L(χ_5) = Σ' (m² + 5n²)^{−s}, a(1) = 2): normalise ã = a/2 =
 r_Q(n)/2. Then ã(2) = ã(3) = 0 (m² + 5n² ∈ {2, 3} has no solutions) and ã(6) = 2 ((m, n) = (±1, ±1)). **LY1 is FALSE**,
 witness n = 2, 3. The lift is again a sum of two products (two degree-2 Euler products). The harness coefficient check
-could not run in this venv (no scipy): PROVED by inspection here; bb ran the harness with scipy and COMPUTED
+could not run here (no scipy): PROVED by inspection here; bb ran the harness with scipy and COMPUTED
 a(1, 2, 3, 6) = 2, 0, 0, 4 (REVIEW_Q4 "Method"). CORE :40 names EP5's broken axiom "no Euler product": the step is LY1,
 as for DH.
 
@@ -489,7 +489,7 @@ fall on mechanism memos (Q3), not on this analysis track.
 - Selberg's CLT, the Dirichlet-polynomial approximation to S(T), and Mertens/Chebyshev in Lemma 3: FROM MEMORY /
   classical; the variance comparison in §3.4 is bb's sketch, not a theorem here.
 - DH's zeros in σ > 1: FROM MEMORY (as in dictionary :620); the y = 3 witness is a torus point, not a Dirichlet zero.
-- EP5's witness is PROVED by inspection here and COMPUTED by bb from the harness; the harness did not run in this venv.
+- EP5's witness is PROVED by inspection here and COMPUTED by bb from the harness; the harness did not run here.
 - EPQ2 beyond the definedness statement: NOT RUN. KT-FF1 item 6 (Siegel routing) for the twist class: NOT RUN (no
   mechanism here to run it on).
 - Reading (ii) and (iii) of v2's QC-b: NOT ADDRESSED.
@@ -501,9 +501,8 @@ fall on mechanism memos (Q3), not on this analysis track.
 
 ```sh
 cd qc1/Q4
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 [scratch directory] q4_checks.py
-# ~10 s, one process; numpy + mpmath only; output out/q4_checks.txt (rev 2 adds §3b, §3c and the eta line in §4)
+# numpy + mpmath only; output out/q4_checks.txt (rev 2 adds §3b, §3c and the eta line in §4)
 ```
 
 No Lean, no git, no pushes. No file outside qc1/Q4/ was modified; inherited files were only read.

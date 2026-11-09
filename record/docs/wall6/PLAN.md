@@ -1,8 +1,7 @@
 # WALL-6: the quasicrystal lens (the user's suggestion: look at the quasicrystal's refraction)
 
-2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False.
-The rules are those of wall3/PLAN.md §Rules: labels, primary sources, no self-audit, machine limits, no Lean
-except via leanlock, and no git. Kill tests are numbered KT38 and up (KT37 = WALL-5 BDR-deletion calibration); the lead assigns final numbers.
+2026-10-15. Written by the lead. Independent auditor: bb. All AI work. conjecture1_proved = False.
+The rules are those of wall3/PLAN.md §Rules: labels, primary sources, and no self-audit. Kill tests are numbered KT38 and up (KT37 = WALL-5 BDR-deletion calibration); the lead assigns final numbers.
 
 ## Why
 - Under RH, the explicit formula makes the zero measure μ = Σ δ_γ a tempered measure whose Fourier transform is:

@@ -1,7 +1,7 @@
 # REVIEW_WC: bb's review of CN-1 W-C, Chowla–Selberg M0–M6 (cn1-C-cs), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without the user's word.
+KT-CN1 v2 is in force (relayed). Not RH work.
 
 **Inputs.** All md5s recomputed by bb; they match C/DONE 289739ba and C/progress.md.
 
@@ -98,7 +98,7 @@ review_cn1/WC/as_received/.
 ## (c) Rebuild with the axiom check: PASS (bb's own build)
 
 - **The setup.** bb copied lakefile, toolchain, manifest and the seven ChowlaSelberg sources (by md5) into the isolated copy
-  review_cn1/WC/build/. bb then ran `lake build CN1.ChowlaSelberg.SevenEighths` under leanlock.
+  review_cn1/WC/build/. bb then ran `lake build CN1.ChowlaSelberg.SevenEighths`.
 - **The result** is "Build completed successfully (8930 jobs)", EXIT 0. All seven modules were compiled fresh in bb's copy: Form,
   GammaIntegral, PoissonSlice, Remainder, MainTerm, Continuation and SevenEighths. The imports are Mathlib and the module's own files
   only; no OAI.

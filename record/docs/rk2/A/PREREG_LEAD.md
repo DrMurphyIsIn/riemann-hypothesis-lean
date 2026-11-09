@@ -1,5 +1,5 @@
-# RK-2 track A0 (theory): the lead's pre-registered goals (2026-11-06; PLAN.md ca9eb861 §1 A0, §4 KT-RK2 DRAFT). Do not edit;
-# your own PREREG.md adds predictions and must be written BEFORE any proof or deciding computation (md5 to the lead first).
+# RK-2 track A0 (theory): the lead's pre-registered goals (2026-11-06; PLAN.md ca9eb861 §1 A0, §4 KT-RK2 DRAFT). The track's
+# own PREREG.md adds predictions and must be written BEFORE any proof or deciding computation (md5 to the lead first).
 
 Objects. K = ℚ(√D), D < 0 fundamental; R_K = Weil's explicit-formula Hermitian form of ζ_K on the window class V_L
 (rk1/MEMO.md, Theorem RK; dq1/Y1 (C2)). R_K = R_ζ + R_χ (exact identity, χ = χ_D), but certification uses ONE joint bound on P^K.

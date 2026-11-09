@@ -36,11 +36,10 @@ input (a large-value estimate, an energy bound, or a zero-detection device), and
   repository and summarise, WITHOUT building or scoring it, its top-level statement (verbatim Lean), its definitions of ζ's zeros and
   of N(σ, T), its claimed new input, and its toolchain. Deliverable: L0/baseline.md.
 - **V0, verify or refute the 39/17 claim (after KT-LV1 is in force).** Statement fidelity (does the Lean N(σ, T) count what the
-  theorem means; is the ζ Mathlib's; are ε, C_ε, σ-range and T quantified as stated); a clean build in a sandbox (leanlock, our
+  theorem means; is the ζ Mathlib's; are ε, C_ε, σ-range and T quantified as stated); a clean build in a sandbox (our
   Comparator pipeline, the repository's pinned toolchain); axioms (#print axioms: only propext, Classical.choice, Quot.sound; no sorry,
   native_decide, implemented_by, extern, unsafe, custom axioms); Comparator against an independently written statement; and a
-  mathematical read of the new input (where the improvement at σ = 9/13 comes from). Deliverable: V0/verify.md. Nothing about the
-  result leaves the team without the user's word.
+  mathematical read of the new input (where the improvement at σ = 9/13 comes from). Deliverable: V0/verify.md.
 - **L1, the large-value problem.** Where Guth–Maynard's estimate is lossy against Montgomery's conjecture; structured examples (large
   value sets of Dirichlet polynomials built from arithmetic progressions, generalized arithmetic progressions, multiplicative
   structure) computed exactly or numerically, to locate where a new estimate could bite; additive energy of large-value sets.
@@ -107,7 +106,7 @@ status marks (this header and the two USER labels) differ from the approved text
 
 Amends PLAN.md §1–§4 (file md5 5273b565; snapshot out/PLAN_v1_as_sent.md) on bb's review [auditor's tree]/review_lv1/REVIEW_PLAN_LV1.md
 (md5 e415c735; AI review, NOT an operator read-back), items LV-B1–LV-B4 and the wording points, all accepted; two of them carry a
-choice for the user (marked USER). PLAN.md §1–§4 stay as written; where this text differs, it governs. conjecture1_proved = False.
+choice (marked USER). PLAN.md §1–§4 stay as written; where this text differs, it governs. conjecture1_proved = False.
 
 ## A. The record, including the programme's own (LV-B1)
 
@@ -156,9 +155,8 @@ NOT BUILD or NON-STANDARD AXIOMS / UNDETERMINED; "refuted" only for a located ma
 apply; item 1 is replaced by the kernel check; item 4 becomes the reading of where the new input enters. A hand read is needed only for
 gate (a)'s "where the new input comes from", not for soundness.
 
-**Governance (bb's Q3, widened).** Nothing about V0's result leaves the team without the user's word: no contact with the author, no
-issues, PRs, comments, stars or public forks; no Zulip (the user writes any post); results are phrased about the artefact at the
-pinned commit, never about the author; a negative goes to the user first. The repository is AGPL-3.0-only for new material, so none of
+**Governance (bb's Q3, widened).** Results are phrased about the artefact at the
+pinned commit, never about the author. The repository is AGPL-3.0-only for new material, so none of
 its code enters our public or Apache-licensed repositories.
 
 ## E. KT-LV1 v2 (the test)

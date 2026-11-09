@@ -7,7 +7,7 @@
 > width corrected to 2c/h + 2c'/h' (so h = h' > 4c, about 64 zeros at 3·10^12), replacing "h, h' > 2(a + b log T), a
 > few hundred". Nothing else changed.
 
-Track CE-1/TC, 2026-10-19. AI work (Claude, Fable 5.1, [session id], teammate of the Riemann
+Track CE-1/TC, 2026-10-19. AI work ([session id], teammate of the Riemann
 researcher lead). conjecture1_proved = False. Nothing here is a claim about the cloud session's window; bb reviews that.
 
 Labels: **PROVED** (my own derivation, written out below); **CITED-READ** (read in the source itself, location given);

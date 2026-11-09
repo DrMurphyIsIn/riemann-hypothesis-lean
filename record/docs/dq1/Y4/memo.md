@@ -487,7 +487,7 @@ Readings:
 | 10 | Visibility length a_vis(η, γ) | Nyström study, M ≤ 1280 | **PARTIAL**: finite onset, weak in η, strong in height; no law | resolution study at larger M; Arb |
 | 11 | Float only (R-label) | resolution doubling, noise floor | COMPUTED, not CERTIFIED | X1-style Arb Gram |
 
-**KT candidate (numbering is the user's call): KT-LF (location-free eigenvector test).**
+**KT candidate: KT-LF (location-free eigenvector test).**
 
 > A construction offered as a Hilbert–Pólya-type sign source must state, for each of LF, ND and P (or (D)/(Ω)), the domain on which
 > its proof is valid. It must name, for every zoo fake in the triple intersection, the clause that fails there and at which step.
@@ -526,7 +526,7 @@ NEW BLOCKERS:
 
 ---
 
-## 9. Lean statement layer (for the lead: leanlock + plain lean; nothing built here, nothing run)
+## 9. Lean statement layer (for the lead: plain lean; nothing built here, nothing run)
 
 The statements are finite and algebraic. The analytic content of Lemma K, HI and NG (d) is not formalised. R-vac check: every
 hypothesis is used in the intended proof, there are no junk values, and the binders range only where the statement is true.

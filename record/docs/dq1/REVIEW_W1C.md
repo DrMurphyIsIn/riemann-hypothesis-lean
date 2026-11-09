@@ -68,7 +68,7 @@ budget (0.052 at η = ½). The workable plan is a split:
 3. **Tail:** a sup bound. The on-line tail is inside Ξ.
 4. **Split consistency.**
 
-**Reproduced.** bb's copy gives 30/30 CERTIFIED at 1.005·L_c and 30/30 refused at 1.000·L_c, in 1.9 s.
+**Reproduced.** bb's copy gives 30/30 CERTIFIED at 1.005·L_c and 30/30 refused at 1.000·L_c.
 
 **Nits (rigour hygiene; not load-bearing against margins ≥ 1.2 %).**
 - **N1.** `up(b) = float(b.upper())` and `lo()` round to nearest ([an internal note]), a

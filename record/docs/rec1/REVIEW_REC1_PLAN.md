@@ -121,6 +121,4 @@ Do this in P0.
 - The method is Jaswal's four-range proof, with Kimura's (K) and sieve, and MJ16's tabulation.
 - The result is "Jaswal's classification extended from 3000 to 3500". It should be described as such, with full
   credit.
-- The user decides on any publication and writes all correspondence.
-
-[internal operating detail omitted from this copy]
+- [internal operating detail omitted from this copy]

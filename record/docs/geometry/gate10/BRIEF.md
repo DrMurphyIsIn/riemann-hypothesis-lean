@@ -31,5 +31,4 @@ Davenport-Heilbronn control: does the end correction exist for DH, and does it d
 ## Output
 A memo leading with a verdict on T1, T2, T3 (YES / NO / CONDITIONAL / OPEN with the precise obstruction), then evidence. Label every
 claim PROVED, COMPUTED, CONJECTURED or SPECULATIVE. Verify citations against arXiv/Crossref listings or full text; mark what is from
-memory. Pin BLAS threads to 1; the machine is loaded; no orphan processes. No Lean; no repository edits; do not modify [local path] auditor's tree
-or the internal tree.
+memory. No Lean.

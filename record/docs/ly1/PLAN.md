@@ -5,7 +5,7 @@ Combine the Dyson quasicrystal angle with the missing-surface question. The oper
 chase it hard. Others' failures are evidence of difficulty, not impossibility. Ambition in the attempt, honesty in
 the report. conjecture1_proved = False.
 
-## The structure (team lead's derivation; agents must re-verify every line)
+## The structure (team lead's derivation; every line to be re-verified)
 1. **Bohr lift.** A Dirichlet series Σ a_n n^{-s} lifts to F(z) = Σ a_n n^{-1/2} z^{α(n)}, one variable z_p per prime
    (α(n) = exponent vector of n). Put s = 1/2 + ix and z_p = p^{-ix}. Then |z_p| = p^{Im x}, so:
    - Im x < 0 ⇔ every |z_p| < 1 ⇔ Re s > 1/2 (the open polydisc);
@@ -60,7 +60,7 @@ the report. conjecture1_proved = False.
 - **Otherwise**, record exactly where it breaks.
 
 ## Rules
-- No Lean, no git. Write only under ly1/.
-- Pin BLAS threads; use mpmath where needed.
+- [internal operating detail omitted from this copy]
+- Use mpmath where needed.
 - Label every claim PROVED / COMPUTED / CITED / CONJECTURED.
 - A reformulation of RH is never progress.

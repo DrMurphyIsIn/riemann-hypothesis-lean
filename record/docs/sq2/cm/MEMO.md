@@ -62,7 +62,7 @@ the finite part of ⟨ê, D̂^prim_δ⟩ for the PRIMITIVE δ-torsion divisor (e
 the canonical pairing of the origin with primitive torsion divisors — this is where "C_1·C_n = Λ(n)" (KT81 item 4) sits in
 the CM geometry (and what track lam's resultant |Res(Ψ_m, Ψ_n)| = p^{φ_K} computes) — and the forced archimedean part is
 exactly its negative, so the total pairing is 0 and carries no sign. The verdict of §0 is unchanged.
-Files: scripts/cm_neron.gp (PARI, ~10 min), scripts/cm_neron_arb.py (Arb), out/cm_neron.txt, out/cm_neron_arb.txt.
+Files: scripts/cm_neron.gp (PARI), scripts/cm_neron_arb.py (Arb), out/cm_neron.txt, out/cm_neron_arb.txt.
 
 ## 0. Verdict (one paragraph)
 
@@ -386,15 +386,13 @@ vacuous sense that it does not see them.
   (the transform does not detect the Euler product) (§7; bb M4a). T3: no transfer; K fixed; K1 FAIL.
 Gate verdict for this track: NO. Nothing is progress on RH.
 
-## 9. Costs, files, md5s
+## 9. Files, md5s
 
-CPU: PARI < 5 min (one hung ellrank killed after 3.5 min, replaced by ellanalyticrank, ~4 min); python-flint < 1 min;
-total well under 0.5 CPU-h of the ~10 CPU-h budget. Single process throughout (no workers).
+One ellrank call was replaced by ellanalyticrank.
 Files (all in sq2/cm/): PREREG.md, PREREG_AMEND.md, PREREG_AMEND2.md, PREREG_AMEND3.md; scripts/cm_data.gp,
 scripts/cm_data2.gp, scripts/cm_gram.py, scripts/cm_neron.gp, scripts/cm_neron_arb.py; out/cm_data.txt (first run; its hF lines
 superseded), out/cm_data2.txt, out/cm_gram.txt, out/cm_gram_signatures.json, out/cm_chowla_selberg_arb.txt, out/cm_neron.txt,
-out/cm_neron_arb.txt. md5s in out/MD5SUMS.txt. Added cost for §0a: PARI ~25 min over three runs, Arb ~1 min; total still
-under 1 CPU-h.
+out/cm_neron_arb.txt. md5s in out/MD5SUMS.txt.
 
 ## 10. Proposed record entry (for the lead)
 

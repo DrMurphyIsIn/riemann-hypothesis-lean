@@ -10,7 +10,7 @@ written after STOP #2 (MEMO 5c34b07e §0.1) and BEFORE any run it governs. conje
 - **Validity.** Theorem RK needs only A ≥ sup|comb| (= 0 here) and (H3) A ≥ λ, and any larger A keeps both.
 - **Unchanged.** Every other cell keeps its A. The A1b shift fallback and the A1c β_min fallback are unchanged.
 
-## 2. Jobs (only these; cap 0.5 CPU-h)
+## 2. Jobs (only these; a cost cap applies)
 
 1. **K-3163 at L = 0.34375** (T1 cell).
 2. **The 8 contrast fixed cells at L = 2.0** under the A1c β_min rule: −20950639, −35230607, −36254767, −51599567, −80149519, −96295543,

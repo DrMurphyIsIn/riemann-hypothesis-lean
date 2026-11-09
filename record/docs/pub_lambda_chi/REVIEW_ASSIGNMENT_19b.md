@@ -33,4 +33,4 @@ after the build (ZZ19's low note). That was moot then, but it matters now that t
 | E_B lake-manifest | 93e401da; packages = mathlib's manifest at 85e3a25e | equal |
 | toolchain | 17,750/17,750 = zip 6556f597… | equal, PRISTINE |
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.

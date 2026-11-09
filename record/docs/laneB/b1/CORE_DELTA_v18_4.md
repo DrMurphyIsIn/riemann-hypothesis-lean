@@ -1,6 +1,6 @@
 # CORE delta v18.4 (DRAFT rev. 2 after bb REVIEW_CORE_DELTA_v18_4 2097a6b0 P-1, P-2, nit; pre-edit copy CORE_DELTA_v18_4_fe9feddb.md; lead, 2026-11-05): promote SYNTHESIS note 2; witness fixes; Lemma H′ label
 
-Applies to CORE.md v18.3 (md5 4e1e852a). Needs bb's check, then the user's word. A pre-edit copy (CORE_pre_v18_4.md) is kept.
+Applies to CORE.md v18.3 (md5 4e1e852a). Needs bb's check. A pre-edit copy (CORE_pre_v18_4.md) is kept.
 Nothing here is progress on RH. conjecture1_proved = False. ORTH-1 is HELD OPEN by the user, so this delta adds no ORTH-1 text
 and no KT number.
 

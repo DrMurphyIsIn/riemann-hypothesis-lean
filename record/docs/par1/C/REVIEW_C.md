@@ -104,7 +104,7 @@ the sign face with CORE's "two scales" (:54) fails. The qualifications:
   - (c): the function-field parity-breaker works at fixed q (falsifier C fires; the two-scales identification fails), with the C4
     qualifications;
   - sign face: UNDECIDED, leaning NOT parity, and SUPPORTED excluded.
-- Negatives go to the user first. conjecture1_proved = False.
+- conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
 

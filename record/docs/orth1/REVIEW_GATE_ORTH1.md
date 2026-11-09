@@ -97,9 +97,9 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
     the registered window"; add it.
   - §2.1's "it is LINEAR … in Thm L's cases (i)–(ii)" reads slightly off: the defect is linear everywhere (Thm L), and what cases
     (i)–(ii) close is the forms built from it alone.
-- **Final: the gate is FIT for the user.**
+- **Final: the gate is FIT.**
   - Verdict NO under KT-ORTH1 v2.
   - The closures are scoped to the pre-registered classes; OPEN as in §1.
-  - The user decides the verdict, KT83, the CORE v18.4 sentence, the optional (iii′), and Lane B/C.
+  - [internal operating detail omitted from this copy]
 
 AI review by bb, NOT an operator read-back.

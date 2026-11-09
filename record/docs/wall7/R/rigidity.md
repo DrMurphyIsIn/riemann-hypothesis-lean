@@ -2,7 +2,7 @@
 
 2026-10-15. Track R of WALL-7 (lead: session e4, "Riemann researcher"; auditor: bb, through the lead).
 AI work by one agent, same-session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.**
-No Lean, no git, no edits outside `wall7/R/`. One illustrative script (`out/r1_lambda_weights.py`).
+No Lean. One illustrative script (`out/r1_lambda_weights.py`).
 
 Labels: **PROVED** (argued here, elementary; same-session, unaudited); **COMPUTED** (script named); **CITED-READ** (read
 in the file named in `refs/`, with line numbers of the `.txt`); **CITED-SECOND** (the statement was read verbatim in a
@@ -407,7 +407,7 @@ If θ ≠ 0, two such primes p₁, p₂ give log p₁/log p₂ = a/b ∈ ℚ, i.
 Otherwise χ = χ_D is the Kronecker character of a quadratic field and F = ζ_K, which is in P* (§1.3). The weights are
 then 1 + χ_D(p)^k ∈ {0, 1, 2} (p ∤ D) and 1 (p | D). ∎
 
-COMPUTED illustration (`out/r1_lambda_weights.py` → `out/r1_lambda_weights.txt`, no dependencies, < 1 s): the normalised
+COMPUTED illustration (`out/r1_lambda_weights.py` → `out/r1_lambda_weights.txt`, no dependencies): the normalised
 weights 1 + χ(p)^k p^{−ikθ} at p ≤ 13, k ≤ 3, for ζ_{ℚ(√−5)} and ζ_{ℚ(i)} (all in {0, 1, 2}), for ζ·L(s, χ) with χ
 complex mod 5 (weight 1 + i at p = 2), and for ζ·L(s + 0.3i, χ_{−4}) (weight 0.4157 + 0.9095i at 3¹, from
 3^{−0.3i}·(−1)). It only illustrates the first line of the proof.
@@ -761,9 +761,9 @@ where, by theorem (KP 1999, CITED-SECOND, in degree 1), fakes do not exist and t
 ## 10. Reproduce
 
 ```sh
-cd wall7/R/out && python3 r1_lambda_weights.py > r1_lambda_weights.txt   # < 1 s, pure Python
+cd wall7/R/out && python3 r1_lambda_weights.py > r1_lambda_weights.txt   # pure Python
 ```
-Sources: `refs/` (see `SOURCES.md`). No Lean, no git, no harness or Telperion file touched; the fakes library was only
+Sources: `refs/` (see `SOURCES.md`). No Lean, no harness or Telperion file touched; the fakes library was only
 read for the fake names and descriptions, and the missions registry only for one node's TOML.
 
 ## Lead notes applied (2026-10-15, after the first submission)

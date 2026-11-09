@@ -12,8 +12,8 @@
 
 conjecture1_proved = False. All the work is AI work. Reviews are AI reviews by bb (the Riemann Auditor), NOT operator read-backs.
 The user asked (2026-10-19) to try to disprove RH, and chose all three options offered: (1) counterexample anatomy, (2) a
-verification push, (3) consequence hunting. The lead's assessment, given to the user first and repeated here: no counterexample is
-within computational reach of this machine, and no structural mechanism for one is known. CE-1 is a negative-space round: its honest
+verification push, (3) consequence hunting. The lead's assessment: no counterexample is
+within computational reach above the verified height H0, and no structural mechanism for one is known. CE-1 is a negative-space round: its honest
 deliverables are (1) the exact region any counterexample must lie in, (2) a newly certified window of zeros on the line, and (3) for
 each RH-equivalent criterion, the smallest argument at which a violation could first appear, given (1). None of these disproves RH,
 and finding nothing is never evidence beyond what was certified.
@@ -34,7 +34,7 @@ does not look for such a mechanism and does not claim to.
   upper bound and what it implies for |β − 1/2| as a function of γ (exact statement, from its source); zero-density at the relevant
   σ; Turing-type counting; any "a counterexample at height γ forces k nearby" results (Lehmer phenomenon, pair constraints) only if
   read at source. Output: one theorem-shaped statement, "if ζ(β + iγ) = 0 with β ≠ 1/2 then (γ, β) ∈ B", with B explicit; the
-  decisive arithmetic kernel-checked (Lean via leanlock, standard axioms), the analytic inputs CITED-READ. Labelled exactly.
+  decisive arithmetic kernel-checked (Lean, standard axioms), the analytic inputs CITED-READ. Labelled exactly.
 - **A2 — verification push (computation).** Certify, with interval arithmetic, that every zero in a chosen window above H0 lies on
   the line. Method: Riemann–Siegel Z(t) with the explicit C0 remainder already kernel-checked in the programme (ANDÚRIL RS_B3Bound,
   sharpened by RSC0: 3/5·t^{-3/4} for t ≥ 4250), sign changes of Z on a Gram/Rosser-block grid, and Turing's method for the count,
@@ -70,25 +70,20 @@ statement B. It PASSES KT-CE1 iff, in writing, it does items 0–7.
 5. **Independent check.** bb reproduces the decisive enclosures with different code or a different method/precision; for C4, bb
    re-derives the arithmetic or reads the Lean.
 6. **Scope.** C3 is stated only for its window; C4 only as derived from its inputs; no claim of "evidence for RH" from finding nothing.
-7. **Governance.** Any C1 or C2 that passes items 0–5 goes to the user first and nowhere else; nothing in CE-1 leaves the team
-   without the user's word.
+7. [internal operating detail omitted from this copy]
 
 **Calibration.** CORE closure rule (CORE.md :40–44, file 263fc7da), read for CE-1 as item 2: the zoo fakes with off-line zeros
 (DH) are the positive controls; ζ in the verified range is the negative control.
 
 **Stop rule.** The round stops at its gate when A1 has stated B (or what blocked it), A2 has certified its production window or
-located the failure, and A3 has filled its table — or earlier, at a claimed C1/C2, which stops everything and goes to the user.
+located the failure, and A3 has filled its table — or earlier, at a claimed C1/C2, which stops everything.
 
 **Gate 0 question.** (a) What is the exact region B in which any counterexample must lie? (b) Is every zero in A2's window on the
 line, certified? (c) For each RH-equivalent criterion, what is the detection horizon, and is any search below it meaningful?
 
-## 4. Resources and constraints
+## 4. Constraints
 
-- CPU: A2 production at most 8 worker processes, BLAS/NumExpr threads pinned to 1, memguard on; it yields to Lean (leanlock,
-  ARDA_LEAN_SLOTS=1) and stops if free disk < 40 GB. Cost model before any production run, shown to the lead.
-- Lean only via `ARDA_LEAN_SLOTS=1 leanlock`; no sorry, no axiom, no native_decide.
-- Waiters poll DONE files; never `pgrep -f` on a pattern in the waiter's own command line.
-- Nothing pushed, no PRs, no public posts, no contact with authors; subagents never push.
+- [internal operating detail omitted from this copy]
 - Telperion: read-only worktree [Arda checkout] (5b8eea03d); its arb/Riemann–Siegel modules are imported, not modified.
 
 ## 5. Early start (before KT-CE1 is in force)
@@ -100,8 +95,7 @@ lead's sign-off on the cost model.
 ## Addendum 0 (2026-10-19, lead): delegated
 
 By the user's decision, CE-1 is delegated to the "Riemann contrarian session" (a cloud session). The brief was sent in full,
-inline, adapted for a session that can reach none of the local resources (no the internal tree, no leanlock, no Telperion worktree, no
-bb) and cannot message back: its results appear in its own transcript at claude.ai/code, to be relayed by the user. No local
+inline, adapted for a session that can reach none of the local resources; its results are relayed by the user. No local
 A1/A2/A3 agents were launched. KT-CE1 v1 went over as a DRAFT; bb's review and the user's approval still apply before anything
 from CE-1 is scored or recorded here. Pre-addendum copy: out/PLAN_v1_as_sent.md (8cbabef8).
 
@@ -115,11 +109,7 @@ locally by the user, with an md5 manifest, under ce1/relay/<date>/: the memo, ev
 endpoints, not printed floats) and logs. A chat summary is never recorded. Every record of a CE-1 result carries: "produced in
 cloud session <id>, relayed by the user; bb did not see it produced".
 
-**B. Cloud governance (CE-B2).** The inline brief (sent 2026-10-19) carried "nothing posted publicly, no PRs, no contact, no
-Zulip"; a follow-up the same day added explicitly "no push of any branch or commit, no PR / issue / comment on any repository;
-report any push already made, with branch and SHA". §4's local constraints (leanlock, CPU caps, the Telperion worktree) do not
-exist in the cloud session. Before the first relay is accepted, the user confirms in that session's repository that nothing was
-pushed. Any Lean from the cloud session is re-run locally under `ARDA_LEAN_SLOTS=1 leanlock` before C4
+**B. Cloud governance (CE-B2).** Any Lean from the cloud session is re-run locally before C4
 arithmetic counts as kernel-checked.
 
 **C. Unreachable resources (CE-B3).** (a) Positive controls: the cloud session computes and certifies its own Davenport–Heilbronn
@@ -134,8 +124,7 @@ The cloud session was told to cite Gabcke at source.
 refereed inputs. For orientation (bb's arithmetic, via |β − 1/2| ≤ √(Λ/2), the implication to be read at source): Λ ≤ 0.2
 (refereed) gives β ≤ 1/2 + √0.1 ≈ 0.8162; the programme's kernel-checked Λ ≤ 9/32 gives 7/8 and Liu's bound 0.874957, both weaker.
 
-**E. U1 (the user's choice).** May non-refereed inputs enter B, labelled? Lead's and bb's suggestion: allow, labelled (zero
-density is not decisive for B in any case).
+[internal operating detail omitted from this copy]
 
 **F. Notes adopted.** N1: the DH positive control tests the counting and certification logic, not ζ's RS evaluator; the negative
 control (a window against Odlyzko's tables inside the verified range) tests the evaluator. N2: C2 known-false controls are Robin
@@ -155,10 +144,7 @@ bb delta-checked Addendum 1 (REVIEW_PLAN_CE1 71732c61). The user approved KT-CE1
 ## Addendum 3 (2026-10-19, lead): direct relay route (user-approved; for bb's delta check)
 
 The user approved (2026-10-19) direct collaboration between the lead and the contrarian cloud session. Addendum 1
-§A is amended: relayed artefacts may also arrive DIRECTLY, sent by the cloud session to the lead's session as messages (its
-send_message tool; the lead replies with SendMessage). A direct relay is accepted only if: (i) it carries the bundle as base64
-in numbered parts, each part with its own md5, plus the tarball md5 and MANIFEST.md5; (ii) the lead decodes it into
-ce1/relay/<date>/ and every md5 matches; (iii) the cloud session's no-push evidence (git status, branch -a, unpushed log)
-is included in the same relay; (iv) the user confirms the relay by its tarball md5 before it is recorded. Everything else in §A–§F
+§A is amended: relayed artefacts may also arrive DIRECTLY from the cloud session to the lead. A direct relay is accepted only with
+its md5 manifest matching in full and the user's confirmation of the bundle's md5 before it is recorded. Everything else in §A–§F
 stands: the record line "produced in cloud session <id>, relayed directly; bb did not see it produced"; chat summaries are never
 recorded; cloud Lean is re-run locally. Pre-addendum copy: out/PLAN_pre_add3.md.

@@ -37,7 +37,7 @@ text = """RK-4 V4's joint 𝒟 ∪ (R2) item stays OPEN."""
 source = "rk5/GATE_RK5.md §2 item 1"
 
 [[open_items]]
-text = """A Lean statement of the barrier (phase 2) needs the user's word; an independent re-audit is optional."""
+text = """A Lean statement of the barrier (phase 2) is not made; an independent re-audit is optional."""
 source = "rk5/GATE_RK5.md §4"
 
 [[open_items]]
@@ -46,17 +46,17 @@ source = "rk6/REVIEW_RK6_PLAN.md §1"
 
 [[evidence]]
 path = "rk5/D2/MEMO.md"
-md5_published = "0ab4056f403cdcf92d14669ad1c54e94"
+md5_published = "2ffc4d2421a4835b36455d350852ee35"
 md5_original = "8de692c1c9187f4f2dc066ec99c2a737"
 
 [[evidence]]
 path = "rk5/D2/PREREG.md"
-md5_published = "92023f0fae89f1fb9d1c8bcd894be421"
+md5_published = "5b84d792c0150dd613d0142ac351420e"
 md5_original = "92023f0fae89f1fb9d1c8bcd894be421"
 
 [[evidence]]
 path = "rk5/GATE_RK5.md"
-md5_published = "3a47b1e31fdc63a6146897e0e4614f78"
+md5_published = "f7cabc391861fe3edd867f6ea3a1f512"
 md5_original = "9c4c3ff128dca57da71e0e0fb3082eb1"
 
 [[evidence]]
@@ -66,18 +66,18 @@ md5_original = "dc6e53c4663862233aafb1c6a75c3f73"
 
 [[evidence]]
 path = "rk5/PLAN.md"
-md5_published = "0afb9d605b12240f7c87224e787b4a03"
+md5_published = "4e737077a597b25531e33ddb118b874a"
 md5_original = "ff1616adbdd0faf1e04bc0cd1b6aa68b"
 
 [[evidence]]
 path = "rk5/W/MEMO.md"
-md5_published = "9a4a1cf891f28e736bc3f7246706a0fb"
+md5_published = "982fdb17440731b3952e61dc8bf9dadd"
 md5_original = "edca717189d9d06802fba5c855003db7"
 earlier_md5 = ["70373c15b8241f1d0b7a77f0e1845274"]
 
 [[evidence]]
 path = "rk5/W/PREREG.md"
-md5_published = "1e2e96ea72435cedcb5a2e854d5caeb8"
+md5_published = "07adfdcdee6485b9220080b557fb7308"
 md5_original = "1e2e96ea72435cedcb5a2e854d5caeb8"
 
 [[evidence]]
@@ -87,12 +87,12 @@ md5_original = "27134d545036274f45c1b2664545d879"
 
 [[reviews]]
 path = "rk5/REVIEW_GATE_RK5.md"
-md5_published = "1e84bc48a498522c9020ae88c724a9d4"
+md5_published = "9dbe8eeccd046ec95de758be86f11adf"
 md5_original = "1e84bc48a498522c9020ae88c724a9d4"
 
 [[reviews]]
 path = "rk5/REVIEW_RK5_D2_MEMO.md"
-md5_published = "9f216d824516282818ac0861122dee66"
+md5_published = "93f6c449ebf6a3b1d40bdc41bd087bf4"
 md5_original = "1b62441aec84061622b65fc4b5388e60"
 
 [[reviews]]
@@ -102,12 +102,12 @@ md5_original = "b6f8355c1af1e6563c0c70704a07e1ae"
 
 [[reviews]]
 path = "rk5/REVIEW_RK5_PLAN.md"
-md5_published = "aba8ac5af8cb854cddfb12a794216935"
+md5_published = "27211569fef4fe3b27a74f64f1b5debc"
 md5_original = "ad5fdbb2e92ea7c167f067527108a53e"
 
 [[reviews]]
 path = "rk5/REVIEW_RK5_W_MEMO.md"
-md5_published = "a25aec837fbce32306e5c87306f08a59"
+md5_published = "b3ed340abae59e35176e962085a271c7"
 md5_original = "2c242dd76f4749e1c63c142066ff384a"
 
 [[reviews]]
@@ -117,5 +117,5 @@ md5_original = "ad89fc4a966af041a12a40d5fc7fec51"
 
 [[reviews]]
 path = "rk6/REVIEW_RK6_PLAN.md"
-md5_published = "b482ed7cce39f85b996bcc0e24b4885e"
+md5_published = "38da4f2d5622efffc2ec3d6035d9beee"
 md5_original = "b482ed7cce39f85b996bcc0e24b4885e"

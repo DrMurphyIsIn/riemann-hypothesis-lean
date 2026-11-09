@@ -125,7 +125,7 @@ repository builds against an unpatched upstream Mathlib at the manifest commit: 
 commit, so there is nothing to diff. Mathlib's upstream lakefile.lean has no moreLeanArgs/precompileModules/
 extern settings at that commit (only a commented-out weakLeanArgs) [CITED-READ, informational].
 
-Mathlib's prebuilt oleans were then fetched with `ARDA_LEAN_SLOTS=1 leanlock.sh lake exe cache get` from
+Mathlib's prebuilt oleans were then fetched with `lake exe cache get` from
 repo/lean, outside the sandbox (this is the one network step; it builds Mathlib's own `cache` executable from
 the pinned upstream source and downloads from cache.mathlib.org): "Decompressed 8915 file(s)", EXIT=0,
 13:24:4x-13:26:11 UTC [COMPUTED, logs/cache_get.log]. 8555 Mathlib .olean files landed under
@@ -139,27 +139,11 @@ macOS has no landrun. [local path] is a pass-through shim (not a sandbox). Every
 the repository ran under macOS `sandbox-exec` with this profile, lv1/V0/build/sandbox.sb
 (sha256 35a3bf18...fd68a99, md5 66973db4):
 
-    (version 1)
-    (allow default)
-    (deny network*)
-    (deny file-write*)
-    (allow file-write* (subpath "the internal tree/lv1/V0/build"))
-    (allow file-write* (subpath "[temp dir]"))     ; TMPDIR
-    (allow file-write* (subpath "/private/tmp"))
-    (allow file-write* (literal "/dev/null"))
-    (allow file-write* (regex #"^/dev/tty"))
-    (allow file-write* (regex #"^/dev/fd/"))
+    [internal operating detail omitted from this copy]
 
 Self-test, run before any lake command on the repository [COMPUTED, logs/sandbox_selftest.log, 13:22:10 UTC]:
 
-    1.  sandbox-exec -p "$P" curl -sS -m 10 https://github.com       -> curl: (6) Could not resolve host: github.com, http_code=000, exit=6
-    1b. sandbox-exec -p "$P" curl -sS -m 10 http://1.1.1.1           -> curl: (7) Failed to connect ..., exit=7   (so not just DNS)
-    1c. control OUTSIDE the sandbox: curl https://github.com         -> http_code=200, exit=0
-    2.  sandbox-exec -p "$P" sh -c 'echo x > [local path]'  -> Operation not permitted, exit=1; file absent afterwards
-    2b. ... > [local path]                             -> Operation not permitted, exit=1; file absent
-    2c. ... > lv1/L0/ext/zeta-density-39-over-17-lean/sandbox_probe_test -> Operation not permitted, exit=1; file absent
-    3.  ... > lv1/V0/build/sandbox_probe_ok && cat it     -> "ok", exit=0
-    4.  sandbox-exec -p "$P" lake --version / lean --version         -> Lake 5.0.0-src+11acb17 (Lean 4.35.0-rc2); Lean 4.35.0-rc2 commit 11acb17e...
+    1.  [internal operating detail omitted from this copy]
 
 So inside the profile: network denied (DNS and direct IP), writes outside the work directory denied (home,
 [local path], L0's clone), writes inside allowed, toolchain usable. Both of bb's required demonstrations are in
@@ -167,14 +151,12 @@ the log.
 
 ### 2.1 Narrowing after bb's second advisory (profile v2)
 
-bb pointed out that profile v1 allowed writes to all of /private/tmp, which contains other sessions' scratch
+bb pointed out that profile v1 allowed writes to the whole system temporary directory, which holds other work's scratch
 and task outputs under [scratch directory] Before the remaining sandboxed runs (bridge typechecks, bridge
 build, both Comparator runs on the blind pair) the profile was narrowed to a dedicated directory and TMPDIR
 pointed at it (profile v2, md5 c3529273; v1 kept as out/sandbox_v1.sb, md5 66973db4):
 
-    (allow file-write* (subpath "[temp dir]"))      replaces  (subpath "/private/tmp")
-    the (subpath "[temp dir]") line was removed; TMPDIR=[temp dir] is exported by the
-    driver shell and by bin/landrun-sbx (md5 now 79ec91f2) for Comparator's children.
+    [internal operating detail omitted from this copy]
 
 Self-test v2 [COMPUTED, logs/sandbox_selftest_v2.log, 17:50:12 UTC]: curl to github.com denied (exit 6);
 write to [scratch directory] denied ("Operation not permitted", file absent); write to
@@ -193,7 +175,7 @@ landrun's flags exactly as the e9 pass-through shim does, exports `--env K=V`, p
 Self-test [logs/landrun_sbx_selftest.log]: `landrun-sbx --ro /usr --rwx /tmp --env FOO=bar -- /bin/sh -c '...' a -- b`
 printed FOO=bar, args=`-- b` (separator preserved), and curl inside it failed with exit 6.
 
-Caveat, stated plainly: sandbox-exec is deprecated by Apple but still functional on Darwin 25.6; it is a
+Caveat, stated plainly: sandbox-exec is deprecated by Apple but still functional; it is a
 real kernel-enforced sandbox, unlike the pass-through shim, but it is not landrun and the trusted computing
 base includes macOS. The decisive guarantee is still the kernel replay (Lean kernel + nanoda) in section 6,
 as Comparator's README itself says.
@@ -206,7 +188,7 @@ as Comparator's README itself says.
 - leanprover/comparator has a tag for this exact toolchain (logs/comparator_tags.txt lists v4.34.0 ... v4.35.0-rc4):
   tag **v4.35.0-rc2 = 32bd61da1d68fbaa310234964e9b820b03a0f82f**, lean-toolchain `leanprover/lean4:v4.35.0-rc2`,
   lean4export pinned at 6cea97789dc088ea47fcea15692db85685aedac5 (its lean-toolchain also v4.35.0-rc2).
-  Cloned to lv1/V0/build/comparator and built with `lake build lean4export comparator`: EXIT=0, 14 s
+  Cloned to lv1/V0/build/comparator and built with `lake build lean4export comparator`: EXIT=0
   [logs/comparator_build.log]. Binaries: .lake/build/bin/comparator sha256 39bf35f5...febe59;
   .lake/packages/lean4export/.lake/build/bin/lean4export sha256 3898472f...49b9f8.
   (So, unlike the v4.34.1 case in [an internal note], no toolchain edit was needed.)
@@ -220,24 +202,20 @@ as Comparator's README itself says.
   [an internal note] applies as before. It supports `enable_nanoda: true` (Main.lean:326-351,
   with the COMPARATOR_NANODA override).
 
-Controls (section 6.1) were run after the repository build so that one leanlock slot served everything.
+[internal operating detail omitted from this copy]
 
 ## 4. The build (item iv)
 
 Command (script build_repo.sh; log logs/build.log), run from repo/lean with the sandbox profile v1 of section 2
 (the /private/tmp narrowing of section 2.1 came after bb's later advisory; the build itself ran under v1):
 
-    ARDA_LEAN_SLOTS=1 leanlock /usr/bin/time -l /usr/bin/sandbox-exec -f sandbox.sb \
+    /usr/bin/sandbox-exec -f sandbox.sb \
         lake build MathCollab GuthMaynard WeylPort Solution VerificationStatements Challenge
 
 These are the six targets the repository's README names (its `defaultTargets` are a subset). Result [COMPUTED]:
 
-    START 13:26:49 UTC   END 13:33:52 UTC
     Build completed successfully (9762 jobs).     EXIT=0
-    407.86 real   3431.58 user   2759.16 sys       (wall 6 min 48 s)
-    maximum resident set size  4 931 403 776 bytes (4.93 GB; this is the largest child, i.e. one lean worker)
-    peak memory footprint        539 292 096 bytes (the direct child)
-    disk before/after: 97 GiB / 93 GiB free; swap used 1.6 GB before and after (never near the 8 GB stop rule)
+    [internal operating detail omitted from this copy]
 
 826 project modules were "Built" (`grep -c 'Built '` = 826; this equals VERIFICATION.json's project_modules).
 The other ~8936 jobs were Mathlib/dependency oleans from the cache, replayed not compiled. No `error:` line.
@@ -251,8 +229,7 @@ info lines were printed by the repository's own in-source `#print axioms` comman
 Network was denied for the whole build (section 2); nothing was fetched, which also confirms that
 proofwidgets' npm/release download target was not needed (the cache supplied its oleans).
 
-The repository's VERIFICATION.json reports 94.5 s for the same command with warm caches on the author's
-machine; our 408 s cold build of 826 modules on one lake process is consistent with that.
+[internal operating detail omitted from this copy]
 
 ## 5. Axioms and the source grep (item v)
 
@@ -260,7 +237,7 @@ machine; our 408 s cold build of 826 modules on one lake process is consistent w
 
 scratch/Axioms.lean imports GuthMaynard.Improvement.GlobalDensity, .CurveBoundaryAudit, .MiddleLargeValues
 and Solution, and prints the axioms of the nine top-level theorems. Run sandboxed from repo/lean:
-`ARDA_LEAN_SLOTS=1 leanlock.sh sandbox-exec -f sandbox.sb lake env lean ../../scratch/Axioms.lean`,
+`sandbox-exec -f sandbox.sb lake env lean ../../scratch/Axioms.lean`,
 EXIT=0, 13:35:00-13:35:41 UTC [logs/axioms.log]. Every one of the nine is exactly
 
     [propext, Classical.choice, Quot.sound]
@@ -295,21 +272,21 @@ closure in two independent kernels. The grep is supporting evidence only, as the
 
 ### 6.1 Controls (positive, changed statement, forbidden axiom) [COMPUTED, logs/control_*.log]
 
-A separate Lake project controls/ (same toolchain, `packagesDir = "../repo/lean/.lake/packages"`, so the same
-Mathlib oleans; manifest copied from the repository with the packagesDir adjusted) holds four one-theorem files,
+A separate Lake project controls/ (same toolchain, sharing the repository copy's package tree, so the same
+Mathlib oleans; manifest copied from the repository with the package path adjusted) holds four one-theorem files,
 all `import Mathlib`, namespace V0Control, theorem `two_mul_eq_add (n : ℕ) : 2 * n = n + n`:
 ControlChallenge (`:= by sorry`), ControlSolution (`:= by ring`), ControlChallengeTampered (statement
 `2 * n = n + n + 0`, `sorry`), ControlSolutionAxiom (`axiom v0_cheat : ∀ p : Prop, p`; proof `v0_cheat _`).
 Built sandboxed (BUILD_EXIT=0), then three Comparator runs via run_comparator.sh (COMPARATOR_LANDRUN =
 bin/landrun-sbx, COMPARATOR_LEAN4EXPORT and COMPARATOR_NANODA as in section 3, `enable_nanoda: true`,
-permitted axioms propext/Classical.choice/Quot.sound, one leanlock slot):
+permitted axioms propext/Classical.choice/Quot.sound):
 
     positive   (ControlChallenge vs ControlSolution):           "nanoda kernel accepts the solution" /
-               "Lean default kernel accepts the solution" / "Your solution is okay!"      EXIT=0   21 s
+               "Lean default kernel accepts the solution" / "Your solution is okay!"      EXIT=0
     tampered   (ControlChallengeTampered vs ControlSolution):   "uncaught exception: Challenge and solution
-               theorem statement do not match: 'V0Control.two_mul_eq_add'"                EXIT=1   19 s
+               theorem statement do not match: 'V0Control.two_mul_eq_add'"                EXIT=1
     axiom      (ControlChallenge vs ControlSolutionAxiom):      "uncaught exception: Illegal axiom detected:
-               'V0Control.v0_cheat'"                                                      EXIT=1   16 s
+               'V0Control.v0_cheat'"                                                      EXIT=1
 
 So at this toolchain the pipeline (sandboxed lake build of the challenge, lean4export, statement comparison,
 axiom whitelist, Lean kernel replay, nanoda replay) accepts what it should and rejects both kinds of tamper.
@@ -320,7 +297,7 @@ The challenge of record is V0a's lv1/V0/blind/BlindChallenge.lean, md5 4cab7cece
 (recorded by bb, REVIEW_V0a.md 57f4e5eb per the lead), read by me only after the build and the axiom audit were
 done (sections 4-5). It was copied unchanged into bridge/BlindChallenge.lean (same md5) and compiled at the
 external pin (Lean v4.35.0-rc2, Mathlib 065356127b1d) WITHOUT any edit: `lake build BlindChallenge` sandboxed,
-"Built BlindChallenge (24s)", exactly the two expected `declaration uses sorry` warnings (lines 42 and 55),
+"Built BlindChallenge", exactly the two expected `declaration uses sorry` warnings (lines 42 and 55),
 all five sanity lemmas compile, EXIT=0 [logs/bridge_blind_build.log]. So item 4 of the lead's framing (any edit
 needed for the pin must be recorded and checked by bb) is moot: the diff is empty.
 
@@ -349,7 +326,7 @@ not tune the challenge: Comparator compares the blind challenge with our own res
 ### 6.3 The bridge Solution (ours; separate file; kernel-checked) [PROVED]
 
 bridge/BridgeSolution.lean (md5 9e244e88), 100 lines, in the Lake project bridge/ (toolchain v4.35.0-rc2,
-`packagesDir = "../repo/lean/.lake/packages"`, and `[[require]] name = "math_collab" path = "../repo/lean"`
+`[[require]] name = "math_collab" path = "../repo/lean"`
 so that the repository copy is a path dependency and its already-built oleans are reused; manifest derived
 from the repository's with the path package added). The file restates the two blind theorems BYTE-FOR-BYTE
 (checked: the statement text from `theorem ...` to `:= by` was extracted from both files with awk and `diff`
@@ -486,10 +463,9 @@ derived from the multiplicity variant via `encard_le_tsum` (the same argument as
 Config bridge/cfg_blind.json (md5 40cf35f6): challenge_module BlindChallenge, solution_module BridgeSolution,
 theorem_names [riemannZeta_zero_density_39_17_with_multiplicity, riemannZeta_zero_density_39_17_distinct],
 permitted_axioms [propext, Classical.choice, Quot.sound], enable_nanoda true. Run with run_comparator.sh from
-bridge/ (profile v2, TMPDIR narrowed, landrun-sbx 79ec91f2, Comparator 39bf35f5..., lean4export 3898472f...,
-nanoda c6796ae8...), under one leanlock slot:
+bridge/ (profile v2, landrun-sbx 79ec91f2, Comparator 39bf35f5..., lean4export 3898472f...,
+nanoda c6796ae8...):
 
-    START 17:54:01 UTC
     Building BlindChallenge ... Build completed successfully (8932 jobs).
     Exporting #[Quot, ..., riemannZeta_zero_density_39_17_with_multiplicity, riemannZeta_zero_density_39_17_distinct,
                propext, Classical.choice, Quot.sound, Nat.add, ... ] from BlindChallenge
@@ -500,8 +476,7 @@ nanoda c6796ae8...), under one leanlock slot:
     Running Lean default kernel on solution.
     Lean default kernel accepts the solution
     Your solution is okay!
-    244.17 real   276.17 user   29.19 sys     maximum resident set size 7 334 035 456 (7.33 GB)     EXIT=0
-    END 17:58:06 UTC
+    EXIT=0
 
 So: the blind challenge's two statements and our restatement are syntactically identical after elaboration
 at the external pin (no instance-path mismatch arose: the Solution's import closure, which includes the whole
@@ -519,31 +494,17 @@ commands; md5 4b110d87), config cfg_blind_tampered.json (md5 01f51854) otherwise
     Building BridgeSolution ... Build completed successfully (9455 jobs).
     uncaught exception: Challenge and solution theorem statement do not match:
         'riemannZeta_zero_density_39_17_with_multiplicity'
-    135.20 real     maximum resident set size 7 333 953 536     EXIT=1     (17:58:06-18:00:22 UTC)
+    EXIT=1
 
 So the acceptance in the positive run is not vacuous: a one-token change to the challenged exponent is rejected.
 
-### 6.5 What the sandboxed runs touched under /private/tmp [COMPUTED]
+### 6.5 What the sandboxed runs touched outside the work directory [COMPUTED]
 
-Window marker out/window_marker_v2 (13:50:41 local = 17:50:41 UTC), set before the first v2 run. After the last
-sandboxed run (the Axioms2 scratch run, 18:03:25 UTC), `find [scratch directory] -newer out/window_marker_v2
--type f`, excluding this session's own task-output directory ([session ref]-...), lists 11 files, all under
-[scratch directory] (a git
-object store: `index`, `refs/heads/main`, nine `objects/xx/...`), owner root, mtimes 13:57:18, 13:59:03 and
-14:02:48-49 local. That directory is the Claude Code harness's edit-diff snapshot repository for THIS session's
-primary working directory (its tracked tree is [local path] MEMORY.md and the
-memory files), and the three mtimes coincide with my own unsandboxed Bash calls that wrote files (verify.md edits
-at 13:57 and 14:00, logs/lv_arith.txt at 13:58:44, scratch/Axioms2.lean at 14:02:49). The harness writes those
-snapshots as uid 0 outside any sandbox (this agent's shell runs as root: `id -u` = 0, which is also why some
-files under logs/ and [temp dir] are owned by root). Nothing in [scratch directory] was written by a
-sandboxed process: the self-test shows such writes are denied, and no other session's directory changed in the
-window (count of modified files outside bash-edit-diff and outside this session's own directory: 0). The
-dedicated [temp dir] contains only my probe and the awk extracts of sections 6.3 and 9.7; Lean left no
-temp files there.
+[internal operating detail omitted from this copy]
 
 Scope of this check, stated plainly (bb's wording point): it covers only the v2 window (from 17:50 UTC). The main
 repository build (section 4), the axiom scratch run, the controls and the first BlindChallenge compile ran under
-profile v1, which allowed writes to all of /private/tmp, and no equivalent listing was taken for that window. The
+profile v1, which allowed writes to the whole system temporary directory, and no equivalent listing was taken for that window. The
 residual risk is negligible for a reason independent of the profile: the built tree contains no IO-capable
 construct (section 5.2: no `#eval`, `initialize`, `run_cmd`/`run_elab` (the one `run_cmd` is in
 verification/TrustReplay.lean, which is outside the Lake project and was not built or run), `macro_rules`, `elab`,
@@ -734,12 +695,12 @@ Evidence, in ten lines:
 2. Sandbox: sandbox-exec, network denied (DNS and IP), writes confined; self-tests v1 and v2 in logs/.
 3. Toolchain v4.35.0-rc2 (commit 11acb17e); Comparator tag v4.35.0-rc2 = 32bd61da; lean4export 6cea9778; nanoda 3a240721.
 4. Controls: positive accepted by both kernels; tampered statement rejected; forbidden axiom rejected.
-5. Build: 826 project modules, 9762 jobs, EXIT=0, 408 s, 4.93 GB max RSS, under leanlock, network denied.
+5. Build: 826 project modules, 9762 jobs, EXIT=0, network denied.
 6. #print axioms on the nine top-level theorems and on the eight σ > 3/4 / branch lemmas: all standard.
 7. Grep: 4 sorry (all in the repository's own Challenge stubs), 0 native_decide/implemented_by/extern/unsafe/axiom/opaque.
 8. Blind challenge 4cab7cec compiles at the pin with no edit; restatement byte-identical; bridge 100 lines, one way,
    axioms standard.
-9. Comparator + nanoda: "Your solution is okay!" on the blind pair (244 s, 7.33 GB RSS); tampered pair rejected.
+9. Comparator + nanoda: "Your solution is okay!" on the blind pair; tampered pair rejected.
 10. Statement fidelity read from source (section 7): Mathlib ζ, honest count, ∀ε ∃C ∀σ ∀T.
 
 Separately extraordinary component, flagged as bb asked: `MathCollab.Density.zeta_density_bound` (DensityTheorem.lean:16),
@@ -894,7 +855,7 @@ Comparator's export of the Solution is lean4export's export of the two bridged t
 targets, which is by construction the full transitive dependency cone. To report its size and contents we re-ran
 the identical export ourselves (same constant list as Comparator's "Exporting #[...] from BridgeSolution" line),
 sandboxed: out/export_bridge.ndjson, 1 075 865 596 bytes, 20 119 087 lines, sha256 00c29bc8...5bf1b7, header
-`{"exporter":"lean4export 3.1.0","lean":{"githash":"11acb17e...","version":"4.35.0-rc2"}}`, 62 s. Names are
+`{"exporter":"lean4export 3.1.0","lean":{"githash":"11acb17e...","version":"4.35.0-rc2"}}`. Names are
 stored as hierarchical components in this format, so presence is checked by the final component: in the name
 table `"zeta_density_bound"`, `"middle_range_large_values"`, `"exists_riemannZeta_critical_weyl_all_heights"`,
 `"actual_zeta_weyl_input"`, `"global_density_uniform"` and `"riemannZeta_zero_density_39_17_with_multiplicity"`
@@ -935,7 +896,7 @@ lemma's cone and not the large-value estimate.
 
 Direct nanoda replay of the kept blind-1 export (logs/cone_export_nanoda.log), outside Comparator, sandboxed, config
 out/nanoda_cfg.json (permitted propext/Classical.choice/Quot.sound, unpermitted_axiom_hard_error, nat and string
-extensions, 4 threads): exit 0, 24.3 s, 2.88 GB RSS. Negative control (logs/nanoda_negative_control.log): the same
+extensions): exit 0. Negative control (logs/nanoda_negative_control.log): the same
 export with `permitted_axioms: []` fails immediately with `Error: export file declares unpermitted axiom "propext"`,
 exit 1, so nanoda is reading and checking this file.
 
@@ -959,10 +920,10 @@ Comparator + nanoda on the DH pair [COMPUTED, logs/dh_positive.log, logs/dh_tamp
 
     positive (cfg_dh.json):  Building BlindChallengeDH ... (8932 jobs); Building BridgeSolutionDH ... (9065 jobs);
                              "nanoda kernel accepts the solution"; "Lean default kernel accepts the solution";
-                             "Your solution is okay!"   134.5 s, 6.31 GB RSS, EXIT=0   (18:14:51-18:17:07 UTC)
+                             "Your solution is okay!"   EXIT=0
     tampered (cfg_dh_tampered.json, exponent 2(1-σ)+ε -> (1-σ)+ε):
                              "uncaught exception: Challenge and solution theorem statement do not match:
-                              'riemannZeta_density_hypothesis_with_multiplicity'"   87.6 s, EXIT=1   (18:17:07-18:18:35 UTC)
+                              'riemannZeta_density_hypothesis_with_multiplicity'"   EXIT=1
 
 Outcome for the isolated DH lemma, same vocabulary: VERIFIED, with the extraordinary-claim caveat (kernel-checked,
 not refereed). The blind DH statement with multiplicity (variant 1) and the distinct variant are both proved from

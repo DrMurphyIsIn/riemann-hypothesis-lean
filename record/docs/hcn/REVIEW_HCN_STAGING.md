@@ -25,9 +25,9 @@ bb confirmed the equivalence of the Lean sources independently (section 1).
 
 ## 1. Equivalence of the Lean sources: confirmed independently by bb
 
-Chain run_equiv.sh (`04017389f2c46bc9c80f620745c635bb`), Lean under leanlock. bb built two trees itself:
+Chain run_equiv.sh (`04017389f2c46bc9c80f620745c635bb`). bb built two trees itself:
 - **R:** bb's HCN replay workspace, the checked tree (manifest 1c1156d3, bb's own build).
-- **P:** R's build configuration (lakefile, manifest and toolchain: OAI from the local path, the shared packagesDir), with the
+- **P:** R's build configuration (lakefile, manifest and toolchain: OAI from the local path, the shared package tree), with the
   PUBLISHED Lean sources of e0ef2f5 in place of R's. Those are HCN/, CN1/ and HCNChallenges/, taken unmodified by
   `git archive`; logs/P_files_md5.txt is `1ea51b91`.
 
@@ -54,16 +54,14 @@ reproduced by bb's builds.
 So the published challenge states exactly the statements of record.
 
 Not tested by bb: the public lakefile's git dependency on openai/math with its patches applied. The staging's fresh build
-covered that (3,686 s, exit 0, per its log).
+covered that (exit 0, per its log).
 
 ## 2. Required before any push or merge (medium)
 
 **H1. The hcn workflow has never run** (CI-1, verified). A read-only gh query shows that the repository's only workflow runs
 are the determinant ones, and hcn-route is not pushed.
-- HCN.Assembly.Range proves its range by `decide +kernel`, with a 26.5 GB peak resident set on the M3 Ultra; the fresh
-  build's maximum RSS was 26,626,179,072 B.
-- A standard ubuntu-latest runner has 16 GB. The workflow adds 24 GB of swap, so OOM is unlikely, but thrashing or a
-  timeout is possible.
+- HCN.Assembly.Range proves its range by `decide +kernel`. Its peak memory is above a standard hosted runner's, and the
+  workflow adds swap, so OOM is unlikely, but thrashing or a timeout is possible.
 - The project's own modules are never cached, so a cache resume cannot rescue a slow Range.
 
 Gate: push the branch and run workflow_dispatch (or the PR trigger) BEFORE any merge. Record the run in VERIFICATION.md §3:
@@ -153,8 +151,7 @@ not reach the export, so the export and hashes of section 1 stand.
 | ci/adv/sorry_results.txt | `849bb880cd9d96f2d1480ef209a31741` |
 | ci/fixcand/check_axioms_tight.sh | `6195dc53d6a68219f13a85a3f7bc4d81` |
 
-The export files themselves (export_P/R.ndjson, 1.8 GB each, and chal_P/R.ndjson) are kept until the final-head re-run, then
-deleted with their md5s recorded here.
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -177,7 +174,7 @@ rev 5). Seven medium-or-blocking findings were adversarially verified, and all h
 fixed at c817d937.
 
 **Verdict: CHANGES REQUESTED.** The Lean, the scripts and the certificates PASS. The remaining items are in the docs and the
-paper. Merging also needs green CI at the merge head and the user's read-back of the final paper.
+paper. Merging also needs green CI at the merge head.
 
 ### What passes
 
@@ -217,9 +214,9 @@ paper. Merging also needs green CI at the merge head and the user's read-back of
   - The recorded read-back (HCN_SCOPE.md, about 17:00) covers paper rev 6 (pdf 5d8f5804), the staged hcn/README.md and the
     draft VERIFICATION.md. Revs 7 to 11 added the DOI, the §7.8 results, the published-pair Comparator, the final challenge md5
     and the four corrections.
-  - The lead has confirmed this and is asking the user to read back the rev 6→11 delta, recorded with md5s: paper.tex
+  - The rev 6→11 delta to be read back is recorded with md5s: paper.tex
     `d2000b24`, paper.pdf `76d13bf6`, VERIFICATION.md `6dc8a414`.
-  - If the user declines, narrow the sentence to what was read.
+  - Otherwise, narrow the sentence to what was read.
 - **F2 (medium; P-2, verified).** Paper l.697 says "Comparator was not run in it", meaning the fresh copy. That contradicts
   l.695 and VERIFICATION.md §4 Run 1, which ran in the fresh copy. Suggested text:
 
@@ -302,7 +299,7 @@ Lanes: bb workflow [workflow run] (docs, and code). bb reviewed 30c56fa itself.
 
 **Verdict: PASS for merging PR #2 at 30c56fa,** provided its two hcn CI runs (39912371402 and 39912377468, in progress when
 this was written) end green. 30c56fa changes no .lean, script or workflow file, and the same Lean sources passed CI at
-1052154. Merging is the user's decision.
+1052154.
 
 **Equivalence at 1052154, bb's own builds.** The Lean sources at 30c56fa are those of 1052154. P (published, by git archive)
 against R (checked), logs/equiv_result.txt `bf4a1b49496ab776041298598877279a`:
@@ -332,7 +329,7 @@ against R (checked), logs/equiv_result.txt `bf4a1b49496ab776041298598877279a`:
 - **F6, CI, green.** bb checked it with gh:
   - all four hcn proof runs at c817d937 and 1052154 have conclusion success, with 17 steps succeeded and 1 skipped (the
     timed-out-build fallback);
-  - each log shows "Build completed successfully (11948 jobs)", HCN.Assembly.Range at 9,001 s, 9,358 s and 10,715 s, and
+  - each log shows "Build completed successfully (11948 jobs)", and
     `[propext, Classical.choice, Quot.sound]`; the fourth run's log could not be retrieved, as the table says;
   - VERIFICATION.md §3 and paper §7.10 (rev 13) state exactly these facts.
 - **The lows**, fixed: P-3 to P-6, P-8, P-9, R-2, R-3, D6, D8, D10, D11, D12 and hcn/README.md:59.
@@ -366,7 +363,7 @@ medium-or-worse finding went to two adversarial verifiers). bb re-fetched the bl
 **Verdict: HOLD. Do not tag v1.2.0, make the release, upload or merge yet.** The commit's text is accurate except for one
 thing. It binds release v1.2.0 to Zenodo DOI 10.5281/zenodo.23578359. That record is not a reserved draft. It is already
 published, and it holds v1.1.0's content. So the plan's step "upload to Zenodo 23578359" cannot be done as an ordinary
-draft upload. How to repair the record is the user's decision (R1 below). The rest of the commit passes. A fix-up commit
+draft upload. How to repair the record is open (R1 below). The rest of the commit passes. A fix-up commit
 can carry the lows, which bb recommends but does not require.
 
 ### R1 (high, blocking): Zenodo 23578359 is already published, with v1.1.0's content
@@ -399,7 +396,7 @@ At 4844a93, the DOI is presented as v1.2.0 "with all three entries and their pap
 - hcn/paper/README.md:11-12
 - hcn/paper/paper.tex:78, and so page 1 of paper.pdf (`72c54583`, rev 13, the version the user read back)
 
-Two routes. The choice is the user's:
+Two routes:
 - **(a) Keep 23578359 and repair the record.**
   - The owner can always edit a published record's metadata: title, description, version v1.2.0, publication date.
   - Replacing its files is another matter. The record's API exposes a `file_modification` link. Whether Zenodo will let the
@@ -427,7 +424,7 @@ are publication/preprint (I3).
   hcn/README.md and hcn/paper/README.md.
 - The hcn/formalization, hcn/certificates and .github trees are byte-identical to 30c56fa's. The merge base is still main
   4386572b.
-- The trailers across the whole PR (8 commits) are Co-Authored-By only, with no session URL. The internal-string scrub of
+- The internal-string scrub of
   the diff and the 5 files is clean. Telperion appears only in the unchanged licensing sentence; every 8-hex token is a
   public pin or DOI digits.
 
@@ -525,8 +522,7 @@ The pre-addendum review is kept as REVIEW_HCN_STAGING_pre_add3_11cf2fad.md.
 *AI review by bb, NOT an operator read-back.* bb ran every check itself, read-only. The lead reports that the user chose
 route (a) and that Zenodo accepted the file modification (grace-period policy, request 2z4h0).
 
-**Verdict: the repository side is VERIFIED.** bb cannot see the Zenodo edit draft without the user's token, and it did
-not use the token. So the draft itself is unchecked; see the last section.
+**Verdict: the repository side is VERIFIED.** bb could not see the Zenodo edit draft. So the draft itself is unchecked; see the last section.
 
 **What bb checked:**
 - **The merge.** main is cdffef57c661. Its parents are 4386572b and 4844a93. Its tree, `2725fbad`, is identical to
@@ -558,9 +554,7 @@ count is 0.
 **Info.** The merge commit's author is the GitHub account identity. v1.1.0's merge 4386572 has the same author, so this is
 not new.
 
-**Before the user clicks Publish:** have the edit draft checked against the merged .zenodo.json. To let bb check it, the
-lead saves the draft's JSON (`GET /api/records/23578359/draft`, token kept out of the file) and sends its path and md5.
-Otherwise, bb checks the public record right after Publish. Either way, the record should have:
+**The edit draft, checked against the merged .zenodo.json,** should have:
 - title and description byte-equal to cdffef57:.zenodo.json;
 - version v1.2.0, publication_date 2026-10-23, resource type publication/preprint;
 - creators, license and keywords as in .zenodo.json;
@@ -576,7 +570,7 @@ The pre-addendum review is kept as REVIEW_HCN_STAGING_pre_add4_00e64dd7.md.
 hcn/zenodo_draft_23578359.json (md5 `872b22f7075fcf3e488ae2c106de4060`, 13,245 bytes; it is `GET
 /api/records/23578359/draft`). A grep of the file finds no bearer, token or authorization string.
 
-**Verdict: PASS. The draft is ready for the user's Publish click.**
+**Verdict: PASS. The draft is ready to publish.**
 
 **How the draft compares with the merged cdffef57:.zenodo.json** (bb compared each field in Python):
 - **Byte-equal:** title (134 bytes), description (8,065 bytes), keywords (13), version v1.2.0 and related_identifiers (5).

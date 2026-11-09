@@ -111,23 +111,23 @@ source = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md 
 
 [[evidence]]
 path = "A/lambda_curve.md"
-md5_published = "3d38db752043b85c19cd4aba3cc25c26"
+md5_published = "973c6f64dadcbab16072fe79f125890b"
 md5_original = "0395ddeafc597a3f86131a513ca7c70b"
 
 [[evidence]]
 path = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
-md5_published = "882aeb34df2f0c046425056b9567d5d7"
+md5_published = "3ab72527b8355d101d71c6dce59b7e5d"
 md5_original = "882aeb34df2f0c046425056b9567d5d7"
 earlier_md5 = ["5376b1815d60cbeea289fd08a150d576"]
 
 [[evidence]]
 path = "geometry/ASSESSMENT_RH_2026-10-12.md"
-md5_published = "f450708c0be74b450aa3ca5bb34a9f1a"
+md5_published = "ca295732eee7e30f73cb22559690b8dc"
 md5_original = "0a7b8d93302dd2d2583a588d17543c60"
 
 [[evidence]]
 path = "synthesis/SYNTHESIS.md"
-md5_published = "34b2818c59e6aaf483da2bb2497199c1"
+md5_published = "5c65700e4d369a16d5ec7e4c177f7493"
 md5_original = "77d6840902dcc3704e5d958741334c4c"
 
 [[reviews]]
@@ -137,12 +137,12 @@ md5_original = "e677cb6b197f17020898ac7bb9940e38"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_INGHAM.md"
-md5_published = "25fea5a65d874c5f56073ba967d4c9a4"
+md5_published = "8a82e9068304b949c01343be4fff19c3"
 md5_original = "25fea5a65d874c5f56073ba967d4c9a4"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md"
-md5_published = "c52cda8fda7931bdb8f8828eab6bb191"
+md5_published = "ce2ec42274ee07ae63ea180d0860a090"
 md5_original = "c8f47e7d0356d16a57a97d99fb07f72b"
 
 [[reviews]]
@@ -152,10 +152,10 @@ md5_original = "febe055140a43d532ac43a2b431d4d62"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_CT_RERUNS.md"
-md5_published = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
+md5_published = "0f2fc837ae290470c279d98f761b7129"
 md5_original = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
 
 [[reviews]]
 path = "papers/2610.00200/ctq/REVIEW_CTQ.md"
-md5_published = "eedf16d3ef7fb35e308ea1a3c926a6f6"
+md5_published = "b490920e1327f600374690353b6642ce"
 md5_original = "8479d27805e1499b2d2da21eeab60e8b"

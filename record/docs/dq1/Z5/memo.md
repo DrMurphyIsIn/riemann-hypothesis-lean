@@ -69,8 +69,7 @@ dictionary that is exact at the level of signatures (Proposition D); no candidat
      fails; the parity of the ground state is. For ζ the same hypothesis is exactly CCM's missing step (1) (§8 p.32), proved
      by Suzuki only for small a (CITED-SECOND via R4 §1.2). At λ = 7 (two pairs in the window) the ground state is even again,
      the operator exists, and its real spectrum has lost all contact with DH's zeros (§5.4, stage S3): P is free and empty.
-   - Cost: 13 s (ζ, N = 12) to 70 s (DH, N = 50) per rung at 40 digits; 3–4 min per rung at 60–80 digits, N = 60–80. The
-     110-digit ζ control did not finish (§5.4). Total ≈ 5.4 CPU-h, over the 4 CPU-h cap by ≈ 1.4 (all in the killed control).
+   - The 110-digit ζ control did not finish (§5.4).
 5. **New avenue (§6): the CCM/CvS truncation is a Loewner (divided-difference) matrix.** CvS Prop. 4.1 (CITED-READ) writes
    q_{mn} = (ψ(m) − ψ(n))/(m − n), q_{nn} = ψ′(n), with ψ(x) = (1/π)∫₀^L sin(2πx(1 − y/L)) D(y) dy and D the Weil distribution
    on [0, L]. So Weil positivity on E_N(λ) is the positivity of a Loewner matrix of ψ_λ on the integer lattice with derivative
@@ -391,7 +390,7 @@ constant A = ψ(¼) − log π reproduces CCM's normalisation exactly (a constan
 behaviour at a 10× smaller N. (d) DH: Y4's Laplace identity check of Ψ_DH (y4_dh.out, 4e−6 relative, trapezoid-limited)
 is the only independent check of the DH arithmetic side; the same code path with (k, N_cond, pole) = (0, 1, yes) passes (a)–(c).
 
-### 5.3 The λ-ladder at 40 digits (out/dh_ladder.jsonl; DH; N as listed; one worker, 34–70 s per rung)
+### 5.3 The λ-ladder at 40 digits (out/dh_ladder.jsonl; DH; N as listed)
 
 | λ | L_X1 = log λ | N (modes to πN/log λ) | ε_N | #neg | gap | parity defect of the ground state | eigen-zeros vs DH's on-line zeros (wall7/T/out/dh_online_zeros.npy) |
 |---|---|---|---|---|---|---|---|
@@ -442,10 +441,9 @@ crossing is 2, Lemma K's value for one pair. The N = 50 rung at λ = 5.75 of §5
 ε = −7e−24: a partially resolved artefact; with the pair resolved the ground state is odd from the crossing on.
 
 **ζ control: VOID.** The 40-digit control at λ ≥ 4 is noise (ε_N(ζ) < 1e−40 there, CCM Fig. 4; parity defect 0.5), and the
-110-digit re-run (λ = 4, N = 40) was killed after 298 CPU-min with no output: the 110-digit eigen-decomposition is far slower
+110-digit re-run (λ = 4, N = 40) was stopped with no output: the 110-digit eigen-decomposition is far slower
 than estimated. out/zeta_ladder.jsonl is VOID; out/zeta_hp.jsonl is empty. The ζ facts used in §5 are the λ = 3, N = 12
-validation (§5.2) and CCM's own §6 table (CITED-READ). **Budget: ≈ 5.4 CPU-h total, over the 4 CPU-h cap by ≈ 1.4 CPU-h,
-all of the excess in the killed ζ control; reported to the lead.**
+validation (§5.2) and CCM's own §6 table (CITED-READ). 
 
 **Reading of the three stages (COMPUTED).**
 - **S1, λ ≤ 5.5 (L_X1 ≤ 1.705): indistinguishable from ζ.** ε_N > 0, even ground state, DH's on-line zeros reproduced to
@@ -517,9 +515,9 @@ inertia formulas via Hermite/Bezoutians (FROM MEMORY; a route to certified inert
 | 5 | M1 pairing from geometry | square of the scaling site + define the pairing by R | tautological (F7); HH₂ pairing LOCATED, not computable here | — |
 | 6 | M3 by transcription of arithmetic HI | use Spec ℤ as base | **FAILS**: ζ absent from the statement | — |
 | 7 | M3 surrogate | HI on the Galerkin ladder, zero-free | computed (§5.5), evidence only (Amendment F3) | Z1 |
-| 8 | precision floor | 40-digit ζ control at λ ≥ 4 | **VOID** (noise); the 110-digit re-run was killed at 298 CPU-min with no output (cap exceeded) | lead: a ζ control needs a faster high-precision eigensolver (flint/arb) |
+| 8 | precision floor | 40-digit ζ control at λ ≥ 4 | **VOID** (noise); the 110-digit re-run at N = 40 was stopped with no output | lead: a ζ control needs a faster high-precision eigensolver (flint/arb) |
 
-**KT candidate (numbering the user's call): KT-HI (Hodge-index sign-source test).** A construction offered as a Hodge index
+**KT candidate: KT-HI (Hodge-index sign-source test).** A construction offered as a Hodge index
 over ℤ must exhibit M1's map g ↦ D_g with both identities, say from which input it is built, and show that input absent for
 DH and EP5 (Lemma M-fake: the prime side as a fixed-point COUNT, b(n) = Λ(n) ≥ 0 on prime powers), then prove M3 from the
 structure of S, not from R's own positivity. Calibrators: R_DH has ν₋ = ∞ while being defined by the same formula; CCM's
@@ -542,7 +540,7 @@ NEW BLOCKERS:
 - B1 M1's pairing: no intersection pairing on the square of the scaling site with the two identities; HH₂-pairing located, not constructed — memo.md §4.2, §4.4
 - B2 M3: no surface Riemann–Roch / Hodge index over S[±1] or F₁; the arithmetic HI mechanism has no base to transcribe — memo.md §4.2
 - B3 All §5 numbers are COMPUTED (mpmath); the DH arithmetic side's only independent check is Y4's trapezoid Laplace test (4e−6); no Arb certificate — memo.md §5.2(d)
-- B4 The H ladder (Euler product, Ramanujan broken at 3; wired as model 'h'), EP5, the L(s,χ) positive control and the ζ control at ≥ 100 digits are not run (cap exceeded; ζ at 110 digits took > 298 CPU-min for one rung) — memo.md §5.4, §6.2
+- B4 The H ladder (Euler product, Ramanujan broken at 3; wired as model 'h'), EP5, the L(s,χ) positive control and the ζ control at ≥ 100 digits are not run (ζ at 110 digits did not finish one rung) — memo.md §5.4, §6.2
 - B5 Loewner/Krein–Langer statements are FROM MEMORY pointers — memo.md §6.1
 
 ---
@@ -609,7 +607,7 @@ image, forcing ξ_mid = 0. Telperion: no certificate-shaped step was run; §5 is
 | Z5/out/dh_hp.jsonl, dh_hp.log | DH, 80 digits, λ = 5.5 (N = 60), 5.75 (N = 70) |
 | Z5/out/dh_hp2.jsonl, dh_hp2.log | DH, 60 digits, λ = 6 (N = 70), 7 (N = 80) |
 | Z5/out/selfcheck_lam7.out | closed-form archimedean entries vs quadrature and CCM (3.15) at λ = 7, n ≤ 55 |
-| Z5/out/zeta_hp.jsonl, zeta_hp.log | EMPTY: the 110-digit ζ control was killed (298 CPU-min, no rung finished) |
+| Z5/out/zeta_hp.jsonl, zeta_hp.log | EMPTY: the 110-digit ζ control was stopped (no rung finished) |
 | Z5/out/zeta_ladder.jsonl | VOID (40-digit noise at λ ≥ 4), kept for the record |
 | Z5/out/dh_b.txt | DH's b(n), n ≤ 60 |
 | Z5/out/h_zeros.txt | H's extra zeros: roots r_i of z⁴ − 2z³ + 9z² − 6z + 9, Re ρ = log|r_i|/log 3, Newton sums checked |

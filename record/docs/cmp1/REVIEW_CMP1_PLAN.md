@@ -96,6 +96,6 @@ A disagreement is investigated, never averaged away.
 ## Governance
 
 The governance is as planned:
-- agents start after Wed 10-28 16:00 ET;
+- [internal operating detail omitted from this copy]
 - bb reviews every row memo, and re-derives every final D0 with independent code;
-- nothing leaves the team without the user's word, and the user writes any comment.
+- [internal operating detail omitted from this copy]

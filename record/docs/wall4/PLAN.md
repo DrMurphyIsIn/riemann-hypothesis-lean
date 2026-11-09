@@ -1,6 +1,6 @@
 # WALL-4: attacking the wall as sharpened by WALL-3 (P, E)
 
-2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False. WALL-3
+2026-10-15. Written by the lead. Independent auditor: bb. All AI work. conjecture1_proved = False. WALL-3
 tracks R (resonance) and B (the ζ-strength Beurling fake) are still running; their results feed in when they land.
 
 ## The wall now (WALL-1/2/3; paper v1.2 §8; wall3/P/turan.md and wall3/E/fe.md, both reviewed)

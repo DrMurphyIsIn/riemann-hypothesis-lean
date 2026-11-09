@@ -24,7 +24,7 @@ scope = """a literature search plus the named counterexample classes"""
 source = "wall9/gates/gate0.md Verdict item 2"
 
 [[open_items]]
-text = """Whether the unread parts of the Zhang manuscript warrant a second audit pass (the user's word); see the gate's dated addendum."""
+text = """Whether the unread parts of the Zhang manuscript warrant a second audit pass; see the gate's dated addendum."""
 source = "wall9/gates/gate0.md §Hand-offs"
 
 [[evidence]]
@@ -34,17 +34,17 @@ md5_original = "913f04eb2e8ae4e57b3e7cc2b9b8c139"
 
 [[evidence]]
 path = "wall9/F/finite_exceptions.md"
-md5_published = "28b616c76fb170714e565e6c60a4e761"
+md5_published = "e5fa54b5cb82a64c9da52dbee8957c03"
 md5_original = "6c1bb5d4e3c716ca04850ecc27ffb5b5"
 
 [[evidence]]
 path = "wall9/P/pointwise.md"
-md5_published = "757683cebf3121a951934b2c35f27007"
+md5_published = "b9b54b981908eeabc6b57c931c8dd569"
 md5_original = "162f68792b873c10f56e791bf110f242"
 
 [[evidence]]
 path = "wall9/PLAN.md"
-md5_published = "2e35f9b8fac3179537f2519cad45e4d6"
+md5_published = "1d098d5bc5b4fe39a321ab8aa026ba2c"
 md5_original = "82e6a48884e45473310a0b2ef356f130"
 
 [[evidence]]
@@ -54,7 +54,7 @@ md5_original = "c701ce49fcfce902ec6f466550d44cdb"
 
 [[evidence]]
 path = "wall9/Z/landau_siegel_audit.md"
-md5_published = "cf528cb52e47bd4d626f44cc3ec4eae7"
+md5_published = "492a9176261a173e5ef8a6ec5d8c75c6"
 md5_original = "ba3aca9d21e9253b1b72c3996cd2f9af"
 
 [[evidence]]
@@ -64,10 +64,10 @@ md5_original = "148442f84e97b864770128d2c2c3daca"
 
 [[evidence]]
 path = "wall9/Z/pass2/Z2b.md"
-md5_published = "ec8b53baa66c389d72f0e85c715abbd1"
+md5_published = "b07ffedde0b8d68b3ef095388e84872d"
 md5_original = "eed86a6ed311f3846cc3d16f00359e21"
 
 [[evidence]]
 path = "wall9/gates/gate0.md"
-md5_published = "1c26f610304bd3d74697f3a510da04a7"
+md5_published = "945d97f80e3309aa09383b6baca10a2c"
 md5_original = "08ed3b02b2a000661fad5a214a10d832"

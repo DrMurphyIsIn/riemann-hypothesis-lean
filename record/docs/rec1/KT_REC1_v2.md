@@ -5,7 +5,7 @@
 ## 0. The claim
 
 **Assuming (K)**, the second part of Kimura's Theorem 1 (arXiv:2610.21511 v2; Lean-checked according to its author;
-our replay is deferred to the user, R1), there are exactly **F** imaginary quadratic fields with h ≤ 3500. The largest
+not replayed here, R1), there are exactly **F** imaginary quadratic fields with h ≤ 3500. The largest
 |D| among them is **X**, with h(D) = **h_X**.
 
 - **What is filled in.** F, X and h_X are filled in only from the runs below. The h ≤ 3000 and h ≤ 2000 sub-counts
@@ -129,5 +129,4 @@ REC1_MANIFEST.json.
   consistency checks only.
 - **Labels:** CITED-READ, COMPUTED and CERTIFIED as usual. The text states what is Lean-checked (only Kimura's (K), by
   its author) and what is not (every computation here, as in Kimura and Jaswal).
-- **Nothing leaves the team without the user's word.** The user writes any external correspondence. This is an AI
-  review, not an operator read-back.
+- This is an AI review, not an operator read-back.

@@ -43,7 +43,7 @@ text = """The equality case ((M, M) = 0 iff M comes from Pic-hat(O_K) up to tors
 source = "next1104/he/MEMO.md §9"
 
 [[open_items]]
-text = """The proposed edits to Z5 and KT_INDEX were not applied; the proposed KT-HE line is a calibration fact, not a kill test as worded, and its numbering is the user's call."""
+text = """The proposed edits to Z5 and KT_INDEX were not applied; the proposed KT-HE line is a calibration fact, not a kill test as worded."""
 source = "next1104/REVIEW_NEXT1104_BATCH.md §2"
 
 [[evidence]]
@@ -68,5 +68,5 @@ md5_original = "f6350c9e49cf804d38a9a1e7b109a60f"
 
 [[reviews]]
 path = "next1104/REVIEW_NEXT1104_BATCH.md"
-md5_published = "579f125fb5f5e0874cd58ab1207fd9ea"
+md5_published = "57ba11a82c51efaad5aa8c652f5afd20"
 md5_original = "88090114dc591defe442772d387982ec"

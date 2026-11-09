@@ -4,7 +4,7 @@
 AI work; revised after bb REVIEW_SQ1_RR 8f8100de (R1-R5 applied; pre-edit copy MEMO_pre_bb_6fc19a5d.md). conjecture1_proved = False. Nothing here is progress on RH.
 Labels as in RULES: PROVED (argument here), CITED-READ, CITED-RECORD (file:section), EXACT (integer identity checked in fmpz),
 CERTIFIED (Arb balls, rigorous tail), COMPUTED (floating), FROM MEMORY.
-Scripts: rr_1.py -> out/rr_1.txt (main), rr_2.py -> out/rr_2.txt (supplement). Single process, 256-bit Arb, ~12 CPU-min.
+Scripts: rr_1.py -> out/rr_1.txt (main), rr_2.py -> out/rr_2.txt (supplement). 256-bit Arb.
 
 ## 0. Verdict (what was asked, in order)
 
@@ -295,6 +295,6 @@ growth the usable numbers are: r_n = 1 (L1), N (L2), n deg D (L3); s_N ~ 0.42 lo
 
 ## 9. Files
 sq1/rr/PREREG.md (6793dcb5, unchanged), rr_1.py, rr_2.py, out/rr_1.txt, out/rr_1.err (empty), out/rr_2.txt, MEMO.md.
-Cost: ~12 CPU-min (rr_1) + ~15 CPU-min (rr_2 to N = 55440), one process, no Lean, no subagents, no reads outside the internal tree.
+Scope: rr_2 runs to N = 55440; no Lean, no reads outside the internal tree.
 rr_2 is still running (N = 720720 truncation, windows to 800) at the time of this memo; if it lands, its rows go into a dated
 addendum ADDENDUM_rr2.md, not into this file.

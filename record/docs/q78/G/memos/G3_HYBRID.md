@@ -17,8 +17,7 @@ v1.0.1 applies the lead's three FYIs; the verdict is unchanged. The pre-edit cop
 
 Author: the G3 agent (G programme), for the lead and for bb's review.
 **This is an AI review, NOT an operator read-back.** Nothing here was published, posted or sent to anyone outside the team. No
-external code was run (twinheterodox's note and v7 were READ only; their `verify_*.py` were not opened or run). No Lean. No
-subagents. Requirement: G_PROGRAMME.md v1.6 §3 G3 and §4 KT-G0 (562e8f95); brief BRIEF_G124.md (2125a14d) plus the lead's G3
+external code was run (twinheterodox's note and v7 were READ only; their `verify_*.py` were not opened or run). No Lean. Requirement: G_PROGRAMME.md v1.6 §3 G3 and §4 KT-G0 (562e8f95); brief BRIEF_G124.md (2125a14d) plus the lead's G3
 message. This is not RH work.
 
 ## KT-G0 branch (stated first): **Branch Z.** Programme D taken as a FAMILY ZERO-FREE argument (G_PROGRAMME:99-100).
@@ -318,11 +317,11 @@ recorded here as answered:
   - The field-general core of KC-1a and of Chung's method is nonvanishing and size tools. Their only prime inputs are the h = 1
     ones Gate 1 kills, or the note's mechanism.
 
-**For the user:** nothing to decide. G1 is confirmed (REVIEW_G1) and G3 is PASSED (REVIEW_G3), so SG1 closes the G programme as a
-written negative. The lead may write the closing record (REVIEW_G3:136-137). G2 and G4 are in flight. Whether they finish as part of the closing record is the lead's or the user's call. G4's
+**Outcome:** G1 is confirmed (REVIEW_G1) and G3 is PASSED (REVIEW_G3), so SG1 closes the G programme as a
+written negative. The lead may write the closing record (REVIEW_G3:136-137). G2 and G4 are in flight. Whether they finish as part of the closing record is open. G4's
 certified curve stays useful as the yardstick for any future zero-input result.
 
-**Budget:** about 0.5 agent-day used, against the 1 estimated.
+[internal operating detail omitted from this copy]
 
 ---
 
@@ -331,7 +330,7 @@ certified curve stays useful as the yardstick for any future zero-input result.
 | file | md5 |
 |---|---|
 | g3_gates.py | 11e2e763cf70997d5386eb8606cc5a75 |
-| g3_gates.out (parts A-F; 101 s, single process, BLAS threads 1) | 4a9ac2d6114c5e7e4c271221249e6002 |
+| g3_gates.out (parts A-F) | 4a9ac2d6114c5e7e4c271221249e6002 |
 | g3_gates.err (timing only) | 6880517fcdd35a279b898ed433d9bb46 |
 | g3_ladder_sigma0.py / .out (v1.0.1; §5 table) | 46ed3edea0557d035f241c393b1f4af0 / 4df04a17c28d4f54f224fadb6dbd21ff |
 | G3_HYBRID_4c17a5e7.md (pre-edit copy, v1.0) | 4c17a5e79f6d7f91d6b8763b35466afe |

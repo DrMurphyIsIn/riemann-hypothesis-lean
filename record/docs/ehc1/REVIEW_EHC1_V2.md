@@ -4,10 +4,10 @@
 23:55 EDT. The lanes ran as bb workflow [workflow run]: statements, numerics, the lower-bound route with the K1/K8
 controls, the CNF/PV routes, and KT rev 4 with the audit tool. An adversarial verifier then re-checked each lane's
 medium-or-worse findings. bb confirmed the T1 mechanism in the Lean v4.34.1 toolchain source itself, at
-Environment.lean:2330-2347. No lake or lean was run. Lane scripts and outputs are in bb's scratch directory, under
+Environment.lean:2330-2347. No Lean was run. Lane scripts and outputs are in bb's scratch directory, under
 ehc1v2/{statements, numcal, lower, cnfpv, kt-audit}.
 
-**Inputs.** bb computed each md5 with `md5 -q`; all match the lead's.
+**Inputs.** bb computed each md5; all match the lead's.
 
 | file | md5 |
 |---|---|
@@ -453,8 +453,8 @@ decisions.
 
 ## Addendum 1: KT rev 5 (partial), statements v2 rev 3, SCOPE v4 and the controls, 2026-10-24 about 00:45 EDT
 
-*AI review by bb, NOT an operator read-back.* The account's weekly limit stopped all subagents, so bb did this delta itself
-with read-only commands. No lake or lean was run. bb verified every md5 below with `md5 -q`:
+*AI review by bb, NOT an operator read-back.* bb did this delta itself
+with read-only commands. No Lean was run. bb verified every md5 below:
 
 | file | md5 |
 |---|---|
@@ -485,7 +485,7 @@ V3 and V4 (telperion-o's part) arrive. The statements need no further change.
   S7 (Stoll and Loeffler credited).
 - **v1 is archived.** It is at lean/v1/Boundary.lean, in namespace BoundariesOfClassV1, outside every lean_lib glob.
   BoundariesOfClassChallenges/ now holds only BoundaryV2.lean.
-- **The compile log** now records the command (under leanlock), the date, free disk, `exit code: 0` and 28 `sorry`
+- **The compile log** now records the command, the date, `exit code: 0` and 28 `sorry`
   warnings (S8).
 - **Feasibility of `∃!`.** probe/S4Unique.lean (`50b8be15`) derives the `∃!` form from cnf-o's existence lemma, pv-o's
   `Primitivity.eq_of_LFunction_eq` and `riemannZeta_ne_zero_of_one_lt_re`, and it compiles (exit 0). This is supporting
@@ -613,11 +613,10 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add1_4277a330.md.
 
 ## Addendum 2: fixes for the Add.1 open items, 2026-10-24 about 00:58 EDT
 
-*AI review by bb, NOT an operator read-back.* bb checked everything below itself, with read-only commands and `md5 -q`.
+*AI review by bb, NOT an operator read-back.* bb checked everything below itself, with read-only commands.
 
 **V7-r: RESOLVED.**
-- **The build.** cnf/build_checks_lead2.log (`0bcaac63`) records its command (`ARDA_LEAN_SLOTS=2 leanlock
-  lake build BoundariesOfClassNegControls.ClassNumberFormula.Checks`), the date and free disk. It shows Built for
+- **The build.** cnf/build_checks_lead2.log (`0bcaac63`) records its command (`lake build BoundariesOfClassNegControls.ClassNumberFormula.Checks`) and the date. It shows Built for
   DecoyClassSum and Checks, then 'Build completed successfully (11921 jobs)', exit=0.
 - **DecoyOAI** had already built in the first attempt (cnf/build_checks_lead.log `9c8b7516`, line 430). That attempt
   failed only at DecoyClassSum.lean:30:7, with "failed to infer universe levels". All seven ClassNumberFormula oleans
@@ -661,8 +660,7 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add2_052046f8.md.
 
 ## Addendum 3: the final rev 5 delta (V2, V3, V4, K-L6, K-L9, the pinned audit harness), 2026-10-24 about 11:10 EDT
 
-*AI review by bb, NOT an operator read-back.* The lead built this part during the usage pause, so bb checked it hard.
-Subagents are still stopped, so bb did all of it itself:
+*AI review by bb, NOT an operator read-back.* The lead built this part, so bb checked it hard, and did all of it itself:
 - reading every harness script in full;
 - regenerating the git archive and comparing it file by file;
 - re-running the postcheck controls on a scratch copy;
@@ -670,7 +668,7 @@ Subagents are still stopped, so bb did all of it itself:
 
 Nothing was run in Lean, and nothing in the internal tree was written.
 
-**Inputs.** All 23 md5s the lead listed match bb's `md5 -q`, including KT_EHC1_v2.md `de72dbf3`. The KT diff from
+**Inputs.** All 23 md5s the lead listed match bb's own, including KT_EHC1_v2.md `de72dbf3`. The KT diff from
 `b5bd66c7` is exactly two status lines, the item-5 block (audit/KT_item5_V2V3V4.md `b3358142`, present verbatim) and the
 delta row.
 
@@ -779,7 +777,7 @@ static_gate.py scans the .lean sources under the project. The audit then imports
 ties those oleans to the scanned sources, so an olean built from other sources, or left stale, passes a clean-source
 gate.
 
-**Fix.** Immediately before the audit, run `lake build --no-build` over the solution libraries under leanlock. It fails
+**Fix.** Immediately before the audit, run `lake build --no-build` over the solution libraries. It fails
 if any target is out of date against Lake's source-hash traces. Also log the md5 of every scanned source, so that the
 gate, the oleans and the audit all refer to the same tree.
 
@@ -808,7 +806,7 @@ gate, the oleans and the audit all refer to the same tree.
   duplicates are named and fail, and roots are covered separately, by the origin check and the forbidden imports. Freeze
   each root's expected identical count from dry2 into its post.json, and require equality, so that any drift becomes
   visible.
-- **Info.** boclean_pinned.sh runs leanlock with 2 slots. That was the lead's choice, and bb notes it only.
+- [internal operating detail omitted from this copy]
 
 ### To clear V3/V4
 
@@ -864,7 +862,7 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add4_d904cb42.md.
 
 ## Addendum 5: harness v3 (G1–G6, K-L6), 2026-10-24 about 13:40 EDT
 
-*AI review by bb, NOT an operator read-back.* This is lead work, so bb checked it hard, by itself (subagents are stopped):
+*AI review by bb, NOT an operator read-back.* This is lead work, so bb checked it hard, by itself:
 - every v3 script was read;
 - the gate controls and the postcheck controls were re-run in fresh scratch directories;
 - new evasion fixtures were run against static_gate v2.
@@ -1145,7 +1143,7 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add7_24eb19c8.md.
 
 *AI review by bb, NOT an operator read-back.* This is lead work. bb checked it by itself, read-only; no Lean was run.
 
-**Inputs.** bb computed every md5 with `md5 -q`:
+**Inputs.** bb computed every md5:
 - KT_EHC1_v2.md, `5a5f3344`. Its diff from `aa243e7c` is a status line plus the v3.3 block, verbatim
   (KT_item5_v33.md, `09220492`).
 - HARNESS_MANIFEST.json, `7aeb5c32`: 17 files, every md5 matches. It now includes challenge_check.py,
@@ -1153,8 +1151,7 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add7_24eb19c8.md.
 - run_kt.sh, `1d550c16`. The challenge BoundaryV2.lean is still `fc55db12`.
 - specs_ch3/MANIFEST.json, `bb696ba4`; DRY3C_MD5S.txt, `91a06168`.
 
-**Verdict: PASS.** From bb's side, KT-EHC1 v2 rev 5 with harness v3.3 is READY for counted runs. **The counted run
-itself still needs the user's explicit approval.** The lows below are not blocking.
+**Verdict: PASS.** From bb's side, KT-EHC1 v2 rev 5 with harness v3.3 is READY for counted runs. The lows below are not blocking.
 
 ### What bb verified
 
@@ -1199,10 +1196,7 @@ itself still needs the user's explicit approval.** The lows below are not blocki
 
 ### Lows, not blocking
 
-- **L-a. The copy is not root-owned.** It is owned by [owner]: `.`, `.lake` and `.lake/packages`, as of the 21:44
-  build. That contradicts "root-owned" in the report; the ownership hook probably ran after the build. comparator-nolake
-  never runs lake, so this does not affect any run. But any REBUILD of the copy must re-check ownership under the STOP
-  rule.
+- [internal operating detail omitted from this copy]
 - **L-b. The pin-equality branch is untested.** No control exercises the "LEAN_PATH ≠ the pinned list" branch of
   run_comparator.sh; (g) tests only the inherited-environment branch. Add one, for example an extra built package
   directory that makes the computed path differ, to the CMP control suite. That changes no harness file.

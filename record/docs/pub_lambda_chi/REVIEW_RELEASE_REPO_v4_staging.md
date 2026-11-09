@@ -33,8 +33,7 @@ bb's scratch directory.
 - **The README provenance/ layout lines** describe the 17 records and the manifest accurately.
 
 **Before any push:** the author's read of the 13 records, as planned. Seven of them contain home-relative paths (`[local path]`,
-`[auditor's tree]/…`, `…`) but no /Users/ paths, session IDs, emails or tokens. Whether those paths may be published is
-the user's call.
+`[auditor's tree]/…`, `…`) but no /Users/ paths, session IDs, emails or tokens.
 
 ## Addendum: bd0fc2d (local, unpushed; main ahead by 4), which fixes the UNLISTED nit. PASS.
 

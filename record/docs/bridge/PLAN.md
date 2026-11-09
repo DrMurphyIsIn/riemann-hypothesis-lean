@@ -26,8 +26,8 @@ Tools: the phase harness twoleg/C/harness.py (calibrated), the zeros file, and t
   positivity) and Suzuki's positivity results. Test whether P¹_Z or elliptic surfaces give a geometric sign for ζ.
 
 ## Rules
-- No Lean and no git unless a gate says GO.
-- Write only to your own directory. Pin BLAS threads; use mpmath where needed.
+- [internal operating detail omitted from this copy]
+- Use mpmath where needed.
 - Label every claim PROVED / COMPUTED / CITED-READ / UNVERIFIED / CONJECTURED.
 - Each track ends with a verdict: GO (a candidate passes FF calibration plus the amended G1, with the others at
   least plausible) or NO plus the precise failure point.

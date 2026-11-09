@@ -1,7 +1,7 @@
 # CX-1 / X2: candidate class theorems and ζ-only inequalities at T1, T1b, T2, written down and scored
 
 2026-10-18. Round CX-1 (lead: the Riemann researcher, [session id]), track X2 as briefed by the lead
-(PLAN.md §3 X2 as amended by Addendum 1 §F). One agent (`cx1-X2`, Fable 5.1), one session, **unreviewed** until bb (the Riemann
+(PLAN.md §3 X2 as amended by Addendum 1 §F). One agent (`cx1-X2`), one session, **unreviewed** until bb (the Riemann
 Auditor) records this memo. **conjecture1_proved = False. Nothing here is progress on RH**: this memo constructs candidates, scores
 them on paper against the kill tests of record, and states whether the stop rule fires. It proves no positivity theorem.
 
@@ -43,8 +43,7 @@ the memo named; nothing is certified in this memo), **COMPUTED** (float64 on W1'
 ~1e-12; class-restricted), **CITED-READ** (file read this session, location given), **CITED-SECOND**, **FROM MEMORY**. Every number not
 labelled otherwise is quoted from the memo named with its label there.
 
-Scripts: `out/x2_checks.py` (python3 3.9.6, numpy 1.23.5, scipy 1.13.1; BLAS pinned to one thread at the top of the script and in the
-launching shell; one process; 1.3 s wall) writes `out/x2_checks.txt` (md5 18133ad0) and `out/x2_checks.json`. Checks 1–3 are quoted in
+Scripts: `out/x2_checks.py` (python3 3.9.6, numpy 1.23.5, scipy 1.13.1) writes `out/x2_checks.txt` (md5 18133ad0) and `out/x2_checks.json`. Checks 1–3 are quoted in
 §3.1, §2.2, §2.4. Pre-edit copy of the first complete version: `out/scoring_pre_v2.md` (this revision corrects three cells of §4.1 where
 on-record fakes had been placed one property away from P although they also break the local-root Ramanujan bound, adds check 1(c′), and
 fixes a garbled TW value in §3.1).
@@ -513,8 +512,8 @@ gate0.md; hecke_step.md §6–7; ww1/PLAN.md Addenda 2–3; CORE.md :36–44. CI
 X1b/Perelli). FROM MEMORY: none load-bearing (Hamburger's primary statement, Weil's criterion's domain, as in the record).
 
     cd cx1/X2/out
-    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
-    /usr/bin/python3 x2_checks.py      # 1.3 s; writes x2_checks.txt (md5 18133ad0), x2_checks.json
+    [internal operating detail omitted from this copy]
+    /usr/bin/python3 x2_checks.py      # writes x2_checks.txt (md5 18133ad0), x2_checks.json
 
 python3 3.9.6, numpy 1.23.5, scipy 1.13.1. Imports from `ww1/W1/out` (wf64, wobjects) and `cx1/X1a/out` (cstar_lib)
-are read-only. One process; no Lean; no git; nothing written outside `cx1/X2/`.
+are read-only. No Lean.

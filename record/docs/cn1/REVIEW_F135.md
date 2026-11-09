@@ -1,7 +1,7 @@
 # REVIEW_F135: bb's review of CN-1 F1 (real-axis positivity), F3 (Chowla–Selberg survey) and F5 (split-prime witnesses), 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-KT-CN1 v2 is in force (relayed). Not RH work. Nothing leaves the team without the user's word.
+KT-CN1 v2 is in force (relayed). Not RH work.
 
 **Inputs.** md5s recomputed by bb; each file was read to EOF.
 
@@ -30,7 +30,7 @@ f3_rerun.log; bb_f5_check.py 94f9e95b with its log.
 
 ## F1: real-axis positivity
 
-- **bb re-ran it.** bb compiled its own copy of Positivity.lean inside [local path] with `lake env lean`, under leanlock. EXIT 0,
+- **bb re-ran it.** bb compiled its own copy of Positivity.lean inside [local path] with `lake env lean`. EXIT 0,
   with no warnings. The six `#print axioms` lines are exactly propext, Classical.choice and Quot.sound, matching the report verbatim.
   The source has no sorry, native_decide, axiom, implemented_by, admit or unsafe.
 - **The OAI input is the replayed theorem.** OAI/NumberTheory/DirichletL/Nonvanishing.lean:19–24 in [local path] is byte-identical to

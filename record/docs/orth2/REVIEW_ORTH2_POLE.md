@@ -90,7 +90,7 @@
 - certify_closed_out.json's first J₁-positivity check returned `false` (inconclusive at that subdivision). certify_closed2 (44 balls)
   returned `true`. Disclose the first.
 - The header says "KT-ORTH2 DRAFT". It is in force.
-- **CORE_DELTA_PROPOSAL (the user's call).**
+- **CORE_DELTA_PROPOSAL.**
   - Item 1 should scope "every K1-fixed removal of the pole" to the registered class P3(H) (H0–H2).
   - Item 2's "not derived from the primes" should read "not derivable factor-wise".
   - Otherwise it matches Theorems W, C and S. It should be proposed only after the fixes above.
@@ -107,7 +107,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
   P_θ → δ_0 via G_θ = G_1^θ. bb re-checked the convolution identity.
 - **Nits ✓.** The first J₁ check (false at width 0.01) is disclosed as inconclusive; the header says in force; bb's P4 reading is
   recorded.
-- **CORE_DELTA_PROPOSAL ✓.** It is scoped to P3(H) and "factor-wise", and the θ ≥ 1 case is OPEN. It remains the user's call.
+- **CORE_DELTA_PROPOSAL ✓.** It is scoped to P3(H) and "factor-wise", and the θ ≥ 1 case is OPEN.
 - **Final: NO CONFIRMED.**
   - Early stop (a) for P1, P2 and P3(H).
   - P4 OPEN: an RH-strength posited positivity, NIP-1 bin (B)-type, an (iii) zero-detector.

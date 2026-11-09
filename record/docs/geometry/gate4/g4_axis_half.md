@@ -250,4 +250,4 @@ non-eigen mixture, falls outside. No group, cover or period construction known t
 - Through BG only: Haas 1977, Hejhal 1981, Lax-Phillips pp. 204-6.
 - From memory: Langlands *Euler Products*, Gindikin-Karpelevich, Zagier's renormalized Rankin-Selberg, Kohnen-Zagier,
   the weight-1 Γ₀(5) channels, the Petersson norm of Δ, which Davenport-Heilbronn part treats Epstein zeta.
-- The WebSearch quota was exhausted (200/200) before this task began. Checks used the arXiv API and Crossref directly.
+- Checks used the arXiv API and Crossref directly.

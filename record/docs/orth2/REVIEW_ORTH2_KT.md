@@ -68,12 +68,7 @@
   - Nit: define "controls R", e.g. R − Q is PSD, or finite-rank with a derived sign.
   - The S4 guard is correctly included.
 
-### RULES.md (nits)
-
-- The title says "every orth1 track". It should say orth2.
-- "(track modp works in its own worktree)" is left over from an earlier round.
-- **Recommended:** add a disk guard. Free disk is **41 GB** now, just above bb's 40 GB stop. ORTH-1/next1104 Lean emissions reached
-  128 MB per file. Suggest: "stop and report if free disk < 45 GB; no Lean emission over 50 MB without the lead's word".
+[internal operating detail omitted from this copy]
 
 ## Required before approval
 
@@ -97,9 +92,7 @@ Everything else is nits or recommendations. No RH-facing claim. AI review by bb,
 - **Nit (qab, direction).** The definition admits both "Q ≤ C·R" and "R ≤ C·Q", and both signs of Q − R. A SUCCESS for G-Q needs the
   direction that bounds R from below by a form of proved sign: R ≥ c·Q with Q ≥ 0 PROVED, or R − Q ≥ 0 with Q ≥ 0 PROVED. The other
   direction controls R but gives no sign. Say so when scoring.
-- **Flag for the user (not blocking).** The round's disk guard is "stop below 30 GB". bb's standing instruction from the user is to
-  stop bb's own work below 40 GB. Free disk is now 41 GB. With no Lean and outputs of at most 50 MB the round should use little, but
-  the guard sits 10 GB under the user's own floor. The user should confirm 30 GB or move it to 40 GB.
-- **Final: KT-ORTH2 v1.1 is FIT for the user.** It is a DRAFT until the user approves it; no verdict before.
+- [internal operating detail omitted from this copy]
+- **Final: KT-ORTH2 v1.1 is FIT.** It is a DRAFT until the user approves it; no verdict before.
 
 AI review by bb, NOT an operator read-back.

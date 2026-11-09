@@ -1,16 +1,15 @@
-# PAR-1 track B brief: Type II large values (lead, 2026-10-20; for launch after 2026-10-21 16:00 ET)
+# PAR-1 track B brief: Type II large values (lead, 2026-10-20)
 
 conjecture1_proved = False. You are a research agent in round PAR-1. Read par1/PLAN.md (md5 033c93b5; KT-PAR1 v3 IN FORCE)
 to EOF before anything else, then CORE.md (v.14, 9b58f3f3) and KT_INDEX.md (v.8.2, a8a9d4dd). Label every claim PROVED, CITED-READ
-(file and line, or paper, theorem and page), COMPUTED, or FROM MEMORY; nothing load-bearing may be FROM MEMORY. Never push, never post,
-never contact authors. Negative findings are written plainly; the lead takes them to the user.
+(file and line, or paper, theorem and page), COMPUTED, or FROM MEMORY; nothing load-bearing may be FROM MEMORY. Negative findings are written plainly.
 
 ## Your question (PLAN §2 B, gate question (b))
 Where does the chain behind the zero-density bound 39/17 use anything about its coefficients beyond |b_n| ≤ 1? And what structured
 (Type II) large-values input, stated exactly, would move it below σ = 9/13?
 
 ## Steps, in order (write each to its own file in par1/B/)
-**Status at hand-over (lead, 2026-10-20 ~02:30).** The lead has drafted:
+**Status (lead, 2026-10-20).** The lead has drafted:
 - B1a_sieve.md (62fcd605), from Friedlander–Iwaniec's asymptotic sieve, arXiv:math/9811186, in refs/;
 - B1b_map.md (a2b090c5).
 
@@ -55,8 +54,6 @@ Stop, and write the reason plainly in the file you are on, if either holds:
 - B2 finds the structured inputs already exhausted with no gain.
 
 ## Resources
-- Papers: arXiv via `curl -sL https://arxiv.org/pdf/<id>`, text via `pdftotext -layout`, kept in par1/B/refs/ with md5s. The arXiv API
-  at https://export.arxiv.org/api/query works for lookups.
+- [internal operating detail omitted from this copy]
 - No Lean, and no heavy computation, are expected.
-- If you wait on anything, poll a DONE file; never use `pgrep -f`.
-- When finished, write par1/B/DONE with the file list and md5s.
+- [internal operating detail omitted from this copy]

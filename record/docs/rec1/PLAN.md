@@ -28,7 +28,7 @@ above e^35.0131. It does NOT use OpenAI's 7/8 region.
 | (4) log\|D\| ≥ 35.0131 | (K) + Hecke (Jaswal Prop. 2.2, 2.7): h ≥ 3562 | we RE-CERTIFY Prop. 2.7's number in interval arithmetic (our certify code already reproduces Jaswal's B to every digit); Prop. 2.2 CITED-READ |
 | (3) 2⁴⁰ ≤ \|D\| ≤ 1,606,926,912,624,720 | a Watkins sieve with bound 3500 (Kimura §5 certificates (i)–(iv) / Jaswal Lemma 3.3 procedure) | **our own C implementation**, validated, plus cross-runs of Kimura's qsieve (github iwaokimura/cln-imq-2k, tag v1.4) and Jaswal's code (Zenodo 23251366) where their bound is a parameter |
 | (2) 1.98·10¹⁰ ≤ \|D\| < 2⁴⁰ | MJ16 tabulation: the minimum L(1, χ) gives h > 7600 | CITED via Jaswal :257-259 and Kimura §4; we READ MJ16 at source before citing |
-| (1) \|D\| < 1.98·10¹⁰ | list every fundamental D with h(D) ≤ 3500 | PARI `qfbclassno` (2.17.4), whose manual states "unconditionally correct results for \|D\| < 2·10¹⁰" (usersch3.tex, qfbclassno). It is MEASURED at about 127 µs per field at \|D\| ≈ 2·10¹⁰, so about 210 core-h over about 6.0·10⁹ discriminants, or about 9 h on 24 cores. There is an independent second method on the whole range (a reduced-form count, Jaswal Lemma 3.1, or `quadclassunit` under GRH as a cross-check only) |
+| (1) \|D\| < 1.98·10¹⁰ | list every fundamental D with h(D) ≤ 3500 | PARI `qfbclassno` (2.17.4), whose manual states "unconditionally correct results for \|D\| < 2·10¹⁰" (usersch3.tex, qfbclassno). It covers about 6.0·10⁹ discriminants. There is an independent second method on the whole range (a reduced-form count, Jaswal Lemma 3.1, or `quadclassunit` under GRH as a cross-check only) |
 
 ## Steps
 
@@ -58,13 +58,11 @@ above e^35.0131. It does NOT use OpenAI's 7/8 region.
      - the code reproduces exact class numbers on small ranges;
      - with N = 2000 and 3000 it reproduces "no d left" on samples of Kimura's and Jaswal's ranges;
      - two implementations of the bit-vector test must agree, as Kimura's (a)/(d) did.
-   - **Cost (ESTIMATE):** Kimura's [2⁴⁰, 1.65·10¹⁵] at N = 2000 took 10,142 s on 96 AVX-512 cores, about 280
-     core-h. At N = 3500, on NEON, perhaps 2–4× that per core: about 600–1,100 core-h, so about 1–2 days on 24
-     cores. A pilot measures this before any full run.
+   - **Cost (ESTIMATE):** the range [2⁴⁰, 1.65·10¹⁵] at N = 3500 costs more per d than Kimura's run at N = 2000.
+     A pilot measures this before any full run.
 5. **P4, assembly.** The theorem "exactly n fields with h ≤ 3500, largest |D| = …" combines P1–P3 and the MJ16
    citation, with all cross-checks.
-6. **P5, write-up.** The paper and data go to you, and the user decides on any publication. The user writes all
-   external correspondence.
+6. **P5, write-up.** The paper and data go to bb for review.
 
 ## Governance
 
@@ -75,9 +73,5 @@ above e^35.0131. It does NOT use OpenAI's 7/8 region.
   - the sieve leaves no d, or every leftover is settled by two methods;
   - nothing is claimed beyond the (K) footing, and Lean status is stated exactly: the (K) part is Kimura's Lean
     proof, and ours adds none unless we build it.
-- **Labels:** CITED-READ, COMPUTED, CERTIFIED and ESTIMATE, as usual. Nothing leaves the team without the user's word.
-- **Resources:**
-  - the h1000 formal pipeline stays at lower priority (the user's word): its scan finishes, then the build pauses;
-  - REC-1 uses up to 24 performance cores for Python, C and PARI, and Lean slots are not needed;
-  - disk is 124 GB free;
-  - subagents are blocked until Wed 10-28 16:00 ET, so the lead works solo until then.
+- **Labels:** CITED-READ, COMPUTED, CERTIFIED and ESTIMATE, as usual.
+- [internal operating detail omitted from this copy]

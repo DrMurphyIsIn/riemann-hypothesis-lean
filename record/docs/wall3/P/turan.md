@@ -1,6 +1,6 @@
 # WALL-3 track P: Turán power sums and integrality
 
-2026-10-14. Track P of WALL-3 (lead: session e4). AI work by one agent, same-session, **unreviewed**. Not progress on
+2026-10-14. Track P of WALL-3 (lead). AI work by one agent, same-session, **unreviewed**. Not progress on
 RH. **conjecture1_proved = False.**
 
 Labels: PROVED (argued here; elementary or classical-in-sketch, said which; same-session, so unverified), PROVED-SKETCH
@@ -9,7 +9,7 @@ source text, file in `P/refs/` or an earlier track's `refs/`), CITED-SECOND (rea
 was read; the quoting source is named), CITED-ABS (abstract or search snippet only), FROM MEMORY, CONJECTURED,
 SPECULATIVE.
 
-Script: `turan_powersums.py` → `out/turan_powersums.txt` (single-threaded, < 30 s; harness `wall2/H/`, read
+Script: `turan_powersums.py` → `out/turan_powersums.txt` (harness `wall2/H/`, read
 only). Sources downloaded to `refs/`:
 
 | file | what | how read |

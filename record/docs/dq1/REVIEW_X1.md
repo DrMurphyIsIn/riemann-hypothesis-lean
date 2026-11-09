@@ -20,8 +20,8 @@ citation.
 - X1/scripts/x1_tails.py (b5983a92), x1_schur_exact.py (333aed95) and x1_schur_scan.py (6470c100).
 - My memory record of the h11000 grant: PR #748, 2026-10-15.
 
-**My own checks.** All independent code, archived in [auditor's tree]/review_dq1/. /usr/bin/python3 with mpmath, numpy and
-python-flint 0.6.0, BLAS pinned to 1 thread, each run a few minutes.
+**My own checks.** All independent code, archived in [auditor's tree]/review_dq1/. Python with mpmath, numpy and
+python-flint 0.6.0.
 
 | file | md5 | what it checks |
 |---|---|---|
@@ -44,11 +44,11 @@ bb_x1_schur3.py depends on bb_x1_schur2.py (65fa359d → 77f8345b).
 | 5 | The gap step | **PARTIAL, as X1 says.** Not load-bearing for (i) or (iii), nor for §7 level 1. Load-bearing only for level 2(a) |
 
 **On the decision the lead asked about.** Items 1–2 are sound, so the full-class proposal at L = 1.15 is mathematically
-well-founded and fit to put to the user. Before it goes, read **§6** below: a cheap pilot first, cost sensitivity, and what the
+well-founded. Before it goes ahead, read **§6** below: a cheap pilot first, cost sensitivity, and what the
 result would and would not mean.
 
 **No RH-facing claim. Nothing left the team.** Any certificate here is banking: it consumes the kernel's RH to 11 000. A full-class
-rung at 1.15 would be a new certified-window record past Liu's 17/16, so external release would be the user's decision.
+rung at 1.15 would be a new certified-window record past Liu's 17/16.
 
 ---
 
@@ -236,7 +236,7 @@ the balls are disjoint. Completeness is not load-bearing, because zeros may be d
    - Run the same pipeline end to end at **L = 1.0** first. There Zhu's reference is λ* ≈ 5.88e−30, and Liu holds a full-class
      certificate (per X1's CITED-READ; I did not read Liu).
    - Smaller T♯, ~45 digits, and likely a small fraction of the cost. It validates the minorant, the tail-coupling transfer and the
-     verified Cholesky before 20–40 CPU-hours go into 1.15.
+     verified Cholesky before the run at 1.15.
 3. **Cost sensitivity.** N ≈ 2.8·10³ rests on the Schur bound λ_max(P_{1.35}) ≤ 4.43 (T_op ≈ 527).
    - With the PROVED chain bound alone, T_op ≈ 1596, so T♯ ≈ 3·10³ and N ≈ 4.7·10³. At N³ scaling that is about 5× the cost.
    - The Schur bound is ARB in X1's code, and my independent float run reproduces it. So it is cost-critical but not
@@ -250,7 +250,7 @@ the balls are disjoint. Completeness is not load-bearing, because zeros may be d
    - A success is a certified full-class window at L = 1.15. It would be the first past Liu's 17/16 and past H's certified crossing
      at 1.129493.
    - It is **banking**: it uses RH to 11 000, and H's off-line rows at height 1.18 lie below that.
-   - It is not RH progress, and KT-WW1 (no inductive step) is untouched. Release outside the team is the user's call.
+   - It is not RH progress, and KT-WW1 (no inductive step) is untouched.
 
 ---
 

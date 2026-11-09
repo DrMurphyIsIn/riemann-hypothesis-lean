@@ -1,7 +1,7 @@
 # REVIEW_v3: bb's review of the CE-1 window paper v3 (new figure set + phase paragraph), 2026-10-20
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False.
-Publishing v1.2.0 on Zenodo is the user's decision, not the lead's or bb's. Nothing here goes outside the team without the user's word.
+[internal operating detail omitted from this copy]
 
 **Versions reviewed.** Each was read in full, and bb keeps copies in [auditor's tree]/review_ce1/PAPER/v3/:
 - paper.tex 196d118f2d52585313f4615d84b5f57f (398 lines). bb word-diffed it against v2 (23af5712) and read every added word.
@@ -150,7 +150,7 @@ bb should have caught it at v1.
 - Paper v3 (tex 196d118f, pdf 28b393ee, script 3c6df84e) PASSES after V1–V5. These are caption or label edits plus a figure
   regeneration. bb will delta-check the diff and the regenerated figures.
 - The phase paragraph PASSES (c). bb's earlier failure to challenge "fatal" is recorded above.
-- Publishing v1.2.0 is the user's decision. The lead's "ready before any Zenodo v1.2.0" is not the user's approval.
+- [internal operating detail omitted from this copy]
 - conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.

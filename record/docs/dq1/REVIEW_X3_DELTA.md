@@ -72,8 +72,8 @@ the scratch directory (x3d/, listed below). No team file other than this one was
   - Write "about 3–30% (lower bounds for the generic points)".
 - **N-b.** §8 (:685) cites `x3_a1_rouche_163.out`, which does not exist. The d = 163 A1 outputs are x3_a1_edge012.out and
   x3_a1_left_{a,b}.out, as §3.2 and §9 correctly say.
-- **N-c.** §7.1 (:628) says annotating KT17 "is the user's call; the lead is taking it to the user". Per the lead, the user has
-  approved it and it is in KT_INDEX v.11.1. Update the sentence.
+- **N-c.** §7.1 (:628) describes the KT17 annotation as pending. It is approved and in KT_INDEX v.11.1. Update the
+  sentence.
 - **N-d (cosmetic).** The worst certified bound prints as "1.0000". The comparison is exact, so this is sound, but record 1 − worst
   (or more digits) in the outputs so a reader can see the margin.
 

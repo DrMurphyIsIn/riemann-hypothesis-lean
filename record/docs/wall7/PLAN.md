@@ -86,9 +86,8 @@ about that bound.
 - Read first: this file; wall6/gates/gate0.md; wall5/gates/gate0.md; the files your brief names.
 - Calibration discipline: every mechanism you consider is run, at least on paper, on DH, EP5, TW, G, N8/ζ_A, BDR-deletion,
   PT2 (dictionary: wall6/Q1/dictionary.md; fakes_library in telperion/).
-- No pushes to any git remote; no edits under [Arda checkouts] worktrees or the missions registry; no Lean builds (write the
-  statement and stop). Scripts and outputs under your track's out/. Papers via arxiv.org / doi.org; mark what you read.
-- Finish with a one-screen summary to the lead and stop. Do not open new tracks.
+- No Lean builds (write the statement and stop). Papers via arxiv.org / doi.org; mark what you read.
+- [internal operating detail omitted from this copy]
 - Revisions after submission: before each edit, copy the memo to out/<memo>_pre_<edit>.md and report the new md5, so the
   auditor can diff instead of re-reading (bb's process request, 2026-10-15; standing rule for later rounds too).
 

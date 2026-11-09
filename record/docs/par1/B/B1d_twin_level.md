@@ -58,4 +58,4 @@ Reading (PROPOSED):
 - B3 may state 𝒮-premise arguments; they need no twin.
 - **There is no twin calibration yet.** It needs, for the D3 twin, (i) a written proof of its mass x + O(x(log x)^{−A}), and (ii) the
   Bombieri–Vinogradov estimate for this comb from Pan–Ding–Wang plus the roughness bound on D_q. Not CERTIFIED.
-- Redefining 𝒮_θ's main term instead would be a KT change for the user. bb does not recommend it, and neither does the lead.
+- Redefining 𝒮_θ's main term instead would be a KT change. bb does not recommend it, and neither does the lead.

@@ -212,8 +212,8 @@ representation contributes only to the edge degrees.
 
 ## Reproduce
 
-Run `[local engine dir]/venv/bin/python f0_solenoid.py` (and likewise `f1_cm_solenoid.py` and `f2_nil_cohomology.py`) in
-`gate9/foliated/`, with BLAS pinned (OPENBLAS_NUM_THREADS=1). Each runs in seconds.
+Run `f0_solenoid.py` (and likewise `f1_cm_solenoid.py` and `f2_nil_cohomology.py`) in
+`gate9/foliated/`.
 
 ## Addendum (2026-10-13): does a leafwise e^t multiplier force an end along the flow? (reply to e9's Lemma S step 1)
 

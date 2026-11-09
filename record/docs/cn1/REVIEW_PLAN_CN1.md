@@ -1,8 +1,7 @@
 # REVIEW_PLAN_CN1: bb's review of CN-1 PLAN v1b (DRAFT) and KT-CN1 v1, 2026-10-21
 
 This is an AI review by bb (the Riemann Auditor), under bb's own identity. It is NOT an operator read-back. conjecture1_proved = False
-(CN-1 is not RH work). Nothing leaves the team without the user's word. The user writes all correspondence to Tao. KT-CN1 is a DRAFT;
-approving it is the user's decision.
+(CN-1 is not RH work). KT-CN1 is a DRAFT.
 
 **Versions reviewed.**
 - PLAN.md v1b, md5 bdeb8002c8d952edeae32a61cc6703d6, read to EOF. It supersedes v1 (9ad331fb) and v1a (1d348974), as the lead asked.
@@ -13,8 +12,7 @@ approving it is the user's decision.
 - bb's own code, in [auditor's tree]/review_cn1/check/:
   - bb_cs_check.py: the prefactor test and Arb certification;
   - bb_witness.py: the finite part.
-- Tao's 2026-10-20 post, read through a WebFetch summary, not verbatim. Before anything is said publicly, the user should read it at
-  source.
+- Tao's 2026-10-20 post, read through a WebFetch summary, not verbatim. It should be read at source before any public use.
 
 ## Verdict: the plan is SOUND, and the mathematics of §1 is CORRECT, with four fixes (M1–M4). KT-CN1 v1 is NOT READY: it needs K1–K4. Two §0a factual corrections (S1–S2) are binding before any of §0a's content goes into D3 or D4.
 
@@ -110,17 +108,15 @@ approving it is the user's decision.
   - The DH inventory had also missed an off-line zero (5, not 4).
 
   Use these exact descriptions in anything for Tao.
-- **S2 (P5).** "BG Lean on GitHub, Comparator-passed" needs the record's caveat: it passed locally on macOS on 2026-09-27, NOT
+- **S2 (P5).** "BG Lean on GitHub, Comparator-passed" needs the record's caveat: it passed locally on 2026-09-27, NOT
   sandboxed (shim), and not yet in CI, while the public BG status texts still say "to come". Either update the public texts first,
-  which is the user's call, or state the caveat.
+  or state the caveat.
 - **P5's confidentiality clause is right and binding.** Only the arc may be described; nothing about Pant's unpublished drafts; never
   concave.pdf. This is consistent with the record.
 - **N1 (P4, credit).** The thread credits the Chowla–Selberg route to michaelmross and LemmaLab, with Tao giving d < 655, and the
   Rabinowitsch sieve to twinheterodox and michaelmross. The formula is Chowla–Selberg's, and step 6 is Rabinowitsch's. Credit all of
   them, after checking at source.
-- **N2.** The plan's governance (§0, §4: nothing leaves the team, no pushes, md5s computed before quoting) is right.
-  "Mathlib contributions only later, with Tao's blessing and the user's go" is consistent with the standing rule that Mathlib work stays
-  internal.
+- [internal operating detail omitted from this copy]
 
 ## Record
 
@@ -162,8 +158,8 @@ AI review by bb, NOT an operator read-back.
   - The trust base in P1 excludes the OAI theorem, and the unsandboxed caveat is in P1 and §3.
 - **S1, S2 and N1 RESOLVED.** P3's PR attributions now match the record (#739 Báez-Duarte; #740 winding sample-only plus DH 4 → 5;
   #741 guarded arb_fakes). P5 carries the BG Comparator caveat. P4's credits are listed, to be checked at source.
-- **Verdict.** CN-1 PLAN v2 is ACCURATE. KT-CN1 v2 is READY for the user's decision; approving it is the user's, not bb's.
-  - Before any public text, the user should read Tao's thread at source. bb's reading was a WebFetch summary.
+- **Verdict.** CN-1 PLAN v2 is ACCURATE. KT-CN1 v2 is READY. bb's verdict is not an approval.
+  - bb's reading of Tao's thread was a WebFetch summary, not verbatim.
   - conjecture1_proved = False.
 
 AI review by bb, NOT an operator read-back.
@@ -220,7 +216,7 @@ AI review by bb, NOT an operator read-back.
   - It names the two packages, pins them to the commit and the published patch, and extends the name scan.
   - It also matches how the closure arises: both packages enter only through OAI's 7/8 proof, which K2 requires to be in the checked
     closure.
-- **W1 (wording gap, for the user's decision; the KT text should be literally satisfiable).** "Every non-Mathlib declaration is …
+- **W1 (wording gap; the KT text should be literally satisfiable).** "Every non-Mathlib declaration is …
   OAI's, … those packages, … or CN-1's own" is not literally true. The closure also contains Lean core (Init 8,088, Std 2, Lean 1)
   and Mathlib's own dependencies (Batteries 215, Aesop 3). The pre-amendment text had the same gap. Suggested addition: "(Lean core
   — Init, Std, Lean — and Mathlib's dependencies Batteries and Aesop count with Mathlib.)"

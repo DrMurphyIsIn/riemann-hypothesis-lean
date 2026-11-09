@@ -1,7 +1,7 @@
 # HODGE-1 / C: adversarial verdicts on B/structure.md (2026-10-12)
 
-Agent `adversary`. `conjecture1_proved = False`. No Lean, no git. Every number below comes from a script in
-`C/src/`, with its output in `C/out/`. Interpreter: `[local engine dir]/venv/bin/python`, BLAS pinned to one thread.
+Agent `adversary`. `conjecture1_proved = False`. No Lean. Every number below comes from a script in
+`C/src/`, with its output in `C/out/`.
 
 ## 0. Independent implementation and anchors
 
@@ -306,7 +306,7 @@ reproducible, and free of basis artefacts.
 
 ## Reproduction
 
-    cd hodge1/C/src; PY=[local engine dir]/venv/bin/python
+    cd hodge1/C/src; PY=python3
     $PY validate.py        # K Fourier check, anchors 9.33e-7 / 1.3293e-3, explicit-formula zero sum
     $PY strip.py 0.40,0.45,0.47,0.4775,0.48     # claim 3 ladder
     $PY l1.py              # L1 bisection (even 0.477550, odd 0.541733), quadrature check

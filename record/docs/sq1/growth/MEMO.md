@@ -321,4 +321,4 @@ set for THIS memo is therefore empty by design; the calibration burden sits with
 - sq1/growth/MEMO.md           (this file; rev2 after bb REVIEW_SQ1_GROWTH 91aa4562: wording edits 1-4 + Cor 3.1(iii); pre-edit copy memo_pre_bb_83ac31d1.md)
 - sq1/growth/scripts/growth_calib.py   md5 785e29c9e647ddce4bdfa353e5a80c5b
 - sq1/growth/out/growth_calib.json     md5 b9c3375b3e244e0cf89987d6f5a7ef13
-Cost: 1 alphaXiv read (Bost ch. 2-3), one Arb run (< 1 CPU-min), no Lean, no subagents.
+Cost: 1 alphaXiv read (Bost ch. 2-3), one Arb run, no Lean.

@@ -187,7 +187,7 @@ both models. Mostly archimedean: only once every prime is an edge; on the S-unit
 ## Reproduce
 
 ```
-cd gate7/edges; PY=[local engine dir]/venv/bin/python
+cd gate7/edges; PY=python
 $PY t_check.py                                                    # pieces vs cells.py; NSD checks
 $PY stars_run.py zeta "1:4:1,1:4:2,1:4:4,1:8:1,1:8:2,1:8:4" rel  # log_stars_zeta_L1.txt
 $PY stars_run.py zeta "1:4:4,1:8:4,1:16:2,2:8:2,2:8:4,2:16:2,2:16:4,1:4:6" rel   # log_stars_zeta.txt

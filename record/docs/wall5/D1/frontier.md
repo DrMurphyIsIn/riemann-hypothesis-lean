@@ -183,7 +183,7 @@ Error hunt (`errhunt.py` → `out/errhunt.txt`):
 - the closed form agrees with the Euler product to 1.8e−8 (the tail size);
 - the α1 = 0 case reproduces B's TW sieve to 2e−16.
 
-Sieve to 10^9, exact residues, BLAS pinned to one thread, two lanes, swap stayed at 0 (`runall.sh`, `summary.py` →
+Sieve to 10^9, exact residues (`runall.sh`, `summary.py` →
 `out/summary.txt`). The projection test (`projection.py` → `out/projection.txt`) fits E(n) on the prediction, with
 weight n^{−2Re s1}, over n ≥ 2^20, 2^25 and 2^28. The fitted coefficient k should be 1 for ITW and 0 for every control,
 since the controls carry the same prediction vector but no η-pole.
@@ -530,7 +530,7 @@ So **Prop D(int) is attained with equality**: σ = α/2 = β0/2.
   particular constant.
 
 **COMPUTED (`bdr_deletion_d1.py`, written independently; `bdr_summary.py` → `out/bdr_summary.txt`).**
-- Setup: sieve to 10^9, 11 realizations, BLAS pinned, two lanes, swap 0.
+- Setup: sieve to 10^9, 11 realizations.
 - Exact residue: A = ∏_{supp S ≤ X}(1 − 1/p)·exp(−E1((1−α)log X)) (expected tail). Fits exclude the last 3 blocks
   because of the tail's random drift.
 - Error hunt: a∗μ = δ exactly for random multiplicities in {0,1,2} with n ≤ 2·10^4, and a(n) agrees with brute force for
@@ -753,7 +753,7 @@ All under wall5/D1/:
   `projection.py` → `out/projection.txt`: the η-mechanism test.
 - `errhunt.py` → `out/errhunt.txt`.
 - `bdr_deletion_d1.py`, `bdr_summary.py` → `out/bdrdel_*X1e+09.json`, `out/bdr_lane*.log`, `out/bdr_summary.txt`: BDR-deletion (§D.4).
-- `T_REQUEST.md`: Arb requests R1 and R2. wall3-T-telperion has been notified by SendMessage.
+- `T_REQUEST.md`: Arb requests R1 and R2.
 - Read but not modified: B's `twist.py` (sieve imported), Broucke 2409.10051 (wall2/H/refs), Broucke–Vindas 2102.08478
   (wall2/H/refs), Hilberdink–Lapidus (wall3/B/refs), F2's ladder.md, and the lead's N8 script.
 

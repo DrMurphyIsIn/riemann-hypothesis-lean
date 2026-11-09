@@ -32,7 +32,7 @@ source = "rk2/C/MEMO.md §4"
 [[established]]
 text = """The published tag is the reviewed commit, and the four large certificates are release assets, which fetch_assets.sh verifies by sha256 (local assets and offline runs checked before the push); the Zenodo record is as reported by the lead, and bb did not access it."""
 label = "NOT-A-PROOF"
-scope = """process record; bb's pre-push review (its workflow's adversarial verifiers did not run, rate limit; bb verified the load-bearing items itself) and post-publication check"""
+scope = """process record; bb's pre-push review (its workflow's adversarial verifiers did not run; bb verified the load-bearing items itself) and post-publication check"""
 source = "rk2/C/REVIEW_RK2_RELEASE_v110.md §Post-publication check"
 
 [[open_items]]
@@ -41,15 +41,15 @@ source = "rk2/C/MEMO.md §8"
 
 [[evidence]]
 path = "rk2/C/MEMO.md"
-md5_published = "c486ca8df908cf4d5a2462e249df39db"
+md5_published = "274f8ce4c27988a54e7fbab99afcf73b"
 md5_original = "c486ca8df908cf4d5a2462e249df39db"
 
 [[reviews]]
 path = "rk2/C/REVIEW_RK2_C.md"
-md5_published = "0aa7e49718b05b218202e231de1f3e7c"
+md5_published = "19699d153a88729f681ed79ae310990e"
 md5_original = "ba507fd67276ccc9b22cef4cf9f7763f"
 
 [[reviews]]
 path = "rk2/C/REVIEW_RK2_RELEASE_v110.md"
-md5_published = "34ff285d8d301b1c284356f4c5e01e7c"
+md5_published = "bd210ea95b68d9f8eb7892c0976d1c25"
 md5_original = "7b6b0feb56c088c2fcd143377e7c2f79"

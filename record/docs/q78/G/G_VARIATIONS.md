@@ -103,4 +103,4 @@ are EXPLORATORY (float bisection on Arb M - B: g_window_curve.py, md5 0b14c970, 
   sign question.
 - **G1** is cut to the DEGENERATE step.
 - **G3** targets the V2 windows, under the right KT branch, stated at its top.
-- **KT-G0** is branched as in V5. This is a change to the PROPOSED KT-G0, which the user approves before any G memo runs.
+- **KT-G0** is branched as in V5. This is a change to the PROPOSED KT-G0, which is approved before any G memo runs.

@@ -68,8 +68,8 @@ PREREG_AMEND.md).
   BGTZ Cor. 1.1). BGTZ Cor. 1.2 (ineffective) and Siegel's ε < ½ are NOT used. A statement uniform in D that bounds 1 − β₁ below
   better than Bordignon's |D|^{−1/2} scale would be a CANDIDATE (STOP).
 
-## 4. Deciding computations (Arb, python-flint 0.9.0, [local venv]; BLAS threads 1; 1 worker)
+## 4. Deciding computations (Arb, python-flint 0.9.0, [local venv])
 
 - dh_arb.py: (a) certified upper bound for sup δ_DH (grid in ℓ = log q plus a proved monotone tail bound); (b) ℓ₀ and ℓ₁ of T2;
   (c) L_D″(ℓ) of T3 on an ℓ-grid, with a proved monotonicity step; (d) the controls' numbers (McCurley/LP thresholds at the
-  control conductors). Budget ≤ 0.2 CPU-h of 2. Output DH/out/*.out with a DONE file.
+  control conductors). Output DH/out/*.out.

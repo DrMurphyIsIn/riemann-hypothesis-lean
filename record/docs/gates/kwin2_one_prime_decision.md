@@ -14,8 +14,7 @@ first, at L = 1/2, where the existing certificate gives a known reference cost.
 | 0.50 | 9.6e-7 | |
 | 0.549 | 5.6e-8 | 1.6e-6 |
 
-- At L = 0.549 the floor is 6 to 7 times below the 3.5e-7 that the L = 1/2 certificate needs. That
-  certificate already costs 19 GB of memory and 50 CPU-minutes.
+- At L = 0.549 the floor is 6 to 7 times below the 3.5e-7 that the L = 1/2 certificate needs.
 - The knife edge is entirely in one even-sector scalar. The pole term is rank one in each sector. With
   M = K - w2 Q (K is the archimedean part without poles), positivity is equivalent to two conditions:
   - M >= 0 on the hyperplane where the pole functional vanishes. The margins are 0.0011 (even) and
@@ -26,7 +25,7 @@ first, at L = 1/2, where the existing certificate gives a known reference cost.
 - **No discriminating power.** The ladder shows that positivity rungs below L of about 1.86 cannot
   separate zeta from Davenport-Heilbronn. DH has no pole and no knife edge: lambda_min is about 0.22.
   Going from 2L <= 1 to 2L <= 1.098 adds 10% of window and no information about the zeros (PR #604).
-- **High cost.** A monolithic LDL^T at a 5.6e-8 floor probably will not fit in memory on this Mac.
+- **High cost.** A monolithic LDL^T at a 5.6e-8 floor is probably infeasible at this scale.
 
 ## What would change the decision
 The structured certificate splits the problem into three parts:
@@ -34,7 +33,7 @@ The structured certificate splits the problem into three parts:
 2. The tail condition.
 3. One exact rational check of the Schur scalar.
 
-If that split reproduces the L = 1/2 theorem at well under 19 GB, it is an emitter improvement worth
+If that split reproduces the L = 1/2 theorem at well under the existing certificate's memory, it is an emitter improvement worth
 having. The L = 0.549 extension then becomes cheap enough to do.
 
 **Probe:** re-emit L = 1/2 in the split form and compare peak memory against the existing certificate.

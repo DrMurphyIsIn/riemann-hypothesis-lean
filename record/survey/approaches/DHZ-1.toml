@@ -39,7 +39,7 @@ text = """DH target 2 (a kernel-checked version of the Arb-certified DH zero abo
 source = "dhz1/REVIEW_DHZ1_CLOSE.md §7"
 
 [[open_items]]
-text = """A sandboxed Linux re-run if wanted, and the Potter–Titchmarsh 1935 and Davenport–Heilbronn 1936 citations, FROM MEMORY in the scope, to be checked at source before any public use."""
+text = """A sandboxed re-run if wanted, and the Potter–Titchmarsh 1935 and Davenport–Heilbronn 1936 citations, FROM MEMORY in the scope, to be checked at source before any public use."""
 source = "dhz1/REVIEW_DHZ1_CLOSE.md §6"
 
 [[open_items]]
@@ -52,78 +52,78 @@ source = "q78/B/DUAL_WALL.md §B4: an OPEN POINTER only (not run)"
 
 [[evidence]]
 path = "dhz1/DHZ1_NOTES.md"
-md5_published = "9b76857b533a3888617e30283ec43ad2"
+md5_published = "eda5b788001fd8f8600c5da41f43c0db"
 md5_original = "81ea9af72e7f657e74b5617426ef22d7"
 
 [[evidence]]
 path = "dhz1/DHZ1_SCOPE.md"
-md5_published = "8dc5b324cd77d733f0823a88360009de"
+md5_published = "8730268f6d1b0e63b6e2925d54dba67f"
 md5_original = "7d8f65b58c9667a4070588bc8a19f16c"
 earlier_md5 = ["e8c5ca0955e6967e2fc49a2969561f4b"]
 
 [[evidence]]
 path = "dhz1/P0_F0_REPORT.md"
-md5_published = "f9cab0ac17a014a3c8682ddf7e0c497b"
+md5_published = "8ec09c2c8dd321fc3c8313bcd203b55d"
 md5_original = "102fede56f4398e62d33613991dcf36c"
 
 [[evidence]]
 path = "dhz1/X4/REPLAY_X4.md"
-md5_published = "e90c9853758043b6a8f8858bc7b1e5d8"
+md5_published = "f20a9a0ce10ad7a58852643ad818ffff"
 md5_original = "a995477d8ee657117838c065807acd33"
 
 [[evidence]]
 path = "dhz1/progress.md"
-md5_published = "f3fe7db721af1afbfc6d58d3107cfbf2"
+md5_published = "de6cf4098d475c81a82be3902b122ae1"
 md5_original = "98ed03245d871ad8d7d8051727fcbb01"
 
 [[evidence]]
 path = "q78/A/WHY_7_8.md"
-md5_published = "b94191ff49bc108458cc9b42a4c96b6b"
+md5_published = "023984973c7e80aab8a6744c84b1a251"
 md5_original = "f2f5f7f72f89364ef9a4e301aaee6e79"
 
 [[evidence]]
 path = "q78/B/B1_FREEZE.md"
-md5_published = "c699fbe64f6465d7e27d5e6d942a8486"
+md5_published = "287d39928994efa8d96e68d18e408a56"
 md5_original = "c699fbe64f6465d7e27d5e6d942a8486"
 
 [[evidence]]
 path = "q78/B/DUAL_WALL.md"
-md5_published = "e69285d089e72a11715fe6fdc76d7063"
+md5_published = "3a10cf3ff9b0e21cc697e13522be4d41"
 md5_original = "e69285d089e72a11715fe6fdc76d7063"
 
 [[evidence]]
 path = "q78/B/E_B_PROTOCOL.md"
-md5_published = "13877d3a19939674625b614b6d2af91e"
+md5_published = "c5c5a8cb57abd4db3be33ce206b96841"
 md5_original = "13877d3a19939674625b614b6d2af91e"
 
 [[evidence]]
 path = "q78/Q78_SCOPE.md"
-md5_published = "79052a451f419ec76148357063600534"
+md5_published = "d49aeb07a1f0cf3756a5b2b7603b0351"
 md5_original = "2e14ac645c9136fe545ff7b8a4753e31"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_CLOSE.md"
-md5_published = "93b08572a91c6bd1da71e022f16a2ad8"
+md5_published = "605ea86ac6a0f0840f496f5d14300f06"
 md5_original = "d2a210a01c6b439e2f155cd1fb66fd3f"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_F0.md"
-md5_published = "f9f81d3de23f1e65472a0c4131a07d3c"
+md5_published = "8905919bf6c313960993848ef36b9840"
 md5_original = "9838c5d5e367a5b4decf83c2861156eb"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_SCOPE.md"
-md5_published = "f4c1040c3b571543f884410f10ccd6f4"
+md5_published = "b10eaf10799ee9bbe1cc2389a5b369e4"
 md5_original = "078ded9ce0aa30d292c5c24754ebf0bd"
 
 [[reviews]]
 path = "dhz1/REVIEW_KT77_DELTA.md"
-md5_published = "dbb8cebb9a335d181dfa5f42ce500eb4"
+md5_published = "8480b1f07c2613a9af797e4afb6cb6cf"
 md5_original = "dbb8cebb9a335d181dfa5f42ce500eb4"
 
 [[reviews]]
 path = "q78/A/REVIEW_WHY_7_8.md"
-md5_published = "2777a4df70e4fc264511f20157636465"
+md5_published = "009b21d7ef328565cc075c58b73cbe90"
 md5_original = "c72ca3f567bd03096ea1d1d102456eca"
 
 [[reviews]]
@@ -138,5 +138,5 @@ md5_original = "29c37e1b8108889da02f606d1bc29c87"
 
 [[reviews]]
 path = "q78/REVIEW_Q78_SCOPE_S7.md"
-md5_published = "23079cea8a7035e2b68696f8a3253824"
+md5_published = "ec258200698475dd0fb5bbb4f3ece7c8"
 md5_original = "c2e07e7701129e8e246a1128e705fddf"

@@ -106,7 +106,7 @@ Lemmas 39 and 40), so the new content is the **parity reading**, not the reducti
   - SUPPORTED is unavailable, since twin reproduction is vacuous here.
 - **The optional clarification** ("the obstruction lies wholly in parity-blind data, with a sufficient parity-blind route" scoring
   REFUTED) would let REFUTED be scored on a *reformulation* without any argument passing the obstruction. That changes branch 1's
-  "demonstrably passes". It is the user's decision. bb does not think it is needed: UNDECIDED-with-finding records the result
+  "demonstrably passes". It would be a KT change. bb does not think it is needed: UNDECIDED-with-finding records the result
   faithfully.
 
 ## Notes (do not block)
@@ -139,7 +139,7 @@ AI review by bb, NOT an operator read-back.
   on one, not parity-shaped on a second, UNDECIDED on two". No KT clarification is proposed.
 - **E4 RESOLVED.** "Prime inputs could still help PROVE an LV_ζ bound" is PROPOSED and open, with the Lemma 40 direction noted.
 - **N1 RESOLVED** in B3 §4 and BRIEF.md (9dd3d189), which has no "Lewko" left. The in-force PLAN.md :76 still says "Lewko's (R)".
-  Leaving it with a note at the gate is right; editing the in-force PLAN is the user's call.
+  Leaving it with a note at the gate is right; editing the in-force PLAN needs a dated amendment.
 - **Wording note (does not block).** §3's "The two settled faces" sits just after "phase, formally UNDECIDED". Write "the two faces with
   findings" so the phase face is not read as settled.
 - **Verdict.** B3 rev 2 PASSES. conjecture1_proved = False.

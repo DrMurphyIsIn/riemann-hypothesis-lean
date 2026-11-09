@@ -169,6 +169,6 @@ and its sign is Weil's.
 ## Reproduce
 
 `cd gate10/compute`: `t_validate.py`, `p1_semilocal.py`, `p1b_single.py`, `p2b_funcfield.py`,
-`p2c_deep.py`, `p2d_gibbs.py`, `p3_global.py smooth 1000000`, `p3_global.py sharp 3000`, `p3b_fejer.py` (~20 min),
+`p2c_deep.py`, `p2d_gibbs.py`, `p3_global.py smooth 1000000`, `p3_global.py sharp 3000`, `p3b_fejer.py`,
 `p4_dh.py`. Outputs: `*_out*.json`, `*_log.txt`. `p2_funcfield.py` is superseded (its random-twist L-part was
 mis-specified; only its full-multiplier E₂ rows are cited).

@@ -1,7 +1,7 @@
 # REVIEW_OVERLAY_WEIL_236dea6: bb's check of option A (overlay islands), the Weil island, and draft assignment #20
 
 2026-11-07. **AI review by bb, NOT an operator read-back.** It covers a local branch that has not been pushed, and a draft
-assignment. Any push, any assignment sent out, and any publication is the owner's word.
+assignment.
 
 **Objects** (md5s verified; read to EOF):
 - [local path], branch step6-overlay: 15acfdd, then 236dea6. Clean tree.
@@ -124,8 +124,8 @@ assignment. Any push, any assignment sent out, and any publication is the owner'
   - Telperion's private replay copy is `tempfile.mkdtemp(prefix="telperion_replay_")` (lean_replay.py:928, removed in `finally`
     at :1022).
   - In the #17/#18 sandbox shape (lakesb.sh: `--clearenv`, tmpfs over /tmp), both land in **RAM**:
-    - 5–15 GB of export sits next to nanoda;
-    - 12–14 GB of copies sit next to a replay that is given `--memory-mb MemTotal − 4096`;
+    - the export sits next to nanoda;
+    - the copies sit next to a replay that is given `--memory-mb MemTotal − 4096`;
     - and the gate's `df -h .` measures the wrong filesystem.
   - **Fix:**
     - bind a disk-backed `$WORK/tmp` and pass `--setenv TMPDIR $WORK/tmp` for every Comparator and `telperion` call;
@@ -133,21 +133,7 @@ assignment. Any push, any assignment sent out, and any publication is the owner'
     - gate Part B on it.
   - **Nit:** a run killed from outside the Python process skips the `finally`. Record and remove any leftover
     `telperion_replay_*` before the next run.
-- **R-3. Part A is about 41 GB, not "about 38".**
-  - The table's own midpoints sum to 39.8 GB.
-  - It also omits the package clones other than Stacks. The measured analogue, lean-env-rc2/.lake/packages (Mathlib 85e3a25e on
-    rc2), is **7.8 GB** against the table's 6.5 GB:
-    - mathlib build 6.5;
-    - mathlib .git 0.50;
-    - mathlib source 0.11;
-    - batteries 0.51;
-    - aesop 0.14;
-    - the rest 0.08.
-  - With the exports on disk (R-2), Part A's central figure is **≈ 41–42 GB**, which is at or over a ~40 GB session.
-  - Part B is **≈ 52 GB**: E at 7.8 GB measured, plus a copy of 12.7–14.0 GB (lib only, 17,771 modules). The lead expected it not
-    to fit, and it does not.
-  - Since every probe and the fingerprint must share one build, bb recommends running all of #20 in the larger sandbox. Do not
-    spend hours of Stacks build in a session that is likely to stop at the export. That is the lead's or the owner's call.
+- [internal operating detail omitted from this copy]
 
 ### Checked ✓ in the assignment
 
@@ -161,7 +147,6 @@ assignment. Any push, any assignment sent out, and any publication is the owner'
   the v4.34.0-rc2 tag was not read).
 - **The closure-scan claim "no `axiom`".** There are 14 line-initial `axiom` hits in the Definitions cone, and all 14 are prose
   inside block comments. Nested inductives were not checked.
-- **Stacks build estimate.** Mathlib's measured 6.5 GB (lib 6.0 + ir 0.45 + bin 0.1) for 8,370 modules and 2.30 M lines gives
-  15.9–17.3 GB for the cone. That is inside the lead's 13–19 GB.
+- [internal operating detail omitted from this copy]
 
-AI review by bb, NOT an operator read-back. Nothing leaves the team without the user's word.
+AI review by bb, NOT an operator read-back.

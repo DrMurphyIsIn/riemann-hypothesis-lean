@@ -35,9 +35,9 @@ checked. There are seven corrections (Z-1 to Z-7). None changes a theorem; Z-1 f
   confirmed, update:
   - A116 and T1, to L ≤ 1.75;
   - B94, B113, B114 (resolved at X ≤ 8367) and B117 (partly);
-  - §5.9 O-IX ("certified to 1.495"; "≈ 200 CPU-h as built" → ≈ 7.5 CPU-h, Kaiser–Bessel);
+  - §5.9 O-IX ("certified to 1.495"; the as-built cost estimate, now with the Kaiser–Bessel kernel);
   - §5.12 (Precision), "to L = 1.495" → 1.75;
-  - §7 rank 6's rationale ("unlocks DH's rung at 10–13 CPU-h instead of 200" is moot).
+  - §7 rank 6's rationale (its cost argument is moot).
 - **Z-3 (T2).**
   - T_wall(1.15) = 2πe^{4.6} = 625.1 (memo: 628).
   - "T_op(L) < T_wall(L) …, as it must be if both are consistent": no theorem relates the two. A lattice adversary between them would

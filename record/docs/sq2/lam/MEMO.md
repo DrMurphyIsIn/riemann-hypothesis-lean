@@ -349,7 +349,7 @@ structure, and together they force the Arakelov Gram to zero.
 - Which class to build on. None of the λ-classes supports the SQ-2 target as stated. If the lead keeps a build, the only class
   with a derived ζ_K prime side on a genuine surface is the CM torsion family (§3.4), and its precise obstacle is Prop D (the
   sign theorem mirrors the prime side); the toric class has the same obstacle for ζ (W2); the graph classes have Thm B; the Witt
-  square has no surface. The structural statement to record (proposed CORE wording, for the user after bb): "λ-classes (SQ-2 lam):
+  square has no surface. The structural statement to record (proposed CORE wording, after bb): "λ-classes (SQ-2 lam):
   with the λ-invariant (canonical) metrics, λ-invariance annihilates every arithmetic intersection number of λ-eigenclasses
   (Prop F); the derived prime side Λ_K exists on the CM torsion family (Prop C, Lubin–Tate, good primes) and is cancelled by
   Faltings–Hriljac (Prop D), as Λ is on the cyclotomic family with Fubini–Study metrics (W2 §5.1); no λ-class carries a signed
@@ -369,7 +369,7 @@ structure, and together they force the Arakelov Gram to zero.
 - Revision record (bb L4). v1 97685215 was overwritten in place by 9c4f7805 (the §6 S3/S4 table) without a pre-edit copy; bb
   verified the identity of §0–§5 by line map only. From 9c4f7805 on, every revision keeps a copy: MEMO_pre_bb_9c4f7805.md
   (md5 9c4f7805) precedes this version, which applies REVIEW_SQ2_LAM 615856ba L1–L3 (wording only; no result changed).
-- Cost: ≈ 25 CPU-min (gp resultants ≈ 20 min for labels ≤ 33, sympy < 1 min); no Lean; no subagents; 4 alphaXiv paper reads.
+- gp resultants for labels ≤ 33; no Lean; 4 alphaXiv paper reads.
 
 Files: PREREG.md 15ff9fe4; scripts/ (lam_1_elliptic_habiro.gp 4d38d4a1, lam_1b_elliptic_habiro_small.gp 7b4a46dd,
 lam_1c_postprocess.py 5ca6d9b4, lam_2_graph_gram.py e796bed3); out/ (lam_1_elliptic_habiro.txt 47182223,

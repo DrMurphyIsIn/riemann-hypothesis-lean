@@ -345,4 +345,4 @@ the point counts, which agree (N₆ = 822 on the plane model, on the hyperellipt
   this version, order-one vanishing of ψ plus f = ψ^r); the Carlitz model is zeta-equivalent, not proved isomorphic (C10);
   the webfetch summary of the numdam page was wrong in places (it invented page numbers 242–245 and "étale cohomology") and
   was discarded — only the PDF pages themselves were used.
-- No Lean, no pushes, no edits outside ff1/A/.
+- No Lean.

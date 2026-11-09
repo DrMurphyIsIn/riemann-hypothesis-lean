@@ -20,7 +20,7 @@ The six requirements as the brief states them: (1) a construction, not a definit
 Calibration: the mechanism must FAIL on Davenport–Heilbronn (DH: functional equation, no Euler product, off-line zeros) at a
 named step (CORE :40–44).
 
-Record grep (--include='*.md', excluding .lake/venv/packages) before every proposal: Adiprasito/Huh/Lorentzian/matroid;
+Record grep (--include='*.md', excluding build directories) before every proposal: Adiprasito/Huh/Lorentzian/matroid;
 Viazovska/Radchenko/Fourier interpolation/Kulikov; Birkhoff–Hopf/Hilbert metric/Mayer/Farey/transfer operator; Helton/Vinnikov/
 hyperbolic polynomial; Painlevé/Riemann–Hilbert/Keating–Snaith; amplituhedron/positive geometry/positroid/total positivity;
 scissors/Zakharevich; Dasgupta/Kakde/Brumer–Stark; Robin/Lagarias; Siegel–Weil/Gross–Zagier/Heegner. Hits are cited per item.

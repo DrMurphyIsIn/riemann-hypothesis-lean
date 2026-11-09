@@ -13,7 +13,7 @@ bb asked for (X3's ledger 35088d8b Table 2 and Lemma P; krein_filter 866a6eba; g
 (PLAN.md Addendum 1, b527e998) is now the kill test of record, with clause (d) in force; this memo still scores nothing.
 
 2026-10-18. Round KF-1 (lead: [session id]; brief `kf1/PLAN.md` §2 K1, read to EOF).
-One agent (kf1-K1, Fable 5.1), one session, **unreviewed** until bb records it. **conjecture1_proved = False. Nothing here
+One agent (kf1-K1), one session, **unreviewed** until bb records it. **conjecture1_proved = False. Nothing here
 is progress on RH.** This track reads and derives; it proposes no candidate, passes no kill test, and KT-KF1 (PLAN §3) is a
 draft. CORE.md v2026-10-15.11 (md5 263fc7da) is the frame of record (quoted in PLAN §3 and gate0.md). Read this session, to
 EOF: PLAN.md; `ww1/W1/crossings.md` (542 lines, version of record dbdd71d9 per gate0.md); `W1/out/wf64.py`,
@@ -25,7 +25,7 @@ PDFs fetched from arXiv and converted with pdftotext into the session scratch di
 a READ paper that attributes it to a source I did not read) / CITED-ABS (only the abstract or a summary page read) /
 COMPUTED (float64, script named, `K1/out/`) / FROM MEMORY (not read this session; do not quote onward as read).
 
-**Scripts** (`K1/out/`, BLAS pinned to one thread): `k1_toeplitz.py` → `k1_toeplitz.txt` (md5 43313010; 2 s): orthonormal-indicator
+**Scripts** (`K1/out/`): `k1_toeplitz.py` → `k1_toeplitz.txt` (md5 43313010): orthonormal-indicator
 Toeplitz discretisation of W1's seven window forms, Levinson recursion, direct eigenvalue self-checks (a relaxation, kept for the kick
 identity K3 only; bb's Q1 says why it does not converge to the window form); `k1_precision.py` → `k1_precision.txt` (first run, dps
 50, h = 0.02), `k1_precision_v2.txt` (same plus the L²-normalised pencil and the chain profile) and `k1_precision_refine.txt` (dps 60,
@@ -782,10 +782,10 @@ makes negative and only the atoms can rescue, atom by atom, by amounts the windo
 
 ```sh
 cd kf1/K1/out
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1
-python3 k1_toeplitz.py 0.02,0.01,0.005 1.6 > k1_toeplitz.txt      # 2 s; imports ww1/W1/out/wobjects.py read-only
-python3 k1_precision.py 50 0.02 > k1_precision_v2.txt             # ~3 min; imports hodge1/B/src/weil_form.py read-only
-python3 k1_precision.py 60 0.01 refine > k1_precision_refine.txt  # ~15 min; L = 0.70, 0.75, 0.80 at h = 0.01
+[internal operating detail omitted from this copy]
+python3 k1_toeplitz.py 0.02,0.01,0.005 1.6 > k1_toeplitz.txt      # imports ww1/W1/out/wobjects.py read-only
+python3 k1_precision.py 50 0.02 > k1_precision_v2.txt             # imports hodge1/B/src/weil_form.py read-only
+python3 k1_precision.py 60 0.01 refine > k1_precision_refine.txt  # L = 0.70, 0.75, 0.80 at h = 0.01
 ```
 `k1_small_checks.txt` was produced by the inline snippet recorded in this session (digamma zero; Suzuki Thm 1.4 against W1 §10;
 c₀(h) − log(1/h)). Literature texts: session scratch directory `lit/*.txt` (pdftotext of the arXiv PDFs named in §2).

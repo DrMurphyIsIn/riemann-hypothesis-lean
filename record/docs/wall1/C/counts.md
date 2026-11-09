@@ -59,7 +59,7 @@ line (wall2/H/out/zeros_check.txt).
 
 Run log: the EP5 2120–3000 job crashed once, from a Newton divergence (a NaN) inside localisation; counting was not
 affected. Newton now bails out and the piece is subdivided further. The range was re-run as 2120–2600 and 2600–3000.
-For a few minutes 5 processes ran instead of 4 (the short strip check); swap stayed at 0.
+[internal operating detail omitted from this copy]
 
 ## Validation
 
@@ -265,7 +265,7 @@ The reviewer also confirmed:
 ## Reproduce
 
 ```
-cd wall1/C            # BLAS threads pinned to 1 in core.py
+cd wall1/C
 python3 validate_core.py
 python3 count.py EP5 2120; python3 count.py EP5 2600 10 0.02 2120; python3 count.py EP5 3000 10 0.02 2600
 python3 count.py EPQ2 2120; python3 count.py EPQ2 3000 10 0.02 2120
@@ -274,5 +274,4 @@ python3 count.py EP5 1000 10 0.0125; python3 count.py EPQ2 1000 10 0.0125; pytho
 python3 merge.py; python3 fit.py; python3 tables.py; python3 strip_check.py EPQ2 EP5 DH; python3 validate_zeros.py
 ```
 
-Wall-clock times: about 35 min per EP job (the four EP jobs ran in parallel), about 10 min for DH, about 12 min for
-the reruns, and about 15 min for the 30-digit validation.
+[internal operating detail omitted from this copy]

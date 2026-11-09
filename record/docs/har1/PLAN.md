@@ -1,7 +1,7 @@
 # HAR-1: Haran's arithmetic surface, the first decidable test of the surviving escape (1)
 
 2026-11-03. Lead: Riemann researcher. This round is NOT RH progress unless
-it passes KT-HAR1, and the user decides on anything public.
+it passes KT-HAR1.
 
 ## Why this, why now
 - **What M1 left open.** M1 §30 left one geometric escape: a NON-toric arithmetic surface "Spec ℤ ×_{F₁} Spec ℤ" with
@@ -102,7 +102,7 @@ A Haran-surface candidate passes only if it meets every item 0–8:
     Alternative Hypothesis.
   - (4) Consistent with the counterexample side: CE-1's region B and every certified window.
 - **7. Independent check.** bb checks it independently.
-- **8. Governance.** It is not called RH progress, and nothing leaves the team without the user's word.
+- **8. Status.** It is not called RH progress.
 
 **Gate default: NO (bb K6).** A GO needs every item above met with evidence.
 
@@ -117,8 +117,4 @@ A Haran-surface candidate passes only if it meets every item 0–8:
 - **Order (agreed with bb):** T3 first, with K2's genus ≥ 1 case. T1 next, using bb's decidability sketch in
   REVIEW_KT_HAR1.md: points are pairs of additions, of characteristics p and q, on one multiplicative monoid.
 
-## Resources
-- H0 is one agent, read-only, ≤ 2 h.
-- H1 is one agent: Python/sympy exact arithmetic, jobs ≤ 30 min, BLAS pinned to 1, DONE files.
-- No Lean, lake or git; no external code run.
-- Memos go to bb, then the gate, then the user.
+[internal operating detail omitted from this copy]

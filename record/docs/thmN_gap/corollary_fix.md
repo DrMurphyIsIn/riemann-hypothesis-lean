@@ -172,4 +172,4 @@ Proposed labels:
   dynamical Riemann–Hurwitz constraint) shows that in a finite equivariant branched-cover realisation of K ≠ Q, the
   leafwise metric must be singular (cone angle 2πe) along the orbits over ramified primes, or the realisation must
   leave the manifold, functorial class. It uses neither (29) nor Theorem N. "Smooth" stays inside the conclusion.
-  Paper revisions are on hold until bb's verdicts; publication is the user's call.
+  Paper revisions are on hold until bb's verdicts.

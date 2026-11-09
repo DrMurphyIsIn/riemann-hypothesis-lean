@@ -2,7 +2,7 @@
 
 Session e4 (lead), 2026-10-15. All AI work. Independent auditor: bb, via the lead; a third
 (contrarian) session contributed the scale table and the structural gate (CONTRARIAN_NOTES.md).
-Worktree: `[Arda checkout]` on `rh/mori-kappa-extension` off `origin/main` at `17e5b83d3`. Nothing pushed.
+[internal operating detail omitted from this copy]
 
 **Scope statement, repeated in every document of this round.** `conjecture1_proved = False`. Mori's
 Theorem A is a zero-free *half-plane* Re s > θ* := 43747851/50000000 = 0.874957020 for ζ (and the Hecke
@@ -39,23 +39,7 @@ Mathlib d13f23b** (OpenAI's and Liu's pin; `LIU_PIN`, `lakefile-stanza.lean`). E
 compile at that pin. `[local path]` (v4.32) cannot be used for anything that imports
 Liu or OpenAI.
 
-**Build mechanism and HARD RULES (review (e), applied).** The only built environment at the pin is
-`W = telperion/examples/liu_dbn_bridge/work/oai` (20 GB `.lake`, all Liu and OpenAI oleans),
-which belongs to another session's worktree. It is used READ-ONLY:
-- Compile with plain `lean -o $SCRATCH/X.olean -i $SCRATCH/X.ilean X.lean`, with `LEAN_PATH` =
-  `$SCRATCH` + the workspace build dirs (obtained from `lake env` run in `W`, which only prints/sets
-  environment and writes nothing; `lake env lean` alone would write no olean). Lean 4.34 with `-o`
-  derives the module name from the path relative to its root directory (= cwd) and refuses a file outside
-  it ("input file must be contained in root directory"), so the sources are COPIED into `$SCRATCH` and
-  `lean` runs with cwd = `$SCRATCH`, never with cwd = `W`. Script: `scratch directory/lean/compile_mori.sh`,
-  wrapped in `ARDA_LEAN_SLOTS=1 leanlock`.
-- Never edit `W/lakefile.lean` (it would reconfigure the workspace and write `.lake/config`).
-- Never `cp` new `.lean` files into `W`.
-- Never run `liu_materialize.sh` with HERE = `[Arda checkout]` (line 51 does `rm -rf "$WORK"`).
-- Nothing is written under `[Arda checkout]` or `[the shared Arda checkout]`. New modules live in `.../lean/`
-  and are picked up by the island's own recipe (line 151) and the appended `ArdaMori` stanza in
-  `lean/lakefile-stanza.lean` (the island's stanza file, not the workspace lakefile).
-- Disk: 138 GB free; stop below 40 GB. No new Mathlib download; no second 20 GB workspace this round.
+[internal operating detail omitted from this copy]
 
 ## 1. Mori's argument as a dependency graph
 
@@ -241,16 +225,16 @@ Only Phase 2 (the kernel-checked rational core and premise lemmas) is finished. 
 was removed from the island (its finding, the probe-interface vacuity, is recorded in §2.3 and in NOTE.md);
 Phase 2b (the κ-sweep) is dropped (hkappa_constraints.md was extracted before the decision and is left
 as-is, not pursued); no registry node is created; the fork is not authorised. Deliverables: the two Lean
-modules + AxiomGuardMori, `mori/NOTE.md`, this plan, a local commit (no push, no PR).
+modules + AxiomGuardMori, `mori/NOTE.md` and this plan.
 
 ## 6. Order of work
 
 1. Phase 1 (this file) → reported. Review applied (below).
-2. Phase 2: compile the four modules (queued on the single Lean slot), `#print axioms`, report.
+2. Phase 2: compile the four modules, `#print axioms`, report.
 3. Phase 2b: hkappa_constraints.md → lead → contrarian sweep; report separately.
 4. One-page note: "analytic content unverified; a κ-extension of the OpenAI Lean is a fork of 42 files"
    (telperion/docs/MORI_KAPPA_EXTENSION_2026-10-15.md).
-5. Registry drafts (§5), commit locally with the required trailers; do not push.
+5. Registry drafts (§5).
 
 ## Review applied (bb, 2026-10-15; REVIEW_mori_plan_2026-10-15.md)
 
@@ -265,6 +249,5 @@ modules + AxiomGuardMori, `mori/NOTE.md`, this plan, a local commit (no push, no
 - (d) SOUND → the certificate's 11/27550000000 is a certified lower bound on the premise margin (4.0166e−10),
   and the √921 lower-bound tolerance is ≈ 1.66e−7, not 1e−10; `ArdaMoriPremise.lean`'s docstring was
   corrected accordingly.
-- (e) GAP → §0 build rules; the compile script uses plain `lean -o` into the scratch directory with `LEAN_PATH`
-  from `lake env`, never touches `W`'s lakefile or files, never runs the materialize script against `[Arda checkout]`.
+- (e) GAP → §0 build rules.
 - Contrarian additions → labelling and scale (§0), structural gate (§2.3), Phase 2b (§4), fork not authorised.

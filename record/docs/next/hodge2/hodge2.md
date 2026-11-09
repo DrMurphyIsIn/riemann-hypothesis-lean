@@ -14,7 +14,7 @@
 - CITED: with the source.
 - CONJECTURED, UNVERIFIED and ESTIMATE are as named.
 
-All numerics are float64 with BLAS pinned to one thread; mpmath is used for constants and Gram eigenvalues. Margins below about 1e-13 are at the float64 floor, and I flag them.
+All numerics are float64; mpmath is used for constants and Gram eigenvalues. Margins below about 1e-13 are at the float64 floor, and I flag them.
 
 ---
 
@@ -136,14 +136,14 @@ The head converges to the truth like T^{−1.8}. At 0.65 even: 0.79e-6 at T = 70
 
 ### 3.2 Cost of a HODGE-2 certificate at L* = 0.60 or 0.65 (ESTIMATE)
 
-Scaled from 1b-B (N = 32/31, Mt = 37, R = 60, staged at ≤ 10.4 GB per module) and KWin2_Cert12 (same shape, about 50 min CPU and 19 GB per sector monolithic; CITED, D/design.md §2.4).
+Scaled from 1b-B (N = 32/31, Mt = 37, R = 60, staged per module) and KWin2_Cert12 (same shape, monolithic per sector; CITED, D/design.md §2.4).
 
 | item | L* = 0.60 (T = 70, N = 60/59, Mt = 65, R ≈ 105) | L* = 0.65 (T = 70, N = 67/65, Mt = 70, R ≈ 118) |
 |---|---|---|
 | head and WB stages, ∝ N²·Mt² × bigint size | about 11× in entries, × about 2 in digits: **~20×** 1b-B | **~30×** |
-| exact LDL, ∝ N³ × (N·R)^1.6 | **~40×**, ~40 GB working set in one declaration: must be staged (block LDL), which is new infrastructure | **~60×** |
+| exact LDL, ∝ N³ × (N·R)^1.6 | **~40×**, too large for one declaration: must be staged (block LDL), which is new infrastructure | **~60×** |
 | minorant gap budget δ + 2L·Econst/π | ≤ 2e-6: Nser 400 suffices | ≤ 7e-8: Nser ≥ 1200 and a finer Ψ minorant |
-| total CPU | **~1–2 CPU-days** per sector pair | **~2–3 CPU-days** |
+| [internal operating detail omitted from this copy] |
 
 New Lean beyond Hodge1_*, about 1,500–2,500 lines:
 - a comb **list** in KPar: today one (a0, c0) pair with its comb polynomial, combCheck and comb polynomial for each term;
@@ -264,7 +264,7 @@ The intervals are asymmetric by factors of 5 to 7,800. The true prime sits close
 
 ## 6. Reproduction
 
-Run from `next/hodge2/src`, with `PY=[local engine dir]/venv/bin/python`. Each script pins BLAS threads itself.
+Run from `next/hodge2/src`.
 
 | command | output |
 |---|---|
@@ -285,4 +285,4 @@ Run from `next/hodge2/src`, with `PY=[local engine dir]/venv/bin/python`. Each s
 
 - `src/pw.py` is copied verbatim from `hodge1/C/src/pw.py`.
 - `kwin_design.py` copies D's Sector, tail_consts, floor_2x2, R_needed, lam_min_Gmono and Mt_needed, generalised to a comb list.
-- Nothing outside `next/hodge2/` was written. No Lean was built and no git command was run apart from read-only `git show`.
+- No Lean was built.

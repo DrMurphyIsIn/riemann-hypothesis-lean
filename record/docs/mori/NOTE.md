@@ -1,6 +1,6 @@
 # Mori's κ-extension of Liu's zero-free half-plane: what is kernel-checked, what is not (2026-10-15)
 
-Session e4, Arda branch `rh/mori-kappa-extension` (local, not pushed), island `telperion/examples/liu_dbn_bridge/`,
+Session e4, island `telperion/examples/liu_dbn_bridge/`,
 modules `ArdaMoriRational.lean`, `ArdaMoriPremise.lean`, `AxiomGuardMori.lean`. Owner's scope decision:
 **stop after the arithmetic phase**. Reviewed by bb (plan review) and a contrarian session (scale, gate).
 `conjecture1_proved = False`: everything here concerns a zero-free HALF-PLANE Re s > θ* ≈ 0.874957; RH is

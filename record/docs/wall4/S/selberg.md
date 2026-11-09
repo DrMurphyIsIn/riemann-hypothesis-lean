@@ -1,6 +1,6 @@
 # WALL-4 / S: the Selberg-class axiom audit
 
-2026-10-14 (round dated 2026-10-15 in PLAN). Track S of WALL-4 (lead: session e4). AI work by one agent,
+2026-10-14 (round dated 2026-10-15 in PLAN). Track S of WALL-4 (lead). AI work by one agent,
 same-session, **unreviewed**. Not progress on RH. **conjecture1_proved = False.**
 
 **Verdict: NO** (named obstruction proposed as **KT26** and **KT27**; the lead assigns the numbers). In the Selberg
@@ -391,7 +391,7 @@ Scripts:
 - `s2_arb_boxes.py` → `out/s2_arb_boxes.txt` (zero boxes);
 - `s3_tw_coeffs.py` → `out/s3_tw_coeffs.txt`.
 
-Each takes under a minute, as a single process. The first two run in the Telperion venv.
+The first two use python-flint.
 
 ### 3.0 Explicit axiom checklists (auditor's note 1: "exactly one axiom violated" is a claim with evidence)
 
@@ -806,9 +806,9 @@ Proposed kill tests (numbers in the WALL-4 reserved range KT26–29; the lead as
 
 ```sh
 cd wall4/S
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-wall2/T/venv/bin/python s1_almost_s.py > out/s1_almost_s.txt    # < 1 min; mpmath + python-flint 0.9.0
-wall2/T/venv/bin/python s2_arb_boxes.py > out/s2_arb_boxes.txt    # arb_fakes certify_zero_box, callables
+[internal operating detail omitted from this copy]
+python3 s1_almost_s.py > out/s1_almost_s.txt    # mpmath + python-flint 0.9.0
+python3 s2_arb_boxes.py > out/s2_arb_boxes.txt    # arb_fakes certify_zero_box, callables
 python3 s3_tw_coeffs.py > out/s3_tw_coeffs.txt
 ```
 

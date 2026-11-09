@@ -112,5 +112,5 @@ F_Z(d) := cert(d) − U_on(d) − Σ_{ρ∈Z} c_ρ(d) > 0.
 
 ## 5. Runs and budget
 
-v1_run.py stages: barrier (Q1–Q3, FC-empty, FC-M-D), dirichlet (Q4), dens (Q5), argmin (Q6), dh (Q7). python-flint 0.9.0, BLAS
-threads 1, ≤ 4 workers, DONE files. Budget 4 CPU-h; expected < 1.5.
+v1_run.py stages: barrier (Q1–Q3, FC-empty, FC-M-D), dirichlet (Q4), dens (Q5), argmin (Q6), dh (Q7). python-flint 0.9.0;
+expected < 1.5.

@@ -18,7 +18,7 @@ Labels: PROVED / COMPUTED / CONJECTURED / SPECULATIVE. AI work, not reviewed. Sc
 - `e3_margin_arb.py` (gate-0 arb engine at 512 and 896 bits, with a pole-free projection)
 - `e4_dichotomy.py` (zero-side)
 
-BLAS is pinned to 1 thread in every script.
+[internal operating detail omitted from this copy]
 
 ## 1. The kernel, its scaling degree, and the extension family (task 1)
 

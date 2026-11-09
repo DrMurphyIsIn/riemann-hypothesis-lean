@@ -1,4 +1,4 @@
-# WALL-3 Gate 0 (lead, session e4), 2026-10-15. Reviewed by bb (six fixes + two conjecture fixes applied); bb: good
+# WALL-3 Gate 0 (lead), 2026-10-15. Reviewed by bb (six fixes + two conjecture fixes applied); bb: good
 
 conjecture1_proved = False. All the work is AI work. Nothing here is progress on RH.
 - Every track was independently reviewed by session bb, and its corrections are applied.
@@ -81,4 +81,4 @@ version survives as a conjecture. WALL-5 D1(c)/(d) target it.
 ## Hand-offs
 - WALL-4 S (Selberg-class axiom audit) and W (weak target): running; review of S started (bb).
 - WALL-5 D1 (θ–β frontier, Beurling-RH(θ)) and D2 (archimedean place; lattice case PROVED, finite rank OPEN).
-- Paper, registry and any release are the user's call.
+- [internal operating detail omitted from this copy]

@@ -90,7 +90,7 @@ at DOM ⇒ closure rule (iv) FAILS; (v) undefined (no lift); Beurling / BDR-dele
 ⇒ the positivity is RH-blind, named. For P3/P4 the kernel is sign-changing / not derivable, so the calibration is of the (b)
 implication: Landau's "no zeros on Re s > σ_c" holds for every object, hence detects nothing object-specific.
 
-## 4. Computations (all Arb, python-flint 0.9.0, [local Python]; ≤ 4 workers; prec 80–100 bits)
+## 4. Computations (all Arb, python-flint 0.9.0; prec 80–100 bits)
 
 Pipeline: laneB/b1/certify_g2.py's Bromwich inversion (acb_calc_integrate with holomorphy guard; explicit tail bound), generalised to
 a symbol argument; ζ′/ζ by acb_series.zeta (rigorous), Bessel by acb.bessel_j / bessel_i.

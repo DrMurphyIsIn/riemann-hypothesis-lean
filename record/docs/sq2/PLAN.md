@@ -74,7 +74,7 @@ Gate default: NO.
 
 ## 4. Resources
 
-Theory-first; cm and ltower may compute (Arb, at most 4 workers each, PARI/GP for CM data). Budget about 30 CPU-h in total.
+Theory-first; cm and ltower may compute (Arb, PARI/GP for CM data).
 bb reviews §3 now and each memo when it lands.
 
 ## 5. Extension (2026-11-05, the user's decision to hold SQ-2 open): two tracks on GATE_SQ2's open items (gate cca31e4a, bb PASS 95e05ce8)

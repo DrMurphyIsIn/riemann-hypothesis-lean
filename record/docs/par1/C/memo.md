@@ -2,7 +2,7 @@
 
 conjecture1_proved = False. AI work. bb's REVIEW_C (8520ed06): PASS after C1–C4, applied in this rev 2 (pre-edit copy
 memo_pre_rev2_b4800fdc.md). Nothing here is progress on RH. KT-PAR1 v3 is IN FORCE (PLAN 033c93b5); §4 is a
-proposal for the gate. Done by the lead before the subagent reset, as a literature track (PLAN §2 C). Labels: **CITED-READ** (read at
+proposal for the gate. Done by the lead, as a literature track (PLAN §2 C). Labels: **CITED-READ** (read at
 source this session, file and line given), **FROM MEMORY**, **PROPOSED** (the lead's reading, for review).
 
 **Sources** (downloaded 2026-10-20 to par1/C/refs/, text by pdftotext; line numbers are in the .txt files):

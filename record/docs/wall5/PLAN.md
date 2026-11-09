@@ -1,6 +1,6 @@
 # WALL-5: digging deeper (at the user's request to dig deeper)
 
-2026-10-15. Lead: session e4. Independent auditor: bb. All AI work. conjecture1_proved = False.
+2026-10-15. Written by the lead. Independent auditor: bb. All AI work. conjecture1_proved = False.
 - Inputs:
   - the lead's notes N1–N4 (wall5/LEAD_NOTES.md), which are HEURISTIC and to be checked;
   - WALL-3 B (wall3/B/beurling3.md: the twist ζ_TW, Beurling-RH(θ), KT24/KT25);

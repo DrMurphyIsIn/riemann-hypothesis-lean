@@ -19,7 +19,7 @@ source = "dq1/REVIEW_Y1.md Verdict"
 [[established]]
 text = """The DH window: for every complex g ∈ C_c^∞(−1.75, 1.75), Q(g) ≥ 1.8266·10⁻¹⁶⁷‖g‖², from Λ(n), the digamma function and λ_max(P_1.81) only, while the identical pipeline refuses DH at its head (indefinite at −2.6897e−23 even and −7.7812e−21 odd)."""
 label = "CERTIFIED"
-scope = """Arb trust class: certified by Y1; bb reproduced the prep and post-product stages and spot-checked the head products, not a full re-run (CONFIRMED, an AI review, not an operator read-back; the fixes T1, T2, D1, P1 delta-checked PASS); the DH-twin refusal was code-read by bb, not re-run, and is a statement about the pipeline, not about Q; a user-approved run of about 7.5 CPU-h"""
+scope = """Arb trust class: certified by Y1; bb reproduced the prep and post-product stages and spot-checked the head products, not a full re-run (CONFIRMED, an AI review, not an operator read-back; the fixes T1, T2, D1, P1 delta-checked PASS); the DH-twin refusal was code-read by bb, not re-run, and is a statement about the pipeline, not about Q; a user-approved run"""
 source = "dq1/REVIEW_Y1_L175.md Verdict"
 
 [[established]]
@@ -59,7 +59,7 @@ scope = """the DH twin only, CERTIFIED refusal; bb read the refusal outputs and 
 source = "dq1/REVIEW_L186.md §(b) DH refused at 1.86"
 
 [[open_items]]
-text = """The full-class ζ rung at 1.86 (or the 1.81 fallback): it needs the block-column product split and Cholesky checkpointing; a full ζ run is projected at about 150 CPU-h as built, 55–65 optimised, with an expected floor of about 2e−211 (both COMPUTED); the user decides."""
+text = """The full-class ζ rung at 1.86 (or the 1.81 fallback): it needs the block-column product split and Cholesky checkpointing; a full ζ run has an expected floor of about 2e−211 (COMPUTED)."""
 source = "dq1/Y1/L186/L186_memo.md §Review"
 
 [[open_items]]
@@ -68,27 +68,27 @@ source = "dq1/Y1/L186/L186_memo.md §Review"
 
 [[evidence]]
 path = "dq1/Y1/L186/L186_memo.md"
-md5_published = "a59aa497bfda112c10317379cd09b23d"
+md5_published = "025a5027549fab322129f8ae82b4fd60"
 md5_original = "01014c6526434edd9316b9e6d084ef34"
 
 [[evidence]]
 path = "dq1/Y1/memo.md"
-md5_published = "d31309bde72c3642062b863fb6a0e370"
+md5_published = "3f90c9c69adbd72f13d0c63d5caec8a8"
 md5_original = "d31309bde72c3642062b863fb6a0e370"
 
 [[reviews]]
 path = "dq1/REVIEW_L186.md"
-md5_published = "29def0ed7af22393d3b7d97130f787c6"
+md5_published = "84b9f868d24ef5f720f15c7e8829a9bb"
 md5_original = "29def0ed7af22393d3b7d97130f787c6"
 
 [[reviews]]
 path = "dq1/REVIEW_Y1.md"
-md5_published = "e09d028fd299b1a1c14fe993764cf491"
+md5_published = "1fe33bf3bead6c9bcd8bd85474142e48"
 md5_original = "5dcc2b16a554b6996fd0339eedd9fa85"
 
 [[reviews]]
 path = "dq1/REVIEW_Y1_L175.md"
-md5_published = "1f384a30030201f92485d2e4ebca3a80"
+md5_published = "884bb815026db97e142e30849f6d4cca"
 md5_original = "965a9b4cd4b965144a90ced5abf98b01"
 
 [[reviews]]

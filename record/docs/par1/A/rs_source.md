@@ -32,7 +32,7 @@ The three ranges overlap and cover all x ≥ 2. So **under the full-comb reading
 bound, given the three quoted results** (PROVED from them).
 
 **Still owed.**
-- The primary source of Rosser–Schoenfeld 1962 Theorem 12 (the user, or anyone with Project Euclid access, can supply the PDF). The
+- The primary source of Rosser–Schoenfeld 1962 Theorem 12 (anyone with Project Euclid access can supply the PDF). The
   secondary reading agrees with the lead's and bb's memory and with the computed attainment at x = 113.
 - The Brun–Titchmarsh members of 𝒮_eff. Their effect depends on the form 𝒮_eff adopts. In the count form (Montgomery–Vaughan,
   π(x; q, a) ≤ 2x/(φ(q) log(x/q)) for x > q; FROM MEMORY), a change of the weight at n = 2 is invisible, because only the support

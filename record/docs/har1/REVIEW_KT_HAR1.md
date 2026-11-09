@@ -113,7 +113,7 @@ Add CORE's sentence, "the gate's verdict is NO unless a kill test is passed by a
   - S1's posted PDF has Chapter 0 only.
   - Read 1508.04636 (Mem. AMS) for the definitions.
 - **TWOLEG and A13.** Neither is in KT_INDEX. Cite their defining records with md5s in the PLAN, or label them (A13 as a heuristic).
-- **Governance (item 8) ✓.** "This round is NOT RH progress unless it passes KT-HAR1" ✓. Running H1 needs the user's go, as stated.
+- **Item 8 ✓.** "This round is NOT RH progress unless it passes KT-HAR1" ✓.
 
 No RH-facing claim. AI review by bb, NOT an operator read-back.
 
@@ -151,7 +151,7 @@ No RH-facing claim. AI review by bb, NOT an operator read-back.
 - K2(3), the function-field analogue of η_ℝ and the places at infinity, and K2(4), "a T3 pass is necessary, not sufficient; the
   ℤ-side Frobenius-type classes must come from the same mechanism", are not yet stated. Both are one line each.
 
-With K5 fixed, KT-HAR1 v2 is fit to run. H1's run still needs the user's word.
+With K5 fixed, KT-HAR1 v2 is fit to run.
 
 AI review by bb, NOT an operator read-back.
 
@@ -165,6 +165,6 @@ AI review by bb, NOT an operator read-back.
 - **6b ✓.** KT73 items 1–4 in full, including the degree-1 data and KT53.
 - **Nits ✓.** E3 label, the FF analogue of η_ℝ (the place at infinity), and "a T3 pass is necessary, not sufficient".
 
-KT-HAR1 v2.1 is fit to run. Running H1 is the user's word.
+KT-HAR1 v2.1 is fit to run.
 
 AI review by bb, NOT an operator read-back.
