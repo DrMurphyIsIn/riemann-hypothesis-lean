@@ -463,6 +463,25 @@ def render_md(s: dict) -> str:
     return "\n".join(L).rstrip("\n") + "\n"
 
 
+_PH = r"\[(?:local|scratch|temp|third-party|Arda|Telperion|auditor's|the author's|session|workflow|owner|home|an internal|the shared|nanoda)[^\[\]\n]*\]"
+_LINTS = [
+    (re.compile(_PH + r" [^\[\]\n`]{1,40}?\]"), "half-consumed placeholder"),
+    (re.compile(r"(?<!<session )\bUUID>"), "UUID> left from a censored path"),
+    (re.compile(r"(`?" + _PH + r"`?) or \1(?![\w\]])"), "collapsed placeholders (two paths became one)"),
+]
+
+
+def check_placeholders(record: Path) -> list:
+    """bb RS-1: censoring artefacts (a placeholder half-consumed by a later rule, UUID>, two paths collapsed into one)."""
+    out = []
+    for p in sorted((record / "docs").rglob("*.md")) if (record / "docs").exists() else []:
+        for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            for rx, what in _LINTS:
+                if rx.search(line):
+                    out.append(f"{p.relative_to(record).as_posix()}:{n}: {what}")
+    return out
+
+
 def collect_errors(record: Path, private_terms=None, release=False):
     """(data, errors, notes): every failing check as a message."""
     data, errors = load(record)
@@ -473,6 +492,7 @@ def collect_errors(record: Path, private_terms=None, release=False):
         errors += check_sources(data, record) + check_no_rh_claim(data)
     censor_errors, notes = censor_scan.check(record, private_terms)
     errors += censor_errors
+    errors += check_placeholders(record)
     if release:
         errors += [f"release: {n}" for n in notes]
     errors += check_committed_flag(record)

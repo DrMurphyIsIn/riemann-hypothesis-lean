@@ -338,3 +338,21 @@ def test_external_records_render_neutrally(record, edit):
     md = (record / "SURVEY.md").read_text(encoding="utf-8")
     assert "*External records:* doi:10.5281/zenodo.1" in md
     assert "Published elsewhere" not in md
+
+
+# --- bb REVIEW_RELEASE_SAMPLE RS-1: censoring artefacts are reproducible by the rules and still malformed; the build lints them
+@pytest.mark.parametrize("bad, needle", [
+    ("driven by [local path] replay tools]/bin/run.py", "half-consumed placeholder"),
+    ("in [scratch directory] UUID>/scratch directory", "UUID>"),
+    ("either `[Arda checkout]` or `[Arda checkout]`", "collapsed placeholders"),
+    ("run from [the shared Arda checkout] worktree]/x", "half-consumed placeholder"),
+    ("checked by [nanoda 37cb87b7 binary] build]/nanoda", "half-consumed placeholder"),
+])
+def test_malformed_placeholders_fail(record, bad, needle):
+    gate = record / "docs/r1/GATE_R1.md"
+    gate.write_text(gate.read_text(encoding="utf-8") + "\n" + bad + "\n", encoding="utf-8")
+    assert any(needle in e for e in errors_of(record))
+
+
+def test_wellformed_placeholders_pass(record):
+    assert not any("placeholder" in e for e in errors_of(record))
