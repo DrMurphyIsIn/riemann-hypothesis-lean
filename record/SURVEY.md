@@ -2011,6 +2011,7 @@ From a blind three-way exchange: is there one companion configuration that no de
 - [`rk5/REVIEW_RK5_PLAN.md`](docs/rk5/REVIEW_RK5_PLAN.md) md5 aba8ac5af8cb854cddfb12a794216935 (original ad5fdbb2e92ea7c167f067527108a53e)
 - [`rk5/REVIEW_RK5_W_MEMO.md`](docs/rk5/REVIEW_RK5_W_MEMO.md) md5 a25aec837fbce32306e5c87306f08a59 (original 2c242dd76f4749e1c63c142066ff384a)
 - [`rk5/REVIEW_RK5_W_PREREG.md`](docs/rk5/REVIEW_RK5_W_PREREG.md) md5 ccb099e74b8580ceb20689216c5ec1e3 (original ad89fc4a966af041a12a40d5fc7fec51)
+- [`rk6/REVIEW_RK6_PLAN.md`](docs/rk6/REVIEW_RK6_PLAN.md) md5 b482ed7cce39f85b996bcc0e24b4885e (original b482ed7cce39f85b996bcc0e24b4885e)
 
 ## Kernel-checked and published adjacent results (dBN bounds, Riemann–Siegel, Mori, Λ_χ, the zero-free ladder, RK-2 floors, the zero ladders, the class-number arc, the Weil windows, calibration)
 

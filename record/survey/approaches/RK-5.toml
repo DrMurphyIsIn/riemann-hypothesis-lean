@@ -114,3 +114,8 @@ md5_original = "2c242dd76f4749e1c63c142066ff384a"
 path = "rk5/REVIEW_RK5_W_PREREG.md"
 md5_published = "ccb099e74b8580ceb20689216c5ec1e3"
 md5_original = "ad89fc4a966af041a12a40d5fc7fec51"
+
+[[reviews]]
+path = "rk6/REVIEW_RK6_PLAN.md"
+md5_published = "b482ed7cce39f85b996bcc0e24b4885e"
+md5_original = "b482ed7cce39f85b996bcc0e24b4885e"
