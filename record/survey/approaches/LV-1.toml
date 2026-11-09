@@ -65,12 +65,12 @@ md5_original = "6fa6d28be09b48ac4726db8fa33c3594"
 
 [[evidence]]
 path = "lv1/T1/telperion.md"
-md5_published = "73eedb3f450e0ea927ead054b5d60ef8"
+md5_published = "41acf1c4131c8d0a0c9b6fdbc19ad298"
 md5_original = "2c6c934b9f9882f309ddf8e9dde20bfa"
 
 [[evidence]]
 path = "lv1/V0/build/verify.md"
-md5_published = "751fee1acfe433fca039688baa785685"
+md5_published = "f20002c4e6cd3b13d491eab1c3dd7fdf"
 md5_original = "f0d9554986227e6398b2e832cad811a5"
 
 [[evidence]]

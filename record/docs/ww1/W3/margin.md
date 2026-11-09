@@ -4,8 +4,7 @@ Agent `ww1-W3` (Fable 5.1), round WW-1, brief ww1/PLAN.md (md5 680e31ab). `conje
 Nothing here is progress on RH. Labels: PROVED (argument written here), CERTIFIED (python-flint ball arithmetic, no Lean),
 COMPUTED (float64 / mpmath, converged in the basis, not enclosed), CITED-READ (I read the source this session),
 CITED-SECOND (cited through a memo that read it), CITED-ABS / FROM MEMORY, CONJECTURED. Every number comes from a script in
-`W3/out/` (list in section 8). Read this session: PLAN.md, CORE.md, hodge1/{PLAN,gates/gate0,A,B,C,D}, memory
-project_prime_free_window, gate0/weil_ladder.md, gate3/g3_near_kernel.md, the engines
+`W3/out/` (list in section 8). Read this session: PLAN.md, CORE.md, hodge1/{PLAN,gates/gate0,A,B,C,D}, [an internal note], gate0/weil_ladder.md, gate3/g3_near_kernel.md, the engines
 weil_f64.py / weil_arb.py (headers), hodge1/B/src/{common,weil_form}.py.
 
 ## 0. Summary (one screen)
@@ -103,7 +102,7 @@ positive form, Fourier symbol 1/(1/4 + r^2)). Since 4 cosh(u/2) = 2e^{u/2} + 2e^
 the boundary term being (psi(1) - 1) f(0) = -||g||^2 at x = 1 and 0 at x = e^{2L} (f(2L) = 0). This is the whole content of the
 Euler product that is "perturbative": the residue 1 of -zeta'/zeta at s = 1 (Lambda has mean 1) equals the functional-equation
 pole. Under RH, FLUCT_L(g) = (K + MFORM)(g) - sum_rho |g-hat(gamma_rho)|^2 by Weil's explicit formula; this generalises
-"the margin is the zero sum" (memory project_prime_free_window) to every L.
+"the margin is the zero sum" ([an internal note]) to every L.
 
 **Engine validation** (`forms.py`, `scan.py`; float64, BLAS pinned). lambda_min(Q) against the ladder's arb values (N = 96):
 L = 0.30: 7.57152e-3 vs 7.5715e-3; 0.36: 8.49583e-4 vs 8.4958e-4; 0.50: 9.34228e-7 vs 9.3423e-7; 0.55: 5.31157e-8 vs

@@ -104,7 +104,7 @@ sufficient for its consumer.
   (Sieve/Bridge.lean, Range.lean), but the glue uses its own `classNumber_ne_one_of_lt`. Only what the final theorem uses
   enters its closure. Before the KT (3) audit and the final read, drop the unused duplicate or mark it unused, so that the
   reviewed surface is the used one.
-- **packagesDir** is [local path] replay tools]/.lake/packages, shared with the KT-5 replay. The lakefile requires only Mathlib d13f23b, with
+- **packagesDir** is [local path] shared with the KT-5 replay. The lakefile requires only Mathlib d13f23b, with
   no OAI. bb's replay (KT 6) will state the shared-tree caveat, as KT-5 did.
 
 ## Record

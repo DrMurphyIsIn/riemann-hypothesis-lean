@@ -3,7 +3,7 @@
 am-ladder agent, 2026-11-07. This covers MAP.md P4 and P5 (`am_revisit/MAP.md` md5 313edf58, :318-319). It is
 a plan only: no builds, no Lean, no lake, and no long compute were run. The only computation was a few seconds of
 Python evaluating the COSTING cost model and a GUE integral (both labelled COMPUTED below). Arda was read with
-`git show` on origin/main at af4fde897. One `git fetch` was run in [Arda checkout]-wt-provegoal, and it moved only the
+`git show` on origin/main at af4fde897. One `git fetch` was run in [the shared Arda checkout]-wt-provegoal, and it moved only the
 remote-tracking refs. [Arda checkout] was read with `git show` only.
 
 **conjecture1_proved = False.** This is finite verification below 3·10^12 (Platt-Trudgian), not progress on RH.
@@ -14,10 +14,10 @@ to new endpoints. **ESTIMATE** means a model or an extrapolation, and each one s
 Short names used below:
 - COSTING = `anduril/costing/COSTING.md` (f81d763b).
 - MAP = `am_revisit/MAP.md`.
-- main: = `git show origin/main:<path>` in [Arda checkout]-wt-provegoal.
+- main: = `git show origin/main:<path>` in [the shared Arda checkout]-wt-provegoal.
 - chunk: = `git show <commit>:<path>` in [Arda checkout].
 - LEAN = `telperion/examples/zeta_reflection/lean/`.
-- MEM: = `[local path]]/memory/`.
+- MEM: = `[local path]`.
 
 ---
 
@@ -101,7 +101,7 @@ It has the same shape as :136-143.
     Either clone those oleans as well (same Mathlib) or rebuild them from source with plain `lean` (minutes).
 - **Build with plain `lean -o` and an explicit LEAN_PATH, never with lake.**
   - Do not use lake on a tree that another session owns, and do not run lake in any form on a shared packagesDir. Lake
-    resolves and repairs dependencies even with `--no-build` (MEM: feedback_never_lake_on_shared_packagesdir.md:11-21).
+    resolves and repairs dependencies even with `--no-build` ([an internal note]).
   - Leave out `-i` so that no `.ilean` files are written.
 - **Add, append-only:**
   - EMZetaOfflineChunked, H11K_EdgeChunked and H11K_ChunkedAxiomGuard (chunk: 49d10eac2);
@@ -127,8 +127,7 @@ It has the same shape as :136-143.
 - Modules: ~1,464. CPU: COMPUTED 20.8 CPU-h, with ±25% on b (COSTING :155).
 
 **Stage 2: the chunked top edge at T1.**
-- T1 is placed in the widest local gap just above 280000. This is the template edge rule (MEM:
-  project_h11000_governance_granted.md:28-29).
+- T1 is placed in the widest local gap just above 280000. This is the template edge rule ([an internal note]).
 - Parameters:
   - EM cut N = 0.3 T1 ≈ 84000 terms;
   - ~54 pieces (COSTING :163-164 fit; ESTIMATE);
@@ -141,7 +140,7 @@ It has the same shape as :136-143.
   - 1 top module.
   - The endpoint boxes reuse the runs of pieces 0 and m-1 (`edgeRest_of_C`; chunk: LEAN/H11K_EdgeChunked.lean:163-173).
 - CPU, kernel: 84000 x 0.81 ms x 55.1 runs ≈ 1.04 CPU-h, plus 327 imports x 2.3 s ≈ 0.2 h, so ~1.3 CPU-h.
-  - The 0.81 ms per term per run is MEASURED after chunking (MEM: project_ww1_weil_windows.md:96-101).
+  - The 0.81 ms per term per run is MEASURED after chunking ([an internal note]).
   - The total is COMPUTED.
 - CPU, planner and emitter (Python mirror `offline_model`): 54 x 84000 terms. This is UNMEASURED; ESTIMATE ≤ 1 CPU-h.
 - Peak RSS per segment ≈ 8.3 GB (MEASURED at T = 2e5, the same memory file :97-98).
@@ -169,7 +168,7 @@ It has the same shape as :136-143.
 - Pins: d6. The loss is 421,145 x ~1.3e-6 ≈ 0.55 rad against 2.23 rad of slack (COSTING :170-175; ESTIMATE).
 - **Before writing the module:** run the untrusted planner on the K6b/Gamma brackets over a 2.7e5-high band. This is
   UNVERIFIED (COSTING :174-175, :359-360).
-- ~0.1-0.2 CPU-h. At h11000 the band checks were 1.7% of job-seconds (MEM: project_h11000_governance_granted.md:23).
+- ~0.1-0.2 CPU-h. At h11000 the band checks were 1.7% of job-seconds ([an internal note]).
 
 **Stage 5: the H11K-style compose.**
 - New modules:
@@ -194,7 +193,7 @@ How the wall clock is computed:
   :72-73), against 96 GiB and other live sessions. **So use at most 6 kernel slots.** The emitter can run wider, at
   2.8 GB each.
 
-Disk is the real growth, measured by `df` only, because clones make `du` wrong (MEM: reference_disk_lake_sweep.md).
+Disk is the real growth, measured by `df` only, because clones make `du` wrong ([an internal note]).
 Headroom today is 42 - 40 = **2 GB**.
 
 | Stage | Modules | CPU-h (label) | Wall @ 1 slot | Wall @ 4 | Wall @ 6 | Peak new disk | Fits in 2 GB? |
@@ -222,7 +221,7 @@ What can and cannot be streamed:
      - Delete them before the read-back only if the read-back runs on this host. See §3.
   5. COSTING's probe oleans (`anduril/costing/probes`, ~1 GB apparent). Their logs are the evidence. The
      `.olean` files of CE_* and CP_* can go once the lead agrees.
-- **The sweep itself** is the dormant-`.lake` lever (MEM: reference_disk_lake_sweep.md). Deleting other trees needs
+- **The sweep itself** is the dormant-`.lake` lever ([an internal note]). Deleting other trees needs
   **the user's word**, given with literal-path batches.
 - **Targets:**
   - ≥ 46 GB free before Stage 1 (2.3 GB plus a margin of ≥ 1.5 GB);
@@ -231,8 +230,7 @@ What can and cannot be streamed:
 
 ## 3. Independent read-back and the heavy judge
 
-**The read-back copies the h11000 pattern** (main: nodes/AND_ladder_h11000_kernel.toml:42-48; MEM:
-project_h11000_governance_granted.md:11-35).
+**The read-back copies the h11000 pattern** (main: nodes/AND_ladder_h11000_kernel.toml:42-48; [an internal note]).
 
 - **Who:**
   - an AI session distinct from the author's session, under the owner's 2026-10-12 acceptance of AI read-backs;
@@ -303,8 +301,7 @@ Proposed `[compose]` for AND_ladder_h280000, extending the h8000 one (main: node
   - Measure its PEAK RSS before dispatching the full run.
 
 **Second kernel (defence in depth, not a gate):**
-- The heavy judge runs on the v4.32.0 Lean kernel, which predates the v4.33.1 kernel soundness fixes (MEM:
-  reference_lean_kernel_soundness_v4331.md).
+- The heavy judge runs on the v4.32.0 Lean kernel, which predates the v4.33.1 kernel soundness fixes ([an internal note]).
 - So, as in MAP P3 (:317), run nanoda-direct, pinned at 37cb87b7, on the new parts. Stream the export from
   `lean4export` straight into nanoda through a pipe, with no file on disk.
 
@@ -325,7 +322,7 @@ What I read, all of 49d10eac2 and 59c4367ba:
 - The checkpoint bounds are `range(seg, total, seg) + [total]`, at emit_edge_chunked.py:54-62.
 - The glue chain is at :93-113.
 
-The lead re-ran the guard independently: 18 theorems, standard axioms (MEM: project_ww1_weil_windows.md:103).
+The lead re-ran the guard independently: 18 theorems, standard axioms ([an internal note]).
 
 **Code review items:**
 - R1. `StO.beq` compares every field that a consumer reads: `acc` (checkOct, checkG, checkCell) and `lhi` (geomOK, the
@@ -338,7 +335,7 @@ The lead re-ran the guard independently: 18 theorems, standard axioms (MEM: proj
   - the final `rfl` on `m + n = E.N - 2` (:101);
   - the fuel mirror assert `nfuel == 256` (:51) against `Arb4.PieceD.oc` (main: LEAN/Arb4_Side.lean:192).
 - R4. The `interval_cases j` in `pieces_theorems` (:128-136) at m = 54 (and 84 at 1e6): time the elaboration.
-- R5. Scale builds are in the record only as a scratch directory (MEM: project_ww1_weil_windows.md:103). Rebuild them
+- R5. Scale builds are in the record only as a scratch directory ([an internal note]). Rebuild them
   committed: piece 0 at T = 2e5, and edgeRest at T = 1.2e5.
 
 **Tests:**
@@ -347,7 +344,7 @@ The lead re-ran the guard independently: 18 theorems, standard axioms (MEM: proj
 - T2. **Full edge at T1** (Stage 2 run as a probe, 327 modules). Record per-segment CPU and RSS against the 0.81 ms law.
 - T3. **SEG sweep** at N = 84000 with SEG ∈ {10k, 20k, 30k, 40k}, to find where a segment fails. The stack limit is a
   data-dependent byte budget: a single run of N = 36000 overflows even asynchronously, while the same run as one
-  `StO.beq` segment passes (MEM: project_ww1_weil_windows.md:98-100). Keep SEG ≤ half the failing value. **Repeat at
+  `StO.beq` segment passes ([an internal note]). Keep SEG ≤ half the failing value. **Repeat at
   T = 1e6 before the 1e6 campaign**, because the literals there are larger.
 
 **Independent cross-checks** (untrusted, but independent of `offline_model`):
@@ -397,7 +394,7 @@ says holds only if h280000 is rebuilt as a rung.
 **Stage B, the top edge at 1e6+:**
 - N = 3e5, ~84 pieces, 15 segments per piece. That gives ~1,347 modules: 1,260 segment modules + 84 piece modules + rest
   + top + data.
-- CPU: COMPUTED 5.7-6.0 CPU-h. The memory note's figure is ~7 CPU-h (MEM: project_ww1_weil_windows.md:101). Add an
+- CPU: COMPUTED 5.7-6.0 CPU-h. The memory note's figure is ~7 CPU-h ([an internal note]). Add an
   UNMEASURED Python mirror over 2.5e7 terms, ~1-3 CPU-h (ESTIMATE).
 - **Gate:** T3 at 1e6 first.
 
@@ -474,7 +471,7 @@ other sessions use them.
     per gap (COSTING :297-299), which is uncertain by a factor of 2.
   - Against that, the census saw 0 margin refusals in 288,665 gaps (COSTING :296-297).
   - Any margin-bound pair means NO-GO. h280000 then waits for a rescue certificate. The candidates are a kernel-checked
-    Gabcke-size C0 (MEM: project_h11000_governance_granted.md:24-27) or a derivative argument. Neither is authored.
+    Gabcke-size C0 ([an internal note]) or a derivative argument. Neither is authored.
 - **G3, band planner.** The d6 pin budget and the K6b/Gamma brackets over [11004, T1] must hold with margin.
 - **G4, scale probe first.** Run Stage 2 (the edge at T1, ~1.3 CPU-h) and T3 before the 20 h line campaign. The edge is
   the structural risk; the lines are proven machinery.
@@ -496,7 +493,7 @@ other sessions use them.
 - R5. **Base drift.** The base tree belongs to a live session. Mitigation: clone it, hash it, and pin the clone moment
   in the record.
 - R6. **RAM.** 6 x ~9.5-10.8 GB plus other sessions. A single `lake build` over many targets opens one lean process
-  per module, and leanlock does not cap that (MEM: reference_lake_parallel_lean_processes.md:7-16). So use plain `lean`
+  per module, and leanlock does not cap that ([an internal note]). So use plain `lean`
   with `xargs -P k` under leanlock, and no lake.
 - R7. **The judge cannot replay in one job.** It needs a compositional part split, and new tooling for it. Runner memory
   is UNMEASURED.

@@ -27,7 +27,7 @@ ATLAS.md v2's input table (re-hashed this session), so ATLAS v2's verbatim quote
 | par1/gates/gate0.md (DRAFT rev 6, HELD OPEN) | d483fa4a | all 146 lines |
 | par1/gates/REVIEW_GATE0.md | 6a97a898 | grepped (Siegel row, H2/H3) |
 | par1/C/addendum_siegel.md rev 3 | fc58dcb8 | :160–264 |
-| memory project_g_programme_closed.md | — | orientation only; superseded by the file it names |
+| [an internal note] | — | orientation only; superseded by the file it names |
 | q78/G/G_CLOSE.md | cd166668 | all 57 lines |
 | q78/G/memos/G3_HYBRID.md | 499c9409 | grepped :20–170, :314–318 |
 | wall6/Q1/dictionary.md | 0c588e32 | Lemma G1 :513–547 |

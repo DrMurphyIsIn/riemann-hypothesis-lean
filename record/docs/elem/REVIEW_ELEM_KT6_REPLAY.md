@@ -65,17 +65,17 @@ source_manifest_after.txt. So E6's before and after file lines are byte-identica
   - the challenge.
 
   There were only deprecation and linter warnings. No E6 .olean was used.
-- **Dependencies.** The lakefile's own `packagesDir` is the SHARED [local path] replay tools]/.lake/packages. So Mathlib d13f23b and the
+- **Dependencies.** The lakefile's own `packagesDir` is the SHARED [local path] So Mathlib d13f23b and the
   other 8 manifest packages are the same .oleans E6 and KT-5 used, not rebuilt. Comparator's export re-checks every
   exported constant of the closure with both kernels, Mathlib's included.
 - **Tools.**
 
   | tool | md5 | E6 used |
   |---|---|---|
-  | comparator ([local path] replay tools]) | `57b65af925cc7119b47a5622ff66fe3e` | the same bytes, from [local path] tools] |
-  | lean4export ([local path] replay tools]) | `b8b81a76f7622ddc89d0c55ebe1382cc` | the same bytes, from [local path] tools] |
-  | nanoda_bin ([local path], commit 3a240721, clean worktree) | `0541475bc3f1fee820ca1ba0607db8cb` | `f6268f7a` ([local path] tools]): a DIFFERENT build |
-  | landrun ([local path] pass-through shim) | `8dcbbe46ece465bf5461e715c4d4a666` | `e9a9f8e2` ([local path] tools] shim) |
+  | comparator ([local path]) | `57b65af925cc7119b47a5622ff66fe3e` | the same bytes, from [local path] |
+  | lean4export ([local path]) | `b8b81a76f7622ddc89d0c55ebe1382cc` | the same bytes, from [local path] |
+  | nanoda_bin ([local path], commit 3a240721, clean worktree) | `0541475bc3f1fee820ca1ba0607db8cb` | `f6268f7a` ([local path]): a DIFFERENT build |
+  | landrun ([local path] pass-through shim) | `8dcbbe46ece465bf5461e715c4d4a666` | `e9a9f8e2` ([local path] shim) |
 
 - **Chain.** run_replay.sh (`355fafe070dd043b56c947717357491c`). Every Lean and Comparator step ran inside
   `ARDA_LEAN_SLOTS=1 leanlock`, and `/usr/bin/time -l` ran inside the slot, as in E6's
@@ -201,7 +201,7 @@ is." That tells a reader of Primes/LemmaTwo.lean why those files hold more than 
    (v4.34.1), so the "Lean default kernel" half of this replay is not independent of E6's.
    - The independent kernel is nanoda, a separate implementation and a separate build (0541475b vs E6's f6268f7a).
    - The independent build covers the project .oleans: bb's build, from manifest-verified sources.
-3. **Shared dependencies.** Mathlib d13f23b and the other manifest packages come from the shared [local path] replay tools] packagesDir,
+3. **Shared dependencies.** Mathlib d13f23b and the other manifest packages come from the shared [local path] packagesDir,
    and were not rebuilt. Their exported constants are re-checked by both kernels through Comparator's export. E6 records
    all 9 manifest packages as clean at their pins; bb did not re-run `git status` on them here (KT-5 did, for the same
    tree).

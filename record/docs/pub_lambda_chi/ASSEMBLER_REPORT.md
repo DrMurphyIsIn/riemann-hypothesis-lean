@@ -180,7 +180,7 @@ The repo also contains the following files outside the manifests (all written by
 ## Reproduction recipe (also in README "Reproducing it")
 
 bb did NOT use Lake. bb compiled with plain `lean` (v4.34.1), one module at a time, against the built tree
-`[local path] replay tools]`. That tree is a materialised copy of openai/math `lean/` at `adc7f1241b42e322a6451854ab7e4b4c146bf78a`.
+`[local path]`. That tree is a materialised copy of openai/math `lean/` at `adc7f1241b42e322a6451854ab7e4b4c146bf78a`.
 
 **Pins, recorded in `lean/OAI_PIN`:**
 
@@ -235,15 +235,15 @@ and requires the tampers to fail with exactly 3 and 2 errors.
 2. **The ndjson exports are not vendored.** meaning.ndjson is 6888b248 and 1.73 GB; realprim.ndjson is ae0c51bd;
    ctrl.ndjson is bf973608. Their md5s are recorded in `logs/README.md`.
 3. **A provenance observation, not a finding against bb.**
-   - `[local path] replay tools]/.lake/packages` has mtime 10-24, and a sibling `packages_reclone_2026-10-24/` exists.
+   - `[local path]` has mtime 10-24, and a sibling `packages_reclone_2026-10-24/` exists.
    - The mathlib checkout HEAD is d13f23b, and its Mathlib.olean is dated 10-07.
    - bb's provenance check (REPORT_OAI_PORT (b)) covered OAI sources, the lakefile, the manifest, the toolchain
      and patches/. It did not cover each dependency package checkout.
-   - bb's statement that nothing in `[local path] replay tools]` is newer than 15:04 still holds.
+   - bb's statement that nothing in `[local path]` is newer than 15:04 still holds.
 4. **One modified log.** In `logs/numerics/bb_gauss_numeric.out`, the `/Users/[owner]` prefix in a SymPy
    warning was replaced with `[home]`. The original is 5ef0d24b, the copy is e384f03a, and this is documented in
    `logs/README.md`. No other committed text has a local absolute path. bb's recorded scripts (`*.sh`) use
-   `[home]/...`, and their comments mention `[local path] replay tools]`; I kept them as records.
+   `[home]/...`, and their comments mention `[local path]`; I kept them as records.
 5. **bb's wording slip in REVIEW_D2bp_CHI4.** It calls the first-run output "BbD2bpCheck_run1.out (8994119b)", but
    8994119b is the first-run `.lean` (`BbD2bpCheck_run1_8994119b.lean`); the `.out` is f1e1f7c9. Neither run1 file
    is vendored, since they are superseded. The fixed-run `BbD2bpCheck.out` (875300e2) has no md5 quoted in the review.
@@ -282,4 +282,4 @@ and requires the tampers to fail with exactly 3 and 2 errors.
 
 ## Addendum 2
 
-provenance/PROVENANCE.md added (local [local path] replay tools] .lake/packages not hashed; sandboxed run rebuilds from public pins). Challenge copy re-checked identical to bb (6c933c84). paper/ still untracked.
+provenance/PROVENANCE.md added (local [local path] .lake/packages not hashed; sandboxed run rebuilds from public pins). Challenge copy re-checked identical to bb (6c933c84). paper/ still untracked.

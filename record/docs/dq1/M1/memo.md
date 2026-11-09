@@ -151,7 +151,7 @@ Nothing FROM MEMORY is load-bearing.
 The user pointed to their earlier Zenodo papers. The **RR-square criterion** paper ("A kernel-checked Riemann–Roch-square
 criterion for the Riemann Hypothesis", in riemann-hypothesis-lean, Zenodo concept 10.5281/zenodo.23352050, v1.0.1
 10.5281/zenodo.23365216; Lean island weil_form_enclosure/rr_square, Arda PR #711, plus pole-free converse PR #712) already
-treats M1/M3 in characteristic one. From the record (project_rr_square_lean; to re-read at the source tree before load-bearing
+treats M1/M3 in characteristic one. From the record ([an internal note]; to re-read at the source tree before load-bearing
 use):
 - **Lean, std axioms:**
   - `hodge_index`: (deg, eff, compat, RR index + Serre, h¹ ≥ 0) + the degree bound h⁰ ≤ β(deg) ⇒ Hodge index.
@@ -214,7 +214,7 @@ use):
   SOUND). DEFINITION: a "local square" is one whose intersection form restricts to ±W_p on the graph span. The proof:
   positivity on an arc and negativity on the rest give a Toeplitz form with ν₊ = ν₋ = ∞ (localised trigonometric
   polynomials). Restriction cannot raise the indices, and adding the fibre/degree hyperbolic plane changes each by ≤ 1. So the
-  Hodge index fails under either sign convention. The record (project_rr_square_lean, tropical step) has W_p's symbol positive on
+  Hodge index fails under either sign convention. The record ([an internal note], tropical step) has W_p's symbol positive on
   a fraction arccos(p^{−1/2})/π of the circle and negative on the rest, i.e. infinitely many directions of BOTH signs. The
   Hodge index needs exactly one positive direction. So no local square (one prime) can carry the sign, whichever sign
   convention is used.
@@ -394,7 +394,7 @@ Source: CC 2606.06604, CITED-READ: Prop 4.1, Cor 4.3, §4.3 Thm 5, Prop 4.4, §5
 - **The first genuinely semilocal case is ours.** It is S = {∞, 2} with f-support (1/3, 3), i.e. g-support
   [3^{−1/2}, 3^{1/2}], L_g = ½ log 3 = 0.5493: prime 2 enters, prime 3 does not.
   - That is EXACTLY the HODGE-1 frontier, where we have kernel-checked pole-free one-prime Weil positivity to
-    L = 5493/10000 (Arda PR #710; MEMORY project_hodge1_one_prime).
+    L = 5493/10000 (Arda PR #710; MEMORY [an internal note]).
   - **Prior record (HODGE-1, it must be carried here).**
     - HODGE-1 A/literature_map.md:268 already wrote this route down as "Strategy I".
     - B/structure.md:334 has its DOMINATION form DEAD past L ≈ 0.375: the archimedean SoninTr, with prime 2 as a

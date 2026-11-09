@@ -141,5 +141,4 @@ For C3 (the window) and C4 (B); no C1 or C2 was claimed, so items 4 and 7's esca
 ## Note (2026-10-19, lead): the user's decisions after the v4 freeze
 
 Relayed by the lead (bb did not see them typed): (1) publication of the window: "Release as data" — a data deposit is staged at
-ce1/release/ce1_window_H0_v1/ for the user's review, nothing uploaded; (2) F4: the user will contact the author himself — a
-draft note is at ce1/out/F4_note_to_author_DRAFT.md, nothing sent; (3) TC N2: no decision (moot for current knowledge).
+ce1/release/ce1_window_H0_v1/ for the user's review, nothing uploaded; (2) F4: [an internal coordination note, omitted from this copy]; (3) TC N2: no decision (moot for current knowledge).

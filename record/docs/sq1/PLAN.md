@@ -85,7 +85,7 @@ Gate default: NO. Early stops: (a) (K2) track growth proves the tolerated rank g
 PRE-REGISTERED type S (level n, the n ↔ T(n) relation, the RR shape, fixed in growth/PREREG.md before the proof): "the Theorem-T
 route for type S" then CLOSES, after bb's independent check. Both the tolerated and the forced growth must be theorems, not an
 N(T) heuristic, and sharpness needs an abstract counter-model at the threshold (K5), like the Lean `countermodel` of
-project_rr_square_lean, not only Banaszczyk tightness; (b) a candidate's pairing is shown to be R by
+[an internal note], not only Banaszczyk tightness; (b) a candidate's pairing is shown to be R by
 definition (KT1): that candidate closes.
 
 ## 4. Resources and order

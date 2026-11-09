@@ -60,7 +60,7 @@ confirms the scope's conclusion that only a change to the low side (Track B, H-D
 
 Sources, with the md5s checked by a1_anchors.py:
 - paper.tex 992dd73f08fb41539475846001674622 and paper2.tex 3b401f5da164b527a48f0fb7e6a5f845 (openai/math adc7f124);
-- the replayed Lean under [local path] replay tools]/OAI/NumberTheory/DirichletL/ (`DL/`).
+- the replayed Lean under [local path] (`DL/`).
 
 Every anchor below is checked mechanically: 112/112 PASS (a1_anchors.out). Every number is reproduced exactly:
 a1_numbers.out has 54 OK lines and 0 FAIL.
@@ -463,5 +463,5 @@ not attempted.
 The external sources are pinned as follows:
 - **Records:** Apache-2.0 per the catalogue. They were read only; nothing is reused.
 - **The paper:** openai/math adc7f124.
-- **The Lean:** the replayed tree under [local path] replay tools], read only.
+- **The Lean:** the replayed tree under [local path] read only.
 - **The sextic note:** read at [Arda checkout] af4fde89, read only. It was not edited.

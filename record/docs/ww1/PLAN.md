@@ -25,11 +25,11 @@ certify; RH is POS(L) for all L.
 - **Past p = 2, full class**: `KWin2_BridgeHeavy.weil_positivity_window_half`, 2L ≤ 1 (fed5a6159; floors 4.5e−6 at L = 9/20,
   3.5e−7 at L = 1/2). Modules telperion/examples/rvm_bridge/lean/KWin2_*.lean.
 - **Pole-free class to L = 5493/10000** (HODGE-1 1b-B, PR #710; ~19 GB per sector).
-- **HODGE-1** (hodge1/, memory project_hodge1_one_prime): a structural proof of FULL positivity is NO-GO; the pole
+- **HODGE-1** (hodge1/, [an internal note]): a structural proof of FULL positivity is NO-GO; the pole
   Schur scalar margin decays like exp(−57 L²) (1.2e−3 → 4.3e−8); Sonin route reaches only 0.39–0.42 (‖P_S θ(2) P_S‖ = 1,
   PROVED); on ĝ(i/2) = 0, positivity past L = 0.3716 needs p = 2's cross-sector help; exact one-prime identity
   re_weilForm_eq_archW_sub_prime for 2L ≤ log 3.
-- **The margin is the zero sum** (memory project_prime_free_window): at 2L = log 2 the full-class minimum eigenvalue
+- **The margin is the zero sum** ([an internal note]): at 2L = log 2 the full-class minimum eigenvalue
   +0.00133‖g‖² equals the minimiser's Σ_ρ |ĝ(γ_ρ)|² (0.00130‖g‖² over 200 pairs). Exact u-space identity:
   Q(g) = poles + (ψ(1/4) − log π)‖g‖² + (1/2)∫∫|g(v) − g(w)|² k(v − w), k(u) = e^{3|u|/2}/(e^{2|u|} − 1).
 - **Semibounded / semilocal** (#732): RH ⇔ the pole-free Weil form is bounded below; semilocal finite-S forms.

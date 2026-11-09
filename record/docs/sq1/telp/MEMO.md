@@ -58,7 +58,7 @@ KERNEL-CHECKED (Lean v4.34.1 kernel + nanoda 37cb87b7, standard axioms only), ME
 | twoleg/W2/out/w2_2_harness_witt.txt | — | the N1-12 block (inertia, λ_min per rule) |
 | next1104/y1kc/MEMO.md | e92234f1 | all 273 lines (§2 mapping table, §3 kernel recipe, §4 rates, §5 cost table, §6 levers) |
 | next1104/y1kc/out/run_final.sh, kr_check/nanoda3.json | — | the lean4export / nanoda recipe of record |
-| next1104/modp/ADDENDUM_planted_digit.md; memory reference_planted_digit_must_reject | — | the planted-digit rule |
+| next1104/modp/ADDENDUM_planted_digit.md; [an internal note] | — | the planted-digit rule |
 | research-main emit_psd_form.py, emit_interval_gram_inertia.py, emit_window_form_floor.py, emit_enclosure_tree.py, emit_rayleigh_gram.py (full source), workflow.py, lean.py, examples/curvature_boundary/generate.py | — | docstrings, refusal lists, the emit API |
 | rec1/kernel_route/README.md; rec1/kr_build/lakefile.lean, lean-toolchain (v4.34.1) | — | the kernel-route recipe |
 

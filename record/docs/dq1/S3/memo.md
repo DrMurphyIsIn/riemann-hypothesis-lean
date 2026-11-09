@@ -71,7 +71,7 @@ levels deep. The original "probability" lines have been replaced by status lines
 | Hecke (Grössencharaktere), Tate's thesis; the class-number formula hR = √D·L(1, χ_D)/2 | Background only, not load-bearing (C1's identity is proved and checked independently) | FROM MEMORY |
 
 Own record read: CORE.md (v2026-10-19.14); dq1/SYNTHESIS.md, RESEARCH_DIVE.md, RESEARCH_DIVE_2.md; qc1/gates/gate0.md (QC-1 verdict and items 1–6);
-wall6/Q2/literature.md §§0, 6–8 (KT38–KT42); mq1/PLAN.md §2 and M1/target.md:195–211; memory note project_g_programme_closed.
+wall6/Q2/literature.md §§0, 6–8 (KT38–KT42); mq1/PLAN.md §2 and M1/target.md:195–211; memory note [an internal note].
 
 ## (ii) Candidates
 

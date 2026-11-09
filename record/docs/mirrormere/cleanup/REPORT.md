@@ -93,8 +93,8 @@ still pass. The fix is to raise the floor toward 264 or compute it from the file
 ## 8. Housekeeping notes
 
 - The agent ran as root. Build artefacts under zeta_reflection/lean/.lake/build were chowned back to [owner]:staff. 28 git
-  objects/refs from the three commits under [Arda checkout]/.git are still root-owned (lead's count, 2026-10-17); the chown was denied
-  as a shared resource. Fix with `sudo chown -R [owner]:staff [Arda checkout]/.git`, or let the ownership hook handle it.
+  objects/refs from the three commits under [the shared Arda checkout]/.git are still root-owned (lead's count, 2026-10-17); the chown was denied
+  as a shared resource. Fix with `sudo chown -R [owner]:staff [the shared Arda checkout]/.git`, or let the ownership hook handle it.
 - The branch is 6 commits behind origin/main (#751, the sharper RS C0). Both sides append [[lean_lib]] blocks at the tail of the
   same lakefile.toml, so a rebase hits one trivial keep-both conflict there. There is no other overlap under zeta_reflection/.
 - **CI (corrected by the lead).** The agent reported that no CI job builds zeta_reflection/lean. That is wrong:

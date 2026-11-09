@@ -32,7 +32,7 @@ bb's scratch directory.
     harmless for these names; `grep -qxF "$h  $rel"` would be exact.
 - **The README provenance/ layout lines** describe the 17 records and the manifest accurately.
 
-**Before any push:** the author's read of the 13 records, as planned. Seven of them contain home-relative paths (`[local path] replay tools]`,
+**Before any push:** the author's read of the 13 records, as planned. Seven of them contain home-relative paths (`[local path]`,
 `[auditor's tree]/…`, `…`) but no /Users/ paths, session IDs, emails or tokens. Whether those paths may be published is
 the user's call.
 

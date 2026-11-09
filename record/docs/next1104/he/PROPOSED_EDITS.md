@@ -21,6 +21,6 @@ Add a line under the M3 / Hodge-index entries: "KT-HE (next1104/he): theta-RR of
 closes the 'no theta analogue of effectivity' objection (SCOUT rank 2, ff1/B 3.4) by bounded rank + product formula; the open
 content for the square is (W1)-(W3), not a sign axiom. Not progress on RH."
 
-## project_rr_square_lean (memory) cross-reference
+## [an internal note] (memory) cross-reference
 "The Lean `hodge_index` degree-bound axiom h0 <= beta(deg) is realised for theta invariants by Bost Cor 3.1.2 + scaling:
 h^0_theta(E) <= C_r + r log^+(1/lambda_1(E)) at bounded rank r (next1104/he/MEMO.md Lemma 6.1)."

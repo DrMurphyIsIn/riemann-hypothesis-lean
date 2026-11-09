@@ -52,27 +52,27 @@ source = "q78/B/DUAL_WALL.md §B4: an OPEN POINTER only (not run)"
 
 [[evidence]]
 path = "dhz1/DHZ1_NOTES.md"
-md5_published = "39ff0d1be31f9883ceb4e6545f617e89"
+md5_published = "9b76857b533a3888617e30283ec43ad2"
 md5_original = "81ea9af72e7f657e74b5617426ef22d7"
 
 [[evidence]]
 path = "dhz1/DHZ1_SCOPE.md"
-md5_published = "e42196aee91df08056bcd65affecc1e8"
+md5_published = "2a9a1c8cd85e1ca6f754519dce1236c5"
 md5_original = "e8c5ca0955e6967e2fc49a2969561f4b"
 
 [[evidence]]
 path = "dhz1/P0_F0_REPORT.md"
-md5_published = "e1f4a5c6f722d94e997f240617dcf618"
+md5_published = "f9cab0ac17a014a3c8682ddf7e0c497b"
 md5_original = "102fede56f4398e62d33613991dcf36c"
 
 [[evidence]]
 path = "dhz1/X4/PROGRESS_X4.md"
-md5_published = "89c32a656c005da30fec0b2fa79ab417"
+md5_published = "5dd946ad80d19b9d232daa18bba97bf8"
 md5_original = "7aee88222d016859224be1492b1db044"
 
 [[evidence]]
 path = "dhz1/X4/REPLAY_X4.md"
-md5_published = "8549ad3cc6d963ff85b474e2b50889dc"
+md5_published = "e90c9853758043b6a8f8858bc7b1e5d8"
 md5_original = "a995477d8ee657117838c065807acd33"
 
 [[evidence]]
@@ -82,7 +82,7 @@ md5_original = "98ed03245d871ad8d7d8051727fcbb01"
 
 [[evidence]]
 path = "q78/A/WHY_7_8.md"
-md5_published = "3b3f8acf2cc0849fdf30d5e56d5f7a97"
+md5_published = "dde0f11fa93a50769449c0c0eaf59a2a"
 md5_original = "f2f5f7f72f89364ef9a4e301aaee6e79"
 
 [[evidence]]
@@ -107,22 +107,22 @@ md5_original = "13877d3a19939674625b614b6d2af91e"
 
 [[evidence]]
 path = "q78/Q78_SCOPE.md"
-md5_published = "8b839b76a31f4b0566e38cd7d94954aa"
+md5_published = "b5c92fb83576eabf2880420a56799476"
 md5_original = "2e14ac645c9136fe545ff7b8a4753e31"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_CLOSE.md"
-md5_published = "c14fe12e8b5852d035806d7881a25c21"
+md5_published = "e27daef1a88be30e5dbec05c8403ba01"
 md5_original = "d2a210a01c6b439e2f155cd1fb66fd3f"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_F0.md"
-md5_published = "d4ce6ae39992cb9fcaec9676ef2619d2"
+md5_published = "f9f81d3de23f1e65472a0c4131a07d3c"
 md5_original = "9838c5d5e367a5b4decf83c2861156eb"
 
 [[reviews]]
 path = "dhz1/REVIEW_DHZ1_SCOPE.md"
-md5_published = "04ed2d36c5e49212bed5dad19dc8ddd5"
+md5_published = "f4c1040c3b571543f884410f10ccd6f4"
 md5_original = "078ded9ce0aa30d292c5c24754ebf0bd"
 
 [[reviews]]

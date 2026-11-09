@@ -15,7 +15,7 @@ progress.md, probe/ContractionZero.lean (+ .out), probe/port/port_probe.py (+ ru
 
 - Lean ONLY through `lean/bin/dhzlean.sh` (md5 da8ab43ac59099ffaf82850281539068): a copy of boclean.sh with
   `ARDA_LEAN_SLOTS=1` (boclean.sh hard-codes 2), plain `lean` v4.34.1, LEAN_PATH = this project's build +
-  [local path] replay tools] root + package builds (Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612), 40 GB disk guard.
+  [local path] root + package builds (Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612), 40 GB disk guard.
   **No lake command of any kind was run** (U2). boclean.sh itself was not edited.
 - `df -g /` before every build: 121 GB free throughout.
 - No git command. The source commit of [Arda checkout] was verified by reading
@@ -51,7 +51,7 @@ progress.md, probe/ContractionZero.lean (+ .out), probe/port/port_probe.py (+ ru
   `[propext, Classical.choice, Quot.sound]`:
   `ZetaReflection.EMOff.em_zeta_orderK_enclosure_ext`, `ZetaReflection.EMHigh.em_zeta_orderK_enclosure`,
   `ArbEcon.Off.SpD.cell_deriv_ne_zero`, `ArbEcon.Off.checkG_sound`.
-  This is the CACHED form (memory reference_print_axioms_cached); the KT (1a) closure walk is still owed at close.
+  This is the CACHED form ([an internal note]); the KT (1a) closure walk is still owed at close.
 - The Python mirror of the evaluator (arbecon/offline_model.py 8e6e1ad175dde7cbf77729b8074b0bac,
   arbecon_model.py a92976c5d736bcdb6026aef6d5ca8757, gen_offline.py ae38a80d04a71fdd93f4176ba63987e7) was copied
   into P0/arbecon/ for P0-c.

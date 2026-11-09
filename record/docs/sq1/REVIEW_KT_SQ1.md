@@ -90,7 +90,7 @@ Lemma 4.1's filtration route needs the jet count J_n, the Cauchy constants r^{�
 "Test sharpness with an explicit lattice family" checks that Lemma 6.1 (Banaszczyk) is tight. That does not show the
 MECHANISM's threshold is sharp. Sharpness of the route needs an **abstract counter-model**: a θ-RR datum meeting every
 hypothesis of (W2′) except the growth bound, at r_n ≍ n (or wherever the claimed threshold is), with (M, M) > 0. The record's
-Lean `countermodel` (project_rr_square_lean: Hodge-violating without the degree bound) is the template. Without it, early stop
+Lean `countermodel` ([an internal note]: Hodge-violating without the degree bound) is the template. Without it, early stop
 (a) shows only that one proof fails, not that the route closes.
 
 ## Smaller points

@@ -20,7 +20,7 @@
 
 **What bb did.** Everything ran from copies in bb's scratch directory (dhz1rep/, dhz1x3/, dhz1num/).
 - Lean ran only as plain `lean` v4.34.1 through `ARDA_LEAN_SLOTS=1 leanlock.sh`, with an explicit LEAN_PATH.
-- The Mathlib d13f23b oleans were read-only from [local path] replay tools].
+- The Mathlib d13f23b oleans were read-only from [local path]
 - No lake of any kind, no git, and `df -g /` was checked before each build (68 → 61 GB free).
 - No team file other than this one was written.
 

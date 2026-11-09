@@ -36,7 +36,7 @@
 ## 1. Build
 
 **Environment.** I used only the private env [local tools]/lean-env: Lean v4.35.0, Mathlib v4.35.0, `import Mathlib`.
-- No `lake` was run, [local path] replay tools] and the shared packages dirs were not touched, and no git was used.
+- No `lake` was run, [local path] and the shared packages dirs were not touched, and no git was used.
 - Each file was built on its own, with plain lean through the machine-wide lock, in the foreground, one at a time:
 
     P=[local tools]/lean-env/.lake/packages

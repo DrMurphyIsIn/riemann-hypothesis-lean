@@ -2888,7 +2888,7 @@
    "evidence": [
     {
      "md5_original": "ca4d871a393efd6c0bf3741379592c01",
-     "md5_published": "acd1fe5050f916ae46acd21ac6bd416b",
+     "md5_published": "77d7e5e22261e254363dce1275c58bc3",
      "path": "qc1/PLAN.md"
     },
     {
@@ -2903,7 +2903,7 @@
     },
     {
      "md5_original": "7298591046bc38d8157fc000c203dea0",
-     "md5_published": "ba6ae73ee03600116d952d1aec6f0097",
+     "md5_published": "a9fcce70210cb7b7b0b148a09e977e30",
      "path": "qc1/Q3/theory.md"
     },
     {
@@ -2979,7 +2979,7 @@
    "evidence": [
     {
      "md5_original": "3ccd8fee501c28bfe4e220b6d816e5b2",
-     "md5_published": "0411d478df9bdf5db46bea7348da9d57",
+     "md5_published": "13a766b21ac557c240e9d308f8b4191d",
      "path": "ww1/PLAN.md"
     },
     {
@@ -2994,7 +2994,7 @@
     },
     {
      "md5_original": "57e5a0df0351359152ecbaea6053e598",
-     "md5_published": "b2773707179aa5e024bbcd8055f1c813",
+     "md5_published": "1f0c1d25142d6a23eb227708f513c4b5",
      "path": "ww1/W3/margin.md"
     },
     {
@@ -3154,12 +3154,12 @@
     },
     {
      "md5_original": "2c6c934b9f9882f309ddf8e9dde20bfa",
-     "md5_published": "73eedb3f450e0ea927ead054b5d60ef8",
+     "md5_published": "41acf1c4131c8d0a0c9b6fdbc19ad298",
      "path": "lv1/T1/telperion.md"
     },
     {
      "md5_original": "f0d9554986227e6398b2e832cad811a5",
-     "md5_published": "751fee1acfe433fca039688baa785685",
+     "md5_published": "f20002c4e6cd3b13d491eab1c3dd7fdf",
      "path": "lv1/V0/build/verify.md"
     },
     {
@@ -3309,7 +3309,7 @@
      "label": "CERTIFIED",
      "scope": "128-bit Arb Riemann–Siegel with a kernel-checked remainder bound and Turing's method; REPRODUCED by bb; with Platt–Trudgian, every zero up to that height is on the line, an extension of about 1.6·10⁻⁹ in relative height; published as the dataset doi:10.5281/zenodo.23486196",
      "source": "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers",
-     "text": "All 20000 zeros in the window just above 3·10¹² (ending at H0 + 4671.51) are simple and on the critical line."
+     "text": "All 20 000 zeros with ordinates in the window (g_a, g_b], where g_a is just below H0 = 3 000 175 332 800 and g_b ≈ H0 + 4671.51, are simple and on the critical line; joined with Platt–Trudgian 2021 (every zero up to H0 is on the line), with no gap at H0, every zero with ordinate up to g_b ≈ H0 + 4671.5 is on the line."
     },
     {
      "label": "NOT-A-PROOF",
@@ -3326,7 +3326,7 @@
     },
     {
      "md5_original": "7d48a44173d4e793d88830ed92b87fab",
-     "md5_published": "76a1ad37bad46bf059b9bba0ccf34dd8",
+     "md5_published": "534f90699ebbcf2a2780044600abbe2a",
      "path": "ce1/gates/gate0.md"
     },
     {
@@ -3459,7 +3459,7 @@
     },
     {
      "md5_original": "fc58dcb8a0c21a061b5fb7ba7e264830",
-     "md5_published": "fc58dcb8a0c21a061b5fb7ba7e264830",
+     "md5_published": "b952700dee3e66708cd325b4bcc21010",
      "path": "par1/C/addendum_siegel.md"
     },
     {
@@ -3670,7 +3670,7 @@
    "evidence": [
     {
      "md5_original": "ebc2d5c092565560339090207e1b432f",
-     "md5_published": "c5561a29aeef02c52a0789c07c0c7222",
+     "md5_published": "603685b3d9c55de9d4baaf97d34f57bc",
      "path": "review_1104/AUDIT.md"
     },
     {
@@ -3830,27 +3830,27 @@
    "evidence": [
     {
      "md5_original": "81ea9af72e7f657e74b5617426ef22d7",
-     "md5_published": "39ff0d1be31f9883ceb4e6545f617e89",
+     "md5_published": "9b76857b533a3888617e30283ec43ad2",
      "path": "dhz1/DHZ1_NOTES.md"
     },
     {
      "md5_original": "e8c5ca0955e6967e2fc49a2969561f4b",
-     "md5_published": "e42196aee91df08056bcd65affecc1e8",
+     "md5_published": "2a9a1c8cd85e1ca6f754519dce1236c5",
      "path": "dhz1/DHZ1_SCOPE.md"
     },
     {
      "md5_original": "102fede56f4398e62d33613991dcf36c",
-     "md5_published": "e1f4a5c6f722d94e997f240617dcf618",
+     "md5_published": "f9cab0ac17a014a3c8682ddf7e0c497b",
      "path": "dhz1/P0_F0_REPORT.md"
     },
     {
      "md5_original": "7aee88222d016859224be1492b1db044",
-     "md5_published": "89c32a656c005da30fec0b2fa79ab417",
+     "md5_published": "5dd946ad80d19b9d232daa18bba97bf8",
      "path": "dhz1/X4/PROGRESS_X4.md"
     },
     {
      "md5_original": "a995477d8ee657117838c065807acd33",
-     "md5_published": "8549ad3cc6d963ff85b474e2b50889dc",
+     "md5_published": "e90c9853758043b6a8f8858bc7b1e5d8",
      "path": "dhz1/X4/REPLAY_X4.md"
     },
     {
@@ -3860,7 +3860,7 @@
     },
     {
      "md5_original": "f2f5f7f72f89364ef9a4e301aaee6e79",
-     "md5_published": "3b3f8acf2cc0849fdf30d5e56d5f7a97",
+     "md5_published": "dde0f11fa93a50769449c0c0eaf59a2a",
      "path": "q78/A/WHY_7_8.md"
     },
     {
@@ -3885,7 +3885,7 @@
     },
     {
      "md5_original": "2e14ac645c9136fe545ff7b8a4753e31",
-     "md5_published": "8b839b76a31f4b0566e38cd7d94954aa",
+     "md5_published": "b5c92fb83576eabf2880420a56799476",
      "path": "q78/Q78_SCOPE.md"
     }
    ],
@@ -3923,17 +3923,17 @@
    "reviews": [
     {
      "md5_original": "d2a210a01c6b439e2f155cd1fb66fd3f",
-     "md5_published": "c14fe12e8b5852d035806d7881a25c21",
+     "md5_published": "e27daef1a88be30e5dbec05c8403ba01",
      "path": "dhz1/REVIEW_DHZ1_CLOSE.md"
     },
     {
      "md5_original": "9838c5d5e367a5b4decf83c2861156eb",
-     "md5_published": "d4ce6ae39992cb9fcaec9676ef2619d2",
+     "md5_published": "f9f81d3de23f1e65472a0c4131a07d3c",
      "path": "dhz1/REVIEW_DHZ1_F0.md"
     },
     {
      "md5_original": "078ded9ce0aa30d292c5c24754ebf0bd",
-     "md5_published": "04ed2d36c5e49212bed5dad19dc8ddd5",
+     "md5_published": "f4c1040c3b571543f884410f10ccd6f4",
      "path": "dhz1/REVIEW_DHZ1_SCOPE.md"
     },
     {
@@ -4045,12 +4045,12 @@
    "evidence": [
     {
      "md5_original": "1d8aeb859a1e34130f5633bbe2fdd631",
-     "md5_published": "ca74b2d19636a480fe92c1036fd166cc",
+     "md5_published": "f4f6cc6b3b36eae40d69d1b967220a2b",
      "path": "dq1/COMBINATION_WAVE.md"
     },
     {
      "md5_original": "6e8fdb857816be6b32626a418bbe02a2",
-     "md5_published": "e2aa2de8a0d6dad8258c4ccc4d0ce71a",
+     "md5_published": "5a32e460ac2c09e31c9f57e6ee87cd71",
      "path": "dq1/DIVE_LOG.md"
     },
     {
@@ -4060,12 +4060,12 @@
     },
     {
      "md5_original": "ff28f1184367a1b170f5c9a94be4a449",
-     "md5_published": "d157ffbfe37f5be31c88171f268b1db0",
+     "md5_published": "c17ff08d82e1f8ef785ce31c1d2a32a2",
      "path": "dq1/LEAN/REPORT.md"
     },
     {
      "md5_original": "44fbc805d0e48a4c02b46945e44746ff",
-     "md5_published": "f85424d628342f743ad8793f37ae58dd",
+     "md5_published": "e5e98dbbaccca1290f03930686157976",
      "path": "dq1/M1/memo.md"
     },
     {
@@ -4120,7 +4120,7 @@
     },
     {
      "md5_original": "ee94b4abd44c6af6e1fc6bd8caef4e8e",
-     "md5_published": "d62814cee48f5c8fb848df71665adfb5",
+     "md5_published": "ad2b27ecaa2ef27197b04fc98e01a81d",
      "path": "dq1/R4/memo.md"
     },
     {
@@ -4135,7 +4135,7 @@
     },
     {
      "md5_original": "5e06c5ba9e70332401bb0099f5b7dac7",
-     "md5_published": "4eb03d25d76aaf19ff494888a7b0ba99",
+     "md5_published": "1226c2e4534050fc6aaccbd93b16d18d",
      "path": "dq1/RESEARCH_DIVE_2.md"
     },
     {
@@ -4145,12 +4145,12 @@
     },
     {
      "md5_original": "7802741e79d0be4db483e384b59627e6",
-     "md5_published": "ba67b3b5558949aaef3483bb826def26",
+     "md5_published": "3b336beca37eb72b0539110d38bedd77",
      "path": "dq1/S2/memo.md"
     },
     {
      "md5_original": "f60377f125724e1f7f407fe19be8b0c4",
-     "md5_published": "a54daf156d126916199880971e26623f",
+     "md5_published": "5352ff31a4e056fa3dfaf45d8e6666cd",
      "path": "dq1/S3/memo.md"
     },
     {
@@ -4195,7 +4195,7 @@
     },
     {
      "md5_original": "114581a5f0b54035a53c2d6bdc4bbe4b",
-     "md5_published": "114581a5f0b54035a53c2d6bdc4bbe4b",
+     "md5_published": "445f852952fffb549c5104d7d88ecdbb",
      "path": "dq1/X0/matrix.md"
     },
     {
@@ -4550,7 +4550,7 @@
     },
     {
      "md5_original": "aee8db6e7a6559c2c4caa1a9d2b59fad",
-     "md5_published": "3a20fdc9139e4cf221cb5082b969d1bc",
+     "md5_published": "dd214b7cf832a1a52a48b61cd69575d9",
      "path": "dq1/REVIEW_W1C.md"
     },
     {
@@ -4893,7 +4893,7 @@
    "evidence": [
     {
      "md5_original": "85fdb5e375393e8a4f5a3b02525d9416",
-     "md5_published": "426d43787d7ce8c47d8188b691d1b54a",
+     "md5_published": "ec8fc7adfd131c83fe2fec4a56fb9d5f",
      "path": "nip1/SCOPE.md"
     },
     {
@@ -5083,7 +5083,7 @@
    "evidence": [
     {
      "md5_original": "7351bbb1515d17aeadfb4198362edf81",
-     "md5_published": "1c29045714b12130266811ff27f3ceeb",
+     "md5_published": "c4c91b774a81b5eda7e8f9036f71d6c8",
      "path": "next1104/he/MEMO.md"
     },
     {
@@ -5098,7 +5098,7 @@
     },
     {
      "md5_original": "f6350c9e49cf804d38a9a1e7b109a60f",
-     "md5_published": "f6350c9e49cf804d38a9a1e7b109a60f",
+     "md5_published": "31310d46ad1f43371708a65395c113d2",
      "path": "next1104/he/PROPOSED_EDITS.md"
     }
    ],
@@ -5202,7 +5202,7 @@
     },
     {
      "md5_original": "29e839d7e782d35753904c0b636671df",
-     "md5_published": "29e839d7e782d35753904c0b636671df",
+     "md5_published": "8b256d84a9932547dee6d67c1e7f243c",
      "path": "sq1/PLAN.md"
     },
     {
@@ -5212,7 +5212,7 @@
     },
     {
      "md5_original": "406500182afd14c7619e60138ab0ca71",
-     "md5_published": "b75148dcd3b72ae123d645e23ec87e8c",
+     "md5_published": "b9593bd7032d025b81a2f3e70daef5b1",
      "path": "sq1/growth/MEMO.md"
     },
     {
@@ -5247,7 +5247,7 @@
     },
     {
      "md5_original": "a428944d438816ef993dc1ee48e2911c",
-     "md5_published": "22af5ab3ea24902c0672cac835814259",
+     "md5_published": "81649dea723de25cf23d2359b2c004d2",
      "path": "sq1/telp/MEMO.md"
     },
     {
@@ -5300,7 +5300,7 @@
     },
     {
      "md5_original": "b5103e7ec6344166f3b8c96c7ab262da",
-     "md5_published": "b5103e7ec6344166f3b8c96c7ab262da",
+     "md5_published": "d9061fa4724a9c1cf42875f25289f399",
      "path": "sq1/REVIEW_KT_SQ1.md"
     },
     {
@@ -6520,7 +6520,7 @@
     },
     {
      "md5_original": "56d4887a1a457bccf2851961c68f5cf2",
-     "md5_published": "4aee107ef1cedb3554e7426da03dbf78",
+     "md5_published": "4485eafb5e6ddba96efff4c8c1b7907d",
      "path": "rk3/F/MEMO.md"
     },
     {
@@ -6530,7 +6530,7 @@
     },
     {
      "md5_original": "81a8fd822ae773877c7a16cb346cf857",
-     "md5_published": "81a8fd822ae773877c7a16cb346cf857",
+     "md5_published": "23d22b34eac9b087cc0f1d6a406fb19c",
      "path": "rk3/F/PREREG_LEAD.md"
     },
     {
@@ -7279,7 +7279,7 @@
     },
     {
      "md5_original": "eb11a5f6c404f860aec7705ba97e35ec",
-     "md5_published": "603d45b33711a0908975e76c580261df",
+     "md5_published": "018f2fe848d0755b1c4dacdd81980873",
      "path": "mirrormere/cleanup/REPORT.md"
     },
     {
@@ -7289,7 +7289,7 @@
     },
     {
      "md5_original": "3ccd8fee501c28bfe4e220b6d816e5b2",
-     "md5_published": "0411d478df9bdf5db46bea7348da9d57",
+     "md5_published": "13a766b21ac557c240e9d308f8b4191d",
      "path": "ww1/PLAN.md"
     },
     {
@@ -7447,7 +7447,7 @@
     },
     {
      "md5_original": "5ce5cfe3fa4188784044a7df0cb34260",
-     "md5_published": "3a49dfb061acc3aa9cb28f61883719dc",
+     "md5_published": "0466850c06d13c0973135ee8dd212b53",
      "path": "papers/2610.00200/REPLAY_REPORT.md"
     }
    ],
@@ -7566,7 +7566,7 @@
     },
     {
      "md5_original": "2424a84831cca8ace6b082991aa447c4",
-     "md5_published": "caf2df3dafca512e9716a5db9207c3b8",
+     "md5_published": "81e7b1d64fed4abd85f9201576679acd",
      "path": "mori/PLAN.md"
     },
     {
@@ -7657,7 +7657,7 @@
     },
     {
      "md5_original": "828b5500657e97c1e39721fa8b41c5d6",
-     "md5_published": "5300ea3053c200fb28af2ad07a9985e1",
+     "md5_published": "f1c81dadbf0582420a834e5705099269",
      "path": "rsc0/PLAN.md"
     },
     {
@@ -7774,7 +7774,7 @@
     },
     {
      "md5_original": "14036918b1bccbc16e1bf061abecc630",
-     "md5_published": "c079fefa16544bddc969528d53f4dd8c",
+     "md5_published": "61d826c39890a5d188fb9c0cf15299e8",
      "path": "am_ladder/PLAN.md"
     },
     {
@@ -7948,18 +7948,13 @@
      "path": "rec1/STATEMENTS.md"
     },
     {
-     "md5_original": "931284bd965cf50ee97202cd422fa5ef",
-     "md5_published": "0264c1f400d0b21a21c4f8b20336f385",
-     "path": "cn1/REPO_PLAN.md"
-    },
-    {
      "md5_original": "27607afaf48cf61b1486577f2b40433b",
      "md5_published": "690a5dd28f8a621c55400b2df1e47ef7",
      "path": "elem/BRIEF_COMMON.md"
     },
     {
      "md5_original": "47c29b142f16f80b288d068135547d8a",
-     "md5_published": "bbd9e39dbbe3c911b41e60473751be08",
+     "md5_published": "dfab46356cc7ba14ddc2334fa9e93ee5",
      "path": "elem/E6_NOTES.md"
     },
     {
@@ -7984,7 +7979,7 @@
     },
     {
      "md5_original": "9e96ec4872c07b192e9cc8b2ea986560",
-     "md5_published": "45117b95b15e1b6f25e2523c02a5d30f",
+     "md5_published": "c7c022c9c706325f2858affa89fd4622",
      "path": "ehc1/KT_EHC1_v2.md"
     },
     {
@@ -7999,12 +7994,12 @@
     },
     {
      "md5_original": "7b18a232e0dbc131f500aba1feb0dbe3",
-     "md5_published": "193023b8e15f0a68ae3a96f6ebf165ed",
+     "md5_published": "4392142a8bc6e5ed1214a00852c7dda9",
      "path": "ehc1/RELEASE_PLAN_ENTRY5.md"
     },
     {
      "md5_original": "ee7134ccfb9dad7d50bc154e375c5683",
-     "md5_published": "4698681b1d9bc9b1371a4487d498fce6",
+     "md5_published": "d7c828597873ecd20a681b9ccaea117d",
      "path": "ehc1/RESUME_2026-10-28.md"
     },
     {
@@ -8054,7 +8049,7 @@
     },
     {
      "md5_original": "027c7a6d500e38a1bcfeed5dd06f977f",
-     "md5_published": "027c7a6d500e38a1bcfeed5dd06f977f",
+     "md5_published": "3e064919fd944de1fb5aea84b59b32cd",
      "path": "kc1/PILOT_K2.md"
     },
     {
@@ -8089,7 +8084,7 @@
     },
     {
      "md5_original": "474e06b7ae4ff6e911201f74b945b051",
-     "md5_published": "c35cb7fd40575d9ee8b9a544d0f1e5f8",
+     "md5_published": "8b3d7f1f3c0af9ccf208933a59ebf3af",
      "path": "q78/G/memos/G1_K2.md"
     },
     {
@@ -8124,7 +8119,7 @@
     },
     {
      "md5_original": "ebc2d5c092565560339090207e1b432f",
-     "md5_published": "c5561a29aeef02c52a0789c07c0c7222",
+     "md5_published": "603685b3d9c55de9d4baaf97d34f57bc",
      "path": "review_1104/AUDIT.md"
     }
    ],
@@ -8171,7 +8166,7 @@
    "reviews": [
     {
      "md5_original": "ddfbd530c71833b1dc4127c81152b47b",
-     "md5_published": "6e076840540fb2c962c70af3eb23cd86",
+     "md5_published": "a44f0c857ebd08ee96346c8949b1a787",
      "path": "rec1/REVIEW_KERNEL_ROUTE.md"
     },
     {
@@ -8191,17 +8186,17 @@
     },
     {
      "md5_original": "3656bc99bb6f3b32591b74d1cb0209e4",
-     "md5_published": "3311a61a76f4282152311117e7d83fec",
+     "md5_published": "0e13ea6269ef6805a8886044e82f5050",
      "path": "rec1/REVIEW_REC1_PAPER.md"
     },
     {
      "md5_original": "3e920b9374840f341640aa1e0719890d",
-     "md5_published": "ae90daa1623eeb458f242d516ff391e7",
+     "md5_published": "1c42fb2018d88560b7d9171782b8bf45",
      "path": "rec1/REVIEW_REC1_PAPER_DELTA.md"
     },
     {
      "md5_original": "712baaf8000ce3424d3c662194d68daf",
-     "md5_published": "712baaf8000ce3424d3c662194d68daf",
+     "md5_published": "0ffb79e39fb64b31f46983cd204dbf59",
      "path": "rec1/REVIEW_REC1_PAPER_DELTA2.md"
     },
     {
@@ -8231,22 +8226,22 @@
     },
     {
      "md5_original": "84dcce8c47f847152bb5f9decd743a53",
-     "md5_published": "b106809c903d9246169cf92e8e7212d7",
+     "md5_published": "86095d047929a4b00744c6902ee31f02",
      "path": "cn1/REVIEW_F135.md"
     },
     {
      "md5_original": "640271c84e400b821a41d4d135e969a0",
-     "md5_published": "6157bb49edc377fe81673dac6281ef2c",
+     "md5_published": "a5e9288072efe977c5a83e442f381487",
      "path": "cn1/REVIEW_KT5.md"
     },
     {
      "md5_original": "5ca6f24117890ad20b710a30a60d7ff2",
-     "md5_published": "08180d5a9487f018532b429f6436affe",
+     "md5_published": "0e628841bba7205440e545bc54477152",
      "path": "cn1/REVIEW_PLAN_CN1.md"
     },
     {
      "md5_original": "9c8e19a8d5bc54c522ddf080c9a0e3e5",
-     "md5_published": "aba3274037d48b50f0b2062a38e9ee22",
+     "md5_published": "32e5a1b522116ade855cb17135039a41",
      "path": "cn1/REVIEW_REPO.md"
     },
     {
@@ -8256,7 +8251,7 @@
     },
     {
      "md5_original": "e920fc629cb03c45a04afebad43775d5",
-     "md5_published": "8b4b363728232c133633a53237a57917",
+     "md5_published": "85134e223604d3184df7e196e8869ad5",
      "path": "cn1/REVIEW_WB.md"
     },
     {
@@ -8276,17 +8271,17 @@
     },
     {
      "md5_original": "83a80800f25dc6cb19ef50f5a70ed212",
-     "md5_published": "7a876e8eeca75a566a99d2ef6bc933b6",
+     "md5_published": "09aeb0091c78f205072752294fb2b461",
      "path": "elem/REVIEW_ELEM_KT6_E0.md"
     },
     {
      "md5_original": "15e962fe9e75898d00e7184d546c875a",
-     "md5_published": "e8c3a9669d29569ea4abbc278cf6e677",
+     "md5_published": "339a43fd94b388ef352ac43f3eb8f0e1",
      "path": "elem/REVIEW_ELEM_KT6_E3B_FINAL.md"
     },
     {
      "md5_original": "1908a87e0e49e1e5834a391f70a3babb",
-     "md5_published": "cb4d00d3b135dff3e3d83b0345e3882e",
+     "md5_published": "f9b7cc5550d03ccf8b7107c29f5f10bc",
      "path": "elem/REVIEW_ELEM_KT6_REPLAY.md"
     },
     {
@@ -8301,7 +8296,7 @@
     },
     {
      "md5_original": "3ad64678d76517db27c0d143534c3d59",
-     "md5_published": "1db3ef906ede5638ca2495e130abb0c2",
+     "md5_published": "711041c846712202e461c36d3cc53b75",
      "path": "hcn/REVIEW_HCN_CEN.md"
     },
     {
@@ -8316,7 +8311,7 @@
     },
     {
      "md5_original": "e71528592da033293609ed0ad714257b",
-     "md5_published": "69994263c502a2e8fee46a98a20eaed5",
+     "md5_published": "f60d1199c83b18c0ae033ecf36ac19fc",
      "path": "hcn/REVIEW_HCN_KT5_REPLAY.md"
     },
     {
@@ -8331,7 +8326,7 @@
     },
     {
      "md5_original": "c2b08fd5e4ab1867bad6bb6dc310ed89",
-     "md5_published": "d4277ed41ee1e4fce526ac529382d4bf",
+     "md5_published": "6ffde8f59290ec18009058c26d829e3e",
      "path": "ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md"
     },
     {
@@ -8351,7 +8346,7 @@
     },
     {
      "md5_original": "c8fb3cdee28e64a5d29b7e33830089f9",
-     "md5_published": "41116e23aac661d4ac51144f6317ad95",
+     "md5_published": "ce88d99e94ff513bc74f92578222a3de",
      "path": "ehc1/REVIEW_EHC1_V2.md"
     },
     {
@@ -8396,7 +8391,7 @@
     },
     {
      "md5_original": "bbf111f2de7fa317e21e63b7b62285d0",
-     "md5_published": "890ed548b94dfaf781dfc15c7a5e8569",
+     "md5_published": "c47542a3a6d374756eede1a51f27363f",
      "path": "cmp2/REVIEW_CMP2_R0_LOG.md"
     },
     {
@@ -8527,7 +8522,7 @@
    "evidence": [
     {
      "md5_original": "fa715c8d19f6b5f34b78eebbde3d1111",
-     "md5_published": "f5ba8bbb6f7e55575afa340d7a06f0b6",
+     "md5_published": "0f9a16191ebc30343df2f51497fb8e87",
      "path": "pub_lambda_chi/ASSEMBLER_REPORT.md"
     },
     {
@@ -8567,7 +8562,7 @@
     },
     {
      "md5_original": "2010d4f88abb905fcae4e4620b1a592a",
-     "md5_published": "019521a9607472f6c4cde4e043a6cf8a",
+     "md5_published": "2689aa51c0ca024ffc3d64e484607459",
      "path": "contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md"
     }
    ],
@@ -8614,12 +8609,12 @@
     },
     {
      "md5_original": "29c207433583bdd66982796bf3311d16",
-     "md5_published": "81a825121940a47af370d0312b9b2635",
+     "md5_published": "617cb453d7252cef07ae1e05e50cd051",
      "path": "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md"
     },
     {
      "md5_original": "77e170df648884ea72f0eaf1558dbf71",
-     "md5_published": "49cdb57325c8ede0d5e61041128ca78e",
+     "md5_published": "0b37f988114a9096011341a6d30e645a",
      "path": "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM2.md"
     },
     {
@@ -8679,7 +8674,7 @@
     },
     {
      "md5_original": "0ff36cea5147cd34d0bfd88caef1bb19",
-     "md5_published": "6f3edfe02ef1f1d89d6dae9078222b7c",
+     "md5_published": "4a0a6573264661252d726aba097d924c",
      "path": "pub_lambda_chi/REVIEW_PAPER_v2_13_delta.md"
     },
     {
@@ -8784,7 +8779,7 @@
     },
     {
      "md5_original": "69119d62fcb58c01f6e7f75b42765f52",
-     "md5_published": "9a4b8da8c056cb1636648cec742e6bd3",
+     "md5_published": "b1c41dfa72c4ab1821f727355ee6e35f",
      "path": "pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md"
     },
     {
@@ -8794,7 +8789,7 @@
     },
     {
      "md5_original": "d19dc356e54a13435082ef5137b33f20",
-     "md5_published": "0e4461862b771e4e7a8fd626dbbbe04f",
+     "md5_published": "48f820dd5f682d28ddd6232b3e9b2942",
      "path": "pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md"
     },
     {
@@ -8839,7 +8834,7 @@
     },
     {
      "md5_original": "60956a7223b87f05e1ca9ea0bcad74f9",
-     "md5_published": "d501eab29953fc54f71155b37a38437e",
+     "md5_published": "d81853e0e6d9e3a9c06c30648986ba76",
      "path": "contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md"
     },
     {
@@ -9104,7 +9099,7 @@
    "id": "route-C",
    "order": 2,
    "origin": "the Sept-16 roadmap, section 4",
-   "summary": "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero, so the route's distance to RH is a single certified real number. Every upper bound measures how far the known zero-free regions are from RH.",
+   "summary": "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero. Zero-free regions or finite verification give upper bounds on the constant through the heat flow; the converse fails: an upper bound on the constant does not bound the real part of any zero.",
    "title": "Route C: de Bruijn-Newman"
   },
   {

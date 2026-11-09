@@ -37,7 +37,7 @@ sign is supplied by (bounded rank) + (Banaszczyk's lattice bound) + (product for
   to Bost 10.7.1/10.7.4 and Lemma 10.7.2 (Schwarz lemma 10.5.5), pp. 127-128; Prop 8.2.6 and (8.2.9)-(8.2.11) pp. 130-131
   (Hodge-index-shaped L.L <= (alpha^*L.(P,g))^2 / deg N_P for nef and big L, from (8.2.3) + arithmetic Hilbert-Samuel).
 - Record: dq1/Z5/memo.md 2.5, 4.2-4.3 (CITED-RECORD); ff1/B/ingredients.md 3.4 (CITED-RECORD); review_1104/SCOUT.md 1 rank 2
-  (CITED-RECORD); dq1/M1/memo.md 9 and memory project_rr_square_lean (CITED-RECORD): the Lean `hodge_index` abstract axioms
+  (CITED-RECORD); dq1/M1/memo.md 9 and [an internal note] (CITED-RECORD): the Lean `hodge_index` abstract axioms
   (deg, eff, compat, RR index + Serre, h1 >= 0) + degree bound h0 <= beta(deg), and `countermodel` without the degree bound.
 - Faltings, Calculus on arithmetic surfaces (1984): NOT available (not indexed); its proof route for Hodge index is FROM MEMORY
   only (section 9).
@@ -238,7 +238,7 @@ Proof: (T2)+(T1) give (G_n); (T3)+Lemma 6.1 give (Q_n); (T4) and the product for
 Remarks. (a) (T1)'s h^1_n >= 0 is free when h^1 is DEFINED by Serre duality as a sum of theta invariants of duals plus
 torsion orders (He Def 2.5): then positivity is Bost Prop 2.3.1. (b) The only sign input is the product formula in (T4).
 (c) (T3) is where a genuine surface uses "deg M_K = 0 on a proper fibre"; without it the theorem is false in general (ample M:
-rank growth, Bost Thm 10.3.2), matching the record's Lean `countermodel` (project_rr_square_lean: without the degree bound
+rank growth, Bost Thm 10.3.2), matching the record's Lean `countermodel` ([an internal note]: without the degree bound
 h^0 <= beta(deg) there is a Hodge-violating model). Lemma 6.1 at bounded rank IS the degree bound of that Lean statement in
 theta form: h^0_theta <= C_r + r log^+(1/lambda_1), and for rank-1 bundles Bost Prop 2.7.3 gives h^0_theta <= 1 + deg^+.
 (e) BC form of the hypotheses (Lemma 4.1): (T3)+(T4) may be replaced by (T4') for each n and each F in {E_n, E'_n} an
@@ -304,7 +304,7 @@ no Zariski lemma and no ample class (Theorem T, section 5; PROVED here, unaudite
 of the M3 template is therefore NOT a separate sign source to be found for the square: it is the product formula on Q, which
 the square already has on its diagonal (Bost's filter, ff1/B 3.4). What the square lacks is upstream of the sign: integral
 section LATTICES (W1) of BOUNDED RANK on the degree-0 classes (W2), and the RR identity (W3) with M1's pairing as its quadratic
-term. The record's Lean `hodge_index` axiom set (project_rr_square_lean: RR + Serre + h^1 >= 0 + degree bound => Hodge index;
+term. The record's Lean `hodge_index` axiom set ([an internal note]: RR + Serre + h^1 >= 0 + degree bound => Hodge index;
 `countermodel` without the degree bound) is the same mechanism in abstract form, and Lemma 6.1 identifies its "degree bound"
 with Bost's h^0_theta <= C_r + r log^+(1/lambda_1) at bounded rank. Proposed edit to Z5 4.2 (not made; see PROPOSED_EDITS.md
 in this directory): replace "the sign is imported from Neron-Tate positivity and the special fibres; the mechanism does not

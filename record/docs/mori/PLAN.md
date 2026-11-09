@@ -32,7 +32,7 @@ more tuning".
 | Liu's Lean (commit 7d10420) | `[local path]`, `CombinedPaperVerification.lean`, `V2Conditional.lean`, `analytic_high_v2/{V2MomentCertificate,V2TerminalCertificate,V2CentralExponent,V2AdaptiveExponent}.lean`, `moment_adapters/DetectorPlain{MomentParameters,Capacity}.lean` |
 | OpenAI's Lean (openai/math @ adc7f124) | built workspace `telperion/examples/liu_dbn_bridge/work/oai/OAI/NumberTheory/DirichletL/{Energy,Moments,Hecke,PrimeRows}/`, `Endpoint.lean` (READ ONLY) |
 | OpenAI's TeX (30 Sep 2026) | `[local path]` (16,677 lines; `lem:plain` l. 12531, the `M/21`/`M/20` step l. 12946-12978) |
-| Arda main | `telperion/examples/liu_dbn_bridge/` (README, `lean/*.lean`, `LIU_PIN`, `liu_materialize.sh`), nodes `RH_zeta_zero_free_liu.toml`, `RH_dbn_real_zeros_of_liu_unconditional.toml`, `RH_dbn_real_zeros_ge_2811857.toml`, docs `LIU_DBN_BRIDGE_2026-10-11.md`, `SEXTIC_BOTTLENECK_2026-10-11.md`, memory `project_liu_qrh_improvement.md` |
+| Arda main | `telperion/examples/liu_dbn_bridge/` (README, `lean/*.lean`, `LIU_PIN`, `liu_materialize.sh`), nodes `RH_zeta_zero_free_liu.toml`, `RH_dbn_real_zeros_of_liu_unconditional.toml`, `RH_dbn_real_zeros_ge_2811857.toml`, docs `LIU_DBN_BRIDGE_2026-10-11.md`, `SEXTIC_BOTTLENECK_2026-10-11.md`, [an internal note] |
 
 **Toolchain correction.** The brief expected a v4.32.0 Mathlib pin. The Liu island is **Lean v4.34.1 /
 Mathlib d13f23b** (OpenAI's and Liu's pin; `LIU_PIN`, `lakefile-stanza.lean`). Every module here must
@@ -52,7 +52,7 @@ which belongs to another session's worktree. It is used READ-ONLY:
 - Never edit `W/lakefile.lean` (it would reconfigure the workspace and write `.lake/config`).
 - Never `cp` new `.lean` files into `W`.
 - Never run `liu_materialize.sh` with HERE = `[Arda checkout]` (line 51 does `rm -rf "$WORK"`).
-- Nothing is written under `[Arda checkout]` or `[Arda checkout]`. New modules live in `.../lean/`
+- Nothing is written under `[Arda checkout]` or `[the shared Arda checkout]`. New modules live in `.../lean/`
   and are picked up by the island's own recipe (line 151) and the appended `ArdaMori` stanza in
   `lean/lakefile-stanza.lean` (the island's stanza file, not the workspace lakefile).
 - Disk: 138 GB free; stop below 40 GB. No new Mathlib download; no second 20 GB workspace this round.

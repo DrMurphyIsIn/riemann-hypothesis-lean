@@ -102,7 +102,7 @@ challenge (sorry), ELEM.Main, ELEMNegControls.FakeBound, and the two Tamper file
 - **The rule for the run of record.** Never import ELEM.Main together with the challenge or a control. Also add the F7 control
   below, so that the duplicate check is itself exercised.
 
-**T2 (low).** packagesDir is the shared [local path] replay tools] tree, and the Mathlib .oleans are pre-built. bb's own kernel replay covered
+**T2 (low).** packagesDir is the shared [local path] tree, and the Mathlib .oleans are pre-built. bb's own kernel replay covered
 the 521 project constants. Comparator's export and nanoda plus Lean-kernel replay re-check the full exported closure, Mathlib
 included, so the run of record closes this. State the shared-tree caveat, as for KT-5.
 

@@ -1005,7 +1005,7 @@ block, and HARNESS_MANIFEST.json's md5 there is the value a counted run must be 
   - The identical-duplicate counts were frozen from dry2 into specs_frozen3, and all 29 dry2 results pass against it.
 - **Incident, 2026-10-24 (recorded; reviewed by bb in Add.4).** The first G3 attempt used `lake build --no-build`. Run
   as root under `env -i`, git refused the user-owned package repositories ("dubious ownership"), and lake treated
-  that as a URL change: it deleted and re-cloned all 42 shared packages in [local path] replay tools]/.lake/packages.
+  that as a URL change: it deleted and re-cloned all 42 shared packages in [local path]
   - The packages were restored, with the user's approval, from an APFS clone copy of
     [local path]. bb verified the restore independently in Add.4: the revisions, the
     23 patches byte-identical to upstream, the toolchain, and byte-identical recompiles.
@@ -1255,7 +1255,7 @@ Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
   - **dry3** (frozen, counted-mode configuration) passed end to end: 28/28 roots and INSTANCES, KT AUDIT PASS.
 - **The lake-free Comparator (5(e); bb REVIEW_COMPARATOR_LAKEFREE.md and Add.1, the user's word "Yes, after bb
   passes").**
-  - [local path] tools]/comparator-nolake is a plain-cp root-owned copy of v4.34.0 with its own .lake/packages. It has ONE
+  - [local path] is a plain-cp root-owned copy of v4.34.0 with its own .lake/packages. It has ONE
     patched hunk, in safeLakeBuild: it refuses unless the prebuilt olean exists.
   - `git diff v4.34.0` = that hunk plus the toolchain bump.
   - Built once in the copy (49 s, no delete or clone lines; the shared packages untouched). Binary md5
@@ -1331,7 +1331,7 @@ Comparator of item 5(e). This block supersedes version 3.2 wherever they differ.
 | verify_inputs_pre_cmp.py | `88468b011688ee5eb39fa44138d072e5` |
 | verify_controls_pre_v8.py | `b5ac99a266347b12e73e944f64b9490c` |
 | pin_specs_pre_inst.py | `5b9ff1379504baaa354d4c5933aa473a` |
-| [local path] tools]/comparator-nolake/.lake/build/bin/comparator | `2da1112fb2c112fcff9ab5adbc4b7a3a` |
+| [local path] | `2da1112fb2c112fcff9ab5adbc4b7a3a` |
 | ehc1/lean/BoundariesOfClass/Main.lean | `f111c2d8fb65797fa5f539e2f59bef77` |
 | ehc1/lean/.lake/build/lib/lean/BoundariesOfClass/Main.olean | `2f7093b23a57282a7fcdb3597e6715d4` |
 | ehc1/phase2b/scratch/types_Challenge.out | `fb068cda5ba96360943bcb2bce55baff` |
@@ -1520,11 +1520,10 @@ New:
   commit trailers are Co-Authored-By only. The licence is Apache-2.0.
 - **Attribution in the internal REPORT.** The d^{3/8} bound is credited to LemmaLab (Tao-thread comment 698484) as
   prior and primary. The lead's Theorem A is recorded as an independent derivation. The per-class minimum route is
-  recorded as BEST.md's (ehc1-best-o), and the comparison with comment 698561 (posted anonymously; the linked Zenodo
-  record names M. Jaswal) as in BEST.md §1. The public files credit OpenAI, LemmaLab and Chowla–Selberg.
+  recorded as BEST.md's (ehc1-best-o), and the comparison with comment 698561 and the Zenodo record it links as in BEST.md §1. The public files credit OpenAI, LemmaLab and Chowla–Selberg.
 - **Trust-base sentence (K10).** The REPORT names the patched third-party modules in the closure, with their patch md5s
   (computed here with `md5 -q`):
-  - PrimeNumberTheoremAnd: patch [local path] replay tools]/patches/PrimeNumberTheoremAnd-lean4341.patch,
+  - PrimeNumberTheoremAnd: patch [local path]
     md5 `2c0006d38407269b5978eda656db89ec`. The checkout is at c39a7511, and `git diff HEAD` has md5
     2f584140ec89a48b61f8b6bbdd7d9939 plus 47 files created by the patch.
   - rellich-kondrachov: patch md5 `f76118531c08035aa160c05bd9ed2567`, at 70f85d4c. Here `git diff HEAD` has the same md5.

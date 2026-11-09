@@ -117,7 +117,7 @@ The template of FORMAT §2 is what gen_blocks writes (checked on A_00000 and B1_
 
 - **The gap.** Item 4 ("accepted by nanoda") does not require the export-size check and the planted-digit must-reject.
 - **Why it matters.** The pinned nanoda prints nothing on success, and an empty or truncated export also exits 0. Memory
-  reference_kernel_empty_export_vacuous records this, and example/README step 4 says so itself.
+  [an internal note] records this, and example/README step 4 says so itself.
 - **Fix.** Add to item 4: "with the export's byte size recorded, and nanoda re-run on a copy with one digit of one block's E
   changed, which must exit non-zero". Then the range's negative control covers both kernels, not only the Lean build.
 

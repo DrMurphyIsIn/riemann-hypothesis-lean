@@ -39,7 +39,7 @@ primes-only model comes, never as an input to the model.
 ## Known obstructions, faced up front
 
 - Partial sums of ζ have zeros with Re s > 1 for large N (Montgomery, FROM MEMORY): the naive truncation is probably not Lee–Yang.
-- LY-1 (memory project_ly1_lee_yang_torus): the Lee–Yang torus is twist-invariant, so it cannot tell ζ from L(s, χ). Acceptable for
+- LY-1 ([an internal note]): the Lee–Yang torus is twist-invariant, so it cannot tell ζ from L(s, χ). Acceptable for
   GRH under item 6's Siegel routing, but the Euler-product step must be the product structure, not the torus.
 - WALL-6 (four NOs on quasicrystal / moiré routes; wall6/): any mechanism must say what it adds beyond those.
 - The positions filter: interior-point counts are counts; the sign must come from the Lee–Yang step, not from the genus.

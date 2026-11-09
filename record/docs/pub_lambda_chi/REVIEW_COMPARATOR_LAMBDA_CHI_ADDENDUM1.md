@@ -168,7 +168,7 @@ solution export byte for byte. The full logs will go in `logs/comparator_sandbox
 
 ## 6. For logs/comparator_sandboxed/
 
-Archive the normalized copies (`$SCRATCH` for `[scratch directory] UUID>/scratch directory`). bb made them at
+Archive the normalized copies (`$SCRATCH` for `[scratch directory]`). bb made them at
 [auditor's tree]/review_cn1/p1p6/lcc_logs/normalized/ (MD5SUMS.txt). List both md5s, since the paper cites the raw ones.
 
 | Log | Raw md5 | Normalized md5 |

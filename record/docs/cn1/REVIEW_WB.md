@@ -98,7 +98,7 @@ bb's bb_wb_instances.py (687d5b13) parses every `theorem w_m : IsWitness m p y` 
   review_cn1/WB/build/. bb then ran `lake build CN1.Finite.Bridge` under leanlock.
 - **The result** is "Build completed successfully (8934 jobs)", EXIT 0. All 11 CN1 modules were compiled fresh in bb's copy:
   Params, Elementary, Converse, SplitPrime, Chunk1–4, Witnesses, Bridge and Foundations.Basic.
-- **Nothing in [local path] replay tools] was written.** There are no newer .olean or .trace files and no root-owned files.
+- **Nothing in [local path] was written.** There are no newer .olean or .trace files and no root-owned files.
 - **The source scan is clean.** Finite/ and Foundations/Basic.lean contain no sorry, native_decide, axiom, admit, implemented_by,
   unsafe, opaque or extern.
 - **bb's own `#print axioms`** (bb_axioms.log) shows `propext, Classical.choice, Quot.sound` for `not_form_eq_prime`,

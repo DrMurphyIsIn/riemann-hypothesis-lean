@@ -46,7 +46,7 @@
 
 1. **Name the commit we replayed.** The 10-07 replay that accepted
    `OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re` (Lean kernel and nanoda) was of **openai/math @ adc7f124**,
-   **not sandboxed** (memory reference_openai_math_qrh :17, :37). The bib's OpenAIRepo commit **3014888** is Kimura's. State the
+   **not sandboxed** ([an internal note] :17, :37). The bib's OpenAIRepo commit **3014888** is Kimura's. State the
    replayed commit in §4, or in a second bib note, so that "we have kernel-checked it" is reproducible.
 2. **Keep the adopted label's caveat.** The five-checker run (REVIEW_GAUSS_SIGN_AND_OAI 60956a72, B.6; export ae0c51bd) was
    **leanchecker-paranoid, leanchecker, nanoda, con-leche and con-ron**: 5/5 accept, and 5/5 reject the control. The label adopted

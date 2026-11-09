@@ -6,5 +6,5 @@
   or mark them unused before the KT (3) audit, so that the reviewed surface is the used one.
 - KT (1a) / K-a: the axiom check must be closure-based, cross-checked against collectAxioms, with no re-declaring module in the
   audit environment (see the memory note on #print axioms caching).
-- Caveat for the replay: packagesDir is the shared [local path] replay tools] tree, so the dependency .oleans are shared (as for KT-5).
+- Caveat for the replay: packagesDir is the shared [local path] tree, so the dependency .oleans are shared (as for KT-5).
 - Controls: DropSquarefree and Nine167 (statement side); No31 and 167 (E5, already rejected); the postulated-axiom bound.

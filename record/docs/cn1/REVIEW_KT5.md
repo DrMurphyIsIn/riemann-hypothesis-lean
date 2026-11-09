@@ -45,14 +45,14 @@ the workspace. `logs/tree_after.txt` is empty: nothing changed.
 ## 2. Tooling and independence (the caveats, stated exactly)
 
 - **Shared binaries.** The Comparator binary (57b65af9) and lean4export (b8b81a76) are the agent's binaries, byte-identical
-  copies ([local path] replay tools]). So the export step is not independent of the agent's.
+  copies ([local path]). So the export step is not independent of the agent's.
 - **bb's nanoda.** nanoda is bb's own build ([local path], 0541475b; the agent's is f6268f7a). Its independence is of build, not
   of implementation.
 - **Not sandboxed.** landrun is a pass-through shim on macOS, so the runs are local and NOT sandboxed.
 - **Same machine** as the agent's runs.
-- **Shared dependency tree.** The workspace is a path dependency on [local path] replay tools] and shares its `packagesDir`. So the Mathlib,
+- **Shared dependency tree.** The workspace is a path dependency on [local path] and shares its `packagesDir`. So the Mathlib,
   OAI, PNT+ and RK `.olean` files and package trees are the ones the agent's runs used. bb verified that tree independently:
-  - **OAI.** [local path] replay tools]/OAI equals openai/math adc7f124 `lean/OAI`: 121,734 files, tree hash 96ad5995 (manifest v2:58–61).
+  - **OAI.** [local path] equals openai/math adc7f124 `lean/OAI`: 121,734 files, tree hash 96ad5995 (manifest v2:58–61).
   - **The 23 patched packages.** bb rebuilt each one from scratch, as `git archive` at the pinned commit plus `git apply` of
     OpenAI's `*-lean4341.patch`, and diffed it against the installed tree. The records are kept in KT5/patch_check/.
     - **22 packages:** empty diffs.

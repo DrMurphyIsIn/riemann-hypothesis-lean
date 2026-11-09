@@ -10,5 +10,5 @@ control missing over Spec ℤ.
      beyond the number-field ceiling analogue.
 Failing control: a counterfeit "zeta" with the same functional equation and point counts perturbed so a reciprocal root leaves the
 circle |u| = q^{−1/2} (no curve) must be refused at the step that uses Weil's RH.
-Note: Lean is NOT in scope (the Weil island is deferred); Axiom's Weil formalisation (reference_axiom_weil_lean in memory) may be
+Note: Lean is NOT in scope (the Weil island is deferred); Axiom's Weil formalisation ([an internal note] in memory) may be
 CITED as a source for the statement only.

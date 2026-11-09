@@ -14,7 +14,7 @@ source text read this session, line or page given) / CITED-SECOND / CITED-ABS / 
 
 Read first: PLAN.md; CORE.md v2026-10-15.11; ff1/gates/gate0.md; ff1/A/anatomy.md (rev 2), ff1/B/ingredients.md (rev 4),
 ff1/E/lemma_z.md (rev 3); wall6/gates/gate0.md, wall6/Q1/dictionary.md (§§2.3, 3.1, 5), wall6/Q2/literature.md (§§3, 4, 7,
-8); ly1/gates/gate0.md, ly1/A/map.md (§9–10), ly1/B/torus.md (§§0–3); memory project_ly1_lee_yang_torus. Sources: Kurasov–
+8); ly1/gates/gate0.md, ly1/A/map.md (§9–10), ly1/B/torus.md (§§0–3); [an internal note]. Sources: Kurasov–
 Sarnak 2004.05678 (wall6/Q2/refs, full text); Olevskii–Ulanovskii 2009.12810 (full text); Alon–Cohen–Vinzant 2303.03201
 (§1, Lemma 2.4); Borcea–Brändén 0809.3087 (Introduction, §8, Thm 7.1 statement); Borger 0906.3146 (§§1–3, 6; ff1/B/out/txt);
 Gonek–Hughes–Keating math/0511182 (fetched; Thm 1, Thm 2, pp. 2–4); Montgomery 1983 via Gonek–Ledoan 0807.0019 Thm 1

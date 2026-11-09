@@ -27,7 +27,7 @@ Plus "instant de-crystallisation": for t > 0, H_t is in no Gonçalves pair.
 - **F12, prior coverage:** check the earlier rounds and say what is new relative to them:
   - FF-1 (function field, ff1);
   - WALL-6 Q2 (BRS, the Vedana strip; wall6/Q2/literature.md);
-  - the G programme (Epstein ladder; memory project_g_programme_closed.md);
+  - the G programme (Epstein ladder; [an internal note]);
   - QC-1 (toric);
   - WALL-1 (DMV Beurling systems are multiplicative but lack additive ℕ).
 

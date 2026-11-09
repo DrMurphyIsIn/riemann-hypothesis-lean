@@ -77,7 +77,7 @@ sandbox_t1.sb (md5 92db0082f638989d0aec408a52c72dba), logs/, out/.
 
 Toolchain and binaries, all V0b's (verify.md section 3; sha256 in logs/battery_driver.log): Lean v4.35.0-rc2
 (commit 11acb17e), Comparator tag v4.35.0-rc2 at lv1/V0/build/comparator (binary sha256
-39bf35f5...febe59), lean4export 3898472f...49b9f8, nanoda 3a240721 ([local path] tools]/nanoda/target/release/nanoda_bin,
+39bf35f5...febe59), lean4export 3898472f...49b9f8, nanoda 3a240721 ([local path]
 sha256 c6796ae8...). Mathlib 065356127b1d oleans from V0b's cache (packagesDir = ../../V0/build/repo/lean/.lake/packages).
 
 Sandbox profile sandbox_t1.sb (sandbox-exec; V0b's v2 profile with the two writable roots renamed):
@@ -289,7 +289,7 @@ rejection for another reason (none expected; a BUILD_FAIL would invalidate that 
   carries the other body and the first compared name is rejected.
 - Not tested here: a mutant that elaborates to the SAME Expr through different source text (e.g. dropping the
   `(… : ℝ)` ascription) would be ACCEPTED by design, and a solution with a different instance path would be rejected
-  although correct (reference_comparator_instance_path); neither was in the brief's list.
+  although correct ([an internal note]); neither was in the brief's list.
 
 ### 2.5 Every mutant: diff and verdict line
 

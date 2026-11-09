@@ -104,8 +104,8 @@ Tools:
 |---|---|
 | Comparator | leanprover/comparator tag `v4.35.0-rc3` = `fd5d5bcf14177b187f66d4502071268d877887c3` (lean-toolchain v4.35.0-rc3, exact match); binary sha256 `8fd772b7…b0f462` |
 | lean4export | `66f1fb4bc256072069767fce52d39480e4524869` (Comparator's manifest pin; only toolchain bumps since v4.34's `076e8e5`, so the export format is unchanged); binary sha256 `41b108cb…36e8a1` |
-| nanoda | reused `[local path] tools]/nanoda/target/release/nanoda_bin` (ammkrn/nanoda_lib `3a2407216ee84a75f9e1aead6803d0578be06ae7`); sha256 `c6796ae8…2df6f1`; handled the rc3 export with no rebuild |
-| landrun | `[local path] tools]/bin/landrun` pass-through shim that preserves `--` (sha256 `29e8b3de…2941af`). **Unsandboxed.** |
+| nanoda | reused `[local path]` (ammkrn/nanoda_lib `3a2407216ee84a75f9e1aead6803d0578be06ae7`); sha256 `c6796ae8…2df6f1`; handled the rc3 export with no rebuild |
+| landrun | `[local path]` pass-through shim that preserves `--` (sha256 `29e8b3de…2941af`). **Unsandboxed.** |
 
 Config (`axiom-dzf/comparator_nanoda.json`, sha256 `706bb4b3…81aaf8`): the repo's `comparator.json` (same module names, theorem `DedekindZetaZeroFree.main`, permitted axioms `propext`, `Quot.sound`, `Classical.choice`) plus `"enable_nanoda": true`.
 Invocation: `COMPARATOR_LANDRUN=… COMPARATOR_LEAN4EXPORT=… COMPARATOR_NANODA=… ARDA_LEAN_SLOTS=1 leanlock.sh lake env comparator comparator_nanoda.json`, run inside the project.

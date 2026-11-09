@@ -11,7 +11,7 @@ h78/b_h78.py. No team file other than this one was written.
   and among what remains to formalize, "re-derived by hand but … not formalized". The MJ16-alone point carries Jaswal's
   attribution ("as Jaswal notes"), and range (1) is correctly cast as our independent computation.
 - **R3(1) ✓.** The paper states "replayed from openai/math at commit adc7f124 through Comparator (run unsandboxed) and accepted
-  by Lean's kernel and by nanoda on 7 October 2026". That matches the record (reference_openai_math_qrh :17, :37).
+  by Lean's kernel and by nanoda on 7 October 2026". That matches the record ([an internal note] :17, :37).
 - **R3(2) ✓.** The five checkers are named. "Three lineages" is dropped. "Again not sandboxed, and lean4lean could not be used"
   matches the adopted label. The pub_lambda_chi release records carry the five-checker material, so citing MurphyLchi for it
   is reasonable.

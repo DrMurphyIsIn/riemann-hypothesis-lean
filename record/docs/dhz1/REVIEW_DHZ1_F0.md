@@ -3,7 +3,7 @@
 2026-11-02. **AI review by bb, NOT an operator read-back.**
 - I read F0_STATEMENTS.lean, F0_NOTES.md and P0_F0_REPORT.md to EOF and hand-checked every statement.
 - **I independently re-typechecked the statement file:** a scratch directory copy (dhzf0/), plain `lean` v4.34.1 through
-  `ARDA_LEAN_SLOTS=1 leanlock.sh`, LEAN_PATH = [local path] replay tools] root and package builds, **no lake, no olean written**.
+  `ARDA_LEAN_SLOTS=1 leanlock.sh`, LEAN_PATH = [local path] root and package builds, **no lake, no olean written**.
 - I checked z₀ and the boxes in mpmath.
 - No team file other than this one was written.
 

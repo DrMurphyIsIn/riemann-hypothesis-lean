@@ -34,7 +34,7 @@ order = 1
 [[family]]
 id = "route-C"
 title = "Route C: de Bruijn-Newman"
-summary = "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero, so the route's distance to RH is a single certified real number. Every upper bound measures how far the known zero-free regions are from RH."
+summary = "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero. Zero-free regions or finite verification give upper bounds on the constant through the heat flow; the converse fails: an upper bound on the constant does not bound the real part of any zero."
 origin = "the Sept-16 roadmap, section 4"
 order = 2
 

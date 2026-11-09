@@ -25,7 +25,7 @@
 - **The name-level diff** (decl_names.py a3326c96) is +4 / −0: the 124,635 are a subset of the 124,639. The extra four are
   `Nat.lor`, `Nat.xor`, `String.mk` and `String.mk._proof_1`. They come from Comparator's primitive targets and lie
   outside the theorem's closure; if they were inside it, the 8-target export would contain them.
-- **Both exports come from the same local environment** (`[local path] replay tools]`, the chain at the audited md5s), so a declaration
+- **Both exports come from the same local environment** (`[local path]`, the chain at the audited md5s), so a declaration
   with the same name has the same content in both.
 
 **Precise statement:**

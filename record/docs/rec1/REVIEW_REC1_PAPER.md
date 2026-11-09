@@ -5,7 +5,7 @@
 - I checked against the record: REVIEW_REC1_R1CHECK a9d68aa7, REVIEW_REC1_A2 bde08405, KT_REC1_v2 6eaae52f, R2_HECKE
   d2665af5, RANGE2_MJ16 25048c19, PLAN, STATEMENTS, r1check/R1CHECK_REPORT, p1/certify_p27.out.
 - I checked against the sources on disk: Kimura arXiv:2610.21511v2 text (4063498011…) and Jaswal's text (3d6cb3e8…).
-- I checked Tao's challenge against memory reference_tao_siegel_challenge, recorded on 10-20 from the blog.
+- I checked Tao's challenge against [an internal note], recorded on 10-20 from the blog.
 - No team file other than this one was written. Nothing leaves the team without the user's word.
 
 **Object.** paper/paper.tex **52efd52cccf1af324477f504cb82db46**, refs.bib 8f6c1ecc, paper.pdf e7368dd6.
@@ -66,7 +66,7 @@ against the published data", is fine.)
 - **(K) also follows from OpenAI's half-plane Re s > 7/8,** as Jaswal notes. If β > 7/8 is excluded, then
   (1 − β) log q ≥ (log q)/8 ≫ 1193/200000 for log q ≥ 35.0131.
 - **The team has kernel-replayed that formalization with two kernels.** `OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re`
-  was replayed with both kernels on 2026-10-07 ([local path] replay tools]/REPLAY_REPORT.md), and that replay is already cited publicly via
+  was replayed with both kernels on 2026-10-07 ([local path]), and that replay is already cited publicly via
   the QRH / Λ ≤ 9/32 release.
 - **So the footing (K) rests on a kernel-checked statement we replayed ourselves.** The 7/8 proof is unrefereed, and its
   statement fidelity was checked at replay. Whether to say this, and how, is the **user's** call. As it stands, "We have not
@@ -104,7 +104,7 @@ PARI and Tao are all credited, and the acknowledgment is generous and precise �
 2. **OpenAI:** use Kimura's entries. [Ope26d] is "Uniform exclusion of Landau–Siegel zeros", OpenAI Math Release preprint,
    github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf. [Ope26a] is
    "OpenAI math: model-generated manuscripts and Lean formalizations", github.com/openai/math, commit 3014888. Verify both at
-   the repo. The local [local path] replay tools] has no preprints/ folder.
+   the repo. The local [local path] has no preprints/ folder.
 3. **Watkins:** Math. Comp. 73 (2004), no. 246, 907–938. This matches Kimura's [Wat04]; verify at source.
 4. **MJ16:** add Math. Comp. **85 (2016), no. 300, 1983–2009** (per Kimura's [MJ16]; verify).
 5. **Kimura arXiv:2610.21511v2:** the v2 date. **Jaswal:** Zenodo 23547020 (v5) and 23251366 (data). **PARI:** 2.17.4.

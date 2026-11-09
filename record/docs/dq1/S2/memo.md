@@ -1,7 +1,7 @@
 # DQ-1 dive 2, direction S2: additive-ℕ quasicrystals, modularity and the two heat flows (memo, 2026-10-31)
 
 Agent S2. Inputs read: RESEARCH_DIVE_2.md, SYNTHESIS.md, RESEARCH_DIVE.md, wall6/Q2/literature.md (§5e, §6–§9),
-memory project_g_programme_closed, [local path] (§§1, theta, debruijn), KT_INDEX.md (KT17).
+[an internal note], [local path] (§§1, theta, debruijn), KT_INDEX.md (KT17).
 conjecture1_proved = False. Nothing below is progress on RH. Every claim is UNREVIEWED by bb.
 
 **Verdict: DEAD as an RH route.**
@@ -974,7 +974,7 @@ This is an empirical first-order statement, not an identity.
 - **Status:** the prediction is DERIVED (heuristic, from the heat proxy) and untested. A proof of Λ_K ≥ 0 would need a
   Rodgers–Tao mechanism for this flow, and there is no PDE for it, so nothing can be imported.
 
-**The de Bruijn converse trap, against CE-1 Erratum 1 (memory feedback_dbn_converse_direction: Λ ≤ x does not bound β).**
+**The de Bruijn converse trap, against CE-1 Erratum 1 ([an internal note]: Λ ≤ x does not bound β).**
 - **SAFE:**
   - (i) If ζ has an off-line zero ρ₀ = β₀ + iγ₀, then by Hurwitz Z_{s₀} has an off-line zero near ρ₀ for all
     |s₀| < s*(ρ₀). So "Z_{s₀} real-rooted for some sequence s₀ → 0 (from either side)" ⇒ RH. Equivalently,

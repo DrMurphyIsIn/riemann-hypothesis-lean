@@ -2,7 +2,7 @@
 
 AI review by bb, NOT an operator read-back. Written 2026-10-22, after V's run of record (chain 11:50:23 to 12:38:45 EDT).
 conjecture1_proved = False. This is not RH work. Nothing has been pushed, posted or committed by bb. hcn,
-[local path] replay tools] and cn1 were read only.
+[local path] and cn1 were read only.
 
 **Verdict: KT-HCN (5), the replay part: PASS.** In bb's own workspace, Comparator accepts the frozen artefact of record
 (manifest 1c1156d3), and so does bb's own nanoda:
@@ -73,15 +73,15 @@ With bb's earlier reviews, item (5) is now complete:
   - **0 OAI or other package modules were rebuilt.**
   - **Determinism.** bb's `.lake/build/lib/lean/HCN/Main.olean` has md5 `cacb2862445996451c9592d114e07570`
     (logs/olean_md5.txt). That is byte-identical to V's olean of record and to the one bb reviewed.
-- **Dependencies, unchanged from the lakefile.** OAI comes from the path [local path] replay tools], using its .oleans, and Mathlib
-  d13f23b and the other packages come from the SHARED packagesDir [local path] replay tools]/.lake/packages. None was rebuilt.
+- **Dependencies, unchanged from the lakefile.** OAI comes from the path [local path] using its .oleans, and Mathlib
+  d13f23b and the other packages come from the SHARED packagesDir [local path] None was rebuilt.
   Comparator's export re-checks every exported closure constant with both kernels, OAI's 26,740 and Mathlib's included.
 - **Tools.**
 
   | tool | md5 | V used |
   |---|---|---|
-  | comparator ([local path] replay tools]) | `57b65af925cc7119b47a5622ff66fe3e` | the same bytes, from [local path] tools] |
-  | lean4export ([local path] replay tools]) | `b8b81a76f7622ddc89d0c55ebe1382cc` | the same bytes |
+  | comparator ([local path]) | `57b65af925cc7119b47a5622ff66fe3e` | the same bytes, from [local path] |
+  | lean4export ([local path]) | `b8b81a76f7622ddc89d0c55ebe1382cc` | the same bytes |
   | nanoda_bin ([local path], commit 3a240721, clean worktree) | `0541475bc3f1fee820ca1ba0607db8cb` | `f6268f7a`: a DIFFERENT build |
   | landrun ([local path] pass-through shim) | `8dcbbe46ece465bf5461e715c4d4a666` | `e9a9f8e2` |
 
@@ -178,7 +178,7 @@ nanoda and by the Lean kernel. It is not a reading of what the .oleans claim.
    (v4.34.1), so the "Lean default kernel" half of this replay is not independent of V's.
    - The independent kernel is nanoda: a separate implementation, and a separate build (0541475b vs f6268f7a).
    - The independent build covers the project .oleans.
-3. **Shared dependencies.** OAI's .oleans ([local path] replay tools], an unversioned local path; T3) and the packages in the shared
+3. **Shared dependencies.** OAI's .oleans ([local path] an unversioned local path; T3) and the packages in the shared
    packagesDir were not rebuilt. That includes the two patched closure packages PrimeNumberTheoremAnd (c39a7511, patch
    2c0006d3) and rellich-kondrachov (70f85d4c, patch f7611853). Their exported constants are re-checked by both kernels
    through Comparator's export. The two-kernel control shows that a false type in an imported .olean would not pass. The

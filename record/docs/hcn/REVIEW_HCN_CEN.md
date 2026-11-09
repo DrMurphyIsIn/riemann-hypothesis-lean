@@ -58,7 +58,7 @@ HCN:
 **Cross-environment check (bb).** Two files dump the stored types with binder names erased and instances explicit: one in a
 challenge-only environment, one in an HCN.Main-only environment. The dumps are byte-identical: dump_c.txt = dump_s.txt =
 `170e24a9e399a2744228d65d68856f49`, recomputed by bb. So there is no instance-path drift, which matters because Comparator
-compares with `Expr ==` (reference_comparator_instance_path).
+compares with `Expr ==` ([an internal note]).
 
 The statement types use 51 and 49 constants, all from Mathlib or Init. No HCN, CN1 or OAI constant appears in either
 statement.
@@ -180,7 +180,7 @@ theorems, which contains every N theorem they use, and Gate.lean covers the stat
 | L1 | low | `one_eighth_le_cst` (Mono.lean:84) proves 1/8 ≤ π√D/(2a′). Its docstring's c′ ≥ 3π/4 is true but not what is formalised; `bg_core_mono` consumes only 1/8. | Write-ups: the formal side condition is c(a′) ≥ 1/8. |
 | A6 / T2 | low | Two patched packages are in the closure: PrimeNumberTheoremAnd (375 constants: Wiener, Sobolev, SmoothExistence, Fourier) and rellich-kondrachov (191). Both enter through OAI's 7/8 development. In those packages, the set of changed files equals the patch file list exactly (55 = 55 and 15 = 15). The hunks in the 19 closure files add no sorry, axiom, native_decide, unsafe or extern; the PNT Wiener patch deletes 2,716 lines, two `by sorry` lemmas among them. | The trust statement names the patched packages, as for CN-1. The two-kernel replay of record re-checks their exported closure. |
 | T1 | low | The vendored CN1 (45 files) is byte-equal to cn1/lean (H0/copy_md5s.txt), NOT md5-equal to public tenth-discriminant v1.0.0/v1.0.1. The public copies had internal labels removed from comments. With comments stripped (strings respected, indentation preserved), all 45 files are code-identical (cn1_vs_tenth_codeonly.txt 83df47bb). | Any write-up says "code-identical to tenth-discriminant v1.0.0 (comment-only differences)", never "md5-identical". |
-| T3 | low | OAI comes from the unversioned local path [local path] replay tools]. Against [local path] (openai/math adc7f124, clean), `diff -rq` shows only four replay-only additions, none in a lean_lib. OAI's lakefile runs a config-time `run_cmd` and a `post_update` that git-apply the 23 patches into the shared packagesDir. That is build-system code, not proof trust base, and a no-op here because the patches are already applied. | A reproduction states this setup, or uses the public git pin plus scripts/apply_oai_patches.sh. |
+| T3 | low | OAI comes from the unversioned local path [local path] Against [local path] (openai/math adc7f124, clean), `diff -rq` shows only four replay-only additions, none in a lean_lib. OAI's lakefile runs a config-time `run_cmd` and a `post_update` that git-apply the 23 patches into the shared packagesDir. That is build-system code, not proof trust base, and a no-op here because the patches are already applied. | A reproduction states this setup, or uses the public git pin plus scripts/apply_oai_patches.sh. |
 | T6 | low | CN1/Assembly/Positivity.lean:40 declares `theorem _root_.MulChar.IsQuadratic.conj_apply` (bb re-read it; the same in the published CN-1). Mathlib d13f23b has no constant of that name, so nothing clashes now. A future Mathlib that adds it would merge it silently (same type) or fail on import (different type). | Recheck at every Mathlib bump. |
 | T4 | info | The duplicate-name hazard is confirmed in Lean's own source (finalizeImport/subsumesInfo). The two target names are declared in HCN.Main, the challenge and the solution-side controls. | The README carries the T1 rule, as ELEM's REPORT section 7 does. |
 | T7, T8, I1, I2, A7, N-5 | info | `CN1.CS.S` shadows PNT's root `S` only inside its namespace. The 9 global tree instances all have priority 1000, and the 7 `partial` flags are compiler `_unsafe_rec` auxiliaries outside the kernel closure. The added imports and instance change no interface Expr. `value?` needs `allowOpaque` for theorems on v4.34.1. The oleans were rebuilt by V's staging from unchanged sources. | none |
@@ -193,7 +193,7 @@ theorems, which contains every N theorem they use, and Gate.lean covers the stat
   checked only for applied state and manifest revisions.
 - I did not compare Lake trace hashes of the oleans against their sources, and did not source-scan Mathlib for trust
   constructs; the kernel axiom walk covers soundness there.
-- All machines here run as root. The workspace is local and unsandboxed. packagesDir is the shared [local path] replay tools] tree (the
+- All machines here run as root. The workspace is local and unsandboxed. packagesDir is the shared [local path] tree (the
   KT-5 caveat).
 
 ## 4. Evidence (md5 -q)

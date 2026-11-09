@@ -81,7 +81,7 @@ source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md Verdict"
 
 [[evidence]]
 path = "pub_lambda_chi/ASSEMBLER_REPORT.md"
-md5_published = "f5ba8bbb6f7e55575afa340d7a06f0b6"
+md5_published = "0f9a16191ebc30343df2f51497fb8e87"
 md5_original = "fa715c8d19f6b5f34b78eebbde3d1111"
 
 [[evidence]]
@@ -121,7 +121,7 @@ md5_original = "4b690f598e32b3d43d1be6bb73cdbe46"
 
 [[evidence]]
 path = "contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md"
-md5_published = "019521a9607472f6c4cde4e043a6cf8a"
+md5_published = "2689aa51c0ca024ffc3d64e484607459"
 md5_original = "2010d4f88abb905fcae4e4620b1a592a"
 
 [[reviews]]
@@ -141,12 +141,12 @@ md5_original = "603fa0db37603917351e6f1eafa7d57a"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md"
-md5_published = "81a825121940a47af370d0312b9b2635"
+md5_published = "617cb453d7252cef07ae1e05e50cd051"
 md5_original = "29c207433583bdd66982796bf3311d16"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM2.md"
-md5_published = "49cdb57325c8ede0d5e61041128ca78e"
+md5_published = "0b37f988114a9096011341a6d30e645a"
 md5_original = "77e170df648884ea72f0eaf1558dbf71"
 
 [[reviews]]
@@ -206,7 +206,7 @@ md5_original = "beac01b71a43998deb901f4effa3dc4f"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_PAPER_v2_13_delta.md"
-md5_published = "6f3edfe02ef1f1d89d6dae9078222b7c"
+md5_published = "4a0a6573264661252d726aba097d924c"
 md5_original = "0ff36cea5147cd34d0bfd88caef1bb19"
 
 [[reviews]]
@@ -311,7 +311,7 @@ md5_original = "268763a9f97c834ddb06dfa573733a0a"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v2_delta.md"
-md5_published = "9a4b8da8c056cb1636648cec742e6bd3"
+md5_published = "b1c41dfa72c4ab1821f727355ee6e35f"
 md5_original = "69119d62fcb58c01f6e7f75b42765f52"
 
 [[reviews]]
@@ -321,7 +321,7 @@ md5_original = "2b1e8c9b84f05ebcb7f62441843e6d57"
 
 [[reviews]]
 path = "pub_lambda_chi/REVIEW_RELEASE_REPO_v4_staging.md"
-md5_published = "0e4461862b771e4e7a8fd626dbbbe04f"
+md5_published = "48f820dd5f682d28ddd6232b3e9b2942"
 md5_original = "d19dc356e54a13435082ef5137b33f20"
 
 [[reviews]]
@@ -366,7 +366,7 @@ md5_original = "cade7fd18590b80e9020a66c43fe2be5"
 
 [[reviews]]
 path = "contrarian/synthesis_1029/bb/REVIEW_GAUSS_SIGN_AND_OAI.md"
-md5_published = "d501eab29953fc54f71155b37a38437e"
+md5_published = "d81853e0e6d9e3a9c06c30648986ba76"
 md5_original = "60956a7223b87f05e1ca9ea0bcad74f9"
 
 [[reviews]]

@@ -143,7 +143,7 @@ included:
 - **Independent tooling.** bb's harness copy is byte-identical to the lead's by design (that is what pinning means).
   So a bug in the pinned harness would be shared. The defence against that is the controls above, and bb's earlier
   reviews of every harness file (REVIEW_EHC1_V2 Add.1–Add.9, REVIEW_COMPARATOR_LAKEFREE).
-- **An independent machine or package tree.** Same Mac, same toolchain (v4.34.1), same shared [local path] replay tools] packages.
+- **An independent machine or package tree.** Same Mac, same toolchain (v4.34.1), same shared [local path] packages.
 - **Refereeing of the mathematics.** The proofs use OpenAI's 7/8 zero-free region (openai/math, not refereed) through
   exactly one edge, at real points only. They are kernel-checked, with axioms {propext, Classical.choice,
   Quot.sound}.

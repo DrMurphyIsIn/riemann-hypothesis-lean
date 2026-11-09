@@ -327,7 +327,7 @@ record did not yet hold. No candidate is left for which a first test could PASS.
   ball-arithmetic derivative of ξ, ξ(1+ρ₃₄), and the sign of the real part of the product. Expected: Re = −5.3891…·10^{−69} with the
   ball excluding 0 (COMPUTED here in mpmath at 60 and 120 digits, cl_check.out). For (3.3), certify Re{ξ(1+282i)/ξ(2+282i)} < 0 the
   same way, and record Sarnak's analytic proof (Conrey–Li p. 9) as PROVED-CITED. Cost: under one hour; Telperion's existing Arb
-  harness suffices (DH off-line zeros to 20000 are already Arb-certified, memory reference_dh_offline_zeros_20000).
+  harness suffices (DH off-line zeros to 20000 are already Arb-certified, [an internal note]).
 - Named failure on the zoo: not applicable as a mechanism: the condition is false for the true object. For the record: Theorem 1
   applies verbatim to any Hermite–Biehler E with E* = E(z−i), so for DH's completed function the condition fails too (contrapositive
   of Theorem 1, DH has off-line zeros): the condition fails for ζ and DH alike, at different witnesses, which is the KT4-type

@@ -57,22 +57,22 @@ The about 14.5 agent-days, range 12–17.5, is plausible, given the existing 9,0
 ## (c)/(d) KT-DHZ1 v1: fit after four updates (pins and governance changed since 10-23)
 
 **U1: the toolchain floor (since 10-27).** Lean kernel soundness fixes landed in v4.33.1. v4.32.0 is almost certainly affected
-(reference_lean_kernel_soundness_v4331). Telperion's standalone floor is v4.34.1.
+([an internal note]). Telperion's standalone floor is v4.34.1.
 - §3.3's "Equivalent alternative: build inside Arda's island at v4.32.0" is **no longer equivalent**. Drop it.
 - Pin **v4.34.1 / d13f23b only** (the scope's main recommendation ✓).
 - Record that P0-b's port is the vendored EM island's first check by a *fixed* Lean kernel. It was proved in Arda CI at v4.32.0;
   h11000 got a nanoda second kernel on 10-28.
 
-**U2: never run lake on the shared packagesDir (since 10-24).** §3.3 says "share [local path] replay tools]'s package directory, as HCN does".
-Since the 10-24 incident (feedback_never_lake_on_shared_packagesdir), **no lake command of any kind** may run in a project whose
-packagesDir is [local path] replay tools]/.lake/packages. Build with plain `lean` and an explicit LEAN_PATH (boclean.sh). Add this to KT (8)
+**U2: never run lake on the shared packagesDir (since 10-24).** §3.3 says "share [local path]'s package directory, as HCN does".
+Since the 10-24 incident ([an internal note]), **no lake command of any kind** may run in a project whose
+packagesDir is [local path] Build with plain `lean` and an explicit LEAN_PATH (boclean.sh). Add this to KT (8)
 beside "never `lake update`".
 
 **U3: pin the second kernel and the Comparator.** KT (1) says "Comparator … with nanoda on" but pins neither.
-- Name the Comparator: [local path] tools], leanprover/comparator at tag v4.34.0 with lean-toolchain bumped to v4.34.1 (no v4.34.1 tag
+- Name the Comparator: [local path] leanprover/comparator at tag v4.34.0 with lean-toolchain bumped to v4.34.1 (no v4.34.1 tag
   exists).
 - Pin **nanoda at 37cb87b7**, the Telperion NANODA_REV. Not HEAD, since there were upstream nanoda soundness fixes on 10-21..24.
-- Require the sandboxed shim with `--cap-drop ALL` (reference_bwrap_root_cap_drop).
+- Require the sandboxed shim with `--cap-drop ALL` ([an internal note]).
 
 **U4: status and vendoring source.**
 - The "Round status: PLANS ONLY until 2026-10-28 16:00 ET" line is stale. Restate it: the user selected DHZ-1 on 11-02, and a

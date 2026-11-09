@@ -50,7 +50,7 @@ PUBLIC, so every inaccuracy is public now. Fixes go in as follow-up commits, on 
   is in the present tense, but no CN-1 closure exists yet. Write "will sit inside the checked dependency closure of our proof, so it
   will not be something a reader has to trust".
 - **R2. Trust base: "We replayed its Comparator challenge with both kernels on 7 October 2026."**
-  - That is TRUE per [local path] replay tools]/REPLAY_REPORT.md. DirichletSevenEighths, OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re,
+  - That is TRUE per [local path] DirichletSevenEighths, OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re,
     passed with nanoda accepting, the Lean kernel accepting, "Your solution is okay!", and the three permitted axioms.
   - But the report's own caveat is missing: "Local run, not sandboxed" (landrun is Linux-only, so a pass-through shim was used).
     KT-CN1 v2 §3 and P1 require that caveat in public material.

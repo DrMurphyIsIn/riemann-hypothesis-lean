@@ -18,7 +18,7 @@ scope = """an assembly of refereed results read at source (Mossinghoff–Trudgia
 source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
 
 [[established]]
-text = """All 20000 zeros in the window just above 3·10¹² (ending at H0 + 4671.51) are simple and on the critical line."""
+text = """All 20 000 zeros with ordinates in the window (g_a, g_b], where g_a is just below H0 = 3 000 175 332 800 and g_b ≈ H0 + 4671.51, are simple and on the critical line; joined with Platt–Trudgian 2021 (every zero up to H0 is on the line), with no gap at H0, every zero with ordinate up to g_b ≈ H0 + 4671.5 is on the line."""
 label = "CERTIFIED"
 scope = """128-bit Arb Riemann–Siegel with a kernel-checked remainder bound and Turing's method; REPRODUCED by bb; with Platt–Trudgian, every zero up to that height is on the line, an extension of about 1.6·10⁻⁹ in relative height; published as the dataset doi:10.5281/zenodo.23486196"""
 source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
@@ -36,7 +36,7 @@ md5_original = "1ad9c95f9a9233da8d9faed958186e7c"
 
 [[evidence]]
 path = "ce1/gates/gate0.md"
-md5_published = "76a1ad37bad46bf059b9bba0ccf34dd8"
+md5_published = "534f90699ebbcf2a2780044600abbe2a"
 md5_original = "7d48a44173d4e793d88830ed92b87fab"
 
 [[evidence]]

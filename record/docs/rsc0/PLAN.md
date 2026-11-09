@@ -593,7 +593,7 @@ the expected `sorry` warning). Results:
   bridge opens the artifact's namespace. So the concern that the theorem uses rsRem / rsAlpha does not arise, and nothing was restated.
 
 **(c) Second kernel: Comparator v4.32.0 + nanoda.** Toolchain: comparator tag v4.32.0 (07bc4ea), cloned and built locally, with
-lean-toolchain v4.32.0 and lean4export from its manifest (`out/phase4/tools/`; the v4.34.0-tag build in [local path] tools] was NOT used). nanoda_lib
+lean-toolchain v4.32.0 and lean4export from its manifest (`out/phase4/tools/`; the v4.34.0-tag build in [local path] was NOT used). nanoda_lib
 3a24072 ([local path]). The landrun pass-through shim preserves `--` (identical to the workflow's). Stack limit 65520 KB: macOS kills the process
 under `ulimit -s unlimited` (first attempt exit 137).
 - The judge's exact bridge (variant A) imports the 14 island AxiomGuard modules. Its closure has 209 local modules, 168 of them unbuilt here,

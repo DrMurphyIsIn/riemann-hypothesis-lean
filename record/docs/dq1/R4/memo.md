@@ -36,8 +36,7 @@ Labels used: CITED-READ (read at source this session, with page or section), FRO
   Thm 1.2, §1.4 below). That makes the candidate a zero-free-region theorem, judged by the existing CORE lines, not by anything
   archimedean.
 
-**The converse direction is false as a statement about zero location.** H_0 = z⁴ − 1 has y₀ = 1 but Λ = √3/6 (memory
-feedback_dbn_converse_direction, PROVED there; also CORE (Reach) / KT72: "the de Bruijn–Newman constant gives no bound on β").
+**The converse direction is false as a statement about zero location.** H_0 = z⁴ − 1 has y₀ = 1 but Λ = √3/6 ([an internal note], PROVED there; also CORE (Reach) / KT72: "the de Bruijn–Newman constant gives no bound on β").
 So "running strip contraction in reverse" can only mean the positivity form of "H_t ∈ LP for t ≥ Λ", which §2 tests.
 
 ---
@@ -353,7 +352,7 @@ does it break?
 - CCM spectral triples, Gonek products, and convergence ⇔ RH: SEMI-1 §3–4; SEARCH-2 M2.
 - Weil Gram-matrix knife edge; prolate resemblance = zero-free gap: closure-shape memory, 10-11.
 - Heat on the Bohr torus = Curie–Weiss; Polymath15 architecture: LY-1 item 4.
-- The converse of de Bruijn is false: KT72 (Reach); memory feedback_dbn_converse_direction.
+- The converse of de Bruijn is false: KT72 (Reach); [an internal note].
 - Jensen hyperbolicity for d ≤ 8 (GORZ); EP5's Jensen polynomials hyperbolic for d ≤ 8 (SEARCH-2); Farmer's dispersal.
 - Lagarias/Suzuki HB and de Branges under RH; the screw function ⇔ RH; Schoenberg PF ⇔ RH (Gröchenig 2020).
 - Burnol: Sonine spaces are de Branges spaces, the input is the FE only, and nothing about RH follows (his p.4).

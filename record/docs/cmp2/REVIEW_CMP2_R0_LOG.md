@@ -942,7 +942,7 @@ proofs, methods) is not protected, and neither are isolated facts.
      there;
    - our changes, listed separately.
 6. **Review flow:** bb reviews each section at source, including the attribution of every quote, before the user sees a
-   draft. Nothing is posted without the user's word, and the user writes the blog comment from the fact sheet.
+   draft. Nothing is posted without the user's word. [an internal coordination note, omitted from this copy]
 
 ## Entry 17 (2026-10-25, night): the formal-statement proposal and the K plan
 

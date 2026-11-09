@@ -210,18 +210,17 @@ zero kernel-checked (DHZ-1)", goes through a dated new CORE version with the use
 ## 6. The axiom audit (KT (1a), (1b)) and the frozen tree
 
 - **Closure walk** (lean/X/DHZ1X_AuditLib.lean, run by lean/X/DHZ1X_Audit.lean; log lean/logs/DHZ1X_Audit.out):
-  independent of the `#print axioms` / `collectAxioms` caches (memory reference_print_axioms_cached): from each target
+  independent of the `#print axioms` / `collectAxioms` caches ([an internal note]): from each target
   it walks every reached constant's type, value (proof / definition body / opaque value), constructors and recursor
   rules to a fixed point, requires the axiom set to be exactly {propext, Classical.choice, Quot.sound}, forbids
   `sorryAx`, `Lean.ofReduceBool`, `Lean.ofReduceNat` (the `native_decide` axioms), and cross-checks `collectAxioms`.
   PASS for all seven targets: closures F_offline_zero 59,487 constants, F_offline_zero_unique 59,486, barrier 62,350,
   zetaLikeNoEP_zeta 54,533, zetaLikeNoEP_F 60,067, F_functional_equation 58,034, F_no_euler_product 56,480; walked
   axioms = collectAxioms = {propext, Classical.choice, Quot.sound}; forbidden met: none. `#dhz1_dupcheck`: each of the
-  22 F0 names is declared in exactly one imported module (the duplicate-import footgun, memory
-  reference_lean_duplicate_import_silent). Negative control lean/X/DHZ1X_AuditNeg.lean (never built into the tree):
+  22 F0 names is declared in exactly one imported module (the duplicate-import footgun, [an internal note]). Negative control lean/X/DHZ1X_AuditNeg.lean (never built into the tree):
   `bad : False := sorry` → AUDIT FAIL [sorryAx]; `bad2` resting on a hidden `axiom` two levels down → AUDIT FAIL
   [hidden_axiom, propext]; exit 1 (lean/logs/DHZ1X_AuditNeg.out).
-- **Wrap-safe guard** X/axiom_guard.py: joins wrapped lists (memory reference_print_axioms_line_wrap), one closed list
+- **Wrap-safe guard** X/axiom_guard.py: joins wrapped lists ([an internal note]), one closed list
   per header, exact allow-list, exact header count 22, sorryAx/ofReduce* grep, error grep. Tests (X/guard_tests/):
   the real DHZ1_Main.out PASS; wrapped_ok (lists re-wrapped one-per-line in Lean's format) PASS; wrapped_sorry (sorryAx
   on a continuation line) FAIL; wrapped_21 (one header dropped) FAIL; wrapped_unclosed (truncated list) FAIL.
@@ -239,7 +238,7 @@ zero kernel-checked (DHZ-1)", goes through a dated new CORE version with the use
 - Pin: Lean v4.34.1 / Mathlib d13f23b ONLY (U1; the v4.32.0 alternative dropped). The 18 vendored Arda EM modules
   (origin af4fde8972eb6d4e78c7d9a95933b18b81adf52d, verified by reading the worktree's HEAD file, no git) received
   their first fixed-kernel check here (P0-b).
-- Lean ran ONLY through lean/bin/dhzlean.sh (plain `lean` + explicit LEAN_PATH over [local path] replay tools]'s package builds,
+- Lean ran ONLY through lean/bin/dhzlean.sh (plain `lean` + explicit LEAN_PATH over [local path]'s package builds,
   one leanlock slot, `df -g /` guard) and its frozen-dir twin. **No lake command of any kind was run** (U2), never on
   the shared packagesDir. No git command; nothing pushed, nothing public.
 - One Lean slot: track Z's build waited ~27 min (then 50 min in the fork's own attempt) on another session's

@@ -71,7 +71,7 @@ budget (0.052 at η = ½). The workable plan is a split:
 **Reproduced.** bb's copy gives 30/30 CERTIFIED at 1.005·L_c and 30/30 refused at 1.000·L_c, in 1.9 s.
 
 **Nits (rigour hygiene; not load-bearing against margins ≥ 1.2 %).**
-- **N1.** `up(b) = float(b.upper())` and `lo()` round to nearest (memory: reference_flint_float_rounds_nearest), a
+- **N1.** `up(b) = float(b.upper())` and `lo()` round to nearest ([an internal note]), a
   ~1e-16 relative leak. Wrap them with math.nextafter outward, or keep the comparisons in Arb.
 - **N2.** `arb((l + h)/2, (h − l)/2)` built from floats can leave ulp gaps between neighbouring cells. Use
   `arb(l).union(arb(h))`.

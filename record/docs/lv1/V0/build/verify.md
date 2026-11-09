@@ -135,7 +135,7 @@ this step (the targets of `lake exe cache get` are Mathlib's).
 
 ## 2. The sandbox (item i, bb's advisory)
 
-macOS has no landrun. [local path] tools]/bin/landrun is a pass-through shim (not a sandbox). Every lake command on
+macOS has no landrun. [local path] is a pass-through shim (not a sandbox). Every lake command on
 the repository ran under macOS `sandbox-exec` with this profile, lv1/V0/build/sandbox.sb
 (sha256 35a3bf18...fd68a99, md5 66973db4):
 
@@ -189,7 +189,7 @@ changed under [scratch directory] during the v2 window.
 For Comparator, which wraps its children (`lake build Challenge`, `lean4export`, and the solution build) in
 "landrun", a landrun-flag-compatible shim lv1/V0/build/bin/landrun-sbx (md5 855a62fb) parses
 landrun's flags exactly as the e9 pass-through shim does, exports `--env K=V`, preserves the `--` separator
-(the lean4export footgun in reference_comparator_integration), and then `exec sandbox-exec -f sandbox.sb <cmd>`.
+(the lean4export footgun in [an internal note]), and then `exec sandbox-exec -f sandbox.sb <cmd>`.
 Self-test [logs/landrun_sbx_selftest.log]: `landrun-sbx --ro /usr --rwx /tmp --env FOO=bar -- /bin/sh -c '...' a -- b`
 printed FOO=bar, args=`-- b` (separator preserved), and curl inside it failed with exit 6.
 
@@ -209,15 +209,15 @@ as Comparator's README itself says.
   Cloned to lv1/V0/build/comparator and built with `lake build lean4export comparator`: EXIT=0, 14 s
   [logs/comparator_build.log]. Binaries: .lake/build/bin/comparator sha256 39bf35f5...febe59;
   .lake/packages/lean4export/.lake/build/bin/lean4export sha256 3898472f...49b9f8.
-  (So, unlike the v4.34.1 case in reference_e9_comparator_tools, no toolchain edit was needed.)
-- nanoda: reused [local path] tools]/nanoda/target/release/nanoda_bin (ammkrn/nanoda_lib 3a2407216ee84a75f9e1aead6803d0578be06ae7,
+  (So, unlike the v4.34.1 case in [an internal note], no toolchain edit was needed.)
+- nanoda: reused [local path] (ammkrn/nanoda_lib 3a2407216ee84a75f9e1aead6803d0578be06ae7,
   sha256 c6796ae8154083ffded75ecc14dc8ba9a5df7558ae64ba47ad50be48ca2df6f1), the same binary that handled the
   v4.35.0-rc3 export in papers/2610.00200/REPLAY_REPORT.md. The export format is unchanged between
   the v4.34 and v4.35 lean4export pins (only toolchain bumps), and the controls below show it accepts and
   rejects correctly on the rc2 export.
 - Comparator at this tag compares statements with structural `==` on ConstantInfo (Comparator/Compare.lean:64,
   error at :85 "Challenge and solution theorem statement do not match"), so the instance-path footgun of
-  reference_comparator_instance_path applies as before. It supports `enable_nanoda: true` (Main.lean:326-351,
+  [an internal note] applies as before. It supports `enable_nanoda: true` (Main.lean:326-351,
   with the COMPARATOR_NANODA override).
 
 Controls (section 6.1) were run after the repository build so that one leanlock slot served everything.
@@ -531,7 +531,7 @@ sandboxed run (the Axioms2 scratch run, 18:03:25 UTC), `find [scratch directory]
 [scratch directory] (a git
 object store: `index`, `refs/heads/main`, nine `objects/xx/...`), owner root, mtimes 13:57:18, 13:59:03 and
 14:02:48-49 local. That directory is the Claude Code harness's edit-diff snapshot repository for THIS session's
-primary working directory (its tracked tree is [local path]]/memory: MEMORY.md and the
+primary working directory (its tracked tree is [local path] MEMORY.md and the
 memory files), and the three mtimes coincide with my own unsandboxed Bash calls that wrote files (verify.md edits
 at 13:57 and 14:00, logs/lv_arith.txt at 13:58:44, scratch/Axioms2.lean at 14:02:49). The harness writes those
 snapshots as uid 0 outside any sandbox (this agent's shell runs as root: `id -u` = 0, which is also why some

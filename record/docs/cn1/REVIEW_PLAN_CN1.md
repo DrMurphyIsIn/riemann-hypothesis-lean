@@ -8,7 +8,7 @@ approving it is the user's decision.
 - PLAN.md v1b, md5 bdeb8002c8d952edeae32a61cc6703d6, read to EOF. It supersedes v1 (9ad331fb) and v1a (1d348974), as the lead asked.
   The v1 → v1b diff (§0a, P1–P5) was read in full. bb's copies: PLAN_as_received_9ad331fb.md (v1) and PLAN_v1b_as_received_bdeb8002.md (v1b).
 - check/cs_threshold.py, md5 972edd87303f51f115ec88cc4b583c5b, read to EOF.
-- OAI's challenge statement: [local path] replay tools]/ComparatorChallenges/DirichletSevenEighths.lean, read in full; [local path] replay tools]/REPLAY_REPORT.md
+- OAI's challenge statement: [local path] read in full; [local path]
   :1–30.
 - bb's own code, in [auditor's tree]/review_cn1/check/:
   - bb_cs_check.py: the prefactor test and Arb certification;
@@ -229,7 +229,7 @@ AI review by bb, NOT an operator read-back.
 - **A note on the patch's scope.** The PrimeNumberTheoremAnd lean4341 patch is more than a compatibility patch: it adds 47 new
   files of OpenAI content (Catalan/, Erdos970/, SiegelZeros/, …). None is in the closure, and the wording "OpenAI's published …
   patch" covers them anyway.
-- **A stale record.** [local path] replay tools]/REPLAY_REPORT.md :10 says "OpenAI applies local patches to two dependency packages". There are 23.
+- **A stale record.** [local path] :10 says "OpenAI applies local patches to two dependency packages". There are 23.
   Its axiom-check argument still holds, since Comparator checks every exported constant's axioms. The report's owner should append
   a dated erratum rather than rewrite it.
 - **For bb's KT item 5 replay.** As the lead asks, bb will apply the two patches itself, from [local path] onto
@@ -247,7 +247,7 @@ AI review by bb, NOT an operator read-back.
 - **Governance.** bb proposed W1 and W2 for the user's decision. The lead applied them first and is informing the user, with a veto.
   KT text is the user's, so bb records this edit as **pending the user's confirmation** (relayed). Until the user confirms, the
   ace53af8 text is the version the user decided.
-- **The erratum.** The dated erratum was appended to [local path] replay tools]/REPLAY_REPORT.md (now 0b13ba37), with :10 untouched. It is
+- **The erratum.** The dated erratum was appended to [local path] (now 0b13ba37), with :10 untouched. It is
   accurate.
 - AI review by bb, NOT an operator read-back.
 

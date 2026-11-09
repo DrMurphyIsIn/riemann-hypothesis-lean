@@ -17,7 +17,7 @@
 **Why.**
 - A lean4export export holds the complete type and value of every constant reachable from its targets: Mathlib's definitions
   such as `completedLFunction`, PrimeNumberTheoremAnd's and rellich-kondrachov's, OpenAI's proof, and our chain.
-- bb's 34-target export from the local `[local path] replay tools]` tree (whose `.lake/packages` were never hashed) is byte-identical to the
+- bb's 34-target export from the local `[local path]` tree (whose `.lake/packages` were never hashed) is byte-identical to the
   runner's export from the fresh-pin build (5ca44ad5). So every constant in the main theorem's closure has identical content in
   both. Whatever the unhashed local checkouts contained, the part that matters equals the fresh-pin build.
 - **It covers what the local checkers saw.** bb's earlier five-checker export (6888b248, 8 targets) comes from the same local

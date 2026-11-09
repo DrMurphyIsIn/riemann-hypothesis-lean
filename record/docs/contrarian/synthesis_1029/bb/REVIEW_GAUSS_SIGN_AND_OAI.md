@@ -123,7 +123,7 @@ Files: bb_gauss_numeric.py 87fdbf9a (out 5ef0d24b) covers S1 and S2; bb_gauss3_n
 
 ### B.1 Environment and port diff
 
-- **Environment.** Lean v4.34.1 with Mathlib d13f23b. It holds OpenAI's built openai/math @ adc7f124 ([local path] replay tools], from the
+- **Environment.** Lean v4.34.1 with Mathlib d13f23b. It holds OpenAI's built openai/math @ adc7f124 ([local path] from the
   10-07 replay), plus our chain built from source with plain `lean` through leanlock (build.sh b0edbe53).
 - **The port diff is EMPTY for all 26 modules.**
   - The 7 island files are afd94c7 plus the 2 port lines already audited.
@@ -170,7 +170,7 @@ theorem bb_real_primitive_real_zeros_oai :
 
 ### B.6 Five-checker replay (kernels_realprim.sh 8f7ce056)
 
-- **Export.** Made with v4.34.1 `lean4export` 3.1.0 ([local path] tools]), with Quot / propext / Classical.choice added explicitly:
+- **Export.** Made with v4.34.1 `lean4export` 3.1.0 ([local path]), with Quot / propext / Classical.choice added explicitly:
   - composition realprim.ndjson: 1,730,925,548 B, md5 ae0c51bd;
   - skipKernelTC control ctrl.ndjson (BbNeg.bogus : 4 = 5): 171,761,220 B, bf973608.
 - **Checkers.** The ones bundled with Lean v4.35.0-rc3 (same export format, 3.1.0).
@@ -205,11 +205,11 @@ theorem bb_real_primitive_real_zeros_oai :
 ### B.8 Provenance
 
 This is unchanged from REPORT_OAI_PORT (b).
-- `diff -rq [local path] replay tools]/OAI [local path]` is empty. That covers 121,734 files against bb's clone, whose HEAD is
+- `diff -rq [local path] [local path]` is empty. That covers 121,734 files against bb's clone, whose HEAD is
   adc7f1241b42….
 - The lakefile, manifest, toolchain and patches/ are identical in both.
 - Nonvanishing.lean is ea8efdb1. It was re-checked just now, and it re-elaborates from source with rc 0.
-- **Nothing under [local path] replay tools] has an mtime newer than REPORT_OAI_PORT.md (15:04).** So the environment used here is the one
+- **Nothing under [local path] has an mtime newer than REPORT_OAI_PORT.md (15:04).** So the environment used here is the one
   whose provenance was checked.
 
 ## Label

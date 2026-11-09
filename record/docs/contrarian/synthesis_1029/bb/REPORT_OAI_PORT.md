@@ -17,7 +17,7 @@ theorem bb_chiM4_real_zeros_oai :
 ```
 
 **The environment** is Lean v4.34.1 with Mathlib d13f23b. It holds OpenAI's built openai/math @ adc7f124 from the 10-07 replay
-([local path] replay tools]), plus our chain compiled UNCHANGED. **The port diff is empty**:
+([local path]), plus our chain compiled UNCHANGED. **The port diff is empty**:
 - 7 island files: afd94c7 plus the 2 port lines already audited;
 - 13 Gen files at the audited md5s: 261aa493, c5c6e856, 282fe6c7, 23f22b65, 99f5dfdc, 6f608628, 3dbf6dec, cb5c2820, 67e1af81,
   5691f87d, 8aa81558, 8aeec9b0, 9acc262c.
@@ -40,7 +40,7 @@ environment (BbOaiRef.out 22ff330f).
 - Heat time 1/4 is a proof-reach control.
 
 **(a) Checker replay** (kernels.sh 2d582dfc; log/kernels_progress.txt 67593cba).
-- Method: v4.34.1 `lean4export` 3.1.0 ([local path] tools]) produced exports, which were fed to the checkers bundled with Lean v4.35.0-rc3
+- Method: v4.34.1 `lean4export` 3.1.0 ([local path]) produced exports, which were fed to the checkers bundled with Lean v4.35.0-rc3
   (same export format 3.1.0).
 - Exports: composition 1,725,901,663 B (7c142b2c); skipKernelTC control 171,761,220 B (bf973608).
 
@@ -58,8 +58,8 @@ environment (BbOaiRef.out 22ff330f).
 - **The valid count is five checkers:** each accepts the composition and genuinely rejects the control.
 
 **(b) Provenance.**
-- [local path] replay tools] is a materialised copy of openai/math `lean/`, not a git repository.
-- `diff -rq [local path] replay tools]/OAI [local path]` is EMPTY. That is 121,734 `.lean` files compared against bb's git clone, whose
+- [local path] is a materialised copy of openai/math `lean/`, not a git repository.
+- `diff -rq [local path] [local path]` is EMPTY. That is 121,734 `.lean` files compared against bb's git clone, whose
   `rev-parse HEAD` is adc7f1241b42e322a6451854ab7e4b4c146bf78a.
 - lakefile.lean c8078fb2, lake-manifest.json 8c3ec864 (Mathlib d13f23b723b8…) and lean-toolchain (leanprover/lean4:v4.34.1)
   are identical in both, as is patches/.

@@ -684,7 +684,7 @@ delta row.
 
 - **The archive is the pinned code.** tp_2d26f03f8.tar (`a0dc8cff`) is not byte-equal to a whole-repo or whole-subtree
   `git archive`; it is a subset. But all 458 of its files are byte-identical to `git show 2d26f03f8:<path>` in
-  [Arda checkout], and none is outside the commit. audit/telperion_2d26f03f8/ equals the tar, apart from 289 `__pycache__`
+  [the shared Arda checkout], and none is outside the commit. audit/telperion_2d26f03f8/ equals the tar, apart from 289 `__pycache__`
   .pyc files (see G2). closure_audit.py is `c9faff34`.
 - **The runner and its parts:**
   - **run_one.py** (`4b3c1f4d`) puts the archive first on sys.path. It refuses unless the imported closure_audit.py is
@@ -819,20 +819,20 @@ The pre-addendum review is kept as REVIEW_EHC1_V2_pre_add3_9283aa68.md.
 
 ---
 
-## Addendum 4: the [local path] replay tools] package restore, verified independently, 2026-10-24 (afternoon EDT)
+## Addendum 4: the [local path] package restore, verified independently, 2026-10-24 (afternoon EDT)
 
 *AI review by bb, NOT an operator read-back.* This addendum checks the lead's repair after bb's G3 recommendation caused
 the damage. It used read-only git commands, a read-only fetch of upstream patch files and md5 comparisons. No Lean was
 run.
 
 **The restore is VERIFIED.**
-- **Revisions.** All 42 packages in [local path] replay tools]/lake-manifest.json are present, with HEAD equal to the pinned rev.
+- **Revisions.** All 42 packages in [local path] are present, with HEAD equal to the pinned rev.
 - **Patches.**
   - Exactly the 23 patched packages show local changes.
   - All 23 patches pass `git apply -R --check`.
   - In every patched package, each changed or untracked path (`status --porcelain -uall`) is one its patch touches
     (`apply --numstat`).
-  - All 23 patch files in [local path] replay tools]/patches are byte-identical to upstream openai/math
+  - All 23 patch files in [local path] are byte-identical to upstream openai/math
     `adc7f1241b42e322a6451854ab7e4b4c146bf78a:lean/patches/` (raw fetch, 23 of 23).
 - **KT item 7.** `git diff HEAD` md5 is `2f584140` for PrimeNumberTheoremAnd and `f7611853` for rellich-kondrachov,
   both equal to KT item 7.
@@ -841,7 +841,7 @@ run.
 - **Recompiles.** The lead's three recompiled oleans in audit/restore_check/out are byte-identical to the project's and
   OAI's surviving builds: Floor `84c013e4`, CN1 Basic `5225020b`, and DirichletRealZeroBoundProof (which imports
   PNT+/RK) `cbe4b7d4`.
-- **The broken clones are kept**, all 42, at [local path] replay tools]/.lake/packages_reclone_2026-10-24.
+- **The broken clones are kept**, all 42, at [local path]
 - **Root cause.** The lead verified it as git's "dubious ownership" refusal under `env -i`, as root. That matches bb's
   hypothesis.
 
@@ -1182,7 +1182,7 @@ itself still needs the user's explicit approval.** The lows below are not blocki
   - 29 `ok=True` (INSTANCES plus the 28 roots), with 28 POSTCHECK PASS;
   - OLEANS UNCHANGED (112);
   - `KT AUDIT PASS`.
-- **The Comparator copy** is [local path] tools]/comparator-nolake.
+- **The Comparator copy** is [local path]
   - `git diff v4.34.0 --stat` shows only Main.lean (+9/−18) and lean-toolchain.
   - The copy's Main.lean is `e0289c69`, equal to the reviewed Main.lean.nolake. The binary is `2da1112f`.
   - run_comparator.sh refuses an inherited LEAN_PATH or EXTRA_LEAN_PATH; checks the md5s of comparator-nolake,

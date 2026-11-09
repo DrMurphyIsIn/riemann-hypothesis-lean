@@ -34,7 +34,7 @@ Sources pinned today:
     992dd73f08fb41539475846001674622. Cited below as `paper.tex:N`.
   - `.../The-Quasi-Riemann-Hypothesis-October-5-2026/build/paper2.tex`, 3,988 lines, md5 3b401f5da164b527a48f0fb7e6a5f845.
     Cited as `paper2.tex:N`.
-- **The Lean.** `[local path] replay tools]/OAI/NumberTheory/DirichletL/`, the replayed tree at adc7f124, read only. Cited as `DL/...`.
+- **The Lean.** `[local path]`, the replayed tree at adc7f124, read only. Cited as `DL/...`.
 - **Arda main.** A fresh detached worktree `[Arda checkout]` at origin/main af4fde897 (2026-10-22, the #766 merge).
 - **The programme's prior work on this exact question:**
   - `C/loss_ledger.md`, md5 09bd652403fec7911a5330dea7dae0cf, with Addenda 1 and 2;
@@ -250,11 +250,11 @@ its own beside the vendored closure (`[local path]` at 7d10420, counted today). 
 
   All the literature here is CITED-SECOND via that note.
 - **Liu (arXiv 2610.12234).** `B_L` is PROVED in our replay and composition, on main via #692/#697/#698 (FROM MEMORY:
-  `project_liu_qrh_improvement`). It is the crossing of L2 with H1's moved bin; the same `sqrt 921` appears (COMPUTED,
+  [an internal note]). It is the crossing of L2 with H1's moved bin; the same `sqrt 921` appears (COMPUTED,
   re-run today).
 - **Mori (Zenodo 23355293).** It frees kappa from 3/4 for 5.0e-8 (`theta* = 43747851/50000000`).
   - The rational core is kernel-checked on a LOCAL branch only (15d2db64b).
-  - Props 3.1 and 4.1 are UNVERIFIED (FROM MEMORY: `project_mori_kappa_extension`).
+  - Props 3.1 and 4.1 are UNVERIFIED (FROM MEMORY: [an internal note]).
   - It stalls at the bootstrap fixed point about 6e-11 below theta*, an unverified expectation.
 - **The contrarian's kill test for the QRH route (10-15).** "Does it change k, or escape the low-side law and the high-side
   witness-count bin? If not, it is a hair." (`mori/KILL_TEST_QRH_ROUTE_2026-10-15.md` §1). This scope adopts it as KT-Q78
@@ -407,7 +407,7 @@ The model scripts in `scripts/` were short grid runs of a few minutes each, made
 
 Every track writes only under `q78/`. Lean is not needed until a candidate exists. If a probe is needed, it runs only
 through `ARDA_LEAN_SLOTS=1 leanlock`, with `df -g /` checked first; never `lake update`, and never touch
-`[local path] replay tools]`.
+`[local path]`.
 
 - **Track A, the "why 7/8" memo (about 2 agent-days; first).**
   - A1: a referee-quality, line-anchored account of sections 1 and 4, with every number reproduced by an exact script.

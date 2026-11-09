@@ -172,7 +172,7 @@ See INVENTORY.md (69fd2394, in this directory). In summary:
   (INFERRED: EM 2-4, Stirling/ψ 2-4, π/log 0.5-1, verifier soundness 3-5, K(1/9) 1-2; the K-Bessel bound is part of L5).
 - **UNCOND stream:** in-kernel exact θ by trial division is infeasible beyond about 10^4-10^5 (10^5 timed out at 23 GB). X0 = 10^6-10^8
   needs a lane-packed bitset sieve (EHC-1 style), and the primorial or exp comparison at about 1.44 X0 bits meets the Nat.pow exponent
-  limit near X0 ~ 10^7 (FROM MEMORY, reference_lean_kernel_pow_exponent_limit). Price that separately before any X0 claim.
+  limit near X0 ~ 10^7 (FROM MEMORY, [an internal note]). Price that separately before any X0 claim.
 - **KC-1 PLAN:** record that the verifier uses Int fixed point and per-band (cells, degree), and that the library is band-independent
   per kernel family.
 

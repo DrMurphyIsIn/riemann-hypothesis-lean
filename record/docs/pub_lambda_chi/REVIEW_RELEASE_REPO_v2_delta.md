@@ -99,7 +99,7 @@ replacement text for all of these places at once.
 ## The log archive: normalize the runner's paths first
 
 Five of the six relayed logs embed the runner's scratch directory path,
-`[scratch directory] UUID>/scratch directory`:
+`[scratch directory]`:
 
 | Log | Occurrences | On lines |
 |---|---|---|
@@ -132,7 +132,7 @@ trace of the UUID remains:
 | main.out | fc80db0aad9b392d954354ca10a9c970 | 27549b58ecb5ffd6936702dea01802fe |
 
 The substitution is
-`sed 's|[scratch directory]'`.
+`sed 's|[scratch directory]|$SCRATCH|g'`.
 
 Whether to publish the raw path instead is the user's call. bb recommends the normalized copies.
 

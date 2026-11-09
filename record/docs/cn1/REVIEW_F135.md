@@ -30,10 +30,10 @@ f3_rerun.log; bb_f5_check.py 94f9e95b with its log.
 
 ## F1: real-axis positivity
 
-- **bb re-ran it.** bb compiled its own copy of Positivity.lean inside [local path] replay tools] with `lake env lean`, under leanlock. EXIT 0,
+- **bb re-ran it.** bb compiled its own copy of Positivity.lean inside [local path] with `lake env lean`, under leanlock. EXIT 0,
   with no warnings. The six `#print axioms` lines are exactly propext, Classical.choice and Quot.sound, matching the report verbatim.
   The source has no sorry, native_decide, axiom, implemented_by, admit or unsafe.
-- **The OAI input is the replayed theorem.** OAI/NumberTheory/DirichletL/Nonvanishing.lean:19–24 in [local path] replay tools] is byte-identical to
+- **The OAI input is the replayed theorem.** OAI/NumberTheory/DirichletL/Nonvanishing.lean:19–24 in [local path] is byte-identical to
   the [local path] copy the report cites. The statement is `{q} [NeZero q] (χ : DirichletCharacter ℂ q) (hs : 7/8 < s.re)
   (hpole : ¬(χ = 1 ∧ s = 1)) : LFunction χ s ≠ 0`, the theorem bb replayed on 2026-10-07 (local, unsandboxed).
 - **The mathematics is CORRECT.**

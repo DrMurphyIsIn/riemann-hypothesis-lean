@@ -236,7 +236,7 @@ and ζ-like regimes are disjoint (qc1:86) (KT65, KT67)."
   - (iii) a non-circular unbounded genus: the degree parameters R, S, J ≈ X, X/C with X = q^C are unbounded and assume no zero,
     but the comparison is Archimedean against p-adic, not a Riemann–Roch inequality for ψ. Not (iii).
 - **CORE :21–24 (quadratic ζ_K; the Siegel zero "none has ever been found").** Siegel zeros are now excluded by two routes, both
-  unrefereed preprints (bb N2): the QRH 7/8 for Dirichlet L-functions already in the record (reference_openai_math_qrh; the OpenAI
+  unrefereed preprints (bb N2): the QRH 7/8 for Dirichlet L-functions already in the record ([an internal note]; the OpenAI
   Lean proof kernel-checked in the replay of 2026-10-07, locally, not sandboxed; Tao :15 names the QRH papers and :30 calls their
   parity-breaking "some (still poorly understood) automorphic miracle"), and independently this elementary route (Banks Thm 1.1
   explicit, Kerr, Green; none refereed; Banks's small-q constant for the second assertion, q ≥ 3, rests on Lu–Zaman–Zhao, "a

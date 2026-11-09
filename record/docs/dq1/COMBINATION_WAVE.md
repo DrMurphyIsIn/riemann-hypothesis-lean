@@ -25,7 +25,7 @@ A combination that covers two faces at once, from two different rounds, is the t
 
 ## Phase A: the matrix (agent X0, now)
 - **Base.** Start from synthesis/ATLAS.md v2 (every gate up to 10-19) and synthesis/SYNTHESIS.md v5 §1–5 (with KT73 = KT-SYN at
-  §5). Extend the base to the later rounds: par1, the G programme (memory note: project_g_programme_closed), dq1 (PLAN, the
+  §5). Extend the base to the later rounds: par1, the G programme (memory note: [an internal note]), dq1 (PLAN, the
   REVIEW_PLAN_DQ1, SYNTHESIS), and any RH-relevant gate dated after 10-19.
 - **Build two tables:**
   - BLOCKERS: round, the blocker verbatim with file:line, and its SYN-1 face.

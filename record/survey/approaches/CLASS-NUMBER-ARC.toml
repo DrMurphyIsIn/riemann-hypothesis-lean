@@ -135,18 +135,13 @@ md5_published = "bc392a3c8275174f7e9fa2eb40a75a15"
 md5_original = "bc392a3c8275174f7e9fa2eb40a75a15"
 
 [[evidence]]
-path = "cn1/REPO_PLAN.md"
-md5_published = "0264c1f400d0b21a21c4f8b20336f385"
-md5_original = "931284bd965cf50ee97202cd422fa5ef"
-
-[[evidence]]
 path = "elem/BRIEF_COMMON.md"
 md5_published = "690a5dd28f8a621c55400b2df1e47ef7"
 md5_original = "27607afaf48cf61b1486577f2b40433b"
 
 [[evidence]]
 path = "elem/E6_NOTES.md"
-md5_published = "bbd9e39dbbe3c911b41e60473751be08"
+md5_published = "dfab46356cc7ba14ddc2334fa9e93ee5"
 md5_original = "47c29b142f16f80b288d068135547d8a"
 
 [[evidence]]
@@ -171,7 +166,7 @@ md5_original = "9f0b5f4b2d05b75ed5e2803f5256be08"
 
 [[evidence]]
 path = "ehc1/KT_EHC1_v2.md"
-md5_published = "45117b95b15e1b6f25e2523c02a5d30f"
+md5_published = "c7c022c9c706325f2858affa89fd4622"
 md5_original = "9e96ec4872c07b192e9cc8b2ea986560"
 
 [[evidence]]
@@ -186,12 +181,12 @@ md5_original = "be946734f46cdad6812c3fb4f94cc4c5"
 
 [[evidence]]
 path = "ehc1/RELEASE_PLAN_ENTRY5.md"
-md5_published = "193023b8e15f0a68ae3a96f6ebf165ed"
+md5_published = "4392142a8bc6e5ed1214a00852c7dda9"
 md5_original = "7b18a232e0dbc131f500aba1feb0dbe3"
 
 [[evidence]]
 path = "ehc1/RESUME_2026-10-28.md"
-md5_published = "4698681b1d9bc9b1371a4487d498fce6"
+md5_published = "d7c828597873ecd20a681b9ccaea117d"
 md5_original = "ee7134ccfb9dad7d50bc154e375c5683"
 
 [[evidence]]
@@ -241,7 +236,7 @@ md5_original = "69fd2394cd107364ae2138a14d825354"
 
 [[evidence]]
 path = "kc1/PILOT_K2.md"
-md5_published = "027c7a6d500e38a1bcfeed5dd06f977f"
+md5_published = "3e064919fd944de1fb5aea84b59b32cd"
 md5_original = "027c7a6d500e38a1bcfeed5dd06f977f"
 
 [[evidence]]
@@ -276,7 +271,7 @@ md5_original = "2125a14ddba0dcc083a0bec985d862ce"
 
 [[evidence]]
 path = "q78/G/memos/G1_K2.md"
-md5_published = "c35cb7fd40575d9ee8b9a544d0f1e5f8"
+md5_published = "8b3d7f1f3c0af9ccf208933a59ebf3af"
 md5_original = "474e06b7ae4ff6e911201f74b945b051"
 
 [[evidence]]
@@ -311,12 +306,12 @@ md5_original = "85f914eb0b27c2668f4b5fabfc984661"
 
 [[evidence]]
 path = "review_1104/AUDIT.md"
-md5_published = "c5561a29aeef02c52a0789c07c0c7222"
+md5_published = "603685b3d9c55de9d4baaf97d34f57bc"
 md5_original = "ebc2d5c092565560339090207e1b432f"
 
 [[reviews]]
 path = "rec1/REVIEW_KERNEL_ROUTE.md"
-md5_published = "6e076840540fb2c962c70af3eb23cd86"
+md5_published = "a44f0c857ebd08ee96346c8949b1a787"
 md5_original = "ddfbd530c71833b1dc4127c81152b47b"
 
 [[reviews]]
@@ -336,17 +331,17 @@ md5_original = "edf5dddfdda4469b63b9933d27af395e"
 
 [[reviews]]
 path = "rec1/REVIEW_REC1_PAPER.md"
-md5_published = "3311a61a76f4282152311117e7d83fec"
+md5_published = "0e13ea6269ef6805a8886044e82f5050"
 md5_original = "3656bc99bb6f3b32591b74d1cb0209e4"
 
 [[reviews]]
 path = "rec1/REVIEW_REC1_PAPER_DELTA.md"
-md5_published = "ae90daa1623eeb458f242d516ff391e7"
+md5_published = "1c42fb2018d88560b7d9171782b8bf45"
 md5_original = "3e920b9374840f341640aa1e0719890d"
 
 [[reviews]]
 path = "rec1/REVIEW_REC1_PAPER_DELTA2.md"
-md5_published = "712baaf8000ce3424d3c662194d68daf"
+md5_published = "0ffb79e39fb64b31f46983cd204dbf59"
 md5_original = "712baaf8000ce3424d3c662194d68daf"
 
 [[reviews]]
@@ -376,22 +371,22 @@ md5_original = "0a695a407265c5d77d108424c3153187"
 
 [[reviews]]
 path = "cn1/REVIEW_F135.md"
-md5_published = "b106809c903d9246169cf92e8e7212d7"
+md5_published = "86095d047929a4b00744c6902ee31f02"
 md5_original = "84dcce8c47f847152bb5f9decd743a53"
 
 [[reviews]]
 path = "cn1/REVIEW_KT5.md"
-md5_published = "6157bb49edc377fe81673dac6281ef2c"
+md5_published = "a5e9288072efe977c5a83e442f381487"
 md5_original = "640271c84e400b821a41d4d135e969a0"
 
 [[reviews]]
 path = "cn1/REVIEW_PLAN_CN1.md"
-md5_published = "08180d5a9487f018532b429f6436affe"
+md5_published = "0e628841bba7205440e545bc54477152"
 md5_original = "5ca6f24117890ad20b710a30a60d7ff2"
 
 [[reviews]]
 path = "cn1/REVIEW_REPO.md"
-md5_published = "aba3274037d48b50f0b2062a38e9ee22"
+md5_published = "32e5a1b522116ade855cb17135039a41"
 md5_original = "9c8e19a8d5bc54c522ddf080c9a0e3e5"
 
 [[reviews]]
@@ -401,7 +396,7 @@ md5_original = "ad7ec24714f9ba84c78d3b491b24d8dd"
 
 [[reviews]]
 path = "cn1/REVIEW_WB.md"
-md5_published = "8b4b363728232c133633a53237a57917"
+md5_published = "85134e223604d3184df7e196e8869ad5"
 md5_original = "e920fc629cb03c45a04afebad43775d5"
 
 [[reviews]]
@@ -421,17 +416,17 @@ md5_original = "c5ce49f5ca7bf1baf733777bd1708a8a"
 
 [[reviews]]
 path = "elem/REVIEW_ELEM_KT6_E0.md"
-md5_published = "7a876e8eeca75a566a99d2ef6bc933b6"
+md5_published = "09aeb0091c78f205072752294fb2b461"
 md5_original = "83a80800f25dc6cb19ef50f5a70ed212"
 
 [[reviews]]
 path = "elem/REVIEW_ELEM_KT6_E3B_FINAL.md"
-md5_published = "e8c3a9669d29569ea4abbc278cf6e677"
+md5_published = "339a43fd94b388ef352ac43f3eb8f0e1"
 md5_original = "15e962fe9e75898d00e7184d546c875a"
 
 [[reviews]]
 path = "elem/REVIEW_ELEM_KT6_REPLAY.md"
-md5_published = "cb4d00d3b135dff3e3d83b0345e3882e"
+md5_published = "f9b7cc5550d03ccf8b7107c29f5f10bc"
 md5_original = "1908a87e0e49e1e5834a391f70a3babb"
 
 [[reviews]]
@@ -446,7 +441,7 @@ md5_original = "3bd8f5f34a5e04636ea8ea553c43f79d"
 
 [[reviews]]
 path = "hcn/REVIEW_HCN_CEN.md"
-md5_published = "1db3ef906ede5638ca2495e130abb0c2"
+md5_published = "711041c846712202e461c36d3cc53b75"
 md5_original = "3ad64678d76517db27c0d143534c3d59"
 
 [[reviews]]
@@ -461,7 +456,7 @@ md5_original = "9c4d0772852b2eca954f1d3e3dd92e83"
 
 [[reviews]]
 path = "hcn/REVIEW_HCN_KT5_REPLAY.md"
-md5_published = "69994263c502a2e8fee46a98a20eaed5"
+md5_published = "f60d1199c83b18c0ae033ecf36ac19fc"
 md5_original = "e71528592da033293609ed0ad714257b"
 
 [[reviews]]
@@ -476,7 +471,7 @@ md5_original = "901b82ae225cbc6d347710ba63260fa1"
 
 [[reviews]]
 path = "ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md"
-md5_published = "d4277ed41ee1e4fce526ac529382d4bf"
+md5_published = "6ffde8f59290ec18009058c26d829e3e"
 md5_original = "c2b08fd5e4ab1867bad6bb6dc310ed89"
 
 [[reviews]]
@@ -496,7 +491,7 @@ md5_original = "01b7d7406ccbc1fa1405564ae4665a8c"
 
 [[reviews]]
 path = "ehc1/REVIEW_EHC1_V2.md"
-md5_published = "41116e23aac661d4ac51144f6317ad95"
+md5_published = "ce88d99e94ff513bc74f92578222a3de"
 md5_original = "c8fb3cdee28e64a5d29b7e33830089f9"
 
 [[reviews]]
@@ -541,7 +536,7 @@ md5_original = "5ca7bf102cdb2a39248da9c45c7c15db"
 
 [[reviews]]
 path = "cmp2/REVIEW_CMP2_R0_LOG.md"
-md5_published = "890ed548b94dfaf781dfc15c7a5e8569"
+md5_published = "c47542a3a6d374756eede1a51f27363f"
 md5_original = "bbf111f2de7fa317e21e63b7b62285d0"
 
 [[reviews]]

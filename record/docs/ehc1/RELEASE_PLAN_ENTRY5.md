@@ -14,7 +14,7 @@ counted), the sieve, and the Telperion emitters.
    - Use the git dependency openai/math @ adc7f124 with scripts/apply_oai_patches.sh, as tenth-discriminant v1.2.0
      hcn/formalization does.
    - Vendored CN1/HCN/HCNChallenges are verbatim v1.2.0. vendor_md5s is 76/76 OK.
-   - Build in a FRESH directory with its own .lake. NEVER lake on [local path] replay tools] or any shared packagesDir.
+   - Build in a FRESH directory with its own .lake. NEVER lake on [local path] or any shared packagesDir.
 4. **Comparator on the published tree** (both kernels), via leanlock. Rerun the published tamper and negative controls. bb
    replays.
 5. **Repo layout:** `two-sided-bounds/` with README.md, paper/, formalization/, checks/ (closure, axioms,

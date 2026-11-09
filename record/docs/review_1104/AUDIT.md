@@ -27,7 +27,7 @@ MEMORY.md and every memory file under "Pure-Math" (plus the RH-named project_/re
 **O1 (RH map). NIP-1, non-invariant positivity (11-03/04).** Not in the survey (post-dates it). Theorem N1 (nip1/SCOPE.md:245)
 proves a state-type sign source on window L exists iff the window Weil form is PSD; "escape (2) in state form is the (Precision)
 obstruction" (SCOPE.md:27–28); gate default NO (SCOPE.md:31). bb: conclusion STANDS, proof repaired (REVIEW_NIP1_N1.md:15; Add.1
-PASS per memory project_nip1_bb_review.md:94). Must be added as a row (family: Connes/NCG or synthesis).
+PASS per [an internal note]). Must be added as a row (family: Connes/NCG or synthesis).
 
 **O2 (RH map). HAR-1, Haran's arithmetic surface (11-03/04).** Not in the survey. H0: Haran's only surface pairing (0911.3522
 (8.7.7)) is Weil's form by definition (H0_memo.md §8, "KT-HAR1 item 5"); H1: T3 NOT FOUND, T1 PARTIAL (H1_memo.md:8, :19),
@@ -38,7 +38,7 @@ obstruction field). On the record all ten tracks are DONE and the frozen tree is
 X4/REPLAY_X4.md:49). Treated as stale in §2 (S4); listed here because the survey has no row for the built object (a kernel-checked
 off-line zero of the EP5 fake, which turns KT12's calibration object into a theorem).
 
-**O4 (adjacent). The closure-shape synthesis (10-11),** project_rh_closure_shape.md. bb's optional addition (REVIEW_SURVEY.md:74);
+**O4 (adjacent). The closure-shape synthesis (10-11),** [an internal note]. bb's optional addition (REVIEW_SURVEY.md:74);
 confirmed: the memory file is a pointer on the prime-free row only, and "closure shape" has no row or reductions entry.
 
 **O5 (adjacent). External-claims audits other than Zhang.** external/SURVEY_zenodo_rh_blur_2026-10-15.md (Arneth's 54-paper PIHR-RH
@@ -47,7 +47,7 @@ papers/2610.00200/REPLAY_REPORT.md (Axiom/Cureton–Thorner 31/32: proof replays
 Challenge/Solution pair FAILS Comparator on an instance path, :9–13). The survey carries only the Zhang audit and WALL-6's
 Shaughnessy/Cathedral line. One "external claims audited" row under the calibration family would cover them.
 
-**O6 (adjacent). zeta-23-lean / Palomar mining** (reference_palomar_zeta23_telperion.md; PRs #326/#327): bb's second optional
+**O6 (adjacent). zeta-23-lean / Palomar mining** ([an internal note]; PRs #326/#327): bb's second optional
 addition (REVIEW_SURVEY.md:77). Tooling plus an external positive-proportion result that is "blind to RH by construction".
 
 **O7 (adjacent). P547 / Wednesday Day-1 sieve probe (10-28),** wed1/P547/P547.md: "No band below 548 certifies" (:67), arm (iv)
@@ -71,7 +71,7 @@ gate0-solution-shape / assessment rows; [local path] auditor's tree review_* dir
 
 **S1 (wrong number; positive_results[2] and s1.md).** "Lambda <= 0.2811856". The exact composed bound is
 (1867057 − 10888√921)/5464818 = 0.28118560838… > 0.2811856; the kernel-checked lemmas are `dbn_real_zeros_ge_2811857` and
-`dbn_real_zeros_ge_2811856084` (REVIEW_SURVEY.md:22–28; project_liu_qrh_improvement.md:58). Fixed in doc rev 21
+`dbn_real_zeros_ge_2811856084` (REVIEW_SURVEY.md:22–28; [an internal note]). Fixed in doc rev 21
 (REVIEW_M1_S27.md:14–17); still wrong in survey.json and s1.md. The same truncation appears in entries liu-mori and phase0.
 
 **S2 (label; positive_results[13]).** LV-1 "VERIFIED (kernel-checked, not refereed)" drops the gate's "with an extraordinary-claim
@@ -135,7 +135,7 @@ A Kaiser–Bessel ₀F₁ precision defect was found and fixed in the L186 copy;
 
 **S12 (stale; entry cmp1-3-kc1 and positive_results[15]).** "Zenodo draft 23690870 (v1.4.0, publish = user)". The public version
 list of the concept 23550257 now shows v1.4.0 = 23690870 as a published version among seven (REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md:21),
-and the repo was renamed to boundaries-of-class on 11-02 (project_boundaries_of_class_repo.md:33–36).
+and the repo was renamed to boundaries-of-class on 11-02 ([an internal note]).
 
 **S13 (stale; open item 18).** "Releases awaiting the user: X1 window certificates (internal), REC-1 h <= 3500 (run in progress),
 EHC-1 paper/repo, CMP-3 v1.4.0 publish, Hexagon moderation". Three of five are done (S5, S6, S12). Remaining: X1 internal by the
@@ -163,7 +163,7 @@ KT_INDEX v.12.2 are both dated 11-01 and have not been bumped.
 | **HAR-1** (11-03/04) | Haran's Z ⊗_F Z (CPrep) as the first decidable test of escape (1): read at source (H0); T3 FF calibration, T1 points over (p,q) (H1) | H0: non-collapse PROVED at source only for N ⊗_F N; the only surface pairing (8.7.7) is Weil's form by definition (KT1 posited); no divisors, Δ², or p-adic content. H1: Theorem A, the sum over F(F_q) is exactly C × C (no excess); over Haran's base F[F_q^*] the excess is NOT FOUND; dichotomy: KT items 2 and 3 cannot both be met; T1 fibre over (p,q) EMPTY when 2 ∈ {p,q}, otherwise NOT FOUND; T2/T4 not run | Located, open → recommended gate default NO (H2 synthesis not yet written) | REVIEW_KT_HAR1 8eea436b (K1–K6, E1–E3), Add.1, Add.2 PASS (KT-HAR1 v2.1 fit to run); H1 memo not yet reviewed | har1/PLAN.md; har1/H0/H0_memo.md; har1/H1/H1_memo.md; har1/REVIEW_KT_HAR1.md | RH-relevant (sign-source map) |
 | **REC-1** (11-02/03) | Range (3) at N = 3500; paper; release as entry 6 | 920,101 / 12,528 / 5 step-(iii) certified, 0 leftover, tiling exact; classification complete under (K): 50,299,869 fields, max 3,495,584,467 (h = 3477); PUBLISHED boundaries-of-class v2.0.0 (Zenodo 23924566) with the 50M-line list (sha256 cedfb7c4…) and v2.0.1 (23932214, references only) | Positive result; PUBLISHED | REVIEW_REC1_PAPER (NOT YET R1–R4 → finalised, Add.1 PASS); REVIEW_REC1_P35 CONFIRMED (own re-run byte-identical); public record PASS v2.0.0 and v2.0.1 | rec1/REVIEW_REC1_P35.md; rec1/release6/REPORT.md; RELEASE_2026-11-03.md | Adjacent |
 | **EHC-1 entry 5** (11-02/03) | Release the two-sided bounds (BoundaryV2, 28 statements) as entry 5 | (L′) h ≥ (1/3)√d/log d (d ≥ 2981); (P′) h ≥ d^{7/16}/17; (U′) h ≤ (1/π)√d(log d + 7/6); thresholds; d ≥ 2⁴⁰ ⇒ h ≥ 17,450; fresh clone build + Comparator PASS; PUBLISHED v2.0.0 | Positive result; PUBLISHED | REVIEW_EHC1_PAPER (NOT YET → fixed); REVIEW_EHC1_RELEASE5 PASS + Add.1 bb's own fresh-build replay PASS; public record PASS | ehc1/README_draft.md; ehc1/REVIEW_EHC1_RELEASE5.md; ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.*.md | Adjacent |
-| **Tao-thread comment draft** (11-03/04) | Draft a comment announcing entries 5 and 6 | Draft only; public step = user (feedback_tao_blog_only_if_beat_331 applies to the 331 question, not to these) | Governance | n/a | blog/tao_comment_boundaries_of_class_draft.md | Adjacent |
+| **Tao-thread comment draft** (11-03/04) | Draft a comment announcing entries 5 and 6 | Draft only; public step = user ([an internal note] applies to the 331 question, not to these) | Governance | n/a | blog/tao_comment_boundaries_of_class_draft.md | Adjacent |
 
 ## 4. The obstruction map
 
@@ -193,14 +193,14 @@ eigenvector test (:201–203). Unnumbered drafts since: KT-DHZ1 v2 (user-approve
 
 Sources read for this section: [local engine dir]/{hodge,hodge2,hodge3}/SYNTHESIS_WAVE*.md, efw/SUMMARY.md, frob/SYNTHESIS.md,
 hengine/LEDGER_HISTORY.md (the "After wave 8" fold, :899–1048), hengine/PEER_VERDICTS.md, hengine/wave4..w8 REPORTS, ledger_w8.json
-(157 tried keys), memory project_hodge_engine.md; par1/gates/gate0.md; q78/Q78_SCOPE.md, q78/progress.md, q78/A/WHY_7_8.md,
-q78/B/REVIEW_E_B_PROTOCOL.md, q78/G/G_CLOSE.md, memory project_q78_bb_review.md; and §3 above for REC-1 and DHZ-1.
+(157 tried keys), [an internal note]; par1/gates/gate0.md; q78/Q78_SCOPE.md, q78/progress.md, q78/A/WHY_7_8.md,
+q78/B/REVIEW_E_B_PROTOCOL.md, q78/G/G_CLOSE.md, [an internal note]; and §3 above for REC-1 and DHZ-1.
 
 ### 5.1 Hodge-index engine, waves 1–8 (2026-09-24..09-30)
 
 **Scope correction.** The survey row says "waves 1–6"; the record holds eight waves (ledger_w8.json; LEDGER_HISTORY.md:899 "After
 wave 8"), 157 tried keys, "tally 45/45 dead or non-mechanisms across waves 1-8" (LEDGER_HISTORY.md:3). Trust: PEER_VERDICTS.md
-(a different session, [owner]-95) covers waves 4–5 only; "every w6/w7 grade is same-session" (project_hodge_engine.md), and
+(a different session, [owner]-95) covers waves 4–5 only; "every w6/w7 grade is same-session" ([an internal note]), and
 "every w8 grade is same-session or below" (LEDGER_HISTORY.md:3). Barriers B31–B32 never received a different-session skeptic.
 
 **Mechanisms tried, by wave (names as recorded).**
@@ -324,8 +324,7 @@ Scope v2.0 trimmed the round to Track A and Track B (B1 and E-B) (Q78_SCOPE.md:3
   tail). **B4 opens at CONJECTURE strength:** state DUAL-EXT (square-root cancellation on average beyond the row range) as an unproved
   hypothesis and price it; "E-B's CANCELLATION is not progress by itself". B3 (large-sieve literature for cubic-theta coefficients)
   needed a fresh web budget and is not on record as done.
-- **Track Q (real-zero-free strip for quadratic characters): DEAD.** "Track Q therefore has no named method" (memory
-  project_q78_bb_review.md; Q78_SCOPE.md:688–689), and the successor G programme (G1–G4) is "CLOSED as a written negative, under stop
+- **Track Q (real-zero-free strip for quadratic characters): DEAD.** "Track Q therefore has no named method" ([an internal note]; Q78_SCOPE.md:688–689), and the successor G programme (G1–G4) is "CLOSED as a written negative, under stop
   rule SG1" (q78/G/G_CLOSE.md:3).
 - **T-565 target:** σ₀ < 0.8600403 gives d_M < 565 (bb reproduced); superseded as a class-number lever by Chung's D ≤ 331 and the
   user's TABLING of q < 540 (survey row cmp1-3-kc1).

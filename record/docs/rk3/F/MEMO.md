@@ -374,7 +374,7 @@ over ℚ (CITED-RECORD ww1 W3.2, memory), where the "rank" is infinite.
    values (as small as 9.2e−4) depend on how close the Frobenius angles are.
 3. **Higher-degree covers** (degree n over ℙ¹, class 0 ≤ N_m ≤ n(q^m + 1)), the analogue of RK for non-quadratic K: not run. Same
    Perron argument expected, with n in place of 2.
-4. **The Weil-island cross-check.** Axiom's Weil formalisation (memory reference_axiom_weil_lean; not read at source this session)
+4. **The Weil-island cross-check.** Axiom's Weil formalisation ([an internal note]; not read at source this session)
    could kernel-check the RH input for specific curves. Deferred by the user's priority, as PREREG_LEAD says.
 5. **A transfer to ℤ is not proposed.** §7's three missing inputs (rationality / finite rank, the fixed-genus tower, a base with
    trivial RH) are recorded obstructions already (orth2/tensor N2; FF-1). Nothing here suggests a way around them, and the positive

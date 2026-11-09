@@ -307,7 +307,7 @@ set for THIS memo is therefore empty by design; the calibration burden sits with
    abstract Theorem S is the K5 counter-model).
 3. (Delta,Delta) = 2 - 2 g_n on a product-type level object (Theorem T'' remark (b)): PROVED for C x C, assumed for the level
    object; it only sharpens the jets threshold to g_n = o(n^{2/3}) and does not affect the Banaszczyk-route verdict.
-4. Not done: a Lean statement of Theorem T' (the record's `hodge_index` abstract axiom set, project_rr_square_lean, would take
+4. Not done: a Lean statement of Theorem T' (the record's `hodge_index` abstract axiom set, [an internal note], would take
    the degree bound h^0 <= C_r + r log^+(1/lambda_1) with r = r_n and the affine evaluation degree; the countermodel would be
    Theorem S). Proposed for track telp or a later round; not required by the brief.
 5. The window-coupling T = 2 pi e e^{2L} is a sampling heuristic used only to exhibit a coupling with N(T(n)) >= eta n.

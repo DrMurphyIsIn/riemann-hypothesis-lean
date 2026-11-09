@@ -46,7 +46,7 @@ Canon read to EOF before writing:
 - SYNTHESIS.md v5 (77d6840902dcc3704e5d958741334c4c) section 5.
 
 All file reads are from my own fresh worktree, [Arda checkout], detached at origin/main
-af4fde8972eb6d4e78c7d9a95933b18b81adf52d. I did not use [Arda checkout].
+af4fde8972eb6d4e78c7d9a95933b18b81adf52d. I did not use [the shared Arda checkout].
 
 --------------------------------------------------------------------------------------------------------------------
 
@@ -134,7 +134,7 @@ The zeros below are COMPUTED unless marked; the scripts are in data/.
 | Function | Σ'(m²+5n²)^{-s} = ζ L(χ₋₂₀) + L(χ₋₄) L(χ₅) | Σ'(2m²+2mn+3n²)^{-s} = ζ L(χ₋₂₀) − L(χ₋₄) L(χ₅) | Σ'(m²+mn+6n²)^{-s} | Σ c(n) n^{-s}, c = [1, κ, −κ, −1, 0] mod 5 |
 | Off-line zero used | **0.932969697485414 + 15.668249531278472 i** (data/ep5_zero.py, dps 50; matches fakes_library.py:464 and the Arb box) | 0.86238551488 + 41.76697325913 i (fakes_library.py:482, Arb box) | 0.953260474794661 + 16.290215720390391 i (data/epstein_cs_scan.py, CS + mpmath, re-checked at dps 30, \|Z'\| = 3.91; first found in a grid scan to T = 40, not a census) | 0.808517182456637 + 85.699348485378 i (data/dh_zero.py; KT4's "0.8085 + 85.70i") |
 | \|F'(ρ)\| | 3.833 | (not computed) | 3.91 | 1.256 |
-| Prior certificate | Arb segment-enclosure box [0.923, 0.943] × [15.658, 15.678], winding 1, bb-reviewed (telperion/examples/wall2_fakes/certs/offline_zero_boxes.cert.json, md5 857aa9dc…) | same file, Arb box | none | 1,268 Arb pairs (memory reference_dh_offline_zeros_20000) |
+| Prior certificate | Arb segment-enclosure box [0.923, 0.943] × [15.658, 15.678], winding 1, bb-reviewed (telperion/examples/wall2_fakes/certs/offline_zero_boxes.cert.json, md5 857aa9dc…) | same file, Arb box | none | 1,268 Arb pairs ([an internal note]) |
 | Dirichlet coefficients | r_Q(n) ∈ 2ℤ≥0, a(1) = 2, so F/2 has a(1) = 1 | r_Q(n) ≥ 0, but **a(1) = 0**, a(2) = 2: cannot be normalised to a(1) = 1 | r_Q(n) ≥ 0, a(1) = 2 | real but irrational and signed: κ = 0.28407904384…, c(3) = −κ, c(4) = −1 |
 | Euler product | NO: b(2)b(3) = 0 ≠ 2 = b(6) for b = a/2 | NO | NO | NO: a(2)a(3) = −κ² ≠ a(6) = 1 |
 | Functional equation | Λ(s) = 20^{s/2} Γℝ(s)Γℝ(s+1) F(s) = Λ(1−s); degree 2, conductor 20, root number 1 | the same | degree 2, conductor 23 | Γℝ(s+1), conductor 5, degree 1 (data/dh_zero.py checks the FE to 1e-42) |
@@ -231,7 +231,7 @@ the quartic character, and κ is needed only as a rational bracket in the final 
 
 ### 2.1 What the pinned Mathlib has
 
-Checked by grep at [local path] replay tools]/.lake/packages/mathlib, rev d13f23b723b8a846827a245b89c10fc7d3f11612, and repeated at
+Checked by grep at [local path] rev d13f23b723b8a846827a245b89c10fc7d3f11612, and repeated at
 Arda's Mathlib v4.32.0 = 81a5d257 (read-only, in another worktree's .lake).
 
 | Tool | d13f23b | Notes |
@@ -252,8 +252,7 @@ of Rouché"). There is no complete Rouché and no existence-of-zero theorem.
 
 ### 2.2 The arb_dh pitfall, and why route C cannot repeat it
 
-CITED-READ: telperion/src/telperion/arb_winding.py:1-48 (md5 fa57acf6…) and memory
-project_telperion_soundness_fixes_1014. The old `arb_dh.winding_number` evaluated f in Arb balls only at boundary
+CITED-READ: telperion/src/telperion/arb_winding.py:1-48 (md5 fa57acf6…) and [an internal note]. The old `arb_dh.winding_number` evaluated f in Arb balls only at boundary
 NODES and summed the quadrant advances between consecutive nodes. Each ball was rigorous; the integer was not.
 - Nothing bounded the argument between nodes.
 - bb's counterexample: a zero pair 1e-9 from an edge, at x = 1/7, which is never a node, is counted as 1 at every
@@ -461,11 +460,11 @@ compiles them in dependency order against Lean v4.34.1 / Mathlib d13f23b (the OA
 - **Run 2, `-DmaxHeartbeats=1000000`:** all 18 modules compile, each in 0-20 s (port_probe_run2.log, md5 12fa79fb…).
   `#print axioms` on `EMOff.em_zeta_orderK_enclosure_ext`, `EMHigh.em_zeta_orderK_enclosure` and
   `SpD.cell_deriv_ne_zero` gives [propext, Classical.choice, Quot.sound]. That is the cached form; the KT's
-  closure-walk audit is still required (memory reference_print_axioms_cached).
+  closure-walk audit is still required ([an internal note]).
 
 Recommendation:
 - build in a private project dhz1/lean at **v4.34.1 / d13f23b**;
-- share [local path] replay tools]'s package directory, as HCN does;
+- share [local path]'s package directory, as HCN does;
 - vendor the 18 files md5-pinned from af4fde89, with ONE recorded diff: `set_option maxHeartbeats 1000000 in` before
   EMZetaComplex.lean:506.
 
@@ -474,7 +473,7 @@ This keeps HCN's GeneralCS / ClassPartition / CN-1 numerics in the same environm
 (U1) The v4.32.0 "equivalent alternative" is DROPPED: the kernel soundness fixes are in v4.33.1, so the pin is v4.34.1 /
 d13f23b ONLY. Record P0-b as the island's first fixed-kernel check.
 
-Licensing note for any later public artefact: memory project_licensing records the Arda split. Nothing here is
+Licensing note for any later public artefact: [an internal note] records the Arda split. Nothing here is
 public.
 
 ### 3.4 Target 2: the DH zero above 7/8 (the lead's request for KT-Q78 item 4b)
@@ -484,7 +483,7 @@ refutes "DH has no zero in Re s > σ0" for every σ0 below its real part. KT4's 
 that matters, σ0 ∈ [0.8085, 0.875), Q78 asks for the Arb-certified DH zero in the box
 Re ∈ [3511/4000, 3671/4000], Im ∈ [244250029/100000, 244256029/100000]. That is row n = 82 of
 external/berzai_dh/certs/arb_all_above2000.jsonl (line 23: CERTIFIED, winding 1, prec 96/144; our arb_fakes
-layer, bb-reviewed CROSSCHECK; memory reference_dh_offline_zeros_20000). Its lower Re edge, 0.87775, is above 7/8.
+layer, bb-reviewed CROSSCHECK; [an internal note]). Its lower Re edge, 0.87775, is above 7/8.
 
 **Location** (COMPUTED, data/dh2442_check.py, md5 348ef42445fd69b85be73df64fb44d23; output md5
 bc5885c8254feb98f07d4fa207bc0498; short mpmath run, about 3 s):
@@ -567,7 +566,7 @@ about 45× EP5's (about 180 terms per point).
 **Risks:**
 - **R9, kernel time:** 2 × 8,000 terms, each with a validated q = 88 Newton amplitude bracket (about 5,600-bit
   integers at P = 64). Arda's evaluator is measured at this scale on the h1000-h11000 ladders, but at σ = 1/2 and with
-  different amplitude kernels. Mitigations: chunking (memory reference_lean_kernel_finset_sum_depth: chunk ≤ 300), and
+  different amplitude kernels. Mitigations: chunking ([an internal note]: chunk ≤ 300), and
   K = 8-12 at x = 800.
 - **R10, DH's FE:** the explicit DFT with nested radicals. Fallback: CITED, plus our numerical check to 1e-42
   (data/dh_zero.py).
@@ -795,7 +794,7 @@ The rational bounds are regenerated from the certificate by script, never typed 
   - walk the full closure of `F_offline_zero` and of `barrier` (types, proof terms, definition bodies), with every
     `axiomInfo` among the three;
   - cross-check against `collectAxioms`;
-  - no module re-declares a target name (memory reference_print_axioms_cached).
+  - no module re-declares a target name ([an internal note]).
 - **(1b) Wrap-safe guard** for any CI step that parses `#print axioms`, as KT-HCN (1b): join lines, one closed list per
   header, `grep -F` allow-list, exact header count, and an executed test on real wrapped output.
 
@@ -865,12 +864,11 @@ the user's decision, CITED with the numerical check, and is named either way.)
 The round does not edit CORE.md or KT_INDEX.md. Their changes go through dated new versions with the user's approval.
 
 **(8) Governance.**
-- The user's read-back. An AI read-back by another session may stand in only as recorded in memory
-  feedback_ai_readbacks_accepted, never under the user's identity and never as a self-audit.
+- The user's read-back. An AI read-back by another session may stand in only as recorded in [an internal note], never under the user's identity and never as a self-audit.
 - Nothing pushed, nothing public (no Zenodo, arXiv, Zulip or upstream Mathlib PR) without the user's word.
 - Lean only through `ARDA_LEAN_SLOTS=1 leanlock`; `df -g /` before builds, stop below 40 GB; never
   `lake update`.
-- (U2) Since 2026-10-24: NO lake command of any kind on the [local path] replay tools] packagesDir. Build with plain `lean` + LEAN_PATH
+- (U2) Since 2026-10-24: NO lake command of any kind on the [local path] packagesDir. Build with plain `lean` + LEAN_PATH
   (boclean.sh).
 - (U4) The EM island is not in standalone Telperion (absent at f90d983), so vendoring stays pinned to Arda af4fde89 + md5s
   (local origin/main is still af4fde89), or re-verify against a later main. VENDORED.json is optional.

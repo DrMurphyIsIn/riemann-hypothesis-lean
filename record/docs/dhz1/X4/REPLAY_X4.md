@@ -5,18 +5,18 @@ Not progress on RH. Nothing public. Every md5 by `md5 -q`.
 
 ## Recipe (lake-free; U2 honoured)
 `X4/run_x4.sh <proj> config.json <tag>` (md5 76618efe35babadc034670e621e6f5c4): the lake-free Comparator binary
-`[local path] tools]/comparator-nolake/.lake/build/bin/comparator` (bb's REVIEW_COMPARATOR_LAKEFREE option A, as used for EHC-1's h1000
+`[local path]` (bb's REVIEW_COMPARATOR_LAKEFREE option A, as used for EHC-1's h1000
 audit; md5 2da1112fb2c112fcff9ab5adbc4b7a3a; source = comparator tag v4.34.0 d03acab with lean-toolchain v4.34.1; the one patch:
 safeLakeBuild refuses unless the prebuilt olean exists) run under `env -i` with an EXPLICIT LEAN_PATH (project build dir first, then
-[local path] replay tools] root + package builds = Mathlib d13f23b) and `ARDA_LEAN_SLOTS=1 leanlock.sh`. The script verifies every pin md5 and
+[local path] root + package builds = Mathlib d13f23b) and `ARDA_LEAN_SLOTS=1 leanlock.sh`. The script verifies every pin md5 and
 nanoda's `.git/HEAD` before running, and refuses below 40 GB disk. **No lake command ran anywhere; no git command ran** (the
 comparator only calls `which git` and `lean --print-prefix`).
 - lean4export b8b81a76f7622ddc89d0c55ebe1382cc (manifest rev 076e8e5), format 3.1.0, Lean 4.34.1 githash 5045d005.
 - nanoda PINNED at 37cb87b7 (`[local tools]/nanoda-37cb87b7`, `.git/HEAD` = 37cb87b7e6cd6862ef2bd121faa9f4604f59fe96 read as a file;
   binary md5 fe6d48cff124683888904b2cc35e29af). NOT HEAD (U3).
-- Sandbox: `[local path] tools]/bin/landrun` is the pass-through shim (md5 e9a9f8e2aef39eba07cd02705570e48f). **macOS has no landrun/bwrap:
+- Sandbox: `[local path]` is the pass-through shim (md5 e9a9f8e2aef39eba07cd02705570e48f). **macOS has no landrun/bwrap:
   the runs are NOT sandboxed**, exactly as the Q78 CT re-runs recorded; `--cap-drop ALL` is therefore moot here (no bwrap).
-  Residual caveat recorded per reference_bwrap_root_cap_drop: a Linux re-run with the fixed shim would be the sandboxed form.
+  Residual caveat recorded per [an internal note]: a Linux re-run with the fixed shim would be the sandboxed form.
 - Project dir X4/proj: the CHALLENGE `F0_STATEMENTS` (lean/F0_STATEMENTS.lean ded2981d53857946613e0b266c85764e, the 22 sorry stubs,
   bb F0 PASS) was compiled FIRST and fresh (33 s, 0 errors; olean 24a282606bc86737895fa38180683d7d) before any solution olean was
   present; then the 36 frozen oleans were copied from lean/.lake/build_frozen (36/36 md5-identical; X4/oleans_md5.txt
@@ -37,7 +37,7 @@ the Comparator's Expr comparison), then
 | ctl_sorry | `barrier` proved by `sorry` (ctl_sorry/DHZ1_Main.lean 2cf7c910c6459f9bd70dc4bd19520080) | `Illegal axiom detected: 'sorryAx'`, EXIT 1 | comparator_ctl_sorry.log 59fde74b2d3f158a7277d21216409f00 |
 | ctl_tamper | challenge F0_STATEMENTS with the box lower bound 9328 → 9428 (ctl_tamper/F0_STATEMENTS.lean 3c6f4f5e04ac29cc8c604e2bfe4dfde6) | `Challenge and solution theorem statement do not match: 'DHZ1.F_offline_zero'`, EXIT 1 | comparator_ctl_tamper.log 5f55114c0558b66ceacf51b7daa52f77 |
 
-## Standalone exports (empty-export guard, memory reference_kernel_empty_export_vacuous) and direct pinned-nanoda run
+## Standalone exports (empty-export guard, [an internal note]) and direct pinned-nanoda run
 - `lean4export DHZ1_Main -- <22 targets>` → X4/exports/solution.ndjson: 448,875,286 bytes, 8,346,714 lines (md5 6639b9a0f314aab9d9ee9ec47429a9bc);
   challenge export 361,542,247 bytes, 6,684,474 lines (b6e7777d71b0b125fe9949ba3a2bf230). All 22 target name components present in
   both (lean4export stores names as components, so the dotted names are checked component-wise). NOT empty, NOT vacuous.
