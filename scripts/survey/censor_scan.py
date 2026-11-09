@@ -39,7 +39,9 @@ LEDGER = "CENSOR_LEDGER.tsv"
 LEDGER_HEADER = ["file", "category", "action", "digest", "md5_original", "md5_published"]
 TEXT_SUFFIXES = {".md", ".toml", ".json", ".tsv", ".txt", ".csv", ".py", ".lean", ".yml", ".yaml"}
 IGNORED_NAMES = {".DS_Store", ".gitkeep"}
-CATEGORIES = ("i", "ii", "iii", "iv", "v", "vi", "vii")   # (vii): third-party licensed code removed from a copy
+CATEGORIES = ("i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix")
+# (vii): third-party licensed code removed from a copy; (viii): internal operating detail removed (the user's U2);
+# (ix): the user's own messages paraphrased (the user's U1). (vii)-(ix) have no pattern: each change is a declared edit.
 _END = r"[^\s`'\"()<>\[\]]"
 PATTERNS = {
     "i": [r"\bglimmerdeep[-_]ledger\b"],
@@ -59,6 +61,8 @@ PATTERNS = {
           r"(?<![\d.])\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}(?![\d.])"],
     "vi": [r"(?i)\bdirect messages?\b", r"\bDMs?\b"],
     "vii": [],   # no generic pattern: excerpts are identified by hand and recorded as "reworded" rows
+    "viii": [],  # no pattern: declared, content-anchored edits (u2_ops), counted in the ledger
+    "ix": [],    # no pattern: declared paraphrases (u2_ops), counted in the ledger
 }
 
 

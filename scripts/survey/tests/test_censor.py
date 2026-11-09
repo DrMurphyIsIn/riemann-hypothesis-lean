@@ -80,7 +80,7 @@ def test_private_terms_add_patterns(record, tmp_path):
 
 def test_bad_private_terms_line_fails(record, tmp_path):
     terms = tmp_path / "terms.tsv"
-    terms.write_text("viii\tsomething\n", encoding="utf-8")
+    terms.write_text("zz\tsomething\n", encoding="utf-8")
     errors, _ = censor_scan.check(record, terms)
     assert any("private terms line 1" in e for e in errors), errors
 
@@ -188,3 +188,16 @@ def test_licence_category_is_a_ledger_category(record):
     p = record / "docs/r1/GATE_R1.md"
     _ledger(record, ["docs/r1/GATE_R1.md", "vii", "reworded", "-", "0" * 32, censor_scan.md5_file(p)])
     assert censor_scan.check(record)[0] == []
+
+
+# --- U2/U1 sweep (bb D-1): (viii) internal operating detail removed, (ix) the user's messages paraphrased; no pattern
+@pytest.mark.parametrize("cat", ["viii", "ix"])
+def test_u2_u1_categories_are_ledger_categories(record, cat):
+    p = record / "docs/r1/GATE_R1.md"
+    _ledger(record, ["docs/r1/GATE_R1.md", cat, "reworded", "-", "0" * 32, censor_scan.md5_file(p)])
+    assert censor_scan.check(record)[0] == []
+
+
+@pytest.mark.parametrize("cat", ["viii", "ix"])
+def test_u2_u1_categories_have_no_pattern(cat):
+    assert censor_scan.PATTERNS[cat] == []
