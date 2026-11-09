@@ -40,11 +40,6 @@ text = """The K-3 L = 2.4 cell, not run under the stretch rule."""
 source = "rk1/MEMO.md §8"
 
 [[evidence]]
-path = "rk1/INCIDENTS.md"
-md5_published = "6ea566d5863f4f97ee50b74e60bb5b8a"
-md5_original = "6ea566d5863f4f97ee50b74e60bb5b8a"
-
-[[evidence]]
 path = "rk1/MEMO.md"
 md5_published = "66203fa53c513ccea6a7e987e5ef962a"
 md5_original = "1a52a8168b668b5ac9c3083e148ecc36"

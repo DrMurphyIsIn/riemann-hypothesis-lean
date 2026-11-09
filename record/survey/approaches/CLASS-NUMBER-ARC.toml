@@ -140,11 +140,6 @@ md5_published = "690a5dd28f8a621c55400b2df1e47ef7"
 md5_original = "27607afaf48cf61b1486577f2b40433b"
 
 [[evidence]]
-path = "elem/E6_NOTES.md"
-md5_published = "dfab46356cc7ba14ddc2334fa9e93ee5"
-md5_original = "47c29b142f16f80b288d068135547d8a"
-
-[[evidence]]
 path = "hcn/BRIEF_COMMON.md"
 md5_published = "286d986262622dda28eca005396db451"
 md5_original = "6d38895d150beedde26f904753916b1e"
@@ -178,16 +173,6 @@ md5_original = "6b496dd76f6558d86e1163ef6489e351"
 path = "ehc1/README_draft.md"
 md5_published = "be946734f46cdad6812c3fb4f94cc4c5"
 md5_original = "be946734f46cdad6812c3fb4f94cc4c5"
-
-[[evidence]]
-path = "ehc1/RELEASE_PLAN_ENTRY5.md"
-md5_published = "4392142a8bc6e5ed1214a00852c7dda9"
-md5_original = "7b18a232e0dbc131f500aba1feb0dbe3"
-
-[[evidence]]
-path = "ehc1/RESUME_2026-10-28.md"
-md5_published = "d7c828597873ecd20a681b9ccaea117d"
-md5_original = "ee7134ccfb9dad7d50bc154e375c5683"
 
 [[evidence]]
 path = "ehc1/SCOPE.md"
@@ -243,11 +228,6 @@ md5_original = "027c7a6d500e38a1bcfeed5dd06f977f"
 path = "kc1/PLAN.md"
 md5_published = "ffde71d3ed5119666d3a9f49d128e81d"
 md5_original = "a170380852a60627c39063b8a0a81134"
-
-[[evidence]]
-path = "kc1/progress.md"
-md5_published = "9162640806830bd34c4407807aed09a6"
-md5_original = "9162640806830bd34c4407807aed09a6"
 
 [[evidence]]
 path = "chung331/BRIEF.md"

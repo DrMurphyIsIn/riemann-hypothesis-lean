@@ -80,11 +80,6 @@ text = """The Hexagon submission of version 2, through the user's account (the u
 source = "pub_lambda_chi/REVIEW_PUBLIC_RECORD_v2.0.0.md Verdict"
 
 [[evidence]]
-path = "pub_lambda_chi/ASSEMBLER_REPORT.md"
-md5_published = "0f9a16191ebc30343df2f51497fb8e87"
-md5_original = "fa715c8d19f6b5f34b78eebbde3d1111"
-
-[[evidence]]
 path = "pub_lambda_chi/COMPARATOR_RUN_SPEC.md"
 md5_published = "9bcd64d08761894ab895c73714c60998"
 md5_original = "3fc6b5d6b663696e5df9012969ac5115"
@@ -98,11 +93,6 @@ md5_original = "28c0783c3dfa38b5ed82cd37fe28e27c"
 path = "pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md"
 md5_published = "ff11da618592152a1d04aa5cc7f1f031"
 md5_original = "80e01a75aa044b92212baef811803b76"
-
-[[evidence]]
-path = "pub_lambda_chi/PUBLICATION_PLAN.md"
-md5_published = "8c3b0758157d7afa360c278d4347afb6"
-md5_original = "996c5d0125db234e3d36a90e9c61a45e"
 
 [[evidence]]
 path = "pub_lambda_chi/WRITER_REPORT.md"

@@ -3346,11 +3346,6 @@
      "path": "ce1/lean_rerun/report.md"
     },
     {
-     "md5_original": "467e8b15b49ce28771a5ccfba2301471",
-     "md5_published": "5cac00e63af3bf68b86010ca19a5e0f9",
-     "path": "ce1/relay/RELAY_RECORD_2026-10-19.md"
-    },
-    {
      "md5_original": "c85377f58a4bee129cc93ac8e0c8a7dc",
      "md5_published": "8f3684235f5c62e7ff1d6f88c79c462d",
      "path": "ce1/turing_constant/memo.md"
@@ -3856,11 +3851,6 @@
      "path": "dhz1/P0_F0_REPORT.md"
     },
     {
-     "md5_original": "7aee88222d016859224be1492b1db044",
-     "md5_published": "5dd946ad80d19b9d232daa18bba97bf8",
-     "path": "dhz1/X4/PROGRESS_X4.md"
-    },
-    {
      "md5_original": "a995477d8ee657117838c065807acd33",
      "md5_published": "e90c9853758043b6a8f8858bc7b1e5d8",
      "path": "dhz1/X4/REPLAY_X4.md"
@@ -3879,11 +3869,6 @@
      "md5_original": "c699fbe64f6465d7e27d5e6d942a8486",
      "md5_published": "c699fbe64f6465d7e27d5e6d942a8486",
      "path": "q78/B/B1_FREEZE.md"
-    },
-    {
-     "md5_original": "f42cf8dcfe249a573a183b2aa7b3ee72",
-     "md5_published": "7ddb58675160c7526bb395c27124a743",
-     "path": "q78/B/BRIEF_B1_EB.md"
     },
     {
      "md5_original": "e69285d089e72a11715fe6fdc76d7063",
@@ -4059,11 +4044,6 @@
      "md5_original": "1d8aeb859a1e34130f5633bbe2fdd631",
      "md5_published": "f4f6cc6b3b36eae40d69d1b967220a2b",
      "path": "dq1/COMBINATION_WAVE.md"
-    },
-    {
-     "md5_original": "6e8fdb857816be6b32626a418bbe02a2",
-     "md5_published": "5a32e460ac2c09e31c9f57e6ee87cd71",
-     "path": "dq1/DIVE_LOG.md"
     },
     {
      "md5_original": "f88ef9574aadc8936ca093d1da26f165",
@@ -6144,11 +6124,6 @@
    ],
    "evidence": [
     {
-     "md5_original": "6ea566d5863f4f97ee50b74e60bb5b8a",
-     "md5_published": "6ea566d5863f4f97ee50b74e60bb5b8a",
-     "path": "rk1/INCIDENTS.md"
-    },
-    {
      "md5_original": "1a52a8168b668b5ac9c3083e148ecc36",
      "md5_published": "66203fa53c513ccea6a7e987e5ef962a",
      "path": "rk1/MEMO.md"
@@ -7288,11 +7263,6 @@
    ],
    "evidence": [
     {
-     "md5_original": "674eb25af5acb5337ace979cb14fcb30",
-     "md5_published": "39a815a18ebca52755b8dbbd4c4aea92",
-     "path": "mirrormere/cleanup/PROPOSED.md"
-    },
-    {
      "md5_original": "eb11a5f6c404f860aec7705ba97e35ec",
      "md5_published": "018f2fe848d0755b1c4dacdd81980873",
      "path": "mirrormere/cleanup/REPORT.md"
@@ -7773,29 +7743,14 @@
    ],
    "evidence": [
     {
-     "md5_original": "ac63134c68c2240eb9997f84e877d218",
-     "md5_published": "704302fd0967675aaff171f7aa7a6c40",
-     "path": "am_ladder/COSTING_ADDENDUM_kernel_tail.md"
-    },
-    {
      "md5_original": "1a30a8f405c20142fb230cf09258af77",
      "md5_published": "e21440a5603debafa3d95a049f2bbf0e",
      "path": "am_ladder/G0_G4.md"
     },
     {
-     "md5_original": "62704baa8cbf4a11089f801a96139a04",
-     "md5_published": "2642ef20b139e719036bebbd6be385df",
-     "path": "am_ladder/PILOT_LOG.md"
-    },
-    {
      "md5_original": "14036918b1bccbc16e1bf061abecc630",
      "md5_published": "61d826c39890a5d188fb9c0cf15299e8",
      "path": "am_ladder/PLAN.md"
-    },
-    {
-     "md5_original": "b52786a4ca9bea94bbf4f7bbbae189ad",
-     "md5_published": "a11a0038101c974b28eaac057fca231e",
-     "path": "am_ladder/STAGE1_RULES.md"
     },
     {
      "md5_original": "31e7dd4eb5befb8eab12205e1b0ae683",
@@ -7968,11 +7923,6 @@
      "path": "elem/BRIEF_COMMON.md"
     },
     {
-     "md5_original": "47c29b142f16f80b288d068135547d8a",
-     "md5_published": "dfab46356cc7ba14ddc2334fa9e93ee5",
-     "path": "elem/E6_NOTES.md"
-    },
-    {
      "md5_original": "6d38895d150beedde26f904753916b1e",
      "md5_published": "286d986262622dda28eca005396db451",
      "path": "hcn/BRIEF_COMMON.md"
@@ -8006,16 +7956,6 @@
      "md5_original": "be946734f46cdad6812c3fb4f94cc4c5",
      "md5_published": "be946734f46cdad6812c3fb4f94cc4c5",
      "path": "ehc1/README_draft.md"
-    },
-    {
-     "md5_original": "7b18a232e0dbc131f500aba1feb0dbe3",
-     "md5_published": "4392142a8bc6e5ed1214a00852c7dda9",
-     "path": "ehc1/RELEASE_PLAN_ENTRY5.md"
-    },
-    {
-     "md5_original": "ee7134ccfb9dad7d50bc154e375c5683",
-     "md5_published": "d7c828597873ecd20a681b9ccaea117d",
-     "path": "ehc1/RESUME_2026-10-28.md"
     },
     {
      "md5_original": "5a5b0cc23c000d4cc615e9f88a9c4b4b",
@@ -8071,11 +8011,6 @@
      "md5_original": "a170380852a60627c39063b8a0a81134",
      "md5_published": "ffde71d3ed5119666d3a9f49d128e81d",
      "path": "kc1/PLAN.md"
-    },
-    {
-     "md5_original": "9162640806830bd34c4407807aed09a6",
-     "md5_published": "9162640806830bd34c4407807aed09a6",
-     "path": "kc1/progress.md"
     },
     {
      "md5_original": "6f29236ea838b1e82557fe67258b7ccc",
@@ -8536,11 +8471,6 @@
    ],
    "evidence": [
     {
-     "md5_original": "fa715c8d19f6b5f34b78eebbde3d1111",
-     "md5_published": "0f9a16191ebc30343df2f51497fb8e87",
-     "path": "pub_lambda_chi/ASSEMBLER_REPORT.md"
-    },
-    {
      "md5_original": "3fc6b5d6b663696e5df9012969ac5115",
      "md5_published": "9bcd64d08761894ab895c73714c60998",
      "path": "pub_lambda_chi/COMPARATOR_RUN_SPEC.md"
@@ -8554,11 +8484,6 @@
      "md5_original": "80e01a75aa044b92212baef811803b76",
      "md5_published": "ff11da618592152a1d04aa5cc7f1f031",
      "path": "pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md"
-    },
-    {
-     "md5_original": "996c5d0125db234e3d36a90e9c61a45e",
-     "md5_published": "8c3b0758157d7afa360c278d4347afb6",
-     "path": "pub_lambda_chi/PUBLICATION_PLAN.md"
     },
     {
      "md5_original": "f69753f5be46782c234856e648dba702",

@@ -67,11 +67,6 @@ md5_published = "f9cab0ac17a014a3c8682ddf7e0c497b"
 md5_original = "102fede56f4398e62d33613991dcf36c"
 
 [[evidence]]
-path = "dhz1/X4/PROGRESS_X4.md"
-md5_published = "5dd946ad80d19b9d232daa18bba97bf8"
-md5_original = "7aee88222d016859224be1492b1db044"
-
-[[evidence]]
 path = "dhz1/X4/REPLAY_X4.md"
 md5_published = "e90c9853758043b6a8f8858bc7b1e5d8"
 md5_original = "a995477d8ee657117838c065807acd33"
@@ -90,11 +85,6 @@ md5_original = "f2f5f7f72f89364ef9a4e301aaee6e79"
 path = "q78/B/B1_FREEZE.md"
 md5_published = "c699fbe64f6465d7e27d5e6d942a8486"
 md5_original = "c699fbe64f6465d7e27d5e6d942a8486"
-
-[[evidence]]
-path = "q78/B/BRIEF_B1_EB.md"
-md5_published = "7ddb58675160c7526bb395c27124a743"
-md5_original = "f42cf8dcfe249a573a183b2aa7b3ee72"
 
 [[evidence]]
 path = "q78/B/DUAL_WALL.md"

@@ -149,8 +149,6 @@ docs/ce1/paper/REVIEW_v3_deposit.md	ii	reworded	-	49b354f9114d822482a75ea1ef0635
 docs/ce1/paper/REVIEW_v3.md	ii	reworded	-	37c61977dc58c3846c4064fb12d635ae	b5fae17657ed81451c2e85e7ea8c396c
 docs/ce1/PLAN.md	ii	reworded	-	1ad9c95f9a9233da8d9faed958186e7c	f710e3aa61711eabc5c83cf875f75965
 docs/ce1/PLAN.md	iv	reworded	-	1ad9c95f9a9233da8d9faed958186e7c	f710e3aa61711eabc5c83cf875f75965
-docs/ce1/relay/RELAY_RECORD_2026-10-19.md	ii	reworded	-	467e8b15b49ce28771a5ccfba2301471	5cac00e63af3bf68b86010ca19a5e0f9
-docs/ce1/relay/RELAY_RECORD_2026-10-19.md	iv	reworded	-	467e8b15b49ce28771a5ccfba2301471	5cac00e63af3bf68b86010ca19a5e0f9
 docs/ce1/turing_constant/memo.md	iv	reworded	-	c85377f58a4bee129cc93ac8e0c8a7dc	8f3684235f5c62e7ff1d6f88c79c462d
 docs/lv1/gates/gate0.md	ii	reworded	-	24b6058f4d488568cc0c13addfc5b6ba	b90e2ddd1cf594473f5182e0e853e70f
 docs/lv1/gates/gate0.md	iv	reworded	-	24b6058f4d488568cc0c13addfc5b6ba	b90e2ddd1cf594473f5182e0e853e70f
@@ -261,7 +259,6 @@ docs/geometry/gate9/g9_automorphic.md	ii	reworded	-	05ce88b246b31d376479b88902f7
 docs/geometry/gate9/g9_charone.md	ii	reworded	-	556914100acf97c903f4f80f028a48a1	08216c6ec4ca47586a48f1b0e7bb222d
 docs/geometry/gate9/g9_foliated.md	ii	reworded	-	3f01d2c5590dfd81634939be39caacf4	f4a50d2863af4d4a0ebcb96c3341d781
 docs/dq1/COMBINATION_WAVE.md	ii	reworded	-	1d8aeb859a1e34130f5633bbe2fdd631	f4f6cc6b3b36eae40d69d1b967220a2b
-docs/dq1/DIVE_LOG.md	ii	reworded	-	6e8fdb857816be6b32626a418bbe02a2	5a32e460ac2c09e31c9f57e6ee87cd71
 docs/dq1/LEAN/REPORT.md	ii	reworded	-	ff28f1184367a1b170f5c9a94be4a449	c17ff08d82e1f8ef785ce31c1d2a32a2
 docs/dq1/M1/memo.md	ii	reworded	-	44fbc805d0e48a4c02b46945e44746ff	e5e98dbbaccca1290f03930686157976
 docs/dq1/P1/memo.md	ii	reworded	-	c3fb1a427555cbe5f78b7155fd6066a6	94a38bcb2c534eeeb98c4ae93081a2db
@@ -376,7 +373,6 @@ docs/dhz1/progress.md	iv	reworded	-	98ed03245d871ad8d7d8051727fcbb01	f3fe7db721a
 docs/dhz1/REVIEW_DHZ1_CLOSE.md	ii	reworded	-	d2a210a01c6b439e2f155cd1fb66fd3f	e27daef1a88be30e5dbec05c8403ba01
 docs/dhz1/REVIEW_DHZ1_F0.md	ii	reworded	-	9838c5d5e367a5b4decf83c2861156eb	f9f81d3de23f1e65472a0c4131a07d3c
 docs/dhz1/REVIEW_DHZ1_SCOPE.md	ii	reworded	-	078ded9ce0aa30d292c5c24754ebf0bd	f4c1040c3b571543f884410f10ccd6f4
-docs/dhz1/X4/PROGRESS_X4.md	ii	reworded	-	7aee88222d016859224be1492b1db044	5dd946ad80d19b9d232daa18bba97bf8
 docs/dhz1/X4/REPLAY_X4.md	ii	reworded	-	a995477d8ee657117838c065807acd33	e90c9853758043b6a8f8858bc7b1e5d8
 docs/B/horizon.md	ii	reworded	-	37fd3a13595b1001540c8aeb7f750329	f49f7ae76237b23ddc37f902a9ed11ed
 docs/bridge/B1/theta_square.md	ii	reworded	-	ccf9210df68f017d4fe1fc5a79db5999	0d950e5da65b08a9b13593dc95e55388
@@ -454,8 +450,6 @@ docs/ehc1/COUNTED1_RESULT.md	ii	reworded	-	673dce2345886564043ce04aeca5a0b1	fa9e
 docs/ehc1/KT_EHC1_v1.md	ii	reworded	-	9f0b5f4b2d05b75ed5e2803f5256be08	f24b99e13544ce661f9d2e3f1f04dbc3
 docs/ehc1/KT_EHC1_v2.md	ii	reworded	-	9e96ec4872c07b192e9cc8b2ea986560	c7c022c9c706325f2858affa89fd4622
 docs/ehc1/LEAN_FACTS.md	ii	reworded	-	6b496dd76f6558d86e1163ef6489e351	5b32f3b5c681ea03b954e3370b78bbfa
-docs/ehc1/RELEASE_PLAN_ENTRY5.md	ii	reworded	-	7b18a232e0dbc131f500aba1feb0dbe3	4392142a8bc6e5ed1214a00852c7dda9
-docs/ehc1/RESUME_2026-10-28.md	ii	reworded	-	ee7134ccfb9dad7d50bc154e375c5683	d7c828597873ecd20a681b9ccaea117d
 docs/ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md	ii	reworded	-	c2b08fd5e4ab1867bad6bb6dc310ed89	6ffde8f59290ec18009058c26d829e3e
 docs/ehc1/REVIEW_EHC1_PAPER.md	ii	reworded	-	90593934fc7101e03ade24b5abac8486	2dd765d8e08eeac71fe9ba95973ac373
 docs/ehc1/REVIEW_EHC1_PHASE1.md	ii	reworded	-	24e7c8638becb29374ba681ebf61cf05	26831e562ca6200c0e0f4a1e53a6ffc8
@@ -466,7 +460,6 @@ docs/ehc1/REVIEW_EHC1_V2.md	iv	reworded	-	c8fb3cdee28e64a5d29b7e33830089f9	ce88d
 docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md	ii	reworded	-	f70db68a212647ed8cd50db0b73b12bc	f40626a3721d0fdc3bc58b72efc94142
 docs/ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md	ii	reworded	-	d128084d8f3bc1570bdf9c30856867ca	b000634523b538d80e9d13e8b1c7fb64
 docs/elem/BRIEF_COMMON.md	ii	reworded	-	27607afaf48cf61b1486577f2b40433b	690a5dd28f8a621c55400b2df1e47ef7
-docs/elem/E6_NOTES.md	ii	reworded	-	47c29b142f16f80b288d068135547d8a	dfab46356cc7ba14ddc2334fa9e93ee5
 docs/elem/REVIEW_ELEM_KT6_E0.md	ii	reworded	-	83a80800f25dc6cb19ef50f5a70ed212	09aeb0091c78f205072752294fb2b461
 docs/elem/REVIEW_ELEM_KT6_E3B_FINAL.md	ii	reworded	-	15e962fe9e75898d00e7184d546c875a	339a43fd94b388ef352ac43f3eb8f0e1
 docs/elem/REVIEW_ELEM_KT6_E3B_FINAL.md	iv	reworded	-	15e962fe9e75898d00e7184d546c875a	339a43fd94b388ef352ac43f3eb8f0e1
@@ -488,7 +481,6 @@ docs/hcn/REVIEW_HCN_STAGING.md	ii	reworded	-	901b82ae225cbc6d347710ba63260fa1	dc
 docs/hcn/REVIEW_HCN_STAGING.md	iv	reworded	-	901b82ae225cbc6d347710ba63260fa1	dc4a6be21c3a89635843b97b3782bb4e
 docs/kc1/INVENTORY.md	ii	reworded	-	69fd2394cd107364ae2138a14d825354	e23453abae1db50a7c1a7ebb1a18929f
 docs/kc1/PLAN.md	ii	reworded	-	a170380852a60627c39063b8a0a81134	ffde71d3ed5119666d3a9f49d128e81d
-docs/mirrormere/cleanup/PROPOSED.md	ii	reworded	-	674eb25af5acb5337ace979cb14fcb30	39a815a18ebca52755b8dbbd4c4aea92
 docs/mirrormere/cleanup/REPORT.md	ii	reworded	-	eb11a5f6c404f860aec7705ba97e35ec	018f2fe848d0755b1c4dacdd81980873
 docs/mori/hkappa_constraints.md	ii	reworded	-	0a6eb8eb281352648dfd1c3ca47d1d29	1d4f4e5d3b98ecc907d92442107c390e
 docs/mori/KILL_TEST_QRH_ROUTE_2026-10-15.md	iv	reworded	-	68e220555d22d1f46c5e3c75db87958b	18ad10257b4fdec0a6d08b8142bae494
@@ -497,7 +489,6 @@ docs/mori/PLAN.md	ii	reworded	-	2424a84831cca8ace6b082991aa447c4	81e7b1d64fed4ab
 docs/next_rounds/genh/THEOREM_A.md	ii	reworded	-	85f914eb0b27c2668f4b5fabfc984661	d11002a6913650e4daf7476bae1be158
 docs/q78/A/REVIEW_WHY_7_8.md	ii	reworded	-	c72ca3f567bd03096ea1d1d102456eca	2777a4df70e4fc264511f20157636465
 docs/q78/A/WHY_7_8.md	ii	reworded	-	f2f5f7f72f89364ef9a4e301aaee6e79	dde0f11fa93a50769449c0c0eaf59a2a
-docs/q78/B/BRIEF_B1_EB.md	ii	reworded	-	f42cf8dcfe249a573a183b2aa7b3ee72	7ddb58675160c7526bb395c27124a743
 docs/q78/B/REVIEW_E_B_PROTOCOL.md	ii	reworded	-	20691a9e8ce11e29ef7ddb985e43c1f5	1ab002cb16079b14eb705a1907e2800f
 docs/q78/G/G_CLOSE.md	ii	reworded	-	cd166668b55e2d80e670db3a5cdc00d6	b2b0b2e14882308817b66d8b7980082b
 docs/q78/G/memos/BRIEF_G124.md	ii	reworded	-	2125a14ddba0dcc083a0bec985d862ce	744d78cd14f0c995d7b20ba32f06c955
@@ -529,10 +520,8 @@ docs/rsc0/THRESHOLD_AUDIT_2026-10-15.md	iv	reworded	-	ba29a800f9f34ec3bfddd84a4c
 docs/rsc0/TIER0_SKELETON_2026-10-15.md	iv	reworded	-	bde4937744dcf2d873fe53949ff159c2	378ce5698b98603987faf4533364d9d4
 docs/telperion_rest/STATUS.md	ii	reworded	-	21bf057556da688e73ef060f530b8f5a	1b63d97fa50d6a174e3c6cab62bda9a5
 docs/wed1/P547/P547.md	ii	reworded	-	f577b5f07e635df434732e98376962bc	505293923b3558a6814d817e3ccf5049
-docs/pub_lambda_chi/ASSEMBLER_REPORT.md	ii	reworded	-	fa715c8d19f6b5f34b78eebbde3d1111	0f9a16191ebc30343df2f51497fb8e87
 docs/pub_lambda_chi/COMPARATOR_RUN_SPEC.md	ii	reworded	-	3fc6b5d6b663696e5df9012969ac5115	9bcd64d08761894ab895c73714c60998
 docs/pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md	ii	reworded	-	80e01a75aa044b92212baef811803b76	ff11da618592152a1d04aa5cc7f1f031
-docs/pub_lambda_chi/PUBLICATION_PLAN.md	ii	reworded	-	996c5d0125db234e3d36a90e9c61a45e	8c3b0758157d7afa360c278d4347afb6
 docs/pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md	ii	reworded	-	975fe2883c1760172f0b8dc8dfcd86eb	b2867622f789a9d2e2bd9a48c396ef99
 docs/pub_lambda_chi/REVIEW_ASSIGNMENT_19b.md	ii	reworded	-	2ec741e352f0ea74eaf1ae1c429a60bc	ece52eeb8cdf2404762e0198afe64ada
 docs/pub_lambda_chi/REVIEW_COMPARATOR_LAMBDA_CHI_ADDENDUM1.md	ii	reworded	-	29c207433583bdd66982796bf3311d16	617cb453d7252cef07ae1e05e50cd051
@@ -571,13 +560,10 @@ docs/pub_lambda_chi/REVIEW_RELEASE_REPO_v1.md	ii	kept	2b8a6cf2db13	d935c04383540
 docs/pub_lambda_chi/REVIEW_STEP6_289f078.md	ii	kept	906064595e00	47251087fda93b1a12b8c73edc0af1f1	62ff3894569db4c4c6cef1f68d17a38a
 docs/pub_lambda_chi/REVIEW_STEP6_289f078.md	ii	kept	e06c11959b11	47251087fda93b1a12b8c73edc0af1f1	62ff3894569db4c4c6cef1f68d17a38a
 docs/pub_lambda_chi/WRITER_REPORT.md	ii	kept	d2941b43cb86	f69753f5be46782c234856e648dba702	8253721c65fadf17676a1e64ec0f6af6
-docs/am_ladder/COSTING_ADDENDUM_kernel_tail.md	ii	reworded	-	ac63134c68c2240eb9997f84e877d218	704302fd0967675aaff171f7aa7a6c40
 docs/am_ladder/G0_G4.md	ii	reworded	-	1a30a8f405c20142fb230cf09258af77	e21440a5603debafa3d95a049f2bbf0e
-docs/am_ladder/PILOT_LOG.md	ii	reworded	-	62704baa8cbf4a11089f801a96139a04	2642ef20b139e719036bebbd6be385df
 docs/am_ladder/PLAN.md	ii	reworded	-	14036918b1bccbc16e1bf061abecc630	61d826c39890a5d188fb9c0cf15299e8
 docs/am_ladder/REVIEW_bb.md	ii	reworded	-	137636abc28cae8d544998ccb2218ca5	a2f8d9117078d36656b9de1650a81341
 docs/am_ladder/REVIEW_bb.md	iv	reworded	-	137636abc28cae8d544998ccb2218ca5	a2f8d9117078d36656b9de1650a81341
-docs/am_ladder/STAGE1_RULES.md	ii	reworded	-	b52786a4ca9bea94bbf4f7bbbae189ad	a11a0038101c974b28eaac057fca231e
 docs/am_ladder/STAGE45_PLAN.md	ii	reworded	-	31e7dd4eb5befb8eab12205e1b0ae683	8587742465a225d9766c8358a7023188
 docs/external/SURVEY_zenodo_rh_blur_2026-10-15.md	vi	reworded	-	3f67115531e1a1b84a497b191e912615	f1d28aaf74c18c2d50847f5180806f29
 docs/am_ladder/PLAN.md	vi	reworded	-	14036918b1bccbc16e1bf061abecc630	61d826c39890a5d188fb9c0cf15299e8

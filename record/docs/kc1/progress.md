@@ -1,6 +1,0 @@
-- 2026-10-26: USER APPROVED KT-KC1 v1 ('Kill test approved'), before bb's review; in force once bb's review passes (material amendments go back to the user). The release-order question is still open.
-- 2026-10-26: L0 started (lead). F0 draft KC1Statement_F0_draft.lean 79bc3a43 + F0_NOTES 06b848a7 (vacuity hazard fixed: P2 needs 1<x); PLAN b20e8563 (tamper corrections). Sent to bb.
-- 2026-10-26: PLAN v1.1 + F0 v1 (e5d59480): bb REVIEW_KC1_PLAN_F0 c9d23e3f applied (A1-A4 structural audit, P5 text x, P6, P7, full tables, collective load-bearing, binding-band pilot, S5 over all nine bands). MATERIAL -> user read-back.
-- 2026-10-26: USER approved KT-KC1 v1.1; chose to PROVE E in Lean (L9; no P7). PLAN v1.2, F0 v2. The final F0 statement read-back is still due before proof work; agents after the gate.
-- 2026-10-27: F0 v2 PASSED bb's final check (Add.2 4c8f7497); 2 docstring notes applied -> F0 v2.1 (md5 above). Ready for the user's read-back.
-- 2026-10-27: USER READ-BACK CONFIRMED for F0 ('readback confirmed'). FROZEN as KC1Statement_F0_FROZEN_558248cd.lean (read-only). Proof work: the K2 pilot on [548,550] after the gate (Wed 10-28 16:00 ET).

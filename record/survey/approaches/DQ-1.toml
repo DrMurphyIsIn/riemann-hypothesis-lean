@@ -102,11 +102,6 @@ md5_published = "f4f6cc6b3b36eae40d69d1b967220a2b"
 md5_original = "1d8aeb859a1e34130f5633bbe2fdd631"
 
 [[evidence]]
-path = "dq1/DIVE_LOG.md"
-md5_published = "5a32e460ac2c09e31c9f57e6ee87cd71"
-md5_original = "6e8fdb857816be6b32626a418bbe02a2"
-
-[[evidence]]
 path = "dq1/KT76_KT-LF.md"
 md5_published = "f88ef9574aadc8936ca093d1da26f165"
 md5_original = "f88ef9574aadc8936ca093d1da26f165"

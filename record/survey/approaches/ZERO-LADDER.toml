@@ -55,29 +55,14 @@ text = """The 10⁶ rung (Stages A–D): the lines, the checkpointed top edge, t
 source = "anduril/costing/COSTING.md §6. Staged plan"
 
 [[evidence]]
-path = "am_ladder/COSTING_ADDENDUM_kernel_tail.md"
-md5_published = "704302fd0967675aaff171f7aa7a6c40"
-md5_original = "ac63134c68c2240eb9997f84e877d218"
-
-[[evidence]]
 path = "am_ladder/G0_G4.md"
 md5_published = "e21440a5603debafa3d95a049f2bbf0e"
 md5_original = "1a30a8f405c20142fb230cf09258af77"
 
 [[evidence]]
-path = "am_ladder/PILOT_LOG.md"
-md5_published = "2642ef20b139e719036bebbd6be385df"
-md5_original = "62704baa8cbf4a11089f801a96139a04"
-
-[[evidence]]
 path = "am_ladder/PLAN.md"
 md5_published = "61d826c39890a5d188fb9c0cf15299e8"
 md5_original = "14036918b1bccbc16e1bf061abecc630"
-
-[[evidence]]
-path = "am_ladder/STAGE1_RULES.md"
-md5_published = "a11a0038101c974b28eaac057fca231e"
-md5_original = "b52786a4ca9bea94bbf4f7bbbae189ad"
 
 [[evidence]]
 path = "am_ladder/STAGE45_PLAN.md"

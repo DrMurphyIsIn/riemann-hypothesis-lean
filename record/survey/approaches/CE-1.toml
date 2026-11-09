@@ -50,11 +50,6 @@ md5_published = "f67b641a136bffa0f181869e5c04545c"
 md5_original = "8c0041e02cbe7c2dd27ef9da715fe27f"
 
 [[evidence]]
-path = "ce1/relay/RELAY_RECORD_2026-10-19.md"
-md5_published = "5cac00e63af3bf68b86010ca19a5e0f9"
-md5_original = "467e8b15b49ce28771a5ccfba2301471"
-
-[[evidence]]
 path = "ce1/turing_constant/memo.md"
 md5_published = "8f3684235f5c62e7ff1d6f88c79c462d"
 md5_original = "c85377f58a4bee129cc93ac8e0c8a7dc"

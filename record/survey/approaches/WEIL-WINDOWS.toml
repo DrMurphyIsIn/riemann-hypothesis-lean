@@ -66,11 +66,6 @@ text = """MIRRORMERE: re-point MM_speiser_box_probe's proof to the new artifact,
 source = "mirrormere/cleanup/REPORT.md §Open items"
 
 [[evidence]]
-path = "mirrormere/cleanup/PROPOSED.md"
-md5_published = "39a815a18ebca52755b8dbbd4c4aea92"
-md5_original = "674eb25af5acb5337ace979cb14fcb30"
-
-[[evidence]]
 path = "mirrormere/cleanup/REPORT.md"
 md5_published = "018f2fe848d0755b1c4dacdd81980873"
 md5_original = "eb11a5f6c404f860aec7705ba97e35ec"
