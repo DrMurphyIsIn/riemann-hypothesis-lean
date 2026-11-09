@@ -28,7 +28,7 @@ Scripts read: m2z_R1cert.py 8a3fd6f3 (integrand and padding), m2z_fullclass.py d
 | 4 | §10.4 the twisted form certified directly | **PASS.** The concavity triangle and the two-block step are re-derived. The arithmetic checks: 2.3301e−10 > 1.9591e−10 |
 | 5 | §10.6 AC1 in phase form | A labelled MODEL (COMPUTED), as stated. "AC1 needs revision" is a model reading. Fine |
 | 6 | §12 tail lemma \|∫P_n e^{−ixs}\| ≤ 2xⁿ/(2n+1)!! | **PASS (PROVED, re-derived).** Note N2 on complex arguments |
-| 7 | **Run gate:** §12's 2L = 1.0986 certificate (~1.8 CPU-h) and §10.5's plans A/B (Ω₀ = 200/400, 1–8 CPU-h) | **SOUND ENOUGH TO RUN**, under the conditions in §4 |
+| 7 | **Run gate:** §12's 2L = 1.0986 certificate and §10.5's plans A/B (Ω₀ = 200/400) | **SOUND ENOUGH TO RUN**, under the conditions in §4 |
 
 No RH-facing claim. Nothing left the team.
 

@@ -1,6 +1,6 @@
 # QC-1 / Q1: the Lee-Yang screen (stage 0) for primes-only truncations of zeta
 
-2026-10-17. Track Q1 of QC-1 (lead: session e4). AI work by one agent, same-session, **unreviewed**.
+2026-10-17. Track Q1 of QC-1 (lead). AI work by one agent, same-session, **unreviewed**.
 **conjecture1_proved = False. Nothing here is progress on RH.** The verdict is a negative, and the stop rule fires.
 
 Labels: PROVED (argument given here, elementary); COMPUTED (script named, double precision); CERTIFIED (python-flint /

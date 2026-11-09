@@ -1412,7 +1412,7 @@ v ∈ L²[−L, L] that are not in C_c^∞(−L, L).
 **Recomputed upper bounds**:
 
 | L | result | json | rounded up |
-|---|---|---|---|---|
+|---|---|---|---|
 | 17/16 | 7.52103e−35 ± 4.05e−41 | out/R1_L17_16_fixed/upper_bound_Ra.json d087d68d | **λ* ≤ 7.5211e−35** (bb: 7.521031e−35) |
 | 1.15 | 4.81176e−43 ± 8.39e−49 | out/R2_L1.15_fixed/upper_bound_Ra.json 0fcaaffa | **λ* ≤ 4.8118e−43** (bb: 4.8118e−43) |
 

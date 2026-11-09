@@ -1,4 +1,4 @@
-# WALL-1 Gate 0 (lead, session e4), 2026-10-14
+# WALL-1 Gate 0 (lead), 2026-10-14
 
 conjecture1_proved = False. All the work is AI work.
 - Tracks A and B were each independently reviewed by session bb, and their corrections are applied.

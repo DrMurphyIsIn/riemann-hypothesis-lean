@@ -70,4 +70,4 @@ remain OPEN.
 - Every certified quotient: Arb balls, both ends; float Ritz only proposes witnesses.
 
 ## 4. Budget and rules
-Arb (flint 0.9.0) within a registered CPU budget. No Lean. Any amendment goes in PREREG_AMEND.md.
+Arb (flint 0.9.0). No Lean. Any amendment goes in PREREG_AMEND.md.

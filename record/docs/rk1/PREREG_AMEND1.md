@@ -36,7 +36,7 @@ design-rule change, two clarifications and two disclosures. Nothing below change
 - (d) Missing Schur records (K-3 at L′ = 2.15 and 2.35, K-4 at 2.35, needed by the jobs2 designs) are produced by rk_schur.py with
   the same M = 2000, 600 iterations as the others.
 - (e) Order: L = 1.0 (three re-runs + V2 for each K) → L = 2.0 (all four; costs measured) → E1, E2, DH → L = 2.25 (all four, if
-  the measured 2.0 costs scaled by (N_cut ratio)^2.3 fit) → stretch L = 2.4 by PREREG's rule. Arb cap: 6 CPU-h total.
+  the measured 2.0 costs scaled by (N_cut ratio)^2.3 fit) → stretch L = 2.4 by PREREG's rule.
 
 ## 4. Disclosures
 

@@ -1,6 +1,6 @@
 # WALL-7 track W: near-coincidences. Where a LOWER bound on them already excludes off-line zeros, and why that instance does not transfer to ζ
 
-2026-10-15. Track W of WALL-7 (lead: session e4, "Riemann researcher"). AI work by one agent, same-session, unreviewed
+2026-10-15. Track W of WALL-7 (lead). AI work by one agent, same-session, unreviewed
 until bb's review. Not progress on RH. **conjecture1_proved = False.**
 
 Labels: PROVED (argued here; elementary), COMPUTED (script path under `W/`), CITED-READ (I read the source text:

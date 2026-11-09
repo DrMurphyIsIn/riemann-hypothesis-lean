@@ -349,7 +349,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 11. WALL-1 gate 0 (wall1/gates/gate0.md)
 
-1. **Identity.** "WALL-1 Gate 0 (lead, session e4), 2026-10-14" (:1); md5 61fbbf38. Reviewer record: ":4 Tracks A and B were each
+1. **Identity.** "WALL-1 Gate 0 (lead), 2026-10-14" (:1); md5 61fbbf38. Reviewer record: ":4 Tracks A and B were each
    independently reviewed by session bb, and their corrections are applied." ":5 Track C was reviewed by bb: CONFIRMED."
    ":6 This verdict itself was reviewed by bb; its six fixes are applied." ":7 bb's reviews: [auditor's tree]/review_wall1_A/,
    review_wall1_B/, and review_search2_bridge/ (for R1)." and ":37 ([auditor's tree]/review_wall1_C/: independent recount of 1000<t≤3000
@@ -376,7 +376,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 12. WALL-2 gate 0 (wall2/gates/gate0.md)
 
-1. **Identity.** "WALL-2 Gate 0 (lead, session e4), 2026-10-14. Reviewed by bb (fixes G1–G4 applied); all seven tracks reviewed" (:1);
+1. **Identity.** "WALL-2 Gate 0 (lead), 2026-10-14. Reviewed by bb (fixes G1–G4 applied); all seven tracks reviewed" (:1);
    md5 7d931427. Reviewer record: ":4-5 Every track was independently reviewed by session bb, and its corrections are
    applied. Reviews: [auditor's tree]/review_wall2_{F1,F2,X1,X2,X3,H,T}/ and review_baez_duarte/." [atlas] No REVIEW md5s.
 2. **Verdict.** ":7 ## Verdict: the wall HOLDS, and is now mapped precisely. No mechanism survived. Not progress on RH."
@@ -404,7 +404,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 13. WALL-3 gate 0 (wall3/gates/gate0.md)
 
-1. **Identity.** "WALL-3 Gate 0 (lead, session e4), 2026-10-15. Reviewed by bb (six fixes + two conjecture fixes applied); bb: good"
+1. **Identity.** "WALL-3 Gate 0 (lead), 2026-10-15. Reviewed by bb (six fixes + two conjecture fixes applied); bb: good"
    (:1); md5 81ca510a. Reviewer record: ":4-5 Every track was independently reviewed by session bb ... Reviews:
    [auditor's tree]/review_wall3_{P,E,R,B}/." ":6 Track T's certificates are on the unpushed local branch wall3/telperion-certs (latest
    commit 545b21697)."
@@ -430,7 +430,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 14. WALL-4 gate 0 (wall4/gates/gate0.md)
 
-1. **Identity.** "WALL-4 Gate 0 (lead, session e4), 2026-10-15. S and W CLOSED by bb; gate reviewed by bb (3 fixes applied)" (:1);
+1. **Identity.** "WALL-4 Gate 0 (lead), 2026-10-15. S and W CLOSED by bb; gate reviewed by bb (3 fixes applied)" (:1);
    md5 9153b2ac. Reviewer record: ":5 S (Selberg-class axiom audit): wall4/S/selberg.md; reviewed by bb's referee, CLOSED (md5
    4d236dd9…)." ([atlas] the md5 is attached to the memo line; bb's verifier found no file on disk with md5 4d236dd9: selberg.md is
    536cd7f1 and REVIEW_wall4_S_2026-10-14.md is f166b54a, gates_08-16.md:15, :23.) ":7 **Reviews.** [auditor's tree]/review_wall4_S/ (+
@@ -456,7 +456,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 15. WALL-5 gate 0 (wall5/gates/gate0.md)
 
-1. **Identity.** "WALL-5 Gate 0 (lead, session e4), 2026-10-15. Reviewed by bb (six fixes applied)" (:1); md5 150306e4. Reviewer
+1. **Identity.** "WALL-5 Gate 0 (lead), 2026-10-15. Reviewed by bb (six fixes applied)" (:1); md5 150306e4. Reviewer
    record: ":8 **Reviews.** [auditor's tree]/review_wall5_{D1,D2}/. N8 and N9 were checked in-session by bb." ":9-10 Arb certificates are
    on wall3/telperion-certs (PR #743: merging by the user's instruction, NOT reviewed by bb as a PR; the individual certs cited here were
    reviewed by bb as scripts and outputs)."
@@ -482,11 +482,11 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 16. WALL-6 gate 0 (wall6/gates/gate0.md)
 
-1. **Identity.** "WALL-6 Gate 0 (lead, session e4), 2026-10-15. All four tracks CLOSED by bb; gate reviewed by bb (4 fixes applied);
+1. **Identity.** "WALL-6 Gate 0 (lead), 2026-10-15. All four tracks CLOSED by bb; gate reviewed by bb (4 fixes applied);
    WALL-6 CLOSED" (:1); md5 ba4dd3b1. Reviewer record: ":10 **Reviews.** [auditor's tree]/review_wall6_{Q1,Q2,Q3}/; Q4 reviewed in-session
    by bb." Telperion: ":14-15 ... all ARB via arb_fakes on origin/main 36f821b5 (bb-reviewed)."
 2. **Verdict.** ":17 ## Verdict: the quasicrystal lens is faithful but gives no leverage. NO on all four tracks"
-3. **Question and answer.** ":19-20 **The user's question**, prompted by the image of the quasicrystal's refraction: is there a quasicrystal or
+3. **Question and answer.** ":19-20 **The user's question**, prompted by seeing a refraction of the quasicrystal in it: is there a quasicrystal or
    moiré property that ζ has (under RH) and every calibration fake lacks, and that is not RH restated?" Answer: ":23 1. **ζ is not a
    quasicrystal in any strict sense, even under RH**"; ":29 2. **Every applicable framework is either a restatement of RH or blind to
    the fakes**".
@@ -508,7 +508,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 17. WALL-7 gate 0 (wall7/gates/gate0.md)
 
-1. **Identity.** "WALL-7 Gate 0 (lead, session e4), 2026-10-15. Tracks W, R, I, T reviewed by bb (all PASS); gate wording per bb's
+1. **Identity.** "WALL-7 Gate 0 (lead), 2026-10-15. Tracks W, R, I, T reviewed by bb (all PASS); gate wording per bb's
    notes; CLOSED on bb's record of the final md5" (:1). Current md5 4e33fb9e (257 lines). The gate's own record line: ":240-241 The
    closed record stays on 04103724; this paragraph supersedes figures, not the verdict." [atlas] Record status per bb (REVIEW_SYN1.md:275):
    recorded at c256b671 (= wall7/gates/out/gate0_pre_hwmech.md on disk), then the dated correction 4e33fb9e, "The CLOSED record now
@@ -628,7 +628,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 20. WW-1 gate 0 (ww1/gates/gate0.md)
 
-1. **Identity.** "WW-1 gate 0: Weil positivity window by window (lead, session e4, 2026-10-17) — DRAFT rev 1 (bb's REVIEW_GATE0 973b1e4d
+1. **Identity.** "WW-1 gate 0: Weil positivity window by window (lead, 2026-10-17) — DRAFT rev 1 (bb's REVIEW_GATE0 973b1e4d
    GW1–GW9 applied); rev 2 (2026-10-17, lead): ...; rev 3: bb's delta-check fixes 1–2 (REVIEW_GATE0 76045c89), pre-edit copy
    gates/out/gate0_pre_rev3.md (cdbcb8e7). The verdict is unchanged" (:1); md5 bf01c550. [atlas] The file's header still reads "DRAFT rev
    1 ... rev 3" and the file carries no "RECORDED by bb at <md5>" line; bb's record (REVIEW_SYN1.md:270): "rev 3 bf01c550 RECORDED 10-17
@@ -666,7 +666,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 21. FF-1 gate 0 (ff1/gates/gate0.md)
 
-1. **Identity.** "FF-1 gate 0: the function-field route, Bombieri–Stepanov over Spec Z (lead, session e4, 2026-10-17)" (:1); md5
+1. **Identity.** "FF-1 gate 0: the function-field route, Bombieri–Stepanov over Spec Z (lead, 2026-10-17)" (:1); md5
    fba0a8b6. [atlas] The header carries no DRAFT or revision label; the file's last line is ":137 Revision 1 of this gate applies bb's
    REVIEW_GATE0 (md5 a0a3e1cf) GF1–GF5 and GW1–GW5; pre-edit copy out/gate0_pre_rev1.md." The file carries no "RECORDED by bb at <md5>"
    line; bb's record (REVIEW_SYN1.md:271): "rev 1 fba0a8b6 RECORDED 10-17 (review_ff1/REVIEW_GATE0.md 5b2db670 :66–83)", equal to the
@@ -675,7 +675,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
    8d0bae71, REVIEW_D.md a4095ec3, REVIEW_E.md 9ece4c8a (:69-73).
 2. **Verdict.** ":9 **NO.** No candidate mechanism passes KT-FF1 v2. Both stop rules fire:" ":10-11 - **The user's condition** (the
    candidate must reproduce Weil's theorem for curves and fail on the Davenport–Heilbronn fake at a named step, or the
-   round stops early with a write-up): no candidate passes items 1 and 2." ":12-14 - **The lead's screen** (items 4 and 5): no
+   round stops early and writes up why): no candidate passes items 1 and 2." ":12-14 - **The lead's screen** (items 4 and 5): no
    candidate passes item 5, because none has 5b (a genus unbounded and e^{o(log x)} along the scales, proved without the zeros)."
 3. **Question and answer.** [paraphrase] Does Bombieri–Stepanov's positivity step, transcribed to Spec Z, bound ψ from below and fail on
    DH at a named step? Answer: the step transfers but points the wrong way, and the transcribed bound fails on DH without naming a step.
@@ -702,7 +702,7 @@ wall5/gates/gate0_pre_bb.md are pre-edit snapshots and are not atlased.
 
 ## 22. QC-1 gate 0 (qc1/gates/gate0.md)
 
-1. **Identity.** "QC-1 gate 0: the toric smooth-number model (lead, session e4, 2026-10-17) — RECORDED by bb at babd3fd6 (REVIEW_GATE0.md
+1. **Identity.** "QC-1 gate 0: the toric smooth-number model (lead, 2026-10-17) — RECORDED by bb at babd3fd6 (REVIEW_GATE0.md
    14add722), verdict NO; revision history: rev 2 ...; rev 6 G1's record cell and the x = 3989 scope note, pre-edit copy
    gates/out/gate0_DRAFT_pre_rev6.md, 8a390722)" (:1); current md5 1ec8ba30. [atlas] The recorded md5 babd3fd6 is qc1/gates/gate0_DRAFT.md
    on disk, which differs from gate0.md only at line 1 (the "RECORDED by bb at" status mark), so the recorded content includes rev 6; bb:

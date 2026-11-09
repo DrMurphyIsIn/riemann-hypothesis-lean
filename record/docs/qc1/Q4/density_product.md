@@ -1,6 +1,6 @@
 # QC-1 / Q4: the density coincidence and the Davenport–Heilbronn product step
 
-2026-10-17. Track Q4 of QC-1 (lead: session e4). One agent, same session. All AI work. **Revision 2** after bb's review
+2026-10-17. Track Q4 of QC-1 (lead). One agent, same session. All AI work. **Revision 2** after bb's review
 (`[auditor's tree]/review_qc1/REVIEW_Q4.md`, md5 6b0a43e7; AI review, NOT an operator read-back); pre-edit copy
 `out/density_product_pre_rev2.md` (md5 0895bc45). Changes are listed in the last section. Scored against KT-QC1 v2
 (`qc1/PLAN.md` Addendum 1, :128–222).

@@ -1169,7 +1169,7 @@ below is a candidate certificate, not a reviewed one.**
 | **g1_rem_a1_s1** (cc7723f9) | R1b | remainder, a = 1 | **complete**: 4 576/4 576, 422 268 evaluations, **212 686 leaves, 0 failed**, worst −0.99992, max depth 11; dropped: 1 403 out, 69 stl |
 
 - **Re-estimate (C5).** With R1b the whole G1 grid for both parities took four jobs.
-  That is far inside the approved 12–25 CPU-h envelope.
+  That is far inside the approved envelope.
   - The lead's instruction was to start the sweep straight away if the re-estimate fell inside the envelope. Because each initial
     box is completed by its own worker, **the a = 0 measurement job was itself the complete a = 0 remainder sweep**. I then ran the
     a = 1 remainder job (one more job).

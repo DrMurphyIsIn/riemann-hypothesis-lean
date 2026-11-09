@@ -25,7 +25,7 @@ first, at L = 1/2, where the existing certificate gives a known reference cost.
 - **No discriminating power.** The ladder shows that positivity rungs below L of about 1.86 cannot
   separate zeta from Davenport-Heilbronn. DH has no pole and no knife edge: lambda_min is about 0.22.
   Going from 2L <= 1 to 2L <= 1.098 adds 10% of window and no information about the zeros (PR #604).
-- **High cost.** A monolithic LDL^T at a 5.6e-8 floor is probably infeasible at this scale.
+- **High cost.** A monolithic LDL^T at a 5.6e-8 floor probably exceeds the available memory at this scale.
 
 ## What would change the decision
 The structured certificate splits the problem into three parts:

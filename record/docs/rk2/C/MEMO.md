@@ -175,7 +175,7 @@ I read all six emitters (read-only).
 | hypothesis | existing shape? | what is missing |
 |---|---|---|
 | hbe/hbo (the ARB box of each head) | no | Each entry is a Gauss–Legendre quadrature of spherical-Bessel products against Ω_K with Trefethen remainders. That needs a NEW quadrature-with-remainder shape plus Bessel and digamma enclosures. |
-| hAe/hAo (L ≥ 2.25 head floors) | PGC exists | Only cost stands in the way: at m = 1597–4179 the kernel cost grows like m³B (B the bit size of the literals), so without a new algorithmic idea it is infeasible at that size. |
+| hAe/hAo (L ≥ 2.25 head floors) | PGC exists | Only cost stands in the way: at m = 1597–4179 the kernel cost grows like m³B (B the bit size of the literals), so it is prohibitively costly at that size without a new algorithmic idea. |
 | hD (λ_D = β − η − ‖C′_DD + POLE′_DD‖) | no | Ω_K(T♯) needs a digamma bracket (bohr_mollerup_gamma_ratio is a possible start); the Kaiser–Bessel tails need a new shape; the tail-block norm needs the Zhu (13) bounds. |
 | hC (ε_C) | partial | exp_enclosure covers e^{L²/8} (T4, every L). Still missing: a rational ratio-test tail-series shape for the K_1/K_2 factorial series, and ω_max (digamma again). |
 | hchain (C1)–(C8) | no emitter | It is the explicit formula for ζ_K. That is a formalisation job; there is no ζ_K Weil-form vocabulary in Mathlib. |

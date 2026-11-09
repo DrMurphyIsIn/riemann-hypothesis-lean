@@ -1,6 +1,6 @@
 # WALL-1: attacking the wall of obstruction paper v1.1
 
-2026-10-14. Lead: session e4 (the only RH author session; the Riemann, 23 and e9 sessions are closed). The independent
+2026-10-14. Written by the lead (the only RH author). The independent
 auditor is session bb. Everything here is AI work. conjecture1_proved = False. No result in this round is
 expected to be progress on RH; the aim is to sharpen or correct the wall.
 

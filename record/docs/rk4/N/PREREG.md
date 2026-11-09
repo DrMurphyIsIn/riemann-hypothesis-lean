@@ -91,7 +91,7 @@ rk3/H §1), unless a line says otherwise. No σ > 1 kernel (frame B) is used.
 2. Part II: P5 and C3 (long). If P5's decision rule gives CANDIDATE: STOP that line, report to the lead, claim nothing, and
    label it CANDIDATE in the memo.
 3. Any result at or beyond the best known density for Z_all, or any exclusion: STOP, report, claim nothing.
-4. Budget: a registered CPU budget. No Lean.
+4. No Lean.
 
 ## 4. What falsifies the registered expectation
 

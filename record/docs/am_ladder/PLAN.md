@@ -33,9 +33,6 @@ Short names used below:
     - a chunked top edge at T1;
     - a chunked upper slab at T1.
 - [internal operating detail omitted from this copy]
-  - Comparison: the lead's sizing doubled for the emitter is 80 CPU-h (MAP :171-172). I propose 40 CPU-h as the
-    stop-and-recost budget.
-  - [internal operating detail omitted from this copy]
 - **The chunked evaluator is sound in shape, with three gaps.** I read all of 49d10eac2 and 59c4367ba.
   1. No slab split lemma (`slabOK` from head plus cells).
   2. No chunked slab emitter.
@@ -341,8 +338,7 @@ says holds only if h280000 is rebuilt as a rung.
 
 **Go/no-go, in order:**
 - **G0, evaluator review (§4).** NO-GO if any of M1-M6 or M8 is accepted, or if T1 differs.
-- **G1, disk.** `df` ≥ 46 GB before Stage 1 (≥ 50 GB with a local read-back; ≥ 52 GB before 1e6 Stage A). The watchdog
-  stops at < 41 GB. NO-GO until the user approves a sweep.
+- **G1, disk.** A free-disk floor before Stage 1, with a watchdog stop. NO-GO until a sweep restores the floor.
 - **G2, margin-bound pairs.** The untrusted dry run (Stage 1a) over [11004, T1] at mesh 2^-6 and k = 3/5.
   - COMPUTED expectation: 0.45 pairs in range, i.e. P(≥ 1) ≈ 36%. That comes from the GUE fit 2.5e-6 (t/4e4)^-1.09
     per gap (COSTING :297-299), which is uncertain by a factor of 2.
@@ -350,11 +346,11 @@ says holds only if h280000 is rebuilt as a rung.
   - Any margin-bound pair means NO-GO. h280000 then waits for a rescue certificate. The candidates are a kernel-checked
     Gabcke-size C0 ([an internal note]) or a derivative argument. Neither is authored.
 - **G3, band planner.** The d6 pin budget and the K6b/Gamma brackets over [11004, T1] must hold with margin.
-- **G4, scale probe first.** Run Stage 2 (the edge at T1, ~1.3 CPU-h) and T3 before the 20 h line campaign. The edge is
+- **G4, scale probe first.** Run Stage 2 (the edge at T1) and T3 before the line campaign. The edge is
   the structural risk; the lines are proven machinery.
 - **G5, glue depth.** Build 2 groups and a 2-group top Line module early.
 - **G6, read-back PASS and bb concurrence** before any registry edit.
-- **G7, pilot judge part.** Measure its PEAK RSS on the 16 GB runner before the full dispatch.
+- **G7, pilot judge part.** Measure its peak memory on the runner before the full dispatch.
 
 **Risks:**
 - R1. **Margin-bound pair** (G2). This is the only risk with no workaround on record.
@@ -373,7 +369,7 @@ says holds only if h280000 is rebuilt as a rung.
   is UNMEASURED.
 - R8. **Lean v4.32.0 kernel soundness fixes** (v4.33.1). The judge is Lean-kernel-only. Mitigation: nanoda-direct,
   streamed (§3).
-- R9. **Repository growth.** a large volume of certificate source in Arda's history across both rungs.
+- R9. **Repository growth.** A large volume of certificate source in Arda's history across both rungs.
 - R10. **Fit basis.** Three line chunks, one host. A factor of [1, 2] applies beyond 1e6, not here, and the edge's
   Python emitter cost is unmeasured (COSTING :362-363).
 - R11. **The d6 cap at 1e6** is thin (Stage C). If the planner says no, Stage C's options (ii) and (iii) are the fallback.

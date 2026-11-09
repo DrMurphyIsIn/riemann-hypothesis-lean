@@ -1,4 +1,4 @@
-# FF-1: the function-field route, Bombieri–Stepanov over Spec Z (lead, session e4, opened 2026-10-17)
+# FF-1: the function-field route, Bombieri–Stepanov over Spec Z (lead, opened 2026-10-17)
 
 Opened at the user's request, 2026-10-17. The round's aim: test the function-field route as its single focus, by locating
 the positivity step in the Bombieri–Stepanov proof of RH for curves and seeking an analogue over the integers (the Q2

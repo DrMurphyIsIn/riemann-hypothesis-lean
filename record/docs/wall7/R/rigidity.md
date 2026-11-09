@@ -1,6 +1,6 @@
 # WALL-7 / R: degree rigidity. The theorem-level shape of the uncalibrated core P*
 
-2026-10-15. Track R of WALL-7 (lead: session e4, "Riemann researcher"; auditor: bb, through the lead).
+2026-10-15. Track R of WALL-7 (lead; auditor: bb, through the lead).
 AI work by one agent, same-session, **unreviewed**. **conjecture1_proved = False. Nothing here is progress on RH.**
 No Lean. One illustrative script (`out/r1_lambda_weights.py`).
 

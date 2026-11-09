@@ -1,4 +1,4 @@
-# QC-1: the toric smooth-number model, a union of the Dyson quasicrystal route and FF-1's missing pieces (lead, session e4, opened 2026-10-17)
+# QC-1: the toric smooth-number model, a union of the Dyson quasicrystal route and FF-1's missing pieces (lead, opened 2026-10-17)
 
 Opened on the user's request, 2026-10-17, for a union of the Dyson quasicrystal approaches and the three missing pieces;
 the lead's design in reply was then approved by the user.

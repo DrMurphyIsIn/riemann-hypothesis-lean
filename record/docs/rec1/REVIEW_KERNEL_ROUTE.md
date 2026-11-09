@@ -94,7 +94,7 @@ The template of FORMAT §2 is what gen_blocks writes (checked on A_00000 and B1_
   recompile, two replays, if replay memory ≈ build memory) are memory-bound, and take longer than the paragraph says.
 - **Shrinking L does not help much.** If memory scales with L, the memory-bound time is L-invariant, and smaller L only adds
   CPU time. So the paragraph's lower figures are too low.
-- **The verdict holds, more strongly.** Restate the paragraph memory-weighted, labelled ESTIMATE:
+- **The finding that the paragraph's time estimate does not stand holds, more strongly.** Restate the paragraph memory-weighted, labelled ESTIMATE:
   - the binding constraint is memory per kernel pass above F (blocks with Y ≥ 29,561), under the linear extrapolation;
   - whether memory is linear above Y = 20,027 is unmeasured, and it decides the band;
   - so is the affine time fit, which is extrapolated about 4× beyond the measured Y.

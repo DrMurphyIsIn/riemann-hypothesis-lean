@@ -39,7 +39,7 @@ md5_original = "8d59375bd6bf9618be1c4de5a6fd98c3"
 
 [[evidence]]
 path = "wall1/B/amplification.md"
-md5_published = "90346764e630aac3f7fd057f64998311"
+md5_published = "edcd154f105e9873a3d06ed4665bf27c"
 md5_original = "0ebbfb774354b055edffb461f692802e"
 
 [[evidence]]
@@ -49,10 +49,10 @@ md5_original = "5de7ffc3a93bfa3d00591dac805f068d"
 
 [[evidence]]
 path = "wall1/PLAN.md"
-md5_published = "4573722f2f14c338f153e14ebd3dcc1c"
+md5_published = "e658a3f2ef99a73facde87bf9195ecb0"
 md5_original = "b4fa02626ec0571454fce1cf4f4d4565"
 
 [[evidence]]
 path = "wall1/gates/gate0.md"
-md5_published = "1b6c79e8aabfd6d22b4f59ce541c2667"
+md5_published = "5ee2517b6f67149290ec821f84167701"
 md5_original = "61fbbf3883e4e9a7b9b44af59d91eab0"

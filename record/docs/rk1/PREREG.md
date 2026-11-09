@@ -105,7 +105,6 @@ bound 6.18419577128656), using Y1's DH twin parameters (out/L175_full/DH/params.
 
 ## 5. Budget and stop rules
 
-- ≤ 6 CPU-h in total.
 - [internal operating detail omitted from this copy]
 - Planned spend: Schur bounds ≈ 0.5 h; V1–V4 ≈ 0.3 h; L = 1.0 and 2.0 ≈ 0.5 h; L = 2.25 ≈ 2–3 h; E1, E2 and DH ≈ 0.5 h. The rest is
   the stretch.

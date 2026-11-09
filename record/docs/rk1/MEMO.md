@@ -350,7 +350,7 @@ The chain is Y1's, step for step. The ζ_K-specific facts used at each step are 
   the kernel proves published ≤ Qinf. It does so from the two kernel head floors and rational arithmetic (`norm_num`).
   **Lean never asserts an unproved number.**
 - **DH deviation (disclosed).**
-  - The full-head DH instances (m = 320) were stopped: their memory kept growing, and the check was infeasible at that size.
+  - The full-head DH instances (m = 320) were stopped: their memory kept growing beyond what the machine could safely give them.
   - They were replaced by leading 80×80 principal sub-blocks, whose lowest midpoint eigenvalues are −2.0175e−23 and
     −6.7024e−21.
   - By Cauchy interlacing (PROVED), a negative direction of a principal sub-block is one of the whole head. The refusal

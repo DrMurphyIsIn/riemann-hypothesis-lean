@@ -1,6 +1,6 @@
 # FF-1 / track C: the calibration harness for KT-FF1 (curves, and the Telperion fakes)
 
-2026-10-17. Round FF-1 (lead: session e4), track C as written in `ff1/PLAN.md` (md5 0b7bd730 at opening). One
+2026-10-17. Round FF-1 (lead), track C as written in `ff1/PLAN.md` (md5 0b7bd730 at opening). One
 agent, one session. **Revision 3** after bb's review `[auditor's tree]/review_ff1/REVIEW_C.md` (md5 339ac578; AI review, NOT an
 operator read-back; C1–C6 binding, all applied, section rev3 at the end). Pre-edit copies `out/*_pre_rev3.*`. **conjecture1_proved = False. Nothing here is progress on RH.** This memo builds and
 documents the numbers that KT-FF1 items 1 and 2 are checked on; it proves nothing about ζ.

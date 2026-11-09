@@ -1,6 +1,6 @@
 # WALL-7 / T: small-gap statistics of certified and float zeros (ζ, DH, EP5), what the kernel ladders certify about ordinates, and the RS5 1/64 refusal point
 
-2026-10-15. Track T of WALL-7 (lead: session e4, "Riemann researcher"). One agent, one session, unaudited until bb reads it.
+2026-10-15. Track T of WALL-7 (lead). One agent, one session, unaudited until bb reads it.
 **conjecture1_proved = False. Nothing here is progress on RH.** Every proportion below is a FINITE-HEIGHT CALIBRATION
 number: it says nothing about the asymptotic counting hypothesis of Conrey–Iwaniec (track W), for or against. The
 Arda worktree `[Arda checkout]` (commit 2e897286c; `arb_fakes.py` at 0a67be246, no local diff) was used read-only.

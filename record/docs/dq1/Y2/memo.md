@@ -72,7 +72,7 @@ memo_pre_bbnits.md (7e8ddd26).
    - **Y0's route (b), direct Arb argument-principle boxes.** These are cluster-proof by construction, and standard. Pilot:
      - DH and EP5 controls certify winding 1.
      - ζ boxes [0.51, 1.1] × [T, T + 1] certify winding 0 at T = 10⁶ and 10⁸.
-     - At 10¹³ one evaluation costs ≈ 180× its cost at 10⁸ (measured), so boxes over the 1000-wide window are out of reach.
+     - Boxes over the 1000-wide window at 10¹³ are out of reach (§8b.1);
        FLINT's Turing route is ≈ 350× cheaper and stronger (η* = 0).
    - **Route (a), prime-side and cluster-proof.** It would be new in kind, but NG1 forces X ≥ √(t/2π), which is the same √t order
      as Riemann–Siegel. So even if a rigidity theorem made it work, it could never be cheaper than direct evaluation by more
@@ -482,8 +482,7 @@ Readings:
 
 **Cost at 10¹³.** Measured, not estimated: y2_box_cost_probe.py (54b6d18e) → y2_box_cost_probe.json (85fb4791).
 - One ζ jet (length-2 series on a ball), and one point, each cost over two orders of magnitude more at 10¹³ than at 10⁸.
-- EXTRAPOLATED (bb N-7): using the segment counts measured at 10⁸ (~2450 over both runs for a unit box) with the
-  per-evaluation costs measured at 10¹³, the 1000-wide window at η* = 0.01 is out of reach. The true cost is probably higher still: |ζ| is larger and more oscillatory at 10¹³ and the ball radii are wider
+- EXTRAPOLATED (bb N-7): using the segment counts measured at 10⁸ (~2450 over both runs for a unit box) with the per-evaluation costs measured at 10¹³, the 1000-wide window at η* = 0.01 is far costlier than FLINT's Turing route (§8b.1). The true cost is probably higher still: |ζ| is larger and more oscillatory at 10¹³ and the ball radii are wider
   (0.4·10⁻⁵ relative at prec 128), so more segments and more bisection are expected. Not run.
 - **FLINT's Turing route** (Turing plus Riemann–Siegel isolation; no Platt in python-flint 0.6.0 / FLINT 3.0.1, bb W2; §4 Level 3b) does the window with η* = 0. It is ≈ 350× cheaper and strictly
   stronger. So at 10¹³, route (b) should be run as Turing verification, not as boxes.

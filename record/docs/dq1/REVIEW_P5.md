@@ -4,8 +4,7 @@
 and no P5 script was run (I read them and their outputs). No team file other than this one was written.
 
 **Object.** dq1/P5/memo.md **661b26a052308da81a2b0949c5442c6d** (1003 lines). I read §0, §A.1–A.8 (:35–775) closely, and the
-rest for context. The statement is §A.8.5 (:748–774). The lead's review request 13 has items 1–8 and a run gate (the C2 G1 sweep,
-12–25 CPU-h).
+rest for context. The statement is §A.8.5 (:748–774). The lead's review request 13 has items 1–8 and a run gate (the C2 G1 sweep).
 
 Scripts read: tl_arb_cert.py **586cb6ee** (the G1 box certifier) and tl_cover.py **edada417** (the coverage driver). Output read:
 tl_cover_pilot2.out. Note: P5/scripts also holds lx_cover.py, lx_proto.py, tl_cover_Rt.py and tl_cover_Rt_a0.out, which the memo does
@@ -45,7 +44,7 @@ not describe. They are not reviewed here.
 | 6 | G1 box certifier soundness | **R1 (required): the x-radius is not enclosed in the Γ tail factors or in the normaliser.** Otherwise sound. **R2:** the pilot never reached the hard region |
 | 7 | Siegel sanity | **PASS** |
 | 8 | KKL_χ heuristic and its crossover | **PASS** as heuristic. N4 (supersession) |
-| — | **Run gate: the C2 G1 sweep (12–25 CPU-h)** | **NOT YET. It is sound to run once R1 is patched and a targeted hard-region pilot (R2) passes.** Even a complete sweep leaves LX and LL open, so C2 stays PARTIAL (§6) |
+| — | **Run gate: the C2 G1 sweep** | **NOT YET. It is sound to run once R1 is patched and a targeted hard-region pilot (R2) passes.** Even a complete sweep leaves LX and LL open, so C2 stays PARTIAL (§6) |
 
 **No RH-facing claim. Nothing left the team.** C2 is not RH: it bounds Λ_χ for large conductor, and Λ_χ ≤ 0 is GRH(χ).
 
@@ -176,7 +175,7 @@ not describe. They are not reviewed here.
   - **LL (m > 10²⁰)**.
 - C2 stays PARTIAL until both are done. LX is analytic and cheap to attempt: at x = 10⁴ the floor already clears the target by
   ≈ ¼log(x/8) − 1 ≈ 0.78, and |x|-monotonicity comes from DLMF 5.7.6. **Attempt LX before, or in parallel with, the sweep**, so the
-  12–25 CPU-h buys a theorem.
+  sweep buys a theorem.
 
 ## 7. Siegel sanity and KKL (PASS; N4)
 

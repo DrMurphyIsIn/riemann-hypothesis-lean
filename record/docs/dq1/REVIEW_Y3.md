@@ -20,7 +20,7 @@ one was written. I read FGMPS 2610.27343 and H-B 2610.12803 at source (alphaXiv 
 | B2 | Bulk-mass lower bound has the wrong direction (big2) | **CONFIRMED.** It **invalidates the LX certificate as run** (box values may be too high). **Fix SOUND.** The corrected cover still passes: 3 069 / 0 / −0.7689010038 |
 | B3 | Far-far tail majorant not integrable (big2) | **CONFIRMED; proof step only.** The three-region repair, including Lemma Γ↓, is **SOUND (re-derived)**, with two nits |
 | **B4** | **NEW (bb): the bulk Riemann sum's lower limit uses a *lower* bound on Re c₂ where it needs an *upper* one (big2)** | **A coverage gap, proof step only.** Bulk points with g < lo(g_s) are in neither the bulk sum nor the U-tail. A v-uniform gap term (§4) gives C2's LX **3 069 / 0 / −0.7689010122** (it was −0.7689010031), and leaves all ten Y3 band ledgers' LX worst values unchanged. **Repair to be adopted into y3_big2, and re-derived by someone other than bb** |
-| G | **C2 G1 re-run with the B1 patch** | **SOUND TO RUN** under conditions G-1 to G-6 (§5). Expect ≤ 3 CPU-h (the record took 2.9) and fewer leaves than 440 993. **Until it is done, C2 = PARTIAL (formal gap B1 in G1)** |
+| G | **C2 G1 re-run with the B1 patch** | **SOUND TO RUN** under conditions G-1 to G-6 (§5). Expect fewer leaves than 440 993. **Until it is done, C2 = PARTIAL (formal gap B1 in G1)** |
 | Y3-a | Conditional bands at p = 20 (q₀ = 9/16): odd CF 0.385, even CF 0.36 | **PASS.** u20_a0 and u20_a1 **reproduced bit-identically** (every ledger field except `sec`), also with B4 included. The landing was recomputed independently |
 | Y3-b | Λ_χ ≤ 0.27912 < 9/32 for every real primitive χ (given OAI's 7/8) | **PASS for 3 ≤ m < 10⁸.** For m ≥ 10⁸ it rests on C2, which is PARTIAL until the G1 re-run |
 | Y3-c | Unconditional Λ_χ ≤ 0.49330 < ½ | **PASS** (T = 0.49324 ≤ t_hi = 0.499), with the same C2 caveat for m ≥ 10⁸. **Novelty checked at source: Y3's framing is right** (§6.3) |
@@ -167,7 +167,6 @@ The step "d log q/dU ≥ rate on (−∞, U_MIN)" is false for U ≲ −v₀p/τ
   - Report evaluations, leaves, worst, dropped counts, and the md5s of the json, DONE, log and driver copy.
   - Fewer leaves than 3 021 / 383 / 224 903 / 212 686 is expected (§1) and is not a red flag. Any failure is.
 - [internal operating detail omitted from this copy]
-  Expected ≤ 3 CPU-h, about 15 min wall per rem job at W = 6.
 - **G-5 LX:** B1–B3 are already re-run (Y3, d0f05b64). Re-run once more with the adopted B4 term (§4) for the record. This is
   independent of G1 and takes 35 s.
 - **G-6 status:**

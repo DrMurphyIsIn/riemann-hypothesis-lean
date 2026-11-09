@@ -114,7 +114,7 @@ for EVERY fake that lacks one of them.
   - X2: baez_duarte, with fakes as negative controls;
   - X3: twofreq_offline and selfinversive_rigidity;
   - H: li_coeff and arb_dh as references.
-- **Promotion path.** Draft registry nodes and grants only after review. Comparator records follow the established
+- **Promotion path.** Draft registry nodes and grants are a separate, later step. Comparator records follow the established
   missions flow.
 
 ## Gate 0 (lead, after all tracks report)

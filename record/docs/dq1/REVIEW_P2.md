@@ -177,14 +177,14 @@ is labelled SKETCH ✓.
 - But the emitted theorem does **not** carry the substitution, and its `hkey` is a no-op rewrite. L1 needs the back-substitution
   (field_simp; ring), or a direct proof via the factorisation, which is simpler. As P2 says.
 
-## 7b. Run gate: the X = 10⁷, W ≥ 1000 window certificate at 10¹³ (~22 CPU-h)
+## 7b. Run gate: the X = 10⁷, W ≥ 1000 window certificate at 10¹³
 
 **Verdict: the method is SOUND ENOUGH TO RUN, with one cheap precondition.**
 
 - **Window certificate (c9 method).** It is sound: the Taylor step bound, the ψ'' bound and the precision are all checked (§5). It has
   already produced certificates at 10¹³ for X ≤ 10⁷.
 - **M3-iso, the step that turns the certificate into a zero statement.** Sound in derivation (§3), with inputs read at source.
-- **Precondition (before spending 22 CPU-h).**
+- **Precondition (before the run).**
   - Re-evaluate the §10.3 η*_iso **in Arb, or in rigorous interval arithmetic,** for the exact planned (T₀, W, X, δ, Λ, R).
   - Confirm that the rigorous η* is < 0.4940 (MTY at 10¹³).
   - The float value is 0.458. If the rigorous η* is ≥ 0.494, the run is pointless.

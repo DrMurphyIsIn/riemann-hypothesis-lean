@@ -115,7 +115,7 @@ Two readings of PLAN_II's "power-sum choice over the heights νT"; both are regi
 
 - Order: P1 (proof), then D1 and D2 with C-T, C-ζ, C-DH, then the memo. A success in P2's sense, or B_V2 below the best known at
   some η → STOP, report, claim nothing.
-- Budget: a registered CPU budget. No Lean.
+- No Lean.
 - Report once (≤ 12 lines) with memo md5.
 
 ## 5. What falsifies the registered expectation

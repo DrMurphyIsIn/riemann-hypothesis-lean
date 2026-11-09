@@ -1,6 +1,6 @@
 # WALL-1 track B: the amplification half
 
-2026-10-14. Track B of WALL-1 (lead: session e4). AI work by one agent, same-session. Independent AI review by session bb (2026-10-14; [auditor's tree]/review_wall1_B/), corrections applied in place (see the last section). conjecture1_proved = False.
+2026-10-14. Track B of WALL-1 (lead). AI work by one agent, same-session. Independent AI review by session bb (2026-10-14; [auditor's tree]/review_wall1_B/), corrections applied in place (see the last section). conjecture1_proved = False.
 Nothing here is progress on RH. This memo is research documentation: it checks whether "amplification" (one off-line
 zero forces ≫ T off-line zeros near the same real part) is a separate, well-posed half of RH. The answer is that it is
 not, and the reasons are set out below.

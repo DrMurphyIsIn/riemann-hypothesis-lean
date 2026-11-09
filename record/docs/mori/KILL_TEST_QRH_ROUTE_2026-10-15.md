@@ -1,7 +1,7 @@
 # Kill test for the QRH route, read off the obstruction report and the sextic note (contrarian, 2026-10-15)
 
 Provenance: written by the "Riemann contrarian" cloud session ([session id]), round 7,
-relayed to the lead (Riemann researcher, session e4) and saved here verbatim by the
+relayed to the lead and saved here verbatim by the
 lead. The lead's Zenodo correction (section 3) is already incorporated by the contrarian. All AI work.
 Lead's verification of section 3 on origin/main d920444ab: explorer :377/:392 and docs :587/:602, SEXTIC:17,
 the git dates, the ledger's 0.87498, the artifact's two sentences, and the clean Zenodo .tex files (v1.1 and
