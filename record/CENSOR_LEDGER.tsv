@@ -1,7 +1,7 @@
 file	category	action	digest	md5_original	md5_published
 survey/base/RH_ROUTES_RESEARCH_2026-09-16.json	ii	reworded	-	3298c97b88ff4ab0db3d42d93806ba2c	a1121feba1b763c2454a9acf78178248
 docs/core/CORE.md	ii	reworded	-	066f9c3515661afeaa01fa21e4cff396	93f889a822ca5e781efdde94160a9848
-docs/core/KT_INDEX.md	ii	reworded	-	9859ad51ebbdf6e4de1e83660fb9f566	21ad454620224af392100799ea71b475
+docs/core/KT_INDEX.md	ii	reworded	-	a3a0b9801fcbe0714cc4fce174fd9f8e	6968110c8fa7b27c5d6eb1d489fc4df5
 docs/core/laneB/b2/BARRIER_MAP.md	ii	reworded	-	d73ef91e4450cff6211530e5cff8334e	44584071fa3c13b2ae2fe425bd4a8a17
 docs/rk1/MEMO.md	ii	reworded	-	1a52a8168b668b5ac9c3083e148ecc36	66203fa53c513ccea6a7e987e5ef962a
 docs/rk1/PREREG_AMEND2.md	ii	reworded	-	8708230c1d0f5e3b75f25b1012efe453	2be87b9bcd881a75db50f7a1a53b6558
@@ -369,7 +369,7 @@ docs/orth1/RULES.md	ii	reworded	-	21e04f367114cf2533b2c5484498bf34	59109a9e6ca22
 docs/orth1/stab/MEMO.md	ii	reworded	-	904633f0ea4f9bec9cacb71aeb9b68fc	c8d331fa06da08e3cfd0950f85a996e4
 docs/orth1/stab/PREREG.md	ii	reworded	-	657fe2cb98548fe58e1f338bbd025679	4bbcd7efb665c8b78a7de4b51bd9ea15
 docs/dhz1/DHZ1_NOTES.md	ii	reworded	-	81ea9af72e7f657e74b5617426ef22d7	9b76857b533a3888617e30283ec43ad2
-docs/dhz1/DHZ1_SCOPE.md	ii	reworded	-	e8c5ca0955e6967e2fc49a2969561f4b	2a9a1c8cd85e1ca6f754519dce1236c5
+docs/dhz1/DHZ1_SCOPE.md	ii	reworded	-	7d8f65b58c9667a4070588bc8a19f16c	8dc5b324cd77d733f0823a88360009de
 docs/dhz1/P0_F0_REPORT.md	ii	reworded	-	102fede56f4398e62d33613991dcf36c	f9cab0ac17a014a3c8682ddf7e0c497b
 docs/dhz1/progress.md	ii	reworded	-	98ed03245d871ad8d7d8051727fcbb01	f3fe7db721af1afbfc6d58d3107cfbf2
 docs/dhz1/progress.md	iv	reworded	-	98ed03245d871ad8d7d8051727fcbb01	f3fe7db721af1afbfc6d58d3107cfbf2
@@ -397,7 +397,7 @@ docs/ly1/PLAN.md	ii	reworded	-	b760755028fd00f7ec1d1724bfa51f80	2686aefead696b06
 docs/next/abs/sphere.md	ii	reworded	-	3c486a91d270105d60495787f35ddfce	406cfa7ee62e5417bff2cff8045f3227
 docs/next/hodge2/hodge2.md	ii	reworded	-	59d6122b71d7c95f87ea7ffcc80b1767	35f4f85b33293ece7e36484037a26dfb
 docs/next/PLAN.md	ii	reworded	-	c21c026261ba6feb449418c9da9b7909	93e7a49a83874ccaafc33d1d01564dd6
-docs/next/semi/semilocal.md	ii	reworded	-	ad4fec4e25e499bd7a8fd06d1179a81f	a146dd4adb4fedac30f90173e9fc9590
+docs/next/semi/semilocal.md	ii	reworded	-	c466bab4b5bb468d541b286772d9e4fd	4ff6897974c97535e89fb496c4e57b28
 docs/obstruction/CLAIMS.md	ii	reworded	-	e5284b46bf5de75c725db91927def9c2	07c67f6a90b53a1ff1c8c947a471ade4
 docs/obstruction/V1.2_APPLIED.md	ii	reworded	-	6c82ed81fc445c692a84f3108d82c4da	6e825d914dd7972a04840474516f9354
 docs/obstruction/V1.2_CHANGES.md	ii	reworded	-	43417754174480852e6477768de4849d	c67fe4aa0890cf952d740a9a1acf9976

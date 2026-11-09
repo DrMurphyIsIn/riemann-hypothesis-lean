@@ -422,3 +422,9 @@ and :386–391 (extent only) and §4 :757–760; Z/out/landau_siegel_audit_pre_r
   the bb-note anchor verified on disk at :57, not :51). Pre-edit copy: out/KT_INDEX_pre_v2.md (= v.1).
 - 2026-10-15.1: first version (63 rows, renumbering ledger, gaps, 13 conflicts), compiled read-only from the memos after WALL-7 closed;
   reviewed by bb as a gate and recorded REVIEWED.
+
+---
+
+**Erratum 2026-11-08 (appended on the user's approval; the text above is unchanged; pre-edit copy KT_INDEX_pre_v16_1.md).** The
+auditor's release-sample review (RS-6) asked for this correction. Row KT31 (line 159): "the project's 7/8" should read
+"OpenAI's 7/8 (Lean; manuscript not refereed)". The half-plane Re s > 7/8 is OpenAI's result, not this project's.

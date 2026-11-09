@@ -258,3 +258,13 @@ Here Φ = 2θ′ = Re ψ(¼ + it/2) − log π.
    - The only P → ∞ statement with content is convergence of the pole-corrected semilocal phase (or of CCM's ξ̂) to the zeros. Our data show monotone improvement up to P = 10⁶ (rate ≈ 0.35/(log P)²). Proving it is RH or stronger.
    - New and open: the semilocal prolate operator needs a boundary condition per block, and nothing in the S-geometry supplies it.
    - Nothing here is progress on RH. conjecture1_proved = False.
+
+---
+
+**Erratum (2026-11-08, appended; the text above is unchanged).** The auditor's release-sample review (S47, S48, S49) asked for these
+corrections.
+- **Line 8, last sentence,** should read: the pole-corrected C1 improves monotonically on the tested range (COMPUTED: window
+  [20, 228], X ≤ 10⁶). Convergence for all T would be the Deep-RH/Conrad statement, and it is not shown.
+- **Line 258:** the observed improvement is COMPUTED on the window [20, 228] only.
+- **Line 208:** "Connes's letter" is the public paper of Connes, arXiv:2602.04022 ("a letter through time"), not private
+  correspondence.

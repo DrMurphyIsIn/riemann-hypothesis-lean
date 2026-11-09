@@ -116,8 +116,9 @@ md5_original = "0395ddeafc597a3f86131a513ca7c70b"
 
 [[evidence]]
 path = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
-md5_published = "5376b1815d60cbeea289fd08a150d576"
-md5_original = "5376b1815d60cbeea289fd08a150d576"
+md5_published = "882aeb34df2f0c046425056b9567d5d7"
+md5_original = "882aeb34df2f0c046425056b9567d5d7"
+earlier_md5 = ["5376b1815d60cbeea289fd08a150d576"]
 
 [[evidence]]
 path = "geometry/ASSESSMENT_RH_2026-10-12.md"

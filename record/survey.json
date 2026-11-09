@@ -907,8 +907,11 @@
      "path": "hodge1/gates/gate0.md"
     },
     {
-     "md5_original": "9859ad51ebbdf6e4de1e83660fb9f566",
-     "md5_published": "21ad454620224af392100799ea71b475",
+     "earlier_md5": [
+      "9859ad51ebbdf6e4de1e83660fb9f566"
+     ],
+     "md5_original": "a3a0b9801fcbe0714cc4fce174fd9f8e",
+     "md5_published": "6968110c8fa7b27c5d6eb1d489fc4df5",
      "path": "core/KT_INDEX.md"
     }
    ],
@@ -1760,8 +1763,11 @@
      "path": "next/hodge2/hodge2.md"
     },
     {
-     "md5_original": "ad4fec4e25e499bd7a8fd06d1179a81f",
-     "md5_published": "a146dd4adb4fedac30f90173e9fc9590",
+     "earlier_md5": [
+      "ad4fec4e25e499bd7a8fd06d1179a81f"
+     ],
+     "md5_original": "c466bab4b5bb468d541b286772d9e4fd",
+     "md5_published": "4ff6897974c97535e89fb496c4e57b28",
      "path": "next/semi/semilocal.md"
     }
    ],
@@ -3599,8 +3605,11 @@
      "path": "core/CORE.md"
     },
     {
-     "md5_original": "9859ad51ebbdf6e4de1e83660fb9f566",
-     "md5_published": "21ad454620224af392100799ea71b475",
+     "earlier_md5": [
+      "9859ad51ebbdf6e4de1e83660fb9f566"
+     ],
+     "md5_original": "a3a0b9801fcbe0714cc4fce174fd9f8e",
+     "md5_published": "6968110c8fa7b27c5d6eb1d489fc4df5",
      "path": "core/KT_INDEX.md"
     }
    ],
@@ -3834,8 +3843,11 @@
      "path": "dhz1/DHZ1_NOTES.md"
     },
     {
-     "md5_original": "e8c5ca0955e6967e2fc49a2969561f4b",
-     "md5_published": "2a9a1c8cd85e1ca6f754519dce1236c5",
+     "earlier_md5": [
+      "e8c5ca0955e6967e2fc49a2969561f4b"
+     ],
+     "md5_original": "7d8f65b58c9667a4070588bc8a19f16c",
+     "md5_published": "8dc5b324cd77d733f0823a88360009de",
      "path": "dhz1/DHZ1_SCOPE.md"
     },
     {
@@ -7131,8 +7143,11 @@
      "path": "A/lambda_curve.md"
     },
     {
-     "md5_original": "5376b1815d60cbeea289fd08a150d576",
-     "md5_published": "5376b1815d60cbeea289fd08a150d576",
+     "earlier_md5": [
+      "5376b1815d60cbeea289fd08a150d576"
+     ],
+     "md5_original": "882aeb34df2f0c046425056b9567d5d7",
+     "md5_published": "882aeb34df2f0c046425056b9567d5d7",
      "path": "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
     },
     {
@@ -8551,8 +8566,11 @@
      "path": "pub_lambda_chi/WRITER_REPORT.md"
     },
     {
-     "md5_original": "5376b1815d60cbeea289fd08a150d576",
-     "md5_published": "5376b1815d60cbeea289fd08a150d576",
+     "earlier_md5": [
+      "5376b1815d60cbeea289fd08a150d576"
+     ],
+     "md5_original": "882aeb34df2f0c046425056b9567d5d7",
+     "md5_published": "882aeb34df2f0c046425056b9567d5d7",
      "path": "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
     },
     {

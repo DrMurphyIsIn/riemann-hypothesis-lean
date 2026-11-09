@@ -54,8 +54,9 @@ md5_original = "066f9c3515661afeaa01fa21e4cff396"
 
 [[evidence]]
 path = "core/KT_INDEX.md"
-md5_published = "21ad454620224af392100799ea71b475"
-md5_original = "9859ad51ebbdf6e4de1e83660fb9f566"
+md5_published = "6968110c8fa7b27c5d6eb1d489fc4df5"
+md5_original = "a3a0b9801fcbe0714cc4fce174fd9f8e"
+earlier_md5 = ["9859ad51ebbdf6e4de1e83660fb9f566"]
 
 [[reviews]]
 path = "synthesis/REVIEW_SYN2_WITNESSES.md"

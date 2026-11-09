@@ -936,3 +936,10 @@ The approved text above is unchanged. In section 5's "does not refute" item (b),
 **with finite order added** shrinks to {ζ}...". K–P's classification is for S#, which includes finite order (S2's growth
 clause), and ZetaLikeNoEP omits finite order (item (c)). The conclusion of (b) is unchanged: EP5 has degree 2.
 On the same date the user approved bb's close review (KT item 6 PASS) after the read-back, and KT-DHZ1 v2 was numbered KT77.
+
+---
+
+**Erratum (2026-11-08, appended; the text above is unchanged).** The auditor's release-sample review (S32) found that the §3.3
+licensing note's "Nothing here is public" was true of the internal draft and is false for the published copy in the survey
+record. The note referred to the licence of a private repository. For the published record, the licence is the one in the
+public repository's LICENSE file.

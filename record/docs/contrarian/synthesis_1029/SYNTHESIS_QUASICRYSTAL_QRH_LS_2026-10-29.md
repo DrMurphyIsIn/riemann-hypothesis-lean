@@ -149,3 +149,12 @@ My recommendation:
 - **Independence.** CT@ℚ's closure has no openai/math module, but 69 of CT's 3,867 files are adapted from openai/math code (large sieve, harmonic analysis, theta). It is independent as a formal witness, not as a mathematical method. Given formal verification, correctness depends only on the kernel, Mathlib's definitions and statement fidelity. Method-sharing bears on insight, not on correctness.
 - **Classical inputs not in our kernel.** The equivalence half-plane ⇔ ψ-error exponent (§1, comb face) and the DH zeros with Re s > 1 are CLASSICAL. The heat-flow/FQ statements in §1–2 marked HEURISTIC are interpretations, not theorems.
 - **Liu** is kernel-checked per the explorer and README (Λ ≤ 0.2811857, two kernels). I did not re-run that check this session. **Collet's** 0.874861 is CITED-SECOND only (from a Palomar record's source list); its Lean status is unknown to me.
+
+---
+
+**Erratum (2026-11-08, appended; the text above is unchanged).** The auditor's release-sample review (S121, S122) found the "rungs"
+framing reads as progress toward RH, against this document's own line 15.
+- **Line 29** should read: the fixed half-plane results are unconditional, machine-checked values of α (3/8 from OpenAI's 7/8,
+  15/32 from 31/32) for that clause. They do not approach α = 0, and they have no bearing on RH. OpenAI's 7/8 is a Lean theorem;
+  its manuscript is not refereed.
+- **Line 123** should read: the fixed half-planes Re s > 7/8, 0.874957 and 31/32 are machine-checked; none approaches Re s = ½.

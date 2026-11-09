@@ -57,8 +57,9 @@ md5_original = "81ea9af72e7f657e74b5617426ef22d7"
 
 [[evidence]]
 path = "dhz1/DHZ1_SCOPE.md"
-md5_published = "2a9a1c8cd85e1ca6f754519dce1236c5"
-md5_original = "e8c5ca0955e6967e2fc49a2969561f4b"
+md5_published = "8dc5b324cd77d733f0823a88360009de"
+md5_original = "7d8f65b58c9667a4070588bc8a19f16c"
+earlier_md5 = ["e8c5ca0955e6967e2fc49a2969561f4b"]
 
 [[evidence]]
 path = "dhz1/P0_F0_REPORT.md"

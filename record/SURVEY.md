@@ -297,7 +297,7 @@ Does the discrete polarized-dynamics bridge of gate-2 question Q2 (the toy G_m w
 
 - [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 47c01216b82c0b1da8b2fb25b6f72ceb (original 0a7b8d93302dd2d2583a588d17543c60)
 - [`hodge1/gates/gate0.md`](docs/hodge1/gates/gate0.md) md5 941c81574d6f566388ef56f00b6aaf60 (original 26b2d21388598f0fdf4c52b625f1871c)
-- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 21ad454620224af392100799ea71b475 (original 9859ad51ebbdf6e4de1e83660fb9f566)
+- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 6968110c8fa7b27c5d6eb1d489fc4df5 (original a3a0b9801fcbe0714cc4fce174fd9f8e)
 
 ### RR-SQUARE: The Riemann–Roch-square criterion (RR-□), kernel-checked
 
@@ -553,7 +553,7 @@ After gates 0–12: does a semilocal construction S = {∞} ∪ {p ≤ P} fix th
 - [`next/abs/sphere.md`](docs/next/abs/sphere.md) md5 406cfa7ee62e5417bff2cff8045f3227 (original 3c486a91d270105d60495787f35ddfce)
 - [`next/gates/gate0.md`](docs/next/gates/gate0.md) md5 ab782cd99bc905ce9795fb6510ad7332 (original ab782cd99bc905ce9795fb6510ad7332)
 - [`next/hodge2/hodge2.md`](docs/next/hodge2/hodge2.md) md5 35f4f85b33293ece7e36484037a26dfb (original 59d6122b71d7c95f87ea7ffcc80b1767)
-- [`next/semi/semilocal.md`](docs/next/semi/semilocal.md) md5 a146dd4adb4fedac30f90173e9fc9590 (original ad4fec4e25e499bd7a8fd06d1179a81f)
+- [`next/semi/semilocal.md`](docs/next/semi/semilocal.md) md5 4ff6897974c97535e89fb496c4e57b28 (original c466bab4b5bb468d541b286772d9e4fd)
 
 ## The one-clause wall (WALL-1 to WALL-9)
 
@@ -1135,7 +1135,7 @@ After WALL-1 to CE-1, what has the programme established, how do the walls group
 - [`synthesis/SYN1_RECORD.md`](docs/synthesis/SYN1_RECORD.md) md5 d12d71ff1477106db20b2ef6b0f6d06d (original d12d71ff1477106db20b2ef6b0f6d06d)
 - [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 3e552900f83b2d77493f8920b55139d5 (original 77d6840902dcc3704e5d958741334c4c)
 - [`core/CORE.md`](docs/core/CORE.md) md5 93f889a822ca5e781efdde94160a9848 (original 066f9c3515661afeaa01fa21e4cff396)
-- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 21ad454620224af392100799ea71b475 (original 9859ad51ebbdf6e4de1e83660fb9f566)
+- [`core/KT_INDEX.md`](docs/core/KT_INDEX.md) md5 6968110c8fa7b27c5d6eb1d489fc4df5 (original a3a0b9801fcbe0714cc4fce174fd9f8e)
 - [`synthesis/REVIEW_SYN2_WITNESSES.md`](docs/synthesis/REVIEW_SYN2_WITNESSES.md) md5 bd212843deb844580610a6124aeeb7b5 (original a35bc2de7bf328e5e71f55eb6b2b944c)
 
 ### AUDIT-1104: The 11-04 audit and scouting reads
@@ -1222,7 +1222,7 @@ Can a zoo fake of CORE's closure rule be given a kernel-checked off-line zero, s
 *Documents:*
 
 - [`dhz1/DHZ1_NOTES.md`](docs/dhz1/DHZ1_NOTES.md) md5 9b76857b533a3888617e30283ec43ad2 (original 81ea9af72e7f657e74b5617426ef22d7)
-- [`dhz1/DHZ1_SCOPE.md`](docs/dhz1/DHZ1_SCOPE.md) md5 2a9a1c8cd85e1ca6f754519dce1236c5 (original e8c5ca0955e6967e2fc49a2969561f4b)
+- [`dhz1/DHZ1_SCOPE.md`](docs/dhz1/DHZ1_SCOPE.md) md5 8dc5b324cd77d733f0823a88360009de (original 7d8f65b58c9667a4070588bc8a19f16c)
 - [`dhz1/P0_F0_REPORT.md`](docs/dhz1/P0_F0_REPORT.md) md5 f9cab0ac17a014a3c8682ddf7e0c497b (original 102fede56f4398e62d33613991dcf36c)
 - [`dhz1/X4/PROGRESS_X4.md`](docs/dhz1/X4/PROGRESS_X4.md) md5 5dd946ad80d19b9d232daa18bba97bf8 (original 7aee88222d016859224be1492b1db044)
 - [`dhz1/X4/REPLAY_X4.md`](docs/dhz1/X4/REPLAY_X4.md) md5 e90c9853758043b6a8f8858bc7b1e5d8 (original a995477d8ee657117838c065807acd33)
@@ -2054,7 +2054,7 @@ Can the Polymath15 criterion, at kernel-feasible heights, certify a de Bruijn–
 *Documents:*
 
 - [`A/lambda_curve.md`](docs/A/lambda_curve.md) md5 3d38db752043b85c19cd4aba3cc25c26 (original 0395ddeafc597a3f86131a513ca7c70b)
-- [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 5376b1815d60cbeea289fd08a150d576 (original 5376b1815d60cbeea289fd08a150d576)
+- [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 882aeb34df2f0c046425056b9567d5d7 (original 882aeb34df2f0c046425056b9567d5d7)
 - [`geometry/ASSESSMENT_RH_2026-10-12.md`](docs/geometry/ASSESSMENT_RH_2026-10-12.md) md5 47c01216b82c0b1da8b2fb25b6f72ceb (original 0a7b8d93302dd2d2583a588d17543c60)
 - [`synthesis/SYNTHESIS.md`](docs/synthesis/SYNTHESIS.md) md5 3e552900f83b2d77493f8920b55139d5 (original 77d6840902dcc3704e5d958741334c4c)
 - [`contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md`](docs/contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md) md5 e677cb6b197f17020898ac7bb9940e38 (original e677cb6b197f17020898ac7bb9940e38)
@@ -2407,7 +2407,7 @@ Can 'every nontrivial real primitive Dirichlet L-function (χ ≠ 1) has de Brui
 - [`pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md`](docs/pub_lambda_chi/PREAUDIT_ISLAND_ZZ2.md) md5 ff11da618592152a1d04aa5cc7f1f031 (original 80e01a75aa044b92212baef811803b76)
 - [`pub_lambda_chi/PUBLICATION_PLAN.md`](docs/pub_lambda_chi/PUBLICATION_PLAN.md) md5 8c3b0758157d7afa360c278d4347afb6 (original 996c5d0125db234e3d36a90e9c61a45e)
 - [`pub_lambda_chi/WRITER_REPORT.md`](docs/pub_lambda_chi/WRITER_REPORT.md) md5 8253721c65fadf17676a1e64ec0f6af6 (original f69753f5be46782c234856e648dba702)
-- [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 5376b1815d60cbeea289fd08a150d576 (original 5376b1815d60cbeea289fd08a150d576)
+- [`contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md`](docs/contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md) md5 882aeb34df2f0c046425056b9567d5d7 (original 882aeb34df2f0c046425056b9567d5d7)
 - [`contrarian/synthesis_1029/bb/NOTE_D2_GAUSS_SIGN.md`](docs/contrarian/synthesis_1029/bb/NOTE_D2_GAUSS_SIGN.md) md5 4b690f598e32b3d43d1be6bb73cdbe46 (original 4b690f598e32b3d43d1be6bb73cdbe46)
 - [`contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md`](docs/contrarian/synthesis_1029/bb/REPORT_OAI_PORT.md) md5 2689aa51c0ca024ffc3d64e484607459 (original 2010d4f88abb905fcae4e4620b1a592a)
 - [`pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md`](docs/pub_lambda_chi/REVIEW_ASSIGNMENT_18b_19.md) md5 b2867622f789a9d2e2bd9a48c396ef99 (original 975fe2883c1760172f0b8dc8dfcd86eb)
