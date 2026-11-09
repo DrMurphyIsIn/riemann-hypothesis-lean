@@ -47,3 +47,14 @@ def test_family_scope_follows_the_records_folders(record):
     assert census_check.check(record, family="F1") == []
     (record / "docs/r1/EXTRA.md").write_text("x\n", encoding="utf-8")
     assert any("EXTRA.md" in e and "not cited" in e for e in census_check.check(record, family="F1"))
+
+
+def test_source_pinned_in_no_record_fails(record):
+    # bb C-R1: a document cited as a source but listed in no record's evidence or reviews has no md5 pin anywhere;
+    # "cited" alone must not hide that
+    _census(record, [("R1", "F1", "CLOSED-NO")])
+    (record / "docs/r1/REVIEW_R1.md").write_text("# REVIEW_R1\n\n## 1. Verdict\n\nPASS.\n", encoding="utf-8")
+    p = record / "survey/approaches/R1.toml"
+    p.write_text(p.read_text(encoding="utf-8").replace('source = "r1/GATE_R1.md §2.1"', 'source = "r1/REVIEW_R1.md §1"'),
+                 encoding="utf-8")
+    assert any("REVIEW_R1.md" in e and "pinned in no record" in e for e in census_check.check(record))

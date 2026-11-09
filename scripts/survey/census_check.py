@@ -38,11 +38,20 @@ def check(record: Path, family=None) -> list:
     scope = None if family is None else {e["path"].split("/")[0] for a in data["approaches"] if a["family"] == family
                                          for e in a["evidence"] + a["reviews"]}
     cited = set()
+    pinned = {e["path"] for a in data["approaches"] for e in a["evidence"] + a["reviews"]}
+    sourced = set()
     for a in data["approaches"]:
+        if family is None or a["family"] == family:
+            sourced |= {e["source"].split()[0] for _, e in build._entries(a) if e["source"].split()}
         cited |= {e["path"] for e in a["evidence"] + a["reviews"]}
         cited |= {e["source"].split()[0] for _, e in build._entries(a) if e["source"].split()}
     for kind in ("obstructions", "kts"):
         cited |= {r["source"].split()[0] for r in data[kind] if r["source"].split()}
+        if family is None:
+            sourced |= {r["source"].split()[0] for r in data[kind] if r["source"].split()}
+    # bb C-R1: every source document must carry an md5 pin in some record's evidence or reviews
+    out += [f"docs/{d}: cited as a source but pinned in no record" for d in sorted(sourced - pinned)
+            if not d.startswith(("doi:", "https://"))]
     docs = record / "docs"
     for p in sorted(docs.rglob("*")) if docs.exists() else []:
         if p.is_file() and p.name not in (".DS_Store", ".gitkeep"):
