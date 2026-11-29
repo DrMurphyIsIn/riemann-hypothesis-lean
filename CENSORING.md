@@ -117,6 +117,8 @@ never quoted.
   are removed, as are operations-only documents and sections addressed to the author. Research-process provenance stays: the
   order of pre-registration, reviews before runs, control outcomes, re-run and review status (single auditor, same-session,
   relayed), trust classes, and the labelling of AI reviews.
+  - Stated exception (the user approved, 2026-11-29): `record/docs/external/grh_lean/AUDIT.md` is published as reviewed,
+    with its machine figures and internal process detail.
 - **(ix) the author's own messages paraphrased.** Approvals read "the user approved (date)". Status-setting decisions are kept in
   paraphrase. Private goals and release sequencing are dropped.
 
