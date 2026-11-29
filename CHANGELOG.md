@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.2.0 (2026-11-29)
+
+This release adds the RH record and approaches survey: [`record/`](record/), its tooling in
+[`scripts/survey/`](scripts/survey/), [`CENSORING.md`](CENSORING.md), and a CI job that runs the survey's tests and
+`build --check`. The design is `docs/superpowers/specs/2026-11-08-rh-record-survey-design.md`. Apart from these, the
+README's opening sentence, the release metadata, `.gitignore` (2 lines) and the v1.1.0 DOI notes in the README and
+`CITATION.cff` (commit 8c45caa), nothing changes: the papers, `docs/PROGRESS.md`, `telperion/`,
+`rk2-weil-floors/` and every Lean file are as in v1.1.0.
+
+The survey records the project's RH work as families, approaches, obstructions and kill tests (63 approach records),
+each pinned by md5 to cleaned source documents. The build refuses any record whose wording claims RH (a regex backstop), and `survey.json` always
+carries `conjecture1_proved = false`.
+
+**This release does not claim that the Riemann Hypothesis is proved.** One external artefact recorded in the survey
+states it as a theorem: lsernau/grh-lean at commit 72fead10 (CALIBRATION, a CERTIFIED entry (the label means a kernel certificate was replayed, not that a person read the proof); see
+`record/docs/external/grh_lean/AUDIT.md`). Comparator (lake 4.35.0) accepted its five theorems under a reduced kernel
+set: Lean paranoid, con-leche, con-ron, nanoda and Lean default. lean4lean was not run, and this is not the tool's
+--paranoid mode. The tool's own sandbox was disabled (macOS); a substitute sandbox is described in the audit. It is an
+AI replay, not a human review, and no mathematician has read that proof through.
+
 ## v1.1.0 (2026-11-08)
 
 This release adds one package, [`rk2-weil-floors/`](rk2-weil-floors/), described in README §11. Apart from it, the README and the release metadata, nothing changes: the
