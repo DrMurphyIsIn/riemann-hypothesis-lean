@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23352050.svg)](https://doi.org/10.5281/zenodo.23352050)
 
-**The Riemann Hypothesis is open, and nothing in this repository proves it.** What is here is a body of Lean 4 work *around*
+**This repository does not claim that the Riemann Hypothesis is proved.** One external artefact recorded in its survey states it as a theorem (CALIBRATION, grh-lean): we replayed its machine checks under stated limits, and no mathematician has read that proof through. What is here is a body of Lean 4 work *around*
 RH, every piece checked by the Lean kernel. Some of it is unconditional and strictly weaker than RH. Some of it is
 equivalences that restate exactly what remains open. One piece is a criterion that would imply RH if anyone could construct
 the object it asks for. The rest is a research record, including the routes we tried and closed. Each item below is labelled

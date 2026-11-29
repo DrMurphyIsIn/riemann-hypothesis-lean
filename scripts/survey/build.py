@@ -8,8 +8,10 @@ written unless all of them pass. --check writes nothing and fails if the committ
 --release also requires the private censor terms (censor_scan.py says why they are not committed). --rh-mentions writes
 every sentence of the records that mentions RH (guarded or not) to FILE, for the auditor's review; it is not an output.
 
-The Riemann Hypothesis is open. survey.json always carries conjecture1_proved = false, and the build refuses any
-record that says otherwise.
+This dataset does not claim that the Riemann Hypothesis is proved. survey.json always carries conjecture1_proved
+= false (the dataset's own claim), and the build refuses any record whose wording claims RH (a regex backstop; the
+auditor reads every RH sentence). External artefacts are recorded at their pins, saying what machine checks accepted
+and within stated limits.
 """
 import argparse
 import datetime
@@ -27,7 +29,9 @@ import censor_scan  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_RECORD = ROOT / "record"
-STATEMENT = "The Riemann Hypothesis is open, and nothing in this dataset proves it."
+STATEMENT = ("This dataset does not claim that the Riemann Hypothesis is proved. One external artefact recorded here "
+             "states it as a theorem (CALIBRATION, grh-lean): we replayed its machine checks under stated limits, and "
+             "no mathematician has read that proof through.")
 KIND = {"families": "family", "approaches": "approach", "obstructions": "obstruction", "kts": "kill test"}
 
 
@@ -301,7 +305,9 @@ def rh_claims(text: str) -> list:
     return found
 
 
-MENTION = re.compile(rf"{_RH}|\bcritical line\b|\bon the line\b|\bRe\s*\(?s\)?\s*=\s*(?:1/2|½)|"
+# \b[Rr]iemannHypothesis\b: the Lean identifier form (CALIBRATION's grh-lean entry), listed for the auditor;
+# MENTION only, RH_CLAIM untouched (2026-11-29).
+MENTION = re.compile(rf"{_RH}|\b[Rr]iemannHypothesis\b|\bcritical line\b|\bon the line\b|\bRe\s*\(?s\)?\s*=\s*(?:1/2|½)|"
                      r"\breal part\s+(?:1/2|½|one half)")
 
 

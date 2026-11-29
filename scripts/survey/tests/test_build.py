@@ -295,6 +295,15 @@ def test_f1_synonyms_are_listed(claim):
     assert build.rh_mentions(data) == [("kill test K summary", claim)]
 
 
+# 2026-11-29: the Lean identifier form (CALIBRATION's grh-lean entry) is LISTED for the auditor, and is not a claim.
+@pytest.mark.parametrize("text", ["Its theorem riemannHypothesis : RiemannHypothesis builds.",
+                                  "Mathlib's RiemannHypothesis is the statement."])
+def test_lean_identifier_form_is_listed(text):
+    data = {"families": [], "approaches": [], "obstructions": [], "kts": [{"id": "K", "summary": text}]}
+    assert build.rh_mentions(data) == [("kill test K summary", text)]
+    assert build.rh_claims(text) == []
+
+
 @pytest.mark.parametrize("ok", ["No proof of RH is claimed.", "A proof of RH would need a sign source."])
 def test_f2_statements_pass(record, edit, ok):
     edit(record / R1, CLAIM, f'text = "{ok}"')

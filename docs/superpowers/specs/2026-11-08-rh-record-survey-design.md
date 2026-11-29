@@ -6,6 +6,8 @@ author's review before an implementation plan is written.
 **The Riemann Hypothesis is open, and nothing described here proves it.** The development repository's flag
 `conjecture1_proved` is `False`, and every artifact this design produces carries that value and checks it.
 
+2026-11-29: the dataset headline now reads 'This dataset does not claim that the Riemann Hypothesis is proved …' (see build.py STATEMENT); one external artefact recorded in CALIBRATION states RH as a theorem, at its pin and under stated limits.
+
 ## 1. What this is for
 
 The programme has run many rounds of attack on RH since the Sept-16 "RH ROUTES A–D" roadmap. Every one of them closed NO or
@@ -205,6 +207,8 @@ Lettered sections, as in the other tabs:
 - **E. Adjacent results.** The durable results (Λ_χ < 9/32, h ≤ 3500, the de Bruijn–Newman bounds, QRH, the RK-2 floors, the
   zero ladder) with their DOIs, kept apart from the approaches so that none is read as RH progress.
 - **F. Use the data yourself.** The DOI, a survey.json download link, and the schema in brief.
+
+2026-11-29: the dataset headline now reads 'This dataset does not claim that the Riemann Hypothesis is proved …' (see build.py STATEMENT); one external artefact recorded in CALIBRATION states RH as a theorem, at its pin and under stated limits.
 
 Files touched in Arda: the two data files and `sync_survey.py`; one tab in `src/index.html`, `src/explorer.js` and
 `src/explorer.css`; `build.py`; `tests/test_explorer_build.py`; a paragraph in the Explorer README. The existing
