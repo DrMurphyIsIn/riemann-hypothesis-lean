@@ -1,0 +1,101 @@
+id = "WEIL-WINDOWS"
+title = """Kernel-checked Weil positivity windows: prime-free (2L ≤ log 2) and one-prime (2L ≤ 1)"""
+family = "adjacent"
+question = """Full-class Weil positivity is kernel-checked on the prime-free window 2L ≤ log 2 and past the first prime to 2L ≤ 1: should it be certified further (KWin2 past L = 1/2, to 2L ≤ 1.098), and what would that add?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["Y1-LADDER", "HODGE-1", "WW-1"]
+dates = { opened = 2026-10-11, closed = 2026-10-17 }
+verdict = { text = """Adjacent results, not progress on RH: positivity on a window is POS(L) for one L, a finite fragment of Weil's criterion. Full-class positivity is kernel-checked for every C_c^∞ test function with 2L ≤ log 2 (prime-free, pole terms kept) and with 2L ≤ 1 (one prime inside). The decision of 2026-10-11 was not to certify past L = 1/2 monolithically: it adds no discriminating power, and the binding cost is the minorant. WW-1's W4 later re-proved L = 1/2 by a staged route and reports 2L ≤ 1.05 (same-session, not reviewed, not granted).""", source = "ww1/PLAN.md §Where we start" }
+
+[[established]]
+text = """KWin_Bridge.weil_positivity_prime_free_window: Weil positivity for every C_c^∞ g with 2L ≤ log 2, pole terms kept."""
+label = "CERTIFIED"
+scope = """kernel-checked certificate theorem on Arda main; registry node MM_weil_positivity_prime_free_window proved, comparator-recorded and granted (2026-09-24); the classical pole-free theorem (Yoshida 1992; Connes–Consani 2021) follows by a paper corollary, not separately kernel-checked here; the full-class form has no literature proof"""
+source = "geometry/gate0/connes_consani_map.md §Correction"
+
+[[established]]
+text = """KWin2_BridgeHeavy.weil_positivity_window_half: full-class Weil positivity past p = 2, for 2L ≤ 1 (floors 4.5e−6 at L = 9/20 and 3.5e−7 at L = 1/2); separately, PoleFree2 gives the pole-free class to L = 5493/10000 (HODGE-1, PR #710)."""
+label = "CERTIFIED"
+scope = """kernel-checked certificates; the L = 1/2 certificate is a heavy module; on main at fed5a6159; a heavy module, not in CI, not registered or granted (obstruction/CLAIMS.md K1, 'not counted'); no comparator or grant record in these documents; the pole-free window is recorded under HODGE-1"""
+source = "ww1/PLAN.md §Where we start"
+
+[[established]]
+text = """At 2L = log 2 the full-class minimum eigenvalue +0.00133‖g‖² equals, to two digits, the minimiser's Σ_ρ|ĝ(γ_ρ)|² (0.00130‖g‖² over 200 pairs): the margin is the zero sum."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; cited by the plan from a memory note (FROM MEMORY); the zero-sum floor is Connes–Consani's ε(λ), measured in 2021 (a rediscovery)"""
+source = "ww1/PLAN.md §Where we start"
+
+[[established]]
+text = """The knife edge past L = 1/2: at L = 0.549 the floor is 5.63e−8, the weight √2·log 2 sits 3.1e−6 below the upper edge of the admissible interval, and the binding cost is the Ψ₀ minorant (its gap of about 1.2e−7 is twice the whole floor), not the head; adding series terms is blocked by the kernel's Finset.range depth."""
+label = "NOT-A-PROOF"
+scope = """computed at 60 digits (Legendre basis, matched by reconcile.py), not certified"""
+source = "gates/kwin2_one_prime_decision.md §Addendum: final numbers and the binding cost"
+
+[[established]]
+text = """No monolithic certificate at 2L ≤ 1.098: going from 2L ≤ 1 to 2L ≤ 1.098 adds 10% of window and no information about the zeros, since rungs below L ≈ 1.86 were read as unable to separate ζ from DH."""
+label = "NOT-A-PROOF"
+scope = """a decision, not a theorem; its 1.86 figure was later superseded (withdrawn in ww1/PLAN.md Addendum 2; gate 3 COMPUTED crossing 1.710–1.715): W1 certified DH indefinite at L = 1.75, and Y1 certified ζ positive there (Y1-LADDER, with that record's review limits)"""
+source = "gates/kwin2_one_prime_decision.md §Why not build it now"
+
+[[established]]
+text = """MM_speiser_box_probe: deriv riemannZeta s ≠ 0 for every s with 1/4 ≤ Re s ≤ 3/8 and 6 ≤ Im s ≤ 10, hypothesis-free, by eight Taylor-model discs on the off-line Euler–Maclaurin evaluator and Mathlib's Cauchy estimate."""
+label = "CERTIFIED"
+scope = """kernel-checked (11 axiom lines, all standard 3), byte-identical to the registry statement; a local branch, never pushed; not granted and not audited (no read-back of the artifact); rests on zeta_reflection island lemmas not re-audited; not the Speiser wall: one closed box decides nothing, and nothing about zeros of ζ"""
+source = "mirrormere/cleanup/REPORT.md §1. Exact statement and checks"
+
+[[established]]
+text = """A CI guard can lose anchors silently: AxiomGuardLiPositivity has 264 anchors but its CI floor is 146, so a guard that lost up to 45% of them would still pass."""
+label = "NOT-A-PROOF"
+scope = """process record; reported, not fixed"""
+source = "mirrormere/cleanup/REPORT.md §7. September AxiomGuardLiPositivity CI floor"
+
+[[open_items]]
+text = """Open at 2026-10-17 (WW-1): the T ≥ 60 staged 2L ≤ 1.098 certificate, approved by the lead at lower priority."""
+source = "ww1/W4/window.md §5"
+
+[[open_items]]
+text = """A review and grant of W4's KWin3 windows: 2L ≤ 1.05 is reported as a same-session claim, not reviewed, not granted; 2L ≤ 1.07 and 2L ≤ 1.098 were in progress (WW-1)."""
+source = "ww1/gates/gate0.md §Window extension (outside the kill test)"
+
+[[open_items]]
+text = """MIRRORMERE: re-point MM_speiser_box_probe's proof to the new artifact, a read-back and grant, a CI step for its guard, and the LiPositivity floor."""
+source = "mirrormere/cleanup/REPORT.md §Open items"
+
+[[evidence]]
+path = "mirrormere/cleanup/REPORT.md"
+md5_published = "1a04d75e3dcde153860dd9a839347cef"
+md5_original = "eb11a5f6c404f860aec7705ba97e35ec"
+
+[[evidence]]
+path = "gates/kwin2_one_prime_decision.md"
+md5_published = "dd3e4a32e343317fcb0490ac4c7c638c"
+md5_original = "5b18f65998abdadc8ec0d82b19eab3b4"
+
+[[evidence]]
+path = "ww1/PLAN.md"
+md5_published = "107deff7cdaa1616df13914d968c0ee3"
+md5_original = "3ccd8fee501c28bfe4e220b6d816e5b2"
+
+[[evidence]]
+path = "ww1/W4/window.md"
+md5_published = "ffb1d4193179af5b63bf49998e72a651"
+md5_original = "d0027e61dc0218b0038f4f8674b96e79"
+
+[[evidence]]
+path = "ww1/gates/gate0.md"
+md5_published = "37da9f20026905a70a573fd6016a953d"
+md5_original = "bf01c550da757454ac77ab08ae5a1c2a"
+
+[[evidence]]
+path = "geometry/gate0/connes_consani_map.md"
+md5_published = "22c58f43c4b40bcc72805a3bbf1fa56c"
+md5_original = "22c58f43c4b40bcc72805a3bbf1fa56c"
+
+[[evidence]]
+path = "obstruction/CLAIMS.md"
+md5_published = "af819d76734ee85cfa74f3fd10779177"
+md5_original = "e5284b46bf5de75c725db91927def9c2"

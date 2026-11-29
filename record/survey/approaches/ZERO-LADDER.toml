@@ -1,0 +1,85 @@
+id = "ZERO-LADDER"
+title = """Kernel-checked zero ladders: height 11 004 (granted) and the h280000 campaign"""
+family = "adjacent"
+question = """How far can the kernel-checked verification of the zeros of ζ go on the RS5 route, from the granted height 11 004 to 10⁶, 10⁹ and 10¹³, at what cost; and, concretely, can the ladder be extended to height 280 000 (AND_ladder_h280000), then 10⁶?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+related = ["RSC0", "CE-1"]
+dates = { opened = 2026-10-15, closed = 2026-11-08 }
+verdict = { text = """Finite verification, not progress on RH. The ladder to height 11 004 is granted. The h280000 campaign has a kernel-checked capstone, all_nontrivial_zeros_up_to_height_280000, with standard axioms, 21/21 control modules behaving as planned, a closure scan PASS and bb's read-back (single AI auditor, mpmath numerics, no Lean) complete; there is no registry write (the node exists; no proof, read-back or grant recorded on it), it is not published and has no PR. 10⁶ is costed as feasible on the current route with three conditions, 10⁹ needs amortisation and a new edge evaluator, and 10¹³ has no kernel route.""", source = "am_ladder/REVIEW_bb.md §Delta 2026-11-08: step 5 confirmed" }
+
+[[established]]
+text = """H11K_h11000.all_nontrivial_zeros_up_to_height_11004: every zero ρ of ζ with 0 < Im ρ ≤ 11004 has Re ρ = 1/2: Arb4_h8000 to height 8000, then the hypothesis-free H11K template's band to 11004 (RS5 Riemann–Siegel sign-change chunks, one decide +kernel per chunk, and the zero count closed by one Turing band: Arb4 edges, slabs, K6a/K6b/pin side conditions and glue)."""
+label = "CERTIFIED"
+scope = """kernel-checked and granted at height 11004 (registry node AND_ladder_h11000_kernel), granted after an AI read-back with a rebuild from source; no heavy-judge (Comparator) run; finite verification; not RH"""
+source = "anduril/costing/COSTING.md §1"
+
+[[established]]
+text = """H280K_h280000.all_nontrivial_zeros_up_to_height_280000: for every ρ with riemannZeta ρ = 0, 0 < Im ρ and Im ρ ≤ 280000, Re ρ = 1/2; chained onto the h11000 capstone by height_chain through one new Turing band [11004, 280018.5] (421,176 zeros in the dry run, 45 line groups, a chunked top edge and slabs)."""
+label = "CERTIFIED"
+scope = """finite verification; not RH. Kernel-checked: the AxiomGuard prints only propext, Classical.choice and Quot.sound, and the declaration matches the registry's statement module line for line; 21/21 control modules behave as planned (20 tamper controls and a helper; rejects rejected, built-and-flagged ones flagged); closure scan PASS (an untrusted Python allowlist, reproduced by bb); bb's read-back complete (single auditor; mpmath, NOT rigorous: Z signs on 50 random chunks and the 10 smallest-margin pairs agree with the certificates); the kernel builds are the agent's (plain lean v4.32.0, local branch); bb's review is an AI review, not an operator read-back, read-only with no Lean run by bb; the PLAN's independent rebuild-from-source read-back is not on record; v4.32.0 predates the v4.33.1 kernel soundness fixes, and the planned nanoda second kernel (PLAN §3, R8) has not run; no heavy-judge run on record here; no registry write (the node exists; no proof, read-back or grant recorded on it), NOT published, no PR"""
+source = "am_ladder/REVIEW_bb.md §Delta 2026-11-08: STAGE45 step 4"
+
+[[established]]
+text = """The chunked top edge at T1 = 280018.5: H11K.Edge.E_T560037_2_hAH, the argument change of ζ along the horizontal edge, lies in [−318349/250000, −151091/125000], with the upper slab above T1."""
+label = "CERTIFIED"
+scope = """kernel-checked, standard axioms; production must use segments of at most 10000 terms, since at 20000 a deterministic kernel-evaluation pathology made 3.4% of segments 6–208x slower; this edge was itself built at SEG 20000 (one piece re-split at 10000) and is accepted as a valid certificate; bb (AI) CONFIRMED, technical; a re-split before judge packaging is recommended"""
+source = "am_ladder/G0_G4.md Verdict"
+
+[[established]]
+text = """The costing: 10⁶ is feasible on the current RS5 route after a checkpointed edge evaluator and a pin choice; 10⁹ is infeasible on this route at this scale; 10¹³ has no kernel route."""
+label = "NOT-A-PROOF"
+scope = """unit costs MEASURED on one host; the totals COMPUTED from a fit and ESTIMATE where stated"""
+source = "anduril/costing/COSTING.md §0. One-screen summary"
+
+[[established]]
+text = """The kernel cliff: one decide run of N = 60000 terms ran 36x over the linear law and a re-run overflowed the kernel stack; the diagnosis is the kernel's lazy evaluation of one long Nat.rec run, not the arithmetic or the height, and the fix is a checkpointed evaluator."""
+label = "NOT-A-PROOF"
+scope = """MEASURED; the diagnosis is a reading of the source plus one diagnostic build; T-dependence not fully excluded (§4.3 point 3, §7 risk 2); the box anomaly at N = 36000 unexplained"""
+source = "anduril/costing/COSTING.md §4. The T = 200000 diagnosis"
+
+[[established]]
+text = """An amortised design (a Gaussian-gridding non-uniform FFT run in the kernel as Nat arithmetic) would bring the lines to 10⁹ to about 1.1–2.4 CPU-yr, gated on an unmeasured kernel micro-benchmark (M0)."""
+label = "NOT-A-PROOF"
+scope = """a design and an exact-integer Python prototype (22 validations against Arb, all sound); the kernel projections are ESTIMATE; not built"""
+source = "anduril/amortised/DESIGN.md §0. One-screen summary"
+
+[[open_items]]
+text = """For h280000: the agent's run of the reviewed closure_scan fc4985c6 and its own read-back numerics; the independent rebuild read-back; the nanoda second kernel and heavy judge; then the PR, registry edits and grant, which are pending."""
+source = "am_ladder/REVIEW_bb.md §Delta 2026-11-08: step 5 confirmed"
+
+[[open_items]]
+text = """The 10⁶ rung (Stages A–D): the lines, the checkpointed top edge, the Turing band(s) and the compose judge."""
+source = "anduril/costing/COSTING.md §6. Staged plan"
+
+[[evidence]]
+path = "am_ladder/G0_G4.md"
+md5_published = "80e17c9c40e0a16f735b0e79cce07a6d"
+md5_original = "1a30a8f405c20142fb230cf09258af77"
+
+[[evidence]]
+path = "am_ladder/PLAN.md"
+md5_published = "ccca556a3e7843b88e2be890aa44f429"
+md5_original = "14036918b1bccbc16e1bf061abecc630"
+
+[[evidence]]
+path = "am_ladder/STAGE45_PLAN.md"
+md5_published = "ed202cc4a261f4dfc6f4ed438a09c91b"
+md5_original = "31e7dd4eb5befb8eab12205e1b0ae683"
+
+[[evidence]]
+path = "anduril/amortised/DESIGN.md"
+md5_published = "163ed46f31e73716257907dbeb3a542c"
+md5_original = "2a0006bc6f9a5f3748ee55897b5e9452"
+
+[[evidence]]
+path = "anduril/costing/COSTING.md"
+md5_published = "5d46bc497d0f72c999b2ee5779dfba98"
+md5_original = "f81d763bc589bd651abed4bc1eaa48fd"
+
+[[reviews]]
+path = "am_ladder/REVIEW_bb.md"
+md5_published = "bcd95a84c4a5ef409a93b4e80a9d5832"
+md5_original = "137636abc28cae8d544998ccb2218ca5"

@@ -1,0 +1,94 @@
+id = "LV-1"
+title = """Large values and zero density: verifying an external 39/17 claim"""
+family = "density"
+question = """Is the public Lean artefact claiming N(σ, T) ≪ T^{(39/17)(1−σ)+ε} (pinned at commit ee2a8a32) a correct kernel-checked proof of the statement it claims, where does its new input enter, and can the team improve on it?"""
+status = "CLOSED-NO"
+kt = ["KT70"]
+obstructions = []
+lean = []
+reviews = []
+dates = { opened = 2026-10-18, closed = 2026-10-18 }
+verdict = { text = """Gate (a): VERIFIED (bridge-verified at commit ee2a8a32), with an extraordinary-claim caveat: kernel-checked, not refereed. Gate (b), an improvement of the team's own: none. Not progress on RH: a zero-density bound never gives N(σ, T) = 0.""", source = "lv1/gates/gate0.md §Gate (a): the external 39/17 claim" }
+
+[[established]]
+text = """An independently written blind statement of the bound, derived by a one-way bridge from the artefact's theorem at the pinned commit, is accepted by the Lean kernel and by nanoda, with only propext, Classical.choice and Quot.sound; tampered statements and a forbidden axiom are rejected; the build was replayed independently by bb and rebuilt from source."""
+label = "CERTIFIED"
+scope = """kernel-checked, not refereed; about the artefact at the pinned commit; the trust base is named in the gate"""
+source = "lv1/gates/gate0.md §Gate (a): the external 39/17 claim"
+
+[[established]]
+text = """The proof's cone contains a large-value estimate (R) beyond the published record, which on its own would give the density hypothesis for every σ > 3/4; (R)'s argument was reconstructed with no gap found; another component's only in outline."""
+label = "NOT-A-PROOF"
+scope = """a mathematical read of the artefact (V0d); not refereed; one component not fully reconstructed"""
+source = "lv1/gates/gate0.md §Gate (a): the external 39/17 claim"
+
+[[established]]
+text = """No ℓ²-normalised extremal family in Bourgain 1991/1993/2002, Enflo–Gurariy–Seoane-Sepúlveda 2014 or Guth–Maynard 2024 lies in (R)'s range, and the ℓ² form of (R) is accepted by both kernels."""
+label = "NOT-A-PROOF"
+scope = """a literature read for the named families (V0e); the kernel acceptance is local and not refereed"""
+source = "lv1/gates/gate0.md §Gate (a): the external 39/17 claim"
+
+[[established]]
+text = """The exact large-value map of the published bounds: the improvement windows, and C1 (LV(σ, 17/13) ≤ 3 − 3σ on (9/13, 46/65)) suffices for 39/17 by Tao–Trudgian–Yang Cor. 43; no structured example lies in the open gap."""
+label = "NOT-A-PROOF"
+scope = """L1: an exact map of cited bounds; C1′ is CONJECTURED"""
+source = "lv1/gates/gate0.md §What the round established besides (a)"
+
+[[established]]
+text = """Telperion's controls on the artefacts: 24 of 24 statement mutants are rejected at the statement match, and 72 exponent-arithmetic statements of the record are kernel-checked."""
+label = "CERTIFIED"
+scope = """the mutants test the gate's syntactic strictness, not logic, for the weaker and equivalent ones"""
+source = "lv1/gates/gate0.md §What the round established besides (a)"
+
+[[open_items]]
+text = """The truth of the mathematics beyond the kernel (no referee; one component's analysis not fully reconstructed), the DH-strip primaries, and the named trust base."""
+source = "lv1/gates/gate0.md §Not verified"
+
+[[open_items]]
+text = """Two upstream issues in the Tao–Trudgian–Yang exponent database (a Bourgain row that bounds nothing; a sign error), checked by bb and held on the record by the user's ruling."""
+source = "lv1/gates/gate0.md §What the round established besides (a)"
+
+[[evidence]]
+path = "lv1/L0/baseline.md"
+md5_published = "285e5cfd9af27d9295622721de3bf67e"
+md5_original = "dd260879c50f6d09ffd57c478c4aae8e"
+
+[[evidence]]
+path = "lv1/L1/largevalues.md"
+md5_published = "486d3f9602d3d599b280ed950f2406bf"
+md5_original = "cb4d6a98ef2785b8ad0b0eef75dcef05"
+
+[[evidence]]
+path = "lv1/PLAN.md"
+md5_published = "daee6c4450e6f2e6c96242369c23da8e"
+md5_original = "6fa6d28be09b48ac4726db8fa33c3594"
+
+[[evidence]]
+path = "lv1/T1/telperion.md"
+md5_published = "8f7cb9f8c3597cfe205e62560e73d1e9"
+md5_original = "2c6c934b9f9882f309ddf8e9dde20bfa"
+
+[[evidence]]
+path = "lv1/V0/build/verify.md"
+md5_published = "49f335cd043308ce137acb07d8253b6c"
+md5_original = "f0d9554986227e6398b2e832cad811a5"
+
+[[evidence]]
+path = "lv1/V0/l2test/l2test.md"
+md5_published = "77e28a8909e3f635b6d2fd42ba1b4a94"
+md5_original = "6614cee3792918d9595e4d5d589b27d5"
+
+[[evidence]]
+path = "lv1/V0/mathread/mathread.md"
+md5_published = "15dca901480e3c98fbb87e400a846917"
+md5_original = "b32f3a49c5a4beba9680f6d5870de48e"
+
+[[evidence]]
+path = "lv1/V0/srcbuild/srcbuild.md"
+md5_published = "6cf73b059c0fbeb3c2631a12f0a018f0"
+md5_original = "c4eb78e5cf110e7e2f958ef592498a3e"
+
+[[evidence]]
+path = "lv1/gates/gate0.md"
+md5_published = "94a9f933ee60e66af4b1ad549a69c303"
+md5_original = "24b6058f4d488568cc0c13addfc5b6ba"

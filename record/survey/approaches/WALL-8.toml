@@ -1,0 +1,82 @@
+id = "WALL-8"
+title = """Siegel first, finite-rank Theorem A, and the pole budget"""
+family = "wall"
+question = """Make 'Siegel first' operational, and settle or state exactly the two theorem-shaped questions WALL-5/7 produced: finite-rank Theorem A, and whether positivity of integer multiplicities can control a relative divisor."""
+status = "CLOSED-NO"
+kt = ["KT59", "KT60", "KT61"]
+obstructions = ["pole-budget", "theorem-A"]
+lean = []
+reviews = []
+related = ["WALL-5", "WALL-7"]
+dates = { opened = 2026-10-15, closed = 2026-10-15 }
+verdict = { text = """NO on B, S and A; T is consistency evidence only. The wall holds; its two theorem-shaped questions now have answers: B a theorem-shaped NO; A settled in d = 1 and in d = 2 at q_F ∈ {1, 2, 3, 4}.""", source = "wall8/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Lemma B1: a strict-ℙ integer system equals a Frobenius-type L(s, r_G) only in the trivial case, so the Heilbronn mechanism cannot be stated in the strict D-arith class."""
+label = "PROVED"
+scope = """Lemma B1 PROVED (elementary), bb re-derived"""
+source = "wall8/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """Divisor control from positivity is a transfer, not a source."""
+label = "NOT-A-PROOF"
+scope = """a reading of the classical setting; its inputs are partly CITED-SECOND and CITED-ABS"""
+source = "wall8/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """Siegel first: the Conrey–Iwaniec chain dies at the functional equation, and C_θ is free in the Beurling class."""
+label = "NOT-A-PROOF"
+scope = """the chain as audited"""
+source = "wall8/gates/gate0.md Verdict item 2"
+
+[[established]]
+text = """Finite-rank Theorem A in degree 1."""
+label = "PROVED"
+scope = """given Kaczorowski–Perelli VII (CITED-READ)"""
+source = "wall8/gates/gate0.md Verdict item 3"
+
+[[established]]
+text = """Finite-rank Theorem A in degree 2 at q_F = 1."""
+label = "PROVED"
+scope = """given KP 2022 Thm 1.1 (read, unverified) and Hecke theory (abstract-level citation)"""
+source = "wall8/gates/gate0.md Verdict item 3"
+
+[[established]]
+text = """Finite-rank Theorem A in degree 2 at q_F ∈ {2, 3, 4} (Γ_C-type, entire or polar with k = 1)."""
+label = "CONDITIONAL"
+scope = """on Hecke's converse theorem as stated in a secondary source, with the covolumes from memory; polar k ≥ 2 is excluded"""
+source = "wall8/gates/gate0.md Verdict item 3"
+
+[[open_items]]
+text = """Finite-rank Theorem A beyond the settled cases."""
+source = "wall8/gates/gate0.md Verdict item 3"
+
+[[evidence]]
+path = "wall8/A/finite_rank.md"
+md5_published = "74e1d89c184512a45a0c460f5836e4ef"
+md5_original = "f5b9ddab00ed7a07527b8d1ecbe0d351"
+
+[[evidence]]
+path = "wall8/B/divisor_positivity.md"
+md5_published = "599b491d46261c7823056c54a0db16c9"
+md5_original = "f5b966e55adca450e425804a71fec204"
+
+[[evidence]]
+path = "wall8/PLAN.md"
+md5_published = "473f96ccad512f4adbce39d599af2aa4"
+md5_original = "c88569423c6bae570cb85cfd388533a8"
+
+[[evidence]]
+path = "wall8/S/siegel_first.md"
+md5_published = "f3be9b80bf44808904f6b00853fffc15"
+md5_original = "8ad49221315dcf1f9a7bafa51247b740"
+
+[[evidence]]
+path = "wall8/T/pp_check.md"
+md5_published = "5282f22b4255b6ea4e9d8e5ad391698f"
+md5_original = "90fc728b0e991fd3b10b806fb3eab0ef"
+
+[[evidence]]
+path = "wall8/gates/gate0.md"
+md5_published = "806ae336a4a03240ceedfbe41756d0eb"
+md5_original = "c4d54427a229b343c4e7f3ea82ea1b96"

@@ -1,0 +1,92 @@
+id = "LY-1"
+title = """Lee–Yang on the prime torus"""
+family = "gate0"
+question = """Does Lee–Yang / Hermite–Biehler positivity on the prime (Bohr) torus, reached through the Bohr lift of Dirichlet series and the Alon–Cohen–Vinzant / Kurasov–Sarnak real-rootedness theorem, couple the scaling direction to the primes, and does it hold for ζ (the GO criterion)?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["SCALE-1", "TWOLEG", "GEOMETRY-GATES"]
+dates = { opened = 2026-10-13, closed = 2026-10-13 }
+verdict = { text = """NO-GO for the torus-wide Lee–Yang programme as posed: the property fails for ζ itself. One line-level finding survives and is recorded, not progress: ζ's specialness is a property of the line, not of the torus (interpretation CONJECTURED).""", source = "ly1/gates/gate0.md §What survives (recorded, not progress)" }
+
+[[established]]
+text = """Torus-wide Hermite–Biehler fails for ζ's Dirichlet lifts from N = 3 at every height (for N ≥ 19 up to σ ≥ 1)."""
+label = "NOT-A-PROOF"
+scope = """PROVED (elementary; A's Thm B, B §2) in the memos, same-session; σ_max COMPUTED to N = 60 (B's T2, lower bounds, not certified; the N ≥ 19 clause is computed for 19 ≤ N ≤ 60); T2/T3 not re-derived by the lead"""
+source = "ly1/gates/gate0.md §Why NO-GO"
+
+[[established]]
+text = """The Gonek–Montgomery ζ₃ truncation's off-line zero 0.762805 + 1020.288158i has residual 4e-29 in the lead's independent 30-digit mpmath re-verification."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; the GM ζ₃ zero re-verified by the lead at 30 digits, same-session"""
+source = "ly1/gates/gate0.md §Lead re-verification (independent mpmath, 30 digits)"
+
+[[established]]
+text = """Twist invariance: z_p ↦ e^{iθ_p}z_p preserves the torus-wide condition, so it cannot distinguish ζ from any completely multiplicative unimodular twist (at fixed N, 12.0% vs 11.5% off-line rates)."""
+label = "NOT-A-PROOF"
+scope = """PROVED in the gate; same-session (two agents cross-checked; not re-derived by the lead)"""
+source = "ly1/gates/gate0.md §Why NO-GO"
+
+[[established]]
+text = """The heat coupling is a rank-one Curie–Weiss ferromagnetic coupling along the Kronecker direction; it makes torus-wide HB hold only for x ≥ exp(C/t), C ≈ 5–9, with no feature at t = 0.2812, so 'Lee–Yang at coupling Λ' is a restatement (Polymath15's architecture)."""
+label = "NOT-A-PROOF"
+scope = """PROVED (algebra) in the gate, same-session; the threshold is computed"""
+source = "ly1/gates/gate0.md §Why NO-GO"
+
+[[established]]
+text = """Any statement of the regime kind (ζ's regime off-line zeros are truncation artefacts at close pairs) that is uniform in N is RH-equivalent: Bagchi's strong recurrence, or Lagarias's Re ξ'/ξ > 0 on the curve."""
+label = "EQUIVALENCE"
+scope = """same-session reading; Bagchi's RH ⇔ strong recurrence cited via the Matsumoto survey (secondary source), Lagarias abstract/listing only; the reduction of regime statements to them is not proved"""
+source = "ly1/gates/gate0.md §What survives (recorded, not progress)"
+
+[[established]]
+text = """For the holomorphic Euler model Z_X = E_X + χ·E_X(1 − s), a statement about a model, not about ζ: for X ≥ 2 and 0 < y < 1/2, if t > 0 and log(t/2π) − 1/t − 2/t² > Λ_X(y), then Z_X(σ + it) ≠ 0 for every 0 < |σ − 1/2| ≤ y. Kernel-checked as ZX_ne_zero, ZX_ne_zero_of_abs and the instance ZX_two_ne_zero (X = 2, y = 2/5, t ≥ 1000)."""
+label = "CERTIFIED"
+scope = """kernel-checked on a local branch, not pushed when recorded; the lead's rebuild succeeded and #print axioms gives propext, Classical.choice and Quot.sound; the full AxiomGuardDBN run and the Comparator judge were not yet done; novelty APPARENTLY NEW, folklore-grade, an explicit companion to Gonek's Thm 6.2 (Trans. AMS 2012); X fixed, nothing about ζ; review state: lead rebuild only (same-session), no cross-session review; later on main per search2/M2/approximants.md"""
+source = "ly1/E/THEOREM.md §Kernel check (ly-lean; lead re-verified 2026-10-13)"
+
+[[established]]
+text = """Off-line rates of Gonek–Montgomery truncations: genuine L-functions 0.7–1.4%, DH 8% (the FE-mismatched fakes' 13–31% are unfair controls)."""
+label = "NOT-A-PROOF"
+scope = """computed, not certified; same-session"""
+source = "ly1/gates/gate0.md §What survives (recorded, not progress)"
+
+[[open_items]]
+text = """The positivity must be non-translation-invariant on the Bohr torus: it must see the position of the Kronecker line relative to the archimedean coordinate, which the Dyson / Lee–Yang machinery (ACV, Kurasov–Sarnak) cannot supply."""
+source = "ly1/gates/gate0.md §Connection to the programme's obstruction map"
+
+[[open_items]]
+text = """Before any external claim about the Euler-model theorem: a forward-citation search of Gonek 2012 and a re-check of the Gonek–Montgomery DOI."""
+source = "ly1/E/THEOREM.md §Novelty (ly-novelty, 2026-10-13; see novelty.md)"
+
+[[evidence]]
+path = "ly1/A/map.md"
+md5_published = "e68076a9d305d5a09cec2b4e884e8b3e"
+md5_original = "e68076a9d305d5a09cec2b4e884e8b3e"
+
+[[evidence]]
+path = "ly1/B/torus.md"
+md5_published = "f1d1c0441770dae26398942026ba2fce"
+md5_original = "434df612ce48892c7e6668447580ce34"
+
+[[evidence]]
+path = "ly1/E/THEOREM.md"
+md5_published = "67d11c0270011f39c13329d55b6468d9"
+md5_original = "cfeb76b2c142a49d70fe08c1c08fc425"
+
+[[evidence]]
+path = "ly1/E/novelty.md"
+md5_published = "14b5a3a3648c3a5caa1ec56413357a27"
+md5_original = "14b5a3a3648c3a5caa1ec56413357a27"
+
+[[evidence]]
+path = "ly1/PLAN.md"
+md5_published = "cd41ac42f5a7256086d2d55d2429a25c"
+md5_original = "b760755028fd00f7ec1d1724bfa51f80"
+
+[[evidence]]
+path = "ly1/gates/gate0.md"
+md5_published = "0950bbf3e71d2ce5d3d5a925aac06cf1"
+md5_original = "33b5538196e6bf1d81d2efeecf3216ad"

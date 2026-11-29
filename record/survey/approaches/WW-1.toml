@@ -1,0 +1,75 @@
+id = "WW-1"
+title = """Weil positivity window by window"""
+family = "transfer"
+question = """Is there an inductive step that carries Weil positivity from one window to the next, so that positivity on all windows (equivalent to RH) follows window by window?"""
+status = "CLOSED-NO"
+kt = ["KT66"]
+obstructions = ["precision"]
+lean = []
+reviews = []
+dates = { opened = 2026-10-17, closed = 2026-10-17 }
+verdict = { text = """NO. No candidate inductive step passes KT-WW1 v2; the common failure is item 3.""", source = "ww1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Each calibration fake's window positivity breaks at a certified crossing: TW 0.358, EPQ2 0.4139, G 0.5531 and 1.1295 (two readings), EP5 1.4939, Davenport–Heilbronn 1.75."""
+label = "CERTIFIED"
+scope = """27 certified negative Rayleigh quotients, upper bounds on the crossing; the mechanism reading is COMPUTED and unverified"""
+source = "ww1/gates/gate0.md §What the round established item 1"
+
+[[established]]
+text = """The archimedean side plus the pole is certified negative at L = 0.377, so no 'archimedean dominates the primes' inequality gives positivity past about L = 0.3716."""
+label = "CERTIFIED"
+scope = """the negative value is certified (bb re-ran it: −0.0146); the positivity end 0.3716 is a float bisection"""
+source = "ww1/gates/gate0.md §What the round established item 2"
+
+[[established]]
+text = """λ_min(L) ≤ W(h_L)/‖Φ_L‖² at every computed L (no RH-type hypothesis)."""
+label = "CONDITIONAL"
+scope = """PROVED modulo the admissibility of Φ and h_L, which is assumed"""
+source = "ww1/gates/gate0.md §What the round established item 3"
+
+[[established]]
+text = """The margin lies below the doubly exponential envelope 16π⁴e^{9L}e^{−2πe^{2L}} for all L."""
+label = "NOT-A-PROOF"
+scope = """a sketch for all L; the constant chase is owed; the fitted law is COMPUTED and CONJECTURED"""
+source = "ww1/gates/gate0.md §What the round established item 3"
+
+[[established]]
+text = """No inductive step: the larger window's form contains the smaller one exactly (Lemma 1), and the Schur-complement route is an exact relabelling (Lemma 2)."""
+label = "PROVED"
+scope = """Lemmas 1 and 2 verified by bb; the other routes fail per route as recorded"""
+source = "ww1/gates/gate0.md §What the round established item 4"
+
+[[open_items]]
+text = """An inductive step needs prime data at ζ's margin, which lies below the doubly exponential envelope at every computed L."""
+source = "ww1/gates/gate0.md §What the round established item 3"
+
+[[evidence]]
+path = "ww1/PLAN.md"
+md5_published = "107deff7cdaa1616df13914d968c0ee3"
+md5_original = "3ccd8fee501c28bfe4e220b6d816e5b2"
+
+[[evidence]]
+path = "ww1/W1/crossings.md"
+md5_published = "d19aed25a598d5276b9148ad0cdd77cc"
+md5_original = "dbdd71d9334a29ff4bda75734a715a4c"
+
+[[evidence]]
+path = "ww1/W2/hecke_step.md"
+md5_published = "1c43c69555c9641aec9207536cdb2134"
+md5_original = "5902abd89f8d3aa37fe119a35f51914c"
+
+[[evidence]]
+path = "ww1/W3/margin.md"
+md5_published = "f5b0c594a974d7fecf09c26ebe65d81c"
+md5_original = "57e5a0df0351359152ecbaea6053e598"
+
+[[evidence]]
+path = "ww1/W4/window.md"
+md5_published = "ffb1d4193179af5b63bf49998e72a651"
+md5_original = "d0027e61dc0218b0038f4f8674b96e79"
+
+[[evidence]]
+path = "ww1/gates/gate0.md"
+md5_published = "37da9f20026905a70a573fd6016a953d"
+md5_original = "bf01c550da757454ac77ab08ae5a1c2a"

@@ -1,0 +1,109 @@
+id = "GATE0"
+title = """Gate 0 of the geometry assessment: the Weil ladder, Lee–Yang approximants and flow-averaged positivity"""
+family = "gate0"
+question = """Do any of the three candidate routes (P1, a Weil-positivity ladder in the half-width L with a Davenport–Heilbronn control; P2, theta-truncation or Lee–Yang approximants to Ξ; P3, Weil positivity averaged along the de Bruijn–Newman flow) show a mechanism beyond finite verification, and where does the Connes–Consani programme stand?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["PHASE0-B", "HODGE-1", "GEOMETRY-GATES"]
+dates = { opened = 2026-10-11, closed = 2026-10-11 }
+verdict = { text = """Every gate-0 strand closed NO or (DH diagnostic) MIXED/UNDETERMINED. Finite rungs of the Weil ladder are verification in disguise (a zero-sum floor with no step when a prime enters, and Davenport–Heilbronn passes every rung up to L ≈ 1.713, per the gate-3 correction of 2026-10-12); positivity is a global consistency with no local Euler-product step; Pólya-type approximants are blind to the Euler product; flow averaging reduces to Λ ≤ ε. None of it is progress on RH.""", source = "geometry/ASSESSMENT_RH_2026-10-12.md §2. What the project has measured about the obstruction" }
+
+[[established]]
+text = """The ladder's floor is a zero-sum floor, not a prime-step floor: at the minimiser the archimedean-plus-pole part is cancelled almost exactly by the p = 2 term (p = 3 second), the first 300 zeros recover 88–98% of λ_min, λ_min decays like exp(−(60–80)L²) with no step at log 2/2, log 3/2 or log 5/2, and no rung has a margin bounded below by a computable constant."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved: Arb eigenvalue enclosures of the assembled matrix at 768 bits with precision doubling, quadrature truncation not enclosed; a restricted-class minimum is an upper bound on the true infimum; converged only for L ≤ 1"""
+source = "geometry/gate0/weil_ladder.md §3"
+
+[[established]]
+text = """Davenport–Heilbronn's restricted λ_min is also positive and super-exponentially small on the grid (unmodulated, N ≤ 96); the ladder found its first negative L at 1.860–1.888 (test modulated at its off-line zero 85.70), later corrected to L ≈ 1.713 inside the near-kernel, so rungs below about 1.71 carry no Euler-product signature."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved: Arb eigenvalue enclosures, quadrature truncation not enclosed, and a restricted-class minimum is an upper bound on the true infimum; the 1.860–1.888 bracket, the modulated test and 'positive on the grid' are from weil_ladder §4, where the same memo has −0.33 at L = 2, N = 160; the 1.86 figure came from a −1e-10 threshold and is superseded by the gate-3 correction; the DH off-line zeros were seeded from literature values recalled from memory and confirmed here as zeros"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §2. What the project has measured about the obstruction"
+
+[[established]]
+text = """The DH diagnostic is MIXED/UNDETERMINED: at DH's minimiser the Euler defect carries 72–73% of the negative mass, but the same defect terms keep DH positive at every other frequency (below L ≈ 1.71; see the gate-3 correction), and deleting one composite coefficient (b(6)) or changing Λ(2) by 1% breaks positivity at L ≈ 0.45–1.05; the negativity belongs to the whole coefficient sequence, and the diagnostic does not isolate a C1 step distinct from RH."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved (256 and 512 bits, quadrature truncation not enclosed); the counterfactual coefficient sets have no zero sum behind them"""
+source = "geometry/gate0/dh_diagnostic.md §4"
+
+[[established]]
+text = """For an L-function F in the Selberg class, W_{c,X} ≥ 0 on even tests supported in [−L, L] for every half-width L is Weil's criterion for GRH(F), i.e. RH restated."""
+label = "EQUIVALENCE"
+scope = """Weil's criterion, cited"""
+source = "geometry/gate0/dh_diagnostic.md §4"
+
+[[established]]
+text = """At fixed half-width L, a rung of the Weil ladder behaves like RH verified to height about (2π/q)e^{2L} (the ladder heuristic)."""
+label = "NOT-A-PROOF"
+scope = """a numerical heuristic, not a theorem"""
+source = "geometry/gate0/weil_ladder.md §4"
+
+[[established]]
+text = """Theta-truncation approximants H_0^{(N)} are never real-rooted (Pólya 1926; Haglund 2009, whose table the counts reproduce); the surviving weak-monotonicity pattern holds for DH as well until the truncation converges, so it has no precursor."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved: mpmath at 70 digits, argument principle plus sign changes, no rigorous error bounds"""
+source = "geometry/gate0/leeyang_approximants.md §Verdict: LITERATURE-CLOSED"
+
+[[established]]
+text = """The Pólya–Hejhal cosh approximants are real-rooted on the window for ζ and DH alike, for every N tested (N ≤ 12), turning DH's off-line pairs into real pairs. Neither coordinate passes C1."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved (mpmath, no rigorous error bounds); Hejhal 1990 is stated from three secondary sources and its conditionality is not pinned"""
+source = "geometry/gate0/leeyang_approximants.md §6"
+
+[[established]]
+text = """Flow-averaged positivity: for an off-line pair and any kernel k ≥ 0 on [0, ε], the averaged term equals, to leading order in the support L, the term at the barycentre time, so positivity for all g forces 2δ² ≤ t̄ ≤ ε, i.e. Λ ≤ ε in pair form (the Rodgers–Tao-hard direction); and no exact representation of H_t with t ≠ 0 has a prime-indexed side."""
+label = "NOT-A-PROOF"
+scope = """labelled [alg] (algebra, not proved) and [cit] in the memo, with float64/mpmath checks [num]; the signed-kernel case is a sketch"""
+source = "geometry/gate0/flow_weil.md Verdict"
+
+[[established]]
+text = """No paper proves Weil positivity on any support containing a prime; the programme's only proved positivity is archimedean (Yoshida 1992, strengthened by Connes–Consani 2021), on the pole-free class at L = (log 2)/2, with a floating-point computer-assisted proof and no interval enclosure; the ladder's zero-sum floor is CC's ε(λ), a rediscovery, not a new obstruction."""
+label = "NOT-A-PROOF"
+scope = """a literature map; Fact 6.4 sketch-level; the Mathlib inventory from memory; Groskin and Śliwiński not refereed"""
+source = "geometry/gate0/connes_consani_map.md Verdict"
+
+[[established]]
+text = """The map's recommended rung (kernel-checked pole-free archimedean positivity at L = (log 2)/2) is redundant: main already kernel-proves Weil positivity for every C_c^∞ test with the pole terms kept on 2L ≤ log 2 (KWin_Bridge), and past the first prime to 2L ≤ 1 (KWin2_BridgeHeavy)."""
+label = "CERTIFIED"
+scope = """a prior project result recorded in the coordinator's correction, not produced by this round: KWin kernel-checked, comparator-recorded and granted (2026-09-24) for the prime-free window; KWin2: kernel-checked, merged on main (review state not stated in the anchor); finite windows only; per the coordinator, not kernel-checked here: plain pole-free archimedean positivity (Yoshida) follows, at least for C_c^∞ test functions; CC's Sonin-trace bound does not"""
+source = "geometry/gate0/connes_consani_map.md §Correction (2026-10-11, coordinator)"
+
+[[open_items]]
+text = """Each rung (proved only on the kernel-checked windows; beyond them true under RH and positive only numerically on the restricted class) is unusable as stated: the closure argument for rung L needs a certified remainder below e^{−(60–80)L²}, and multiplicativity must enter from outside the λ_min(L) measurement."""
+source = "geometry/gate0/weil_ladder.md §6. Implications for P1"
+
+[[open_items]]
+text = """The zero-dynamics derivative dW/dt at t = 0 is a pair-correlation functional with no sign, whose prime side needs Hardy–Littlewood input, unavailable unconditionally."""
+source = "geometry/gate0/flow_weil.md §4. What remains"
+
+[[open_items]]
+text = """The two Zeta Spectral Triples missing steps (a simple, even lowest eigenvalue of QW_λ; convergence to Ξ) are open."""
+source = "geometry/gate0/connes_consani_map.md Verdict"
+
+[[evidence]]
+path = "geometry/gate0/connes_consani_map.md"
+md5_published = "22c58f43c4b40bcc72805a3bbf1fa56c"
+md5_original = "22c58f43c4b40bcc72805a3bbf1fa56c"
+
+[[evidence]]
+path = "geometry/gate0/dh_diagnostic.md"
+md5_published = "16d03d8c201337af6e809058c85b3168"
+md5_original = "961d57213597cf5cb990b0e99eb1e874"
+
+[[evidence]]
+path = "geometry/gate0/flow_weil.md"
+md5_published = "a197d4fd0397323ec15bf7341449937f"
+md5_original = "a197d4fd0397323ec15bf7341449937f"
+
+[[evidence]]
+path = "geometry/gate0/leeyang_approximants.md"
+md5_published = "f0b7aa4f46a9266ffdabfb83f8335358"
+md5_original = "c4e77856ff76d70d31c6baa6d0965588"
+
+[[evidence]]
+path = "geometry/gate0/weil_ladder.md"
+md5_published = "6a82378130b574f272793c6a79481e20"
+md5_original = "523d724fa139e0b32f021adf5800c249"

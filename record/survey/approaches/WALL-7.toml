@@ -1,0 +1,79 @@
+id = "WALL-7"
+title = """What P* is, and what the integers alone can give"""
+family = "wall"
+question = """P* is an Euler product over the actual primes with non-negative integer local data, a Γ-type functional equation, a simple pole at s = 1 and Ramanujan. What is P*, what can its arithmetic clause give by itself, and where does the literature realise the lower bound on near-coincidences that RH needs?"""
+status = "CLOSED-NO"
+kt = ["KT53", "KT54", "KT55", "KT56", "KT57"]
+obstructions = ["two-scales"]
+lean = []
+reviews = []
+related = ["WALL-6"]
+dates = { opened = 2026-10-15, closed = 2026-10-15 }
+verdict = { text = """NO on R, I and W; T is calibration. The wall is theorem-shaped, and the integers alone do not reach it.""", source = "wall7/gates/gate0.md Verdict" }
+
+[[established]]
+text = """P* is the Selberg class with a pole, and in degree 1 it is {ζ}: the degree-1 calibration set is empty by theorem, not by failure to build a fake."""
+label = "PROVED"
+scope = """P* ⊆ S PROVED (bb); the degree-1 classification is Kaczorowski–Perelli, cited"""
+source = "wall7/gates/gate0.md Verdict item 1"
+
+[[established]]
+text = """In degree 2 the nameable P* objects are the quadratic ζ_K (Lemma R1)."""
+label = "PROVED"
+scope = """Lemma R1 PROVED, bb re-derived; S_2 is not classified; P* has no known calibration object in any degree (a record statement, none known)"""
+source = "wall7/gates/gate0.md Verdict item 2"
+
+[[established]]
+text = """The one realised '(W) ⇒ exclusion' (Conrey–Iwaniec) is cross-object and one-directional; it needs a second conductor, and ζ alone has one scale."""
+label = "NOT-A-PROOF"
+scope = """a literature reading, verified against the source"""
+source = "wall7/gates/gate0.md Verdict item 5"
+
+[[open_items]]
+text = """A calibration object for P* in any degree; S_2 is not classified."""
+source = "wall7/gates/gate0.md Verdict item 2"
+
+[[evidence]]
+path = "wall7/I/SOURCES.md"
+md5_published = "94fd7e07346dbf589d19ee69a023729b"
+md5_original = "de823de7246bd220638c02f230081f65"
+
+[[evidence]]
+path = "wall7/I/integrality.md"
+md5_published = "76c86fc92130c963021a24d6ad9782da"
+md5_original = "76c86fc92130c963021a24d6ad9782da"
+
+[[evidence]]
+path = "wall7/PLAN.md"
+md5_published = "af77986427be91ddc20455fb5b61e8c5"
+md5_original = "d0a555580816d7fc3decb98e6de0bf0e"
+
+[[evidence]]
+path = "wall7/R/SOURCES.md"
+md5_published = "4c8dee7835c04e27561aa669d1fde8d2"
+md5_original = "6e1d51668ba66f31ae2adbc119e87ef0"
+
+[[evidence]]
+path = "wall7/R/rigidity.md"
+md5_published = "d389c5ff3a6019e8c1bb8cb265e089f8"
+md5_original = "0a9734ecde9ddd823f25c0c8a2c6b780"
+
+[[evidence]]
+path = "wall7/T/gaps.md"
+md5_published = "46b7f85848e8656116a8de26adfcccec"
+md5_original = "97d7ed2665b572ad2ea619d2acd5e6a1"
+
+[[evidence]]
+path = "wall7/W/SOURCES.md"
+md5_published = "802aa9ed2ce29e2ae976046fc46e4d76"
+md5_original = "2bb9087f8a96305a765d1beb3b668a5e"
+
+[[evidence]]
+path = "wall7/W/coincidence.md"
+md5_published = "5d9a960062a1d2c7722e859693a8a5c2"
+md5_original = "471f9d106b0b376f65cbba2fef6b7b48"
+
+[[evidence]]
+path = "wall7/gates/gate0.md"
+md5_published = "704fa076be170e8063fce7a055b99aea"
+md5_original = "4e33fb9e1b9aaa03b75e8a128b07b5b9"

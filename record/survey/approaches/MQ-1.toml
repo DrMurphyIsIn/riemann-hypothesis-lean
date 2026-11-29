@@ -1,0 +1,64 @@
+id = "MQ-1"
+title = """Structured large values below 9/13"""
+family = "density"
+question = """Is there a coefficient-agnostic large-value estimate beating the mean-value theorem just below σ = 9/13, proved by a structural dichotomy, that moves the uniform zero-density exponent below 39/17?"""
+status = "CLOSED-NO"
+kt = ["KT71"]
+obstructions = ["phase"]
+lean = []
+reviews = []
+related = ["LV-1"]
+dates = { opened = 2026-10-18, closed = 2026-10-18 }
+verdict = { text = """NO. No candidate large-value estimate was proposed; the round's output is the exact target (M1) and a located obstruction for the Farey / random-energy route (M2), in the scope M2's record states and no wider.""", source = "mq1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """The exact target: A* = 39/17 − δ needs LV(s, t) ≤ (3 − 3s)t/τ0* on the stated window, a deficit over the mean-value theorem of about 0.57δ."""
+label = "PROVED"
+scope = """derived via Tao–Trudgian–Yang Cor. 43 (cited); with Erratum 1"""
+source = "mq1/gates/gate0.md §Gate 0 question and answer"
+
+[[established]]
+text = """The quasicrystal branch is empty: every MVT-size large-value set in the window has additive energy at the random floor, so a Meyer / BSG / Freiman branch of any dichotomy has nothing to act on."""
+label = "PROVED"
+scope = """via Guth–Maynard Prop. 11.1 and Cauchy–Schwarz"""
+source = "mq1/gates/gate0.md §Gate 0 question and answer"
+
+[[established]]
+text = """The Farey / random-energy route is obstructed: every D-agnostic bound of the |R|-functional stays at or above the mean-value theorem."""
+label = "PROVED"
+scope = """in M2's recorded scope only: methods keeping R's phases, methods using D itself, and methods not based on the r = 3 trace are not addressed"""
+source = "mq1/gates/gate0.md §Gate 0 question and answer"
+
+[[open_items]]
+text = """The unaligned Farey configuration is neither exhibited nor excluded; methods that keep the phases of R that Guth–Maynard discard are not addressed."""
+source = "mq1/gates/gate0.md §Gate 0 question and answer"
+
+[[evidence]]
+path = "mq1/M0/calibration.md"
+md5_published = "77633046577395ebe83006948080f8d8"
+md5_original = "82600a4a463f4829edd4386ed2ad2b33"
+
+[[evidence]]
+path = "mq1/M0b/evolve.md"
+md5_published = "3688f52ce907b57eec8a2c779faebc83"
+md5_original = "558756fea2ed93b928a95a9eea5e8c47"
+
+[[evidence]]
+path = "mq1/M1/target.md"
+md5_published = "42224ee91a3939b2a99774229dcab480"
+md5_original = "d587523bbef4d3cc97ea2c52e8e098d6"
+
+[[evidence]]
+path = "mq1/M2/attempt.md"
+md5_published = "2e10ee02edf3b11e9bf7a7c8b7d9c19e"
+md5_original = "5dfa3034455bcd19c504ce26e8adb0ac"
+
+[[evidence]]
+path = "mq1/PLAN.md"
+md5_published = "2e54efa5d3abc63f4349dcce21fd782e"
+md5_original = "d91dc6b59856d6e8a5d6ffda1db0c659"
+
+[[evidence]]
+path = "mq1/gates/gate0.md"
+md5_published = "a263d399010c1dde0643b04497a39c74"
+md5_original = "a50e33448526be284834609617e2694b"

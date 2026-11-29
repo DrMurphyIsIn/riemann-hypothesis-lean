@@ -1,0 +1,68 @@
+id = "WALL-2"
+title = """The wall mapped: the missing lower bound"""
+family = "wall"
+question = """Attack the located wall frontally and from the flanks: does any mechanism supply the step from density zero to empty?"""
+status = "CLOSED-NO"
+kt = ["KT14", "KT15", "KT16", "KT17", "KT18", "KT19"]
+obstructions = ["W"]
+lean = []
+reviews = []
+related = ["WALL-1"]
+dates = { opened = 2026-10-14, closed = 2026-10-14 }
+verdict = { text = """The wall HOLDS, and is now mapped precisely. No mechanism survived. Not progress on RH.""", source = "wall2/gates/gate0.md Verdict" }
+
+[[established]]
+text = """On the frontal side the empty step is a LOWER bound: a hypothetical off-line zero forces its own recurrence set to have measure at most ≈ T^{θ*(β0−r)}, and ruling it out would need ≥ T^{θ*+δ}, which for every disc is ⇔ strong recurrence ⇔ RH; every tool examined gives only upper bounds."""
+label = "EQUIVALENCE"
+scope = """per disc it is a conditional lower bound (KT19)"""
+source = "wall2/gates/gate0.md Verdict"
+
+[[established]]
+text = """The random-model probability of the target is exactly 0 (Prop A), so all of the recurrence is finite-T error of Bagchi's limit theorem at a null ball."""
+label = "PROVED"
+scope = """trivial given density"""
+source = "wall2/gates/gate0.md Verdict"
+
+[[open_items]]
+text = """A lower bound on large values of the non-Euler remainder at probability ~T^{−c}; the large-values conjecture gives only a density-hypothesis-level cap."""
+source = "wall2/gates/gate0.md Verdict"
+
+[[evidence]]
+path = "wall2/F1/effective.md"
+md5_published = "18bc3c6e9a00fe9fd3ccae4ae3a2ed03"
+md5_original = "91473d24b10ac3d6e195e716e4d14931"
+
+[[evidence]]
+path = "wall2/F2/ladder.md"
+md5_published = "59b4a2249f2729afd135cf3f6d04085f"
+md5_original = "70eb9be15ee46f217ee2bb367f2acb07"
+
+[[evidence]]
+path = "wall2/PLAN.md"
+md5_published = "b9635af51d560139f1381b04b3f1db47"
+md5_original = "9bb02e0931dbbe908ea871fd19c0676b"
+
+[[evidence]]
+path = "wall2/T/report.md"
+md5_published = "773c9af27ff78d958c68649be78f718f"
+md5_original = "f1d905e11a384aed53771929b454e9e7"
+
+[[evidence]]
+path = "wall2/X1/homogeneous.md"
+md5_published = "b0dfbf5223d0f4731f1a76102ed6f862"
+md5_original = "292c46f92fe643f2e7cafd2bbc172380"
+
+[[evidence]]
+path = "wall2/X2/polydisc.md"
+md5_published = "06742ace2c60cc9ab370db3ae22b787d"
+md5_original = "c4b9b67f25c0526b32bf533119d44257"
+
+[[evidence]]
+path = "wall2/X3/ominimal.md"
+md5_published = "fdb8cb05e57ca5cd551153b0b28586af"
+md5_original = "e67938f0e1ed7bd83f3e20d040559239"
+
+[[evidence]]
+path = "wall2/gates/gate0.md"
+md5_published = "0ef42f9a5ce9cd56bd35767318bec503"
+md5_original = "7d931427727dccd426a3c09f0a7eca82"

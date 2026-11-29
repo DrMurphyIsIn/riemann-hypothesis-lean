@@ -1,0 +1,71 @@
+id = "PHASE0-B"
+title = """Phase 0, thread B: QRH-conditioned Weil positivity"""
+family = "gate0"
+question = """Does QRH-conditioned Weil positivity (every off-line zero in the strip |δ| ≤ 3/8) gain anything over the unconditional window certificates, by the gate's GO criterion of 10% or more in the half-width L?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["PHASE0-C", "GATE0", "GEOMETRY-GATES"]
+dates = { opened = 2026-10-07, closed = 2026-10-07 }
+verdict = { text = """NO-GO: kill thread B and keep the horizon note as a barrier result. Strip information adds nothing to Weil positivity without an on-line lower bound; the conditioned statement gains 0% in L over 1/2.""", source = "gates/gate0.md §Thread B: QRH-conditioned Weil positivity. Decision: NO-GO (kill; keep the horizon note as a barrier result)" }
+
+[[established]]
+text = """Step 3: using only 'on-line terms ≥ 0' and the strip, the provable lower bound on the zero side is strictly negative for suitable g, for every L > 0 and every δ > 0; each off-line quadruple contributes 2(|C|² − |S|²), which is indefinite, and the strip constant enters only through Cauchy–Schwarz."""
+label = "NOT-A-PROOF"
+scope = """an elementary analytic argument, written as a proof in the memo (∎); same-session; the lead checked the identity by hand; not independently reviewed; the verdict in §3 does not rest on the numerics"""
+source = "B/horizon.md §3"
+
+[[established]]
+text = """The 0.36 of the earlier plan is where the archimedean-only form stops being positive (it equals the Weil form only while 2L ≤ log 2); with the n = 2 prime term kept, numerically the restricted-class form stays positive past the certified frontier (to L = 0.6), with floors 1.8e-4 at L = 0.4 down to 1.6e-9 at 0.6, so the frontier is a certificate-cost frontier; that there is no truth threshold at any L holds under RH (the Weil form is then the zero sum, ≥ 0)."""
+label = "NOT-A-PROOF"
+scope = """float64 numerics on a restricted test class (minima are upper bounds on the true infimum), computed, not certified; reproduced by the lead; the 2026-10-11 addendum reproduces the L = 0.3 and 0.5 values in Arb (same restricted class)"""
+source = "B/horizon.md §1"
+
+[[established]]
+text = """The detection horizon L*(δ, γ) of one hypothetical off-line quadruple tracks ½ log(γ/2π) within about 15%, and δ moves it by only 10–25%; any off-line zero lies above about 3·10¹² (Platt), where the L_c heuristic gives L ≈ 13 (an extrapolation from γ ≤ 1000)."""
+label = "NOT-A-PROOF"
+scope = """float64, computed, not certified; L* values are upper bounds, converged to about 0.01 for γ ≤ 100 and about 0.05 at γ = 1000"""
+source = "B/horizon.md §2"
+
+[[established]]
+text = """An in-strip counterfeit (ξ times a symmetric rational factor merging two zeros into an off-line quadruple) goes negative from L of about 0.34–0.43 at height 17.6; the L = 1/2 certificate separates ζ from it only through the Euler product, which verified zeros already show, and the strip plays no role."""
+label = "NOT-A-PROOF"
+scope = """a synthetic control, not an L-function; float64, computed, not certified; L* values are upper bounds"""
+source = "B/horizon.md §4"
+
+[[established]]
+text = """Davenport–Heilbronn first fails at L ≈ 1.713 (not in [1.860, 1.888], which a −1e-10 threshold missed), so rungs below about 1.71 cannot separate ζ from DH."""
+label = "NOT-A-PROOF"
+scope = """a correction dated 2026-10-12 quoting the near-kernel memo; high-precision computation (1536–3072 bits); Legendre class, so an upper bound on the true first failure; not certified end to end"""
+source = "B/horizon.md §Addendum 2026-10-11: high-precision values from [owner]-23's Weil ladder"
+
+[[established]]
+text = """Connes–Consani's only proved positivity statement (CC1 Thm 1, with ĝ(i/2) = ĝ(0) = 0; Thm 6.11 relaxes ĝ(0) = 0 with a −c|ĝ(0)|² term; plain positivity is Yoshida's) is archimedean-only, on the window 2L ≤ log 2, and uses no primes; beyond log 2 there is a programme and numerics only, and CCM proves structure (a spectral realisation of all zeros), not positivity."""
+label = "NOT-A-PROOF"
+scope = """a reading of the published papers, read 2026-10-11 (CC1, CC2, CCM in full text; four others from abstracts only); CC1's proof rests on floating-point numerics and whether it is certified is UNVERIFIED in the source"""
+source = "B/connes_consani_reading.md §1. The positivity theorem and the window"
+
+[[open_items]]
+text = """Weil positivity past L = 1/2 through the zero side needs a quantitative on-line lower bound, Σ_on |ĝ(γ)|² ≥ 2 Σ_off |S|² for every g: the excluded ingredient."""
+source = "B/horizon.md §3"
+
+[[open_items]]
+text = """Whether CC2's 'archimedean contribution' includes the pole term, and the exact archimedean crossing past log 2 (read off a plot), are UNVERIFIED."""
+source = "B/connes_consani_reading.md §1. The positivity theorem and the window"
+
+[[evidence]]
+path = "B/connes_consani_reading.md"
+md5_published = "648a9ccbed408fb6f4d3d1fa7a581a85"
+md5_original = "648a9ccbed408fb6f4d3d1fa7a581a85"
+
+[[evidence]]
+path = "B/horizon.md"
+md5_published = "b72ab55683217214adf95915bd766b57"
+md5_original = "37fd3a13595b1001540c8aeb7f750329"
+
+[[evidence]]
+path = "gates/gate0.md"
+md5_published = "67a6f58fe505d0c23b39c696e95bdc36"
+md5_original = "c851adc49afe2d14aa1ec734a6fc7c87"

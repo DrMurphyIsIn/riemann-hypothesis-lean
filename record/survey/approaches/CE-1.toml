@@ -1,0 +1,70 @@
+id = "CE-1"
+title = """The counterexample side"""
+family = "density"
+question = """Where must any counterexample to RH lie, is every zero in a fresh window just above the verified range on the line, and how far must any RH-equivalent criterion be searched before a violation could show?"""
+status = "CLOSED-NO"
+kt = ["KT72"]
+obstructions = ["reach"]
+lean = []
+open_items = []
+external = ["doi:10.5281/zenodo.23486196"]
+dates = { opened = 2026-10-19, closed = 2026-10-19 }
+verdict = { text = """No counterexample. The outputs are a region statement B, a certified window, and a table of detection horizons, each in its stated scope.""", source = "ce1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Any off-line zero β + iγ (γ > 0) has γ > 3 000 175 332 800 and δ(γ) ≤ β ≤ 1 − δ(γ), outside the explicit zero-free regions; the de Bruijn–Newman constant gives no bound on β."""
+label = "NOT-A-PROOF"
+scope = """an assembly of refereed results read at source (Mossinghoff–Trudgian–Yang 2024, Yang 2024, Platt–Trudgian 2021) with certified arithmetic; the reflection lemmas are kernel-checked; bb: PARTIAL, four textual points, none changing a decisive value"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[established]]
+text = """All 20 000 zeros with ordinates in the window (g_a, g_b], where g_a is just below H0 = 3 000 175 332 800 and g_b ≈ H0 + 4671.51, are simple and on the critical line; joined with Platt–Trudgian 2021 (every zero up to H0 is on the line), with no gap at H0, every zero with ordinate up to g_b ≈ H0 + 4671.5 is on the line."""
+label = "CERTIFIED"
+scope = """128-bit Arb Riemann–Siegel with a kernel-checked remainder bound and Turing's method; REPRODUCED by bb; with Platt–Trudgian, every zero up to that height is on the line, an extension of about 1.6·10⁻⁹ in relative height; published as the dataset doi:10.5281/zenodo.23486196"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[established]]
+text = """Every computed range of the RH-equivalent criteria lies far below their detection horizons, so no search below them can disprove the hypothesis."""
+label = "NOT-A-PROOF"
+scope = """the contrarian's horizons, not reviewed by bb: the Robin, Lagarias and Nicolas horizons are HEURISTIC, and Li's (via Oesterlé) is CITED-SECOND"""
+source = "ce1/gates/gate0.md §Gate 0 question (KT-CE1 §3, verbatim) and answers"
+
+[[evidence]]
+path = "ce1/PLAN.md"
+md5_published = "369aa855da5920bf3477fae46362ed0c"
+md5_original = "1ad9c95f9a9233da8d9faed958186e7c"
+
+[[evidence]]
+path = "ce1/gates/gate0.md"
+md5_published = "f73239349ab36548de6000667c57abf6"
+md5_original = "7d48a44173d4e793d88830ed92b87fab"
+
+[[evidence]]
+path = "ce1/incoming/2026-10-19/CE1_MEMO.md"
+md5_published = "99b12d93b603ad1e813189c81d40143e"
+md5_original = "2479f4973ccc96ae07bafcc145fc6c2a"
+
+[[evidence]]
+path = "ce1/lean_rerun/report.md"
+md5_published = "b76192635d9567f14e96030c9cb421c8"
+md5_original = "8c0041e02cbe7c2dd27ef9da715fe27f"
+
+[[evidence]]
+path = "ce1/turing_constant/memo.md"
+md5_published = "e3526f4c6685f5ec6db708cad3fae325"
+md5_original = "c85377f58a4bee129cc93ac8e0c8a7dc"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3.md"
+md5_published = "3eebdb482b0b81d0a50fb932c91b9d29"
+md5_original = "37c61977dc58c3846c4064fb12d635ae"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3_delta.md"
+md5_published = "33797acbd4ed4a1fc32b651fbf3ff013"
+md5_original = "f3e0921ce0fc22e79617342c1cc1b187"
+
+[[reviews]]
+path = "ce1/paper/REVIEW_v3_deposit.md"
+md5_published = "3513d6100bf4bc9417b1143e73d82532"
+md5_original = "49b354f9114d822482a75ea1ef063510"

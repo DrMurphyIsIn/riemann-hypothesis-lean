@@ -1,0 +1,116 @@
+# The survey's families. Routes A-D are the Sept-16 roadmap's routes (survey/base/RH_ROUTES_ROADMAP_2026-09-16.md,
+# sections 2-5), kept as they stood. The later families are added by the census (Plan 2), at order 4 and above.
+
+[[base]]
+path = "RH_ROUTES_ROADMAP_2026-09-16.md"
+source_repo = "DrMurphyIsIn/Arda"
+source_commit = "af4fde8972eb6d4e78c7d9a95933b18b81adf52d"
+source_path = "telperion/docs/RH_ROUTES_ROADMAP_2026-09-16.md"
+md5_original = "d9abaefc76c8e14227d06a04b6932656"
+md5_published = "d9abaefc76c8e14227d06a04b6932656"
+
+[[base]]
+path = "RH_ROUTES_RESEARCH_2026-09-16.json"
+source_repo = "DrMurphyIsIn/Arda"
+source_commit = "af4fde8972eb6d4e78c7d9a95933b18b81adf52d"
+source_path = "telperion/docs/research/RH_ROUTES_RESEARCH_2026-09-16.json"
+md5_original = "3298c97b88ff4ab0db3d42d93806ba2c"
+md5_published = "a1121feba1b763c2454a9acf78178248"
+
+[[family]]
+id = "route-A"
+title = "Route A: reverse-Dyson completion"
+summary = "Places RH in the membership of the zeta zero set in a class of Fourier quasicrystals. This is an equivalence, not an implication route. A1 classifies the arithmetic Fourier quasicrystals; A2 asks why a multiplicative comb cannot carry a nonzero defect."
+origin = "the Sept-16 roadmap, section 2"
+order = 0
+
+[[family]]
+id = "route-B"
+title = "Route B: positivity (Weil / Li)"
+summary = "RH as positivity: Li's coefficients are positive for every n (Li 1997), or Weil's form is positive on all admissible test functions (Bombieri-Lagarias 1999). Certified prefixes of the Li sequence are instrumentation, not evidence."
+origin = "the Sept-16 roadmap, section 3"
+order = 1
+
+[[family]]
+id = "route-C"
+title = "Route C: de Bruijn-Newman"
+summary = "With Rodgers and Tao's lower bound, RH is equivalent to the de Bruijn-Newman constant being zero. Zero-free regions or finite verification give upper bounds on the constant through the heat flow; the converse fails: an upper bound on the constant does not bound the real part of any zero."
+origin = "the Sept-16 roadmap, section 4"
+order = 2
+
+[[family]]
+id = "route-D"
+title = "Route D: spectral (Hilbert-Polya / Connes / Berry-Keating)"
+summary = "The bare existence of an operator is vacuous. All the content lies in the completion or positivity clause, and the roadmap shows that the merge with Route B's wall is exact: the same Hermitian form."
+origin = "the Sept-16 roadmap, section 5"
+order = 3
+
+[[family]]
+id = "rk"
+title = "The window and height-scale rounds (RK-1 to RK-5)"
+summary = "Window certification of Weil's form for imaginary quadratic fields, then the search for a second scale (the conductor, then height) and for multi-height laws, ending in a band-restricted barrier: what fixed-window positivity can and cannot see."
+origin = "Route B (positivity), via the Y1 zero-free ladder and RK-1"
+order = 12
+
+[[family]]
+id = "wall"
+title = "The one-clause wall (WALL-1 to WALL-9)"
+summary = "Locating and mapping the single step that RH needs and no tool supplies: given density, the passage from density zero to empty, a lower bound on near-coincidences, tested against the Selberg axioms, Beurling systems, quasicrystals, integrality, Siegel zeros and finite-exception RH."
+origin = "Routes A and B: the Sept-16 roadmap's one-clause wall (§1), made operational from 2026-10-14"
+order = 5
+
+[[family]]
+id = "transfer"
+title = "Transfers and windows (FF-1, WW-1, QC-1, CX-1, KF-1)"
+summary = "Can a positivity mechanism that proves the function-field Riemann hypothesis, or Weil positivity on growing windows, be transferred to ζ? The round closes at two named obstructions: positivity transfers but nothing orients it over ℤ, and window positivity has no inductive step because the needed prime data lie below a doubly exponential margin."
+origin = "Route B (positivity) and the function-field analogy"
+order = 6
+
+[[family]]
+id = "density"
+title = "Zero density, large values, parity and the counterexample side (LV-1, MQ-1, CE-1, PAR-1)"
+summary = "The quantitative side of the wall: an external zero-density claim verified as a kernel-checked artefact, the exact large-value target below 39/17 and a located obstruction to it, the region where any counterexample must lie with a certified window above the verified range, and a test of whether the one wall is the parity problem."
+origin = "WALL-2's lower-bound face (the missing count) and SYN-1's four faces"
+order = 7
+
+[[family]]
+id = "synthesis"
+title = "Synthesis and consolidation (SYN-1, the 11-04 audit, the barrier map)"
+summary = "Stepping back from the rounds: what the programme has established, how the walls group, the hypothesis that they are faces of one gap, an audit of the earlier approaches survey against the record, and the sign-source barrier map behind CORE's (Derived sign lost) entry."
+origin = "The closures of WALL-1 to CE-1, and later of ESC-1 to SQ-2"
+order = 8
+
+[[family]]
+id = "heatflow"
+title = "The heat-flowed quasicrystal and the kernel-checked fake (DQ-1, DHZ-1)"
+summary = "DQ-1's waves on the heat-flowed quasicrystal (dives, repairs, combination, the zero-free ladder, the Hodge-index reformulation and the Connes route), and DHZ-1, which made the calibration zoo's off-line zero of the EP5 fake a kernel-checked theorem, with Q78-1 (the dissection of the 7/8 strip) as its scoping round."
+origin = "SYN-1's closure and the calibration zoo (KT12)"
+order = 9
+
+[[family]]
+id = "surface"
+title = "The arithmetic-surface sign source (ESC-1, HE-THETA, HAR-1, NIP-1, SQ-1, SQ-2)"
+summary = "The search for a sign source on arithmetic surfaces: the arithmetic Hodge index without a ζ term, a theta-RR route to the Hodge index, Haran's surface, non-invariant positivity, the square construction and the attempt to build the pairing, closing at the product-formula mirror."
+origin = "DQ-1 M1's escapes (1)-(2) and CORE's (Sign source over Z)"
+order = 10
+
+[[family]]
+id = "orth"
+title = "The orthogonal assaults (ORTH-1, ORTH-2)"
+summary = "Two rounds aimed orthogonally at the product-formula mirror that closed SQ-2: adelic degree defects, convexity, height positivity and stability conditions, then poles, quantum-arithmetic and tensor routes; both held open by the user."
+origin = "SQ-2's closure (metric Theorem M)"
+order = 11
+
+[[family]]
+id = "gate0"
+title = "Phase 0, the geometry gates and the early positivity rounds (Phase 0, Gate 0, HODGE-1 to SEARCH-2, the obstruction paper, the geometry gates)"
+summary = "The opening of the programme: Phase 0's scoping tracks, the Gate-0 solution shape, one-prime Weil positivity, the function-field filter and the RR-square criterion, semilocal forms and Theorem N, similitude polarization, Lee–Yang on the prime torus, the two-leg analogue, Lefschetz, the theta-square bridge and multiplicative positivity, the obstruction paper with KT1–KT13, and the 10-12 assessment with geometry gates 1–12."
+origin = "The Sept-16 roadmap's routes B and D, and the 10-12 assessment"
+order = 4
+
+[[family]]
+id = "adjacent"
+title = "Kernel-checked and published adjacent results (dBN bounds, Riemann–Siegel, Mori, Λ_χ, the zero-free ladder, RK-2 floors, the zero ladders, the class-number arc, the Weil windows, calibration)"
+summary = "The durable results that came out of the programme but are not progress on RH: the de Bruijn–Newman bounds, the sharper Riemann–Siegel constant, Mori's κ-extension, Λ_χ below 9/32, the zero-free full-class ladder, the RK-2 Weil floors, the kernel-checked zero ladders to heights 11 000 and 280 000, the class-number arc, the prime-free and one-prime Weil windows, and the calibration zoo with the external-claims audits."
+origin = "Adjacent, decidable targets with a finite certificate (the 11-05 reassessment's Lane C)"
+order = 13

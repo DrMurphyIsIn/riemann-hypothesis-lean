@@ -1,0 +1,88 @@
+id = "HAR-1"
+title = """Haran's arithmetic surface ℤ ⊗_F ℤ"""
+family = "surface"
+question = """Is Haran's ℤ ⊗_F ℤ (Non Additive Geometry, 2402.04456), a categorical sum that is not the diagonal, the non-toric arithmetic surface that M1 §30's escape (1) needs: points over pairs of distinct primes or off-diagonal classes, a function-field calibration reproducing C × C, and a pairing with forced prime content and a derived sign?"""
+status = "CLOSED-NO"
+kt = ["KT79"]
+obstructions = []
+lean = []
+related = ["ESC-1"]
+dates = { opened = 2026-11-03, closed = 2026-11-04 }
+verdict = { text = """CLOSED at KT1 by KT-HAR1 v2.1's own early stop 'no new pairing', PROVED as a stop condition (C1 + C4): Haran defines no divisor or intersection theory on any surface, and every pairing that can be formulated is the classical one transported along π to the totally commutative quotient, or Haran's postulated (8.7.7), which is Weil's form by definition. bb REVIEW_HAR1_H1: sound. Not progress on RH.""", source = "har1/H1/H1_memo.md §5" }
+
+[[established]]
+text = """In the sources reached, the only intersection-type formula on Haran's surface is the postulated (8.7.7): the pairing of 'Frobenius divisors' is defined to be Weil's explicit-formula quadratic form, with RH hoped for from an unconstructed Riemann–Roch via Castelnuovo–Severi. No divisor, cycle class, Picard group or intersection number is constructed on the surface there."""
+label = "NOT-A-PROOF"
+scope = """a negative read of the literature, CITED-READ (Haran 0911.3522 §8.7, the only place; chapters 1–18 of 2402.04456 are not in the posted file); H07 not fetched, H89 unreachable (the source of the Castelnuovo–Severi route); exhaustive over the reachable text only; (8.7.7) is Weil's form by definition, so KT1"""
+source = "har1/H0/H0_memo.md §4"
+
+[[established]]
+text = """Theorem A: over a base with addition the sum is classical: over F(F_q) the commutative sum is totally commutative and equals C × C exactly, and the same construction on ℤ gives the diagonal."""
+label = "PROVED"
+scope = """bb ✓, with one precision on the totally commutative sum (one added sentence, or Durov's argument)"""
+source = "har1/H1/H1_memo.md §2"
+
+[[established]]
+text = """For Haran's actual analogue over F[F_q^*], the totally commutative quotient is C × C, a closed subspace of the spec that holds every field-valued point."""
+label = "PROVED"
+scope = """B1–B3 PROVED, bb ✓; extra points (B4) NOT FOUND, no truncation computable"""
+source = "har1/H1/H1_memo.md §3"
+
+[[established]]
+text = """The fibre of spec(ℤ ⊗_{F{±1}} ℤ) over (p, q) is spec(F(F_p) ⊗ F(F_q)), and it is EMPTY over (2, q) and (q, 2) for q odd (a cross-copy Bézout through the shared −1); over (2, 2) the diagonal point of F_2 ⊗ F_2 = F_2 is there (T1.5)."""
+label = "PROVED"
+scope = """T1.2, bb ✓; the case p, q both odd and the dimension are NOT FOUND"""
+source = "har1/H1/H1_memo.md §6"
+
+[[established]]
+text = """Stop condition: any intersection theory on either side is the classical one transported along π or (8.7.7); on ℤ, π lands on the one-dimensional spec ℤ, so even exotic points over odd (p, q) would carry no divisor theory and no pairing."""
+label = "PROVED"
+scope = """PROVED as a stop condition, restated after bb's review in bb's wording; bb delta-checked 8d4ef2a9 against 85ff4783 (2026-11-08); C1 is CITED-READ over the reachable sources (see the negative read of (8.7.7) above); the earlier B5 dichotomy is withdrawn as stated (it is an F_q statement)"""
+source = "har1/H1/H1_memo.md §5"
+
+[[open_items]]
+text = """T1.3 / B4: points over (p, q) with both odd, and the dimension, are NOT FOUND; by C1 and C4 they cannot rescue the route."""
+source = "har1/H1/H1_memo.md §7"
+
+[[open_items]]
+text = """T2 and T4 were not run: T2 needs a divisor theory (C1: none) and T4 needs classes."""
+source = "har1/REVIEW_HAR1_H1.md §Recommendations"
+
+[[open_items]]
+text = """Haran's own open problems: the existence of the intersection pairing and of Fr, and a Riemann–Roch theorem for the surface."""
+source = "har1/H0/H0_memo.md §6"
+
+[[evidence]]
+path = "har1/H0/H0_memo.md"
+md5_published = "4d48fb7c2cdfec9af2da9c6cdcfb613c"
+md5_original = "4d48fb7c2cdfec9af2da9c6cdcfb613c"
+
+[[evidence]]
+path = "har1/H1/H1_memo.md"
+md5_published = "9859aa0690d0ec16f5fecd65c2b71c9d"
+md5_original = "8d4ef2a92aedcd4c1b4c05d4f2d899c8"
+
+[[evidence]]
+path = "har1/H1/notes_T1.md"
+md5_published = "d62208a7d6c614640ed519f45357fe55"
+md5_original = "d62208a7d6c614640ed519f45357fe55"
+
+[[evidence]]
+path = "har1/H1/notes_T3_base.md"
+md5_published = "042b985e25d85d124ff54f6e1d07a211"
+md5_original = "042b985e25d85d124ff54f6e1d07a211"
+
+[[evidence]]
+path = "har1/PLAN.md"
+md5_published = "a795b54c0b8b428b623ab0a6de35ac2c"
+md5_original = "95869b8b41ce3fd73b42c8dd1b2920a1"
+
+[[reviews]]
+path = "har1/REVIEW_HAR1_H1.md"
+md5_published = "1aacce9ef199445b2e7a3a80e7af0d05"
+md5_original = "1aacce9ef199445b2e7a3a80e7af0d05"
+
+[[reviews]]
+path = "har1/REVIEW_KT_HAR1.md"
+md5_published = "2ffcf67d70138680a79a6bbe253dc8ba"
+md5_original = "4675432b44bdb886f676469f26149616"

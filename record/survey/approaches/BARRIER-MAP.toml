@@ -1,0 +1,63 @@
+id = "BARRIER-MAP"
+title = """The sign-source barrier map and the (Derived sign lost) witnesses"""
+family = "synthesis"
+question = """Why does every construction tried so far fail to supply a sign for Weil's form R, and where does each fail? Can SYNTHESIS note 2's witnesses be certified, so that the pattern can enter CORE?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = ["derived-sign-lost"]
+lean = []
+related = ["SYN-1", "AUDIT-1104"]
+dates = { opened = 2026-11-05, closed = 2026-11-05 }
+verdict = { text = """A negative-results map that adds no theorem of its own, and the certification of note 2's witnesses, after which (Derived sign lost) was promoted to CORE v18.4 as a SYNTHESIS pattern, not a theorem.""", source = "core/laneB/b2/BARRIER_MAP.md title" }
+
+[[established]]
+text = """Suzuki's archimedean kernel at θ = 2 is negative before log 2: K₂(3/5) < 0 and K₂(13/20) < 0."""
+label = "CERTIFIED"
+scope = """Arb (acb_calc_integrate, prec 80); bb reproduced it on a second contour and by Suzuki's §4 series; K₂ = g₂ on [0, log 2) by Suzuki (1.13), CITED-READ"""
+source = "laneB/b1/MEMO.md §5"
+
+[[established]]
+text = """Every construction on record that derives a sign for R from the primes loses it by multiplicativity or at the completion, and every construction that sees the zeros carries no sign beyond what verification gives."""
+label = "NOT-A-PROOF"
+scope = """a SYNTHESIS pattern, not a theorem; its three witnesses are bb-verified"""
+source = "core/CORE.md Item (Derived sign lost)"
+
+[[established]]
+text = """Every construction tried since ESC-1, with the step at which it fails."""
+label = "NOT-A-PROOF"
+scope = """a map that compresses its sources and keeps their labels"""
+source = "core/laneB/b2/BARRIER_MAP.md §3"
+
+[[open_items]]
+text = """What remains open, with no candidate."""
+source = "core/laneB/b2/BARRIER_MAP.md §4"
+
+[[evidence]]
+path = "laneB/b1/CORE_DELTA_v18_4.md"
+md5_published = "0fd0bc8c83828b3606cfcbb65a096f53"
+md5_original = "9cefa5d1cb95310cc18b45fb91513a80"
+
+[[evidence]]
+path = "laneB/b1/MEMO.md"
+md5_published = "f96a5c29729a5cc25bf1f623e1e6d90f"
+md5_original = "494a75a12ce7dc892b2a436d4c9b2ada"
+
+[[evidence]]
+path = "laneB/b1/PREREG.md"
+md5_published = "cad89b0a4afdb9cc161362c651eaaca8"
+md5_original = "89e1fbedec8941ef756092502b61674d"
+
+[[evidence]]
+path = "core/laneB/b2/BARRIER_MAP.md"
+md5_published = "44584071fa3c13b2ae2fe425bd4a8a17"
+md5_original = "d73ef91e4450cff6211530e5cff8334e"
+
+[[reviews]]
+path = "laneB/b1/REVIEW_CORE_DELTA_v18_4.md"
+md5_published = "430d27007da5db661108405a46b69725"
+md5_original = "28553ba36d647975ca2843ab98e30917"
+
+[[reviews]]
+path = "laneB/b2/REVIEW_BARRIER_MAP.md"
+md5_published = "f0042ff8dac762853cc1429557ed4316"
+md5_original = "f0042ff8dac762853cc1429557ed4316"

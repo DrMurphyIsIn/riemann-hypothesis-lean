@@ -1,0 +1,352 @@
+id = "GEOMETRY-GATES"
+title = """The 10-12 assessment and geometry gates 1–12"""
+family = "gate0"
+question = """Over a function field, Weil positivity is the Hodge index on C × C. What geometry over ℚ (Spec ℤ × Spec ℤ with the archimedean place included, an intersection pairing with a Hodge-index sign, the explicit formula as its Lefschetz formula) could supply it, and at which step does each candidate fail?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["GATE0", "HODGE-1", "Q2-FF", "RR-SQUARE", "SCALE-1", "LY-1", "TWOLEG", "LEFSCHETZ", "THM-N", "SEMILOCAL", "PAPER"]
+dates = { opened = 2026-10-12, closed = 2026-10-14 }
+verdict = { text = """No construction was found. Over ℚ, Weil's proof first fails at the Hodge index (gate 6); every local-to-global, automorphic, characteristic-one, foliated and end-term construction reduces to Weil's criterion, or controls the modulus and never the phase (gates 7–10; refined by TWOLEG, §17 item 1, and corrected in gate 11, §18B); and the canonical extension across u = 1 is one constant fixed by the functional equation, with the Weil form's boundedness RH-equivalent for every value of it (gate 12). What remains is the global boundedness of the archimedean and prime terms, i.e. RH itself; any genuine construction must be semilocal. None of this is progress on RH.""", source = "geometry/ASSESSMENT_RH_2026-10-12.md §19.3 Gate 12 synthesis" }
+
+[[established]]
+text = """Function-field control (experiment 1): the restricted Weil form of a genus-g curve is log q times a Toeplitz form in the Frobenius angles, whose floor is a staircase in L that is exactly 0 beyond L > rℓ/2; DH controls over F₃ and F₅ fail at the predicted step; the Hodge index gives curves semidefiniteness, not a lasting margin, and the bounded floor comes from finiteness."""
+label = "NOT-A-PROOF"
+scope = """the identity is exact and the brackets arb-certified, but the memo labels it numerical, not proved; same-session (session 23), unreviewed (obstruction/CLAIMS.md row I6); the threshold corrected in gate 6 from g log q"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §5. Three experiments (DONE)"
+
+[[established]]
+text = """Cone geometry (experiment 2) shows only a generic rigidity: the positivity cone around Λ thins at exactly the floor's rate in every direction family, with no arithmetic signal (Euler and anti-Euler directions agree to 3%); interpolation (experiment 3) gives no structure, the Bondarenko–Radchenko–Seip form of the Weil functional being literally the zero sum."""
+label = "NOT-A-PROOF"
+scope = """numerical, not proved; the 'Hamburger plus positivity characterises ζ' argument is the agent's sketch, not checked; same-session (session 23), unreviewed"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §5. Three experiments (DONE)"
+
+[[established]]
+text = """Gate 2: Wagner's stack of norms has the right group but no periodic orbits where it is defined (PREMATURE); discrete polarized dynamics reproduces Weil's prime kernel exactly but has the wrong archimedean term and only a smoothed, divergent sign (INSTRUCTIVE MISMATCH); a trace on Div¹ gives only the classical Frobenius sum (ANSWERED-TRIVIALLY)."""
+label = "NOT-A-PROOF"
+scope = """PROVED, COMPUTED and CITED parts per the memos; same-session (session 23), unreviewed; Hauck not re-fetched; Yuan-Zhang and CCM not re-checked"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-2 research questions (2026-10-12; memos in `gate2/`)"
+
+[[established]]
+text = """Gate 3: the archimedean form Q_∞ is the form of Burnol's operator log|x| + log|ξ|, splitting as (ψ(1/4) − log π)‖g‖² plus a positive jump energy, but it is not a Hodge–Riemann polarization (negative index infinite; ≈ 2Lr₀/π on a window of half-width L, r₀ = 6.2898); the window form's ground state is truncated Riemann Φ, a structure DH shares; DH first fails at L ≈ 1.713 inside the near-kernel; one form carries the true W_∞ and Weil's prime terms with no structural positivity."""
+label = "NOT-A-PROOF"
+scope = """Burnol's identity is cited (checked to 1e-20); the rest COMPUTED (precision doubling to 3072 bits; nothing certified end to end); same-session (session 23), unreviewed; the coupling memo's citations beyond those it lists are from memory"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-3 results"
+
+[[established]]
+text = """Gate 4: in the unramified intertwining integral the two ξ arguments always differ by exactly 1, the degree of Haar measure on the unipotent radical, and Weil's zero measure is the d → 0 limit of the ratio-phase time delays; on X(1), ζ appears only through ζ(s)ζ(s − 1), the H⁰ and H² eigensystems (the pole slot); every structure examined gives exactly two of a log-derivative, the axis σ = ½ and an Euler product that makes DH fail, and that none gives all three is CONJECTURED."""
+label = "NOT-A-PROOF"
+scope = """the shift-1 barrier PROVED (checked to 1e-26), the pole-slot statement PROVED, the limit COMPUTED; same-session (session 23), unreviewed; several citations from memory"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-4 results"
+
+[[established]]
+text = """Gate 5: with τ_d(t) = 2 Re ξ'/ξ((1 + d)/2 + it), RH ⇔ τ_d > 0 for every d > 0."""
+label = "EQUIVALENCE"
+scope = """PROVED in the memo, same-session (session 23), unreviewed; Lagarias cited for the differenced functions"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-5 results"
+
+[[established]]
+text = """Gate 5: τ_d(t) is positive for all t if no zero lies on or to the right of σ = (1 + d)/2, so Liu's θ = 0.8749571 gives τ_d > 0 for d > 0.7499141."""
+label = "CONDITIONAL"
+scope = """conditional on Liu's θ, an unrefereed preprint; the sufficiency is PROVED in the memo, same-session (session 23), unreviewed (obstruction/CLAIMS.md row O11)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-5 results"
+
+[[established]]
+text = """Theorem Q (quantisation): for maximal parabolics of split groups, with trivial data on the Levi and the spherical vector, the shift d of the automorphic constant term on the unitary axis is a positive integer."""
+label = "PROVED"
+scope = """scope as narrowed by e9's independent AI review (§17, Independent review results item 2: CONFIRMED with scope narrowed; a GAP remains in the GL_n cuspidal Speh part, unwritten (sketch)); the 56 computed cases are 33 distinct split cases plus 23 rescaled cover cases, not independent, and the script checks algebra, not normalisation"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §17"
+
+[[established]]
+text = """Gate 5's genus window: on the window form all the log² growth of the weighted genus is archimedean, degree and genus grow together for ζ, and trace-type dimensions are position- and sign-blind (moving DH's off-line zeros onto the line changes the dimension by ≤ 1.1e-5)."""
+label = "NOT-A-PROOF"
+scope = """float64, cross-checked between both sides of the explicit formula; same-session (session 23), unreviewed; the gate-5 synthesis gives the sign-blindness"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-5 results"
+
+[[established]]
+text = """Gate 6, Lemma A: on the span of the scaling graphs and the two fibres, the Hodge index on the primitive part, Castelnuovo–Severi, Connes's criterion and RH are equivalent."""
+label = "EQUIVALENCE"
+scope = """Lemma A PROVED (elementary) and CONFIRMED by e9's independent AI review (§17, Independent review results item 6), its hard direction kernel-checked as the pole-free converse (#712)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §17"
+
+[[established]]
+text = """Gate 6, Lemma B: on the same span, any abstract Riemann–Roch inequality is equivalent to RH; kernel-checked as `collapse`."""
+label = "EQUIVALENCE"
+scope = """PROVED in the memo, same-session (session 23); the Lean: collapse granted, judged, AI read-back, e9-authored (obstruction/CLAIMS.md row E12); its RH form kernel-checked via rh_iff_exists_rr_windows, whose node is drafted and read back but not granted (row E13)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §16"
+
+[[established]]
+text = """Gate 6, function-field dictionary: the restricted Weil form is exactly minus the primitive Frobenius-graph intersection form; fibres are the pole terms; Castelnuovo–Severi is Weil positivity; and the sign comes from one ingredient, ampleness of f₁ + f₂ carried through Riemann–Roch on the surface; the de Branges family is downstream of the sign (Hodge index implies ladder positivity by Schur's product theorem, not the reverse), and the only downward flow is de Bruijn's heat flow, already used for Λ ≤ 0.2812."""
+label = "NOT-A-PROOF"
+scope = """PROVED in the memo and checked exactly on 20 point-counted curves (obstruction/CLAIMS.md rows I2–I5), same-session (session 23), unreviewed; the de Branges and heat-flow clauses from the zeta bridge (CLAIMS row O17)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-6 synthesis (session 23, 2026-10-12)"
+
+[[established]]
+text = """Gate 7: every Cartwright-type local-to-global variant (places, short windows, the prime-edge complex, signed-graph frustration, lifts) reduces to Weil's criterion; local one-positive-direction pieces exist cheaply and are blind to RH (DH's are as good or better), and the content sits in the non-local coupling (the zero measure) and the relations."""
+label = "NOT-A-PROOF"
+scope = """PROVED, COMPUTED and CONJECTURED parts per the memos (the frustration reduction is CONJECTURED in general); same-session (session 23), unreviewed; the 'mostly archimedean' residual claim was refuted as stated for the S = {2, 3} lattice"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §12"
+
+[[established]]
+text = """Gate 8: Connes–Consani's square of the arithmetic site fails RR-□ on content: divisors containing the graph span, principal divisors and H⁰ are undefined there, the degree is prescribed on the graph span and the pairing is by fiat, and every intersection of two graphs is an excess intersection along the archimedean fixed locus Δ_B, so a geometric derivation of CC's pairing needs a regularised excess-intersection theory."""
+label = "NOT-A-PROOF"
+scope = """CITED (the CC texts read) and PROVED parts (PROVED in the memo, same-session (session 23)); unreviewed"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §13"
+
+[[established]]
+text = """Lemma S step 1: on the compact C_p × C_p with the CC-style piecewise-linear structure, any Cartier divisor supported on fibres plus graphs has zero graph coefficients, so Lemma S on the span of fibres and graphs is ill-posed and the real-degree and mixed-area Grams of gate 8 and of step 0 pair non-Cartier classes."""
+label = "NOT-A-PROOF"
+scope = """PROVED (elementary) in e9's memo, same-session (formalization session), not reviewed; the memo is in the auditor's tree and is not staged"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §14. Gate 9: constructing a geometry meeting the three-way obstruction (owner, 2026-10-13)"
+
+[[established]]
+text = """Gate 9: across eighteen candidates in the automorphic, characteristic-one and foliated families, none meets SCALE-1's three properties for ζ while passing the guards G1–G5; every geometric sign mechanism found controls the modulus √p of the return map at a closed orbit, never its phase, and sign and spectrum never coincide (Connes–Meyer has ζ's zeros as derived spectrum but no polarization)."""
+label = "NOT-A-PROOF"
+scope = """a synthesis over PROVED and COMPUTED memo results, same-session (session 23), unreviewed; refined by TWOLEG (§17 item 1: on C x C too the sign constrains only moduli, and the phases come from derived Gram entries); corrected in gate 11 (§18B: return-map rotations never enter the trace; the G5 twist is flat holonomy; PROVED conditionally, unreviewed, CLAIMS O52); corrected forms per e9's review: weight lemma for a pure (weight-graded) H¹, which does not exclude spectral realisations; Lemma C as Hodge-metric conformality plus discreteness, with per-prime ω_p allowed"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-9 synthesis (session 23, 2026-10-13)"
+
+[[established]]
+text = """The Haar lemma: a continuous ℝ-action on a locally compact totally disconnected group preserves Haar measure."""
+label = "PROVED"
+scope = """elementary (van Dantzig plus a tube lemma); CONFIRMED by e9's independent AI review (§17, Independent review results item 5); the foliated memo reads it as 'p-adic absorption happens only at discrete gluing times', which the review does not address"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §17"
+
+[[established]]
+text = """Gate 10, the Bohr-torus Fourier split: the θ-modes k ≠ 0 of the Weil functional are exactly the prime-power terms and the mode k = 0 (the twist average) is exactly the archimedean plus pole terms, so the end term, taken as the Haar mean or Weyl's flow-regularised integral, is the twist-invariant part."""
+label = "PROVED"
+scope = """CONFIRMED by e9's independent AI review (§17, Independent review results item 1), scoped: true by construction once Λ(p^m) carries e^{imθ_p}; 'the end term = the k = 0 mode' is shown for the Haar mean and Weyl's flow-regularised integral, not for every conceivable end term"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §17"
+
+[[established]]
+text = """Gate 10's verdict: a correction at the archimedean end of 𝔸_ℚ/ℚ^× cannot see the phases n^{−iγ}; every phase-dependent quantity is the explicit formula or a finite Euler product re-read, end terms count zeros and never locate them, and the end exists for DH and cannot tell it from a genuine L-function with the same Γ-factor."""
+label = "NOT-A-PROOF"
+scope = """PROVED, COMPUTED and CONJECTURED parts as labelled (Connes's global cutoff formula is open); PROVED parts in the memo, same-session (session 23), unreviewed apart from the Fourier split; T1 at finite S a sketch; the end term = k = 0 identification is shown for the Haar mean and Weyl's flow-regularised integral only (e9 review); Grothendieck–Ogg–Shafarevich cited from memory"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-10 verdict (session 23, 2026-10-13)"
+
+[[established]]
+text = """Gate 11: over ℚ there is no derived Δ²; the diagonal's δ-mass at u = 1 is scheme-dependent (Lévy 5.37218 against the character value 2.41509, a gap of exactly π/2 + 2 log 2) and invisible to every Id_ε with ε ≠ 0; c_∞ = −2ζ′/ζ(½) is a functional-equation identity whose function-field analogue holds for RH-violating fakes, so matching c_∞ carries no sign."""
+label = "NOT-A-PROOF"
+scope = """PROVED (elementary) and COMPUTED in the memo, same-session (session 23), unreviewed; the two numbers were confirmed to 25 digits by the window session (cross-session AI, §18D)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §18A. Δ² verdict (g11_delta_squared.md): NO derived Δ² over Q"
+
+[[established]]
+text = """Gate 11, per-prime phases: complex conjugation is a symmetry of ζ's Weil form that flips every phase derivative, so positivity is lost at first order off the gauge direction; Weil positivity holds at an isolated point of the Bohr torus while per-prime conformality holds everywhere; θ = 0 was the only PSD point among 3000 random torus points, 65,536 sign vectors and optimiser runs."""
+label = "NOT-A-PROOF"
+scope = """the local statement PROVED (elementary) in the memo, same-session (session 23), unreviewed; the search COMPUTED: random points and optimiser runs at L = log 100, 25 primes; sign vectors at L = log 54, 16 primes (CLAIMS O50b); global uniqueness CONJECTURED"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §18C. Per-prime phases verdict (g11_perprime_phases.md): restatement / twist-average; no route reopened"
+
+[[established]]
+text = """Gate 12: the extensions of the archimedean kernel across u = 1 are exactly Lévy + c·δ (no homogeneous extension); Fourier self-duality does not fix c, the global functional equation fixes c = c_∞ = −2ζ′/ζ(½) as a restatement (DH and odd χ₅ get the same −0.62115), RG has no fixed point, and global minimal-PSD c = c_∞ holds iff RH, which is circular."""
+label = "NOT-A-PROOF"
+scope = """PROVED (elementary) and COMPUTED in the memo, same-session (session 23), unreviewed apart from the dichotomy (e9 review, §19.4)"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §19.1 Extension theory verdict (g12_extension_theory.md): ambiguity real, exactly one constant c·δ; fixing it is a restatement"
+
+[[established]]
+text = """Gate 12, prolate: the Connes–Moscovici prolate operator is canonical only for fixed λ and across the turning points ±λ, not u = 1; detrended, its points are Gram points (rms 3e-5), with residual 0.231 against ζ's zeros versus Gram 0.237, 0.203 against DH and 0.237 against L(χ₅), the residuals correlating 0.99996, so G2, G3 and G5 fail; its Sonin sign is Γ_ℝ-only."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED; CM Thm 2.6 verified at source; same-session (session 23), unreviewed"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §19.2 Prolate verdict (g12_prolate.md): NO"
+
+[[open_items]]
+text = """Gate 12's concrete test for a semilocal construction (beat the Gram-point residual 0.237 on ζ's zeros while failing on DH at matched parameters) was passed by known objects and amended: a candidate must also carry a derived sign that is not RH-equivalent by collapse."""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §20. Riemann tracks after gate 12 (2026-10-14; Riemann same-session AI, unreviewed; next/gates/gate0.md)"
+
+[[open_items]]
+text = """Whether the cone-point end of Y_p x (real FF curve) carries a phase-coupling term across primes; this runs into Hom(E_p, E_q) = 0 (CONJECTURED) and Lemma C (since restated by e9's review); step 2 on Y_p alone was deprioritised as predicted ζ-blind."""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-9 synthesis (session 23, 2026-10-13)"
+
+[[open_items]]
+text = """Theorem Q's cuspidal Speh(π, a) × Speh(π′, b) part (it gives L(π × π′^∨), not ξ) is unwritten (a sketch); non-principal Arthur SL₂ is CONJECTURED."""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §17"
+
+[[evidence]]
+path = "geometry/ASSESSMENT_RH_2026-10-12.md"
+md5_published = "ca295732eee7e30f73cb22559690b8dc"
+md5_original = "0a7b8d93302dd2d2583a588d17543c60"
+
+[[evidence]]
+path = "geometry/gate1/exp1_function_field.md"
+md5_published = "795ab7c65c412f1d634b7f761cde4e1d"
+md5_original = "0748d444c8c2ed2d132dad3bd2650a7e"
+
+[[evidence]]
+path = "geometry/gate1/exp2_cone_geometry.md"
+md5_published = "cbc1073c26177dcef8a697f1388ede80"
+md5_original = "dc7ffc9b3dc31012048a1edb211210a3"
+
+[[evidence]]
+path = "geometry/gate1/exp3_interpolation.md"
+md5_published = "c8e7b918241e59dc6e30375ee5917c6c"
+md5_original = "58406de1ca829671af28ce59455ca77b"
+
+[[evidence]]
+path = "geometry/gate10/BRIEF.md"
+md5_published = "b60fce310396b0e2332c01e57cc53930"
+md5_original = "d5d21e5938fad5e8f3126e0ebc4da285"
+
+[[evidence]]
+path = "geometry/gate10/g10_charone.md"
+md5_published = "b0ed77a9a21f5fa5116432bf89ad44a0"
+md5_original = "467910ffa72f5bea081c6b2273a35025"
+
+[[evidence]]
+path = "geometry/gate10/g10_compute.md"
+md5_published = "8d260f795c085f142d442ee49fe18c8b"
+md5_original = "1ca545bc620d7446dff2aa86ac2cd88d"
+
+[[evidence]]
+path = "geometry/gate10/g10_theory.md"
+md5_published = "bf4b083a82fc92e8d183258dcde6aac4"
+md5_original = "bf4b083a82fc92e8d183258dcde6aac4"
+
+[[evidence]]
+path = "geometry/gate11/BRIEF.md"
+md5_published = "b8a121d65198585b0e5ca8db6fd489fa"
+md5_original = "319147d2b0301dedeaeb346070076b11"
+
+[[evidence]]
+path = "geometry/gate11/g11_delta_squared.md"
+md5_published = "5139b5654acfda6dcbe6fad1a984993e"
+md5_original = "c36de4d7aef632956229b438fee11674"
+
+[[evidence]]
+path = "geometry/gate11/g11_perprime_phases.md"
+md5_published = "99aeec06137170743a561f8a1c7f413f"
+md5_original = "ee929e6011a83f9bb7663aa8fabb3699"
+
+[[evidence]]
+path = "geometry/gate11/g11_spectral_foliation.md"
+md5_published = "21c1dcee2be952b6689435fb38a14c82"
+md5_original = "f884a2dce0afdff770d17e74176feb61"
+
+[[evidence]]
+path = "geometry/gate12/BRIEF.md"
+md5_published = "712f24e400ab158c3fb6e9fd3e4fb1e1"
+md5_original = "b8e2cf93c07d060dc80e580fb495cc3f"
+
+[[evidence]]
+path = "geometry/gate12/g12_extension_theory.md"
+md5_published = "5d9636eee1501afe9af3b6a58495f1ab"
+md5_original = "1440f9b80885359b979e5886d6e552a9"
+
+[[evidence]]
+path = "geometry/gate12/g12_prolate.md"
+md5_published = "88d13e4bce950d5b3d466dbe0f597f4d"
+md5_original = "a564931ae60968283358a87c78ffbb39"
+
+[[evidence]]
+path = "geometry/gate2/q1_stack_of_norms.md"
+md5_published = "1ec655ec381906614a182134d84d4e62"
+md5_original = "1ec655ec381906614a182134d84d4e62"
+
+[[evidence]]
+path = "geometry/gate2/q2_polarized_dynamics.md"
+md5_published = "65fbf5c7ce7362ee1a05305243b3642b"
+md5_original = "a50a3e91867177720c66e9344face9bc"
+
+[[evidence]]
+path = "geometry/gate2/q3_div1_trace.md"
+md5_published = "0022422a81739e147d89fd2ea387e6e4"
+md5_original = "0022422a81739e147d89fd2ea387e6e4"
+
+[[evidence]]
+path = "geometry/gate3/g3_arch_polarization.md"
+md5_published = "60883679b1ea22917181eaee6de9136b"
+md5_original = "1967587482328d788b49fc1469af618b"
+
+[[evidence]]
+path = "geometry/gate3/g3_coupling.md"
+md5_published = "a5743eb07a3f1d08497c8d7a5f086f69"
+md5_original = "d35ffbf45ea287d21f3d63f5ac13aaa4"
+
+[[evidence]]
+path = "geometry/gate3/g3_near_kernel.md"
+md5_published = "cff1ee9968bbadd6ba25ba74837d0933"
+md5_original = "bd2a8227a734c10b46758570da112d19"
+
+[[evidence]]
+path = "geometry/gate3/lv_referee/report.md"
+md5_published = "6290c92884f34b78c1fc64c6d1782e68"
+md5_original = "781dbf5f66c2cbc88d60745a5514e085"
+
+[[evidence]]
+path = "geometry/gate4/g4_axis_half.md"
+md5_published = "a276ef2a5db406978d5716dbfa10f464"
+md5_original = "daba2104eca394c0981f6d01b4d79afe"
+
+[[evidence]]
+path = "geometry/gate4/g4_hecke.md"
+md5_published = "78a81bceb14c608f0853854dd1e11300"
+md5_original = "367a4e55f3a1e89c457a0e43797782f4"
+
+[[evidence]]
+path = "geometry/gate5/g5_dladder_numerics.md"
+md5_published = "e02caf54309589d69211160eea54f924"
+md5_original = "3f49eb65fb4046602ed57cb5148337e7"
+
+[[evidence]]
+path = "geometry/gate5/g5_dladder_structures.md"
+md5_published = "71c3d95ac2994e0fc7bcc2297ed48164"
+md5_original = "2a06fbb71e676de3747d4cc8c89ea8b4"
+
+[[evidence]]
+path = "geometry/gate5/g5_genus_window.md"
+md5_published = "89171e5487811e8f5028f4e464aaf6ad"
+md5_original = "3d45ae05a00e5268a4707de3efc2bda2"
+
+[[evidence]]
+path = "geometry/gate6/g6_ff_dictionary.md"
+md5_published = "9bc22988deb05368f4eebd7107929817"
+md5_original = "10bb2ff190b7db763296d2d195c40d7d"
+
+[[evidence]]
+path = "geometry/gate6/g6_transport.md"
+md5_published = "0f031e3d4851c2404d34ee1b6efe5bd1"
+md5_original = "3b10223cb4bf5e49634c1153f8db0728"
+
+[[evidence]]
+path = "geometry/gate6/g6_zeta_bridge.md"
+md5_published = "393ee09a6f8f8889a4fb4280bb429569"
+md5_original = "f21551f76b8067109ff80ea24f70f6b4"
+
+[[evidence]]
+path = "geometry/gate7/g7_frustration.md"
+md5_published = "ca0500c0e2e6816416af41603697c24f"
+md5_original = "3382d54ea0ea194a1c70d6b688cbed45"
+
+[[evidence]]
+path = "geometry/gate7/g7_local_stars.md"
+md5_published = "926762549f168dda10c306609f67e182"
+md5_original = "d58cd33252b9cbdcc9b8f1d0b9ae5875"
+
+[[evidence]]
+path = "geometry/gate7/g7_prime_edge_complex.md"
+md5_published = "cf05ffbef42575cd9cbe62adae707cc7"
+md5_original = "66d160612959bd67366afaa26a5bd920"
+
+[[evidence]]
+path = "geometry/gate8/g8_cc_square.md"
+md5_published = "1595df8035d4b65d270ff0bd848aeea3"
+md5_original = "63ee7b70abd0ade88676d7ea6ccf583d"
+
+[[evidence]]
+path = "geometry/gate9/BRIEF.md"
+md5_published = "54455f51bd1bacde65bd862f5ea4166c"
+md5_original = "281a73186c04ed443c855ed67bee512e"
+
+[[evidence]]
+path = "geometry/gate9/g9_automorphic.md"
+md5_published = "c9633b0ca31d42424ae237ae1a152dc0"
+md5_original = "05ce88b246b31d376479b88902f70412"
+
+[[evidence]]
+path = "geometry/gate9/g9_charone.md"
+md5_published = "8351fa511c9f5607b312d955775ec3ee"
+md5_original = "556914100acf97c903f4f80f028a48a1"
+
+[[evidence]]
+path = "geometry/gate9/g9_foliated.md"
+md5_published = "19b02727f4a47ac2e1d88162258b05ca"
+md5_original = "3f01d2c5590dfd81634939be39caacf4"

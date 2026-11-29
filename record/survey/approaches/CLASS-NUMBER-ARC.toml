@@ -1,0 +1,570 @@
+id = "CLASS-NUMBER-ARC"
+title = """The class-number arc: The Boundaries of Class, from class number one to 3500"""
+family = "adjacent"
+question = """From Tao's tenth-discriminant challenge: can the class number one theorem for imaginary quadratic fields be proved in the Lean kernel without Heegner's method, and how far can kernel-checked or certified class-number bounds be pushed, from h = 1 and h ≤ 2 through two-sided bounds for every field to the classification of h ≤ 3500?"""
+status = "ADJACENT-RESULT"
+kt = ["KT78"]
+obstructions = []
+lean = []
+external = ["doi:10.5281/zenodo.23550258", "doi:10.5281/zenodo.23550992", "doi:10.5281/zenodo.23563656", "doi:10.5281/zenodo.23578359", "doi:10.5281/zenodo.23665245", "doi:10.5281/zenodo.23690870", "doi:10.5281/zenodo.23924566", "doi:10.5281/zenodo.23932214"]
+related = ["DHZ-1", "LAMBDA-CHI"]
+dates = { opened = 2026-10-21, closed = 2026-11-05 }
+verdict = { text = """Adjacent results, not progress on RH: the class number one problem is about the real zeros of L(s, χ_D) (Siegel zeros), not about the zeros of ζ. The work is published as The Boundaries of Class (formerly tenth-discriminant), six entries: two kernel-checked Heegner-free proofs of the class number one theorem, the kernel-checked list for class number at most two, a certified but not kernel-checked comparison of tenth-discriminant bounds with the cutoff |D| < 548, kernel-checked two-sided bounds for every field, and the classification of h ≤ 3500 under Kimura's explicit real-zero bound, not kernel-checked as a whole.""", source = "doi:10.5281/zenodo.23932214 title" }
+
+[[established]]
+text = """Class number one, first route: for squarefree m ≥ 1, ℚ(√−m) has class number one iff m ∈ {1, 2, 3, 7, 11, 19, 43, 67, 163}, without Heegner, Baker, Stark or Gross–Zagier input: OpenAI's Dirichlet 7/8 and the Chowla–Selberg formula give d ≤ 652, and kernel-checked split-prime witnesses settle the rest."""
+label = "CERTIFIED"
+scope = """kernel-checked on Mathlib's definitions, axioms standard 3; bb's independent two-kernel Comparator replay (nanoda and Lean's kernel) PASS (same Comparator and lean4export binaries and shared dependency .oleans, whose tree bb verified; nanoda is bb's own build; same machine; local, not sandboxed; run on the verified tree; the public tree is equal modulo comments), with two new tampers rejected; the trust chain includes OpenAI's 7/8 Lean proof at adc7f124 (its manuscript unrefereed) and Mathlib; a known theorem (Heegner, Baker, Stark) by a route worked out in the comments of Tao's post; AI review, not an operator read-back"""
+source = "cn1/REVIEW_KT5.md Verdict"
+
+[[established]]
+text = """Class number one, determinant route: the same Lean statement with no L-function, zeta function or zero-free theorem in its closure (Green's derivative determinant made nonzero by van Dijk's finite-field argument, following the companion note (twinheterodox/tenth-discriminant, companions/elementary, commit 64694aae), built on contributions of Silberman, Pratt, Green and van Dijk)."""
+label = "CERTIFIED"
+scope = """a known theorem (Heegner, Baker, Stark), formalised by a second route with no L-function, zeta or zero-free constant in its closure; kernel-checked; bb's two-kernel replay of the run of record PASS (local, unsandboxed, same toolchain, nanoda the independent kernel; shared dependency .oleans re-checked through Comparator's export), five bb-authored controls failing as required; the argument is the companion note's, credited"""
+source = "elem/REVIEW_ELEM_KT6_REPLAY.md title"
+
+[[established]]
+text = """Class number at most two: exactly 27 imaginary quadratic fields have h ≤ 2, and exactly eighteen have h = 2 (LemmaLab's class-sum extension of the first route, comment 698478)."""
+label = "CERTIFIED"
+scope = """a known theorem (made effective by Baker and Stark in 1971; the list of eighteen completed by Montgomery-Weinberger 1974 and Stark 1975), formalised by a new route; kernel-checked; bb's two-kernel replay PASS (local, unsandboxed, same toolchain, nanoda the independent kernel; shared dependency .oleans re-checked through Comparator's export; OAI .oleans from an unversioned local path; patch content scanned, not reviewed semantically); the general Chowla–Selberg constant and remainder reviewed separately (REVIEW_HCN_CEN); the trust chain includes OpenAI's 7/8 Lean proof (manuscript unrefereed)"""
+source = "hcn/REVIEW_HCN_KT5_REPLAY.md title"
+
+[[established]]
+text = """Tenth-discriminant bounds compared: every extraction posted in the challenge thread by 25 October 2026 put on one scale (the zero-free abscissa a method is worth); the light determinant bound q < 570 of twinheterodox/tenth-discriminant v6.1 (artefacts at 44c7d6fc) rebuilt row by row at Q0 (three implementations agree); and the analytic cutoff h(ℚ(√D)) = 1 ⇒ |D| < 565 (v1.3.0), improved to |D| < 548 in v1.4.0 with modern explicit Chebyshev bounds."""
+label = "CERTIFIED"
+scope = """NOT a Lean proof and NOT kernel-checked: certified in Arb interval arithmetic and reproduced per band by a separately written AI implementation in high-precision floating point; the v1.3.0 certificates used a Mertens-constant ball excluding the true E by 1.77·10⁻¹⁸ (bb: conclusions unaffected in substance; fix routed to the v1.4.0 code), and the corrected re-run is not on record in these documents; the v1.4.0 prime bounds (BKLNW, Büthe) read at source, transcribed twice by two AI sessions (no human check) and tested against exact prime sums to 10⁹ (most rows lie above 10⁹, where only the double transcription protects; the test found two misprints in Büthe (1.6) and BKLNW Table 13, reported in the paper); above 652 it uses the first entry's kernel-checked d ≤ 652 (the DOI records)"""
+source = "doi:10.5281/zenodo.23690870 title"
+
+[[established]]
+text = """Two-sided bounds for every imaginary quadratic field (28 Lean statements): with d = |disc K|, h ≥ (1/3)·√d/log d for d ≥ 2981 and h ≥ d^{7/16}/17 for d ≥ 1000 (OpenAI's 7/8 at real points only); Dirichlet's class number formula; h ≤ (1/π)·√d·(log d + 7/6) (d ≥ 5) and an explicit Pólya–Vinogradov bound (no zero-free region); the inverted bound, ten thresholds (e.g. h ≤ 1000 ⇒ d < 1.605·10⁹) and three point values (d ≥ 2⁴⁰ ⇒ h ≥ 17,450)."""
+label = "CERTIFIED"
+scope = """kernel-checked: Comparator with nanoda and Lean's kernel, Mathlib definitions, standard 3 axioms; bb's own fresh-build replay PASS, on the same machine, toolchain and binaries (the machine gap is not closed); OpenAI's 7/8 Lean proof is inside the checked closure, its manuscript unrefereed; the lower-bound deduction is Gronwall–Hecke's (Landau 1918), not new in kind; the mathematics is classical (Gronwall-Hecke-Landau, Dirichlet, Pólya-Vinogradov) and the class-sum route is LemmaLab's; priority not claimed"""
+source = "ehc1/REVIEW_EHC1_RELEASE5.md Verdict"
+
+[[established]]
+text = """Class number at most 3500 (KT78): assuming (K), the second part of Kimura's Theorem 1, exactly 50,299,869 imaginary quadratic fields have h ≤ 3500, and the largest |D| is 3,495,584,467 (h = 3477). It extends Jaswal's h ≤ 3000 by his method and reproduces Jaswal's and Kimura's lists exactly."""
+label = "CONDITIONAL"
+scope = """conditional on (K), Lean-checked, with two kernels, according to its author; our replay not run; NOT kernel-checked as a whole: range (1) by two independent programs (PARI as a second method); range (2) MJ16's minimum (CITED-READ, arXiv v1 as read); range (3) run by our sieve alone, evidenced by exact reproduction of Jaswal's N = 3000 counts and the N = 3500 cover check (bb CONFIRMED); range (4) by (K) and Hecke in interval arithmetic; AI reviews, not an operator read-back; credit to Jaswal, Kimura, Watkins and Mosunov–Jacobson; the DOI record adds that the same list follows without the sieve from the real case of OpenAI's 7/8, whose large-discriminant step is kernel-checked in entry 5"""
+source = "rec1/REVIEW_REC1_P35.md §Consequence for the paper"
+
+[[established]]
+text = """GEN-H Theorem A (lead, 2026-10-23), a paper-only independent derivation of LemmaLab's d^{3/8} bound: P(d) + (h − 1)·T(d) ≤ 0 (m squarefree, m ∉ {1, 3}); numerically (COMPUTED, not certified) h > d^{3/8}/12 for d ≥ 1000. Credit corrected: the bound is LemmaLab's in substance (comment 698484 of Tao's thread), prior and primary; the two-sided bounds' lower-bound route descends from LemmaLab's class-sum extension (comment 698478)."""
+label = "NOT-A-PROOF"
+scope = """the proof on paper, every ingredient but the final summation a kernel-checked HCN lemma; the numerical constant COMPUTED (mpmath), not certified (Corollary A2, which needs T(d) < 0); nothing in Lean when written; superseded by the kernel-checked h ≥ d^{7/16}/17 above; the credit correction and status are in the document's preamble"""
+source = "next_rounds/genh/THEOREM_A.md §Statement"
+
+[[established]]
+text = """O7 (the 547 probe): with octave rows (arms i–iii) no band below 548 certifies ([546, 548] is short by 1.9·10⁻⁴); a later exploratory arm with sub-octave rows passes [545, 548] and [546, 548] as a candidate and points to [540, 548]."""
+label = "NOT-A-PROOF"
+scope = """EXPLORATORY and not frozen; the sub-octave result is a candidate pending bb's review of the row constants, a freeze and S5; the arm (iv) clause rests on P547.md §Update and §1b; AI review, not an operator read-back"""
+source = "wed1/P547/P547.md §Verdict"
+
+[[established]]
+text = """KC-1: a planned kernel check of the cutoff q < 548 conditional on stated explicit prime bounds as named hypotheses. Its statement (F0) is frozen after the user's read-back, and the kernel-cost pilot on the binding band [548, 550] passes; the real cost is the new lemmas (Euler–Maclaurin, Stirling/Binet, π, log, a K-Bessel bound)."""
+label = "NOT-A-PROOF"
+scope = """a plan, a frozen statement and a cost pilot: nothing proved; costs COMPUTED or INFERRED"""
+source = "kc1/PILOT_K2.md Verdict"
+
+[[established]]
+text = """The artefact dualverse-ai-tenth_discriminant at 09420f9 claims h(−D) = 1 ⇒ D ≤ 331. The new content bb read holds (the exact-rank theorem is correct as stated; its hypotheses and the finite inputs reproduce to the integer), but the six margins were not reproduced and the inherited D ≤ 498 was not reviewed, so D ≤ 331 remains the artefact's claim. It is the same method class as ours (an h = 1 determinant argument), with a stronger claimed result (331 with no zero input, against our 548)."""
+label = "NOT-A-PROOF"
+scope = """bb's partial review: the artefact's code not run (no licence: cited, never reused); the margins not reproduced; AI review"""
+source = "chung331/REVIEW_331.md Verdict"
+
+[[established]]
+text = """The 199 programme's certified yardstick (G4): d_M is strictly increasing on (1/2, 1) with infimum 64π²e^{−2γ} = 199.12077, not attained, and σ*(q) is certified for all 137 fundamental q in [200, 652], each bracket at most 1.54·10⁻¹² wide."""
+label = "CERTIFIED"
+scope = """Arb; bb review PASS"""
+source = "q78/G/G_CLOSE.md §Results"
+
+[[established]]
+text = """The 199 programme (a uniform real-zero-free strip for odd primitive real characters, which through Chowla–Selberg would give h = 1 ⇒ d < about 200) is CLOSED as a written negative: the k = 2 continuation is DEGENERATE (the quadratic signal identity has no μ), no source gives the strip uniformly below 7/8 for odd conductors 200–652, and the hybrid scoping names no input."""
+label = "NOT-A-PROOF"
+scope = """a negative under stop rule SG1; every verdict passed bb's review (AI reviews, no human check); G1 within the scope 'OpenAI's architecture at k = 2', one proposition INFERRED"""
+source = "q78/G/G_CLOSE.md §Results"
+
+[[open_items]]
+text = """The kernel route to h ≤ 3500: no range statement has yet been kernel-checked at any size; the N = 10 example stops one unbuilt lemma short."""
+source = "rec1/REVIEW_KERNEL_ROUTE.md §Delta (2026-11-05): C1–C3 applied"
+
+[[open_items]]
+text = """O7's sub-octave candidate [540, 548]: tabled by the user (the survey row records q < 540 TABLED); if reopened it needs bb's review of the row constants, S5 and a release decision."""
+source = "review_1104/AUDIT.md §1"
+
+[[open_items]]
+text = """KC-1 (split into KC-1a and KC-1b): the new-lemma work and the verifier's soundness proof."""
+source = "kc1/PLAN.md §4b. v1.3"
+
+[[open_items]]
+text = """What would reopen the 199 programme: a k = 2 signal design escaping both of G1's horns, a strong enough right-direction input, or a uniform sign result for L(σ₀, χ) that is not a corollary of a zero-free region."""
+source = "q78/G/G_CLOSE.md §What would reopen it"
+
+[[evidence]]
+path = "rec1/BRIEF_RANGE1.md"
+md5_published = "a395060929796be1f556ffbc0477478f"
+md5_original = "8e1dc746c7748a14cea49a92f2f4b4f9"
+
+[[evidence]]
+path = "rec1/KT_REC1_v1.md"
+md5_published = "5769d604238e145f932a1587ca96fb9a"
+md5_original = "d5dc287ba4e6db69c066b27dbcf46978"
+
+[[evidence]]
+path = "rec1/KT_REC1_v2.md"
+md5_published = "4d16b016a40c5f3373d4067e2e6cfc31"
+md5_original = "6eaae52f0c284c8c2da2e282d176eb3f"
+
+[[evidence]]
+path = "rec1/PLAN.md"
+md5_published = "bac5e9483b7f47105a6df2ff5f4cd8dd"
+md5_original = "bcb7a5959bf5e603c623df3455e2c69f"
+
+[[evidence]]
+path = "rec1/R2_HECKE.md"
+md5_published = "42cee8e907c0166aafa454bf60f73704"
+md5_original = "d2665af5c23424364bcfeb379df09eec"
+
+[[evidence]]
+path = "rec1/RANGE2_MJ16.md"
+md5_published = "25048c19fa54efbfc7af489bc3ba832c"
+md5_original = "25048c19fa54efbfc7af489bc3ba832c"
+
+[[evidence]]
+path = "rec1/STATEMENTS.md"
+md5_published = "cbe848ee15d38fa07049109fdfeb8485"
+md5_original = "bc392a3c8275174f7e9fa2eb40a75a15"
+
+[[evidence]]
+path = "elem/BRIEF_COMMON.md"
+md5_published = "ab44224573b1d732ac70d6512cd3acc0"
+md5_original = "27607afaf48cf61b1486577f2b40433b"
+
+[[evidence]]
+path = "hcn/BRIEF_COMMON.md"
+md5_published = "d9d0cc764d4f6a37d1ef224921c288ab"
+md5_original = "6d38895d150beedde26f904753916b1e"
+
+[[evidence]]
+path = "ehc1/ADIST_DESIGN.md"
+md5_published = "885e8833e5850f83bea3c289d437a4da"
+md5_original = "885e8833e5850f83bea3c289d437a4da"
+
+[[evidence]]
+path = "ehc1/COUNTED1_RESULT.md"
+md5_published = "3e29013d2266485c899307c683dcb64c"
+md5_original = "673dce2345886564043ce04aeca5a0b1"
+
+[[evidence]]
+path = "ehc1/KT_EHC1_v1.md"
+md5_published = "793dd2538bc88b358f3e2bfca45e6105"
+md5_original = "9f0b5f4b2d05b75ed5e2803f5256be08"
+
+[[evidence]]
+path = "ehc1/KT_EHC1_v2.md"
+md5_published = "f598e730f03ad6822d5c215fd8d2d276"
+md5_original = "9e96ec4872c07b192e9cc8b2ea986560"
+
+[[evidence]]
+path = "ehc1/LEAN_FACTS.md"
+md5_published = "ac61469b74dd08661df29f12616c40b3"
+md5_original = "6b496dd76f6558d86e1163ef6489e351"
+
+[[evidence]]
+path = "ehc1/README_draft.md"
+md5_published = "be946734f46cdad6812c3fb4f94cc4c5"
+md5_original = "be946734f46cdad6812c3fb4f94cc4c5"
+
+[[evidence]]
+path = "ehc1/SCOPE.md"
+md5_published = "653c0442838220ae277238a8605094e5"
+md5_original = "5a5b0cc23c000d4cc615e9f88a9c4b4b"
+
+[[evidence]]
+path = "ehc1/kt_rev3_blocks.md"
+md5_published = "c60d28d10a066e9e968f955152d2603d"
+md5_original = "6cff7dfa7605f0c3fdd32ab040a4a520"
+
+[[evidence]]
+path = "cmp1/DEEPER.md"
+md5_published = "293d2f15194d2b4d3fd9858f07badfee"
+md5_original = "16ea2282ed6a057d59c0a2eb031bf2bd"
+
+[[evidence]]
+path = "cmp1/PLAN.md"
+md5_published = "a53281796f598bb8532180ca3080ce7c"
+md5_original = "8292d9da1b7d729c3359939727cffe35"
+
+[[evidence]]
+path = "cmp1/STEP0_INVENTORY.md"
+md5_published = "8beb7dcce1bb62755467dd8a029f31ca"
+md5_original = "7f43391e92753be0fd240c12441cd729"
+
+[[evidence]]
+path = "cmp2/PLAN.md"
+md5_published = "71d39efa7ff74244ffa3444f3d35c0cc"
+md5_original = "97c68f69c6e9af27f70b3fdf182d036b"
+
+[[evidence]]
+path = "cmp3/PLAN.md"
+md5_published = "92436892b1b30614ea08de4cd6eadf03"
+md5_original = "6398713f2fa08ab1de21048c31c8855b"
+
+[[evidence]]
+path = "cmp3/progress.md"
+md5_published = "4b74dc27c09a1d5932cb229aa436a4c1"
+md5_original = "fcdc534bda552c23900bb8b68379c872"
+
+[[evidence]]
+path = "kc1/INVENTORY.md"
+md5_published = "24c42ed9df5fa2a2d4bf8b3bcfd0a3ab"
+md5_original = "69fd2394cd107364ae2138a14d825354"
+
+[[evidence]]
+path = "kc1/PILOT_K2.md"
+md5_published = "95ce28b57fb33356ff8ea44d2da3a322"
+md5_original = "027c7a6d500e38a1bcfeed5dd06f977f"
+
+[[evidence]]
+path = "kc1/PLAN.md"
+md5_published = "b0367bbe39f92348dda9721795ee2b48"
+md5_original = "a170380852a60627c39063b8a0a81134"
+
+[[evidence]]
+path = "chung331/BRIEF.md"
+md5_published = "a3febf57ed4fd6125b386f085960c097"
+md5_original = "6f29236ea838b1e82557fe67258b7ccc"
+
+[[evidence]]
+path = "q78/G/G_CLOSE.md"
+md5_published = "d2c617ca259907666dbf07a39fb21a3a"
+md5_original = "cd166668b55e2d80e670db3a5cdc00d6"
+
+[[evidence]]
+path = "q78/G/G_VARIATIONS.md"
+md5_published = "87e95be6d39630a3abe9614cc80a5819"
+md5_original = "32f21168b7a417d5812ea61bb1cf0ae6"
+
+[[evidence]]
+path = "q78/G/memos/BRIEF_G124.md"
+md5_published = "8218db37597f18a766d65b4cd5b7427c"
+md5_original = "2125a14ddba0dcc083a0bec985d862ce"
+
+[[evidence]]
+path = "q78/G/memos/G1_K2.md"
+md5_published = "e668bb1a6c910e8e73c07ea2fd4a29d0"
+md5_original = "474e06b7ae4ff6e911201f74b945b051"
+
+[[evidence]]
+path = "q78/G/memos/G2_LITMAP.md"
+md5_published = "955822d3c8f5f7416e96c8931cbd86e5"
+md5_original = "955822d3c8f5f7416e96c8931cbd86e5"
+
+[[evidence]]
+path = "q78/G/memos/G3_HYBRID.md"
+md5_published = "7285be3d1d8cfbe3d16d6bc34849d43c"
+md5_original = "499c9409d69772d4c81286c9ffb306de"
+
+[[evidence]]
+path = "q78/G/memos/G4_CURVE.md"
+md5_published = "866ea0aae822b632f0a634eb6bf46c80"
+md5_original = "14ba0632c09bfb05c392cabc9eacd571"
+
+[[evidence]]
+path = "q78/G_PROGRAMME.md"
+md5_published = "5e0c30d5af664c31d6bdb87935185980"
+md5_original = "c7ef9297a1a7fbf2b809393fe3ff9306"
+
+[[evidence]]
+path = "wed1/P547/P547.md"
+md5_published = "c26872957a97b30a95218c6f8bcf4a3e"
+md5_original = "f577b5f07e635df434732e98376962bc"
+
+[[evidence]]
+path = "next_rounds/genh/THEOREM_A.md"
+md5_published = "e52236d237e5ce67275670a558bc65dd"
+md5_original = "85f914eb0b27c2668f4b5fabfc984661"
+
+[[evidence]]
+path = "review_1104/AUDIT.md"
+md5_published = "329dfe5e7a670e8f1df26deb95d3bb44"
+md5_original = "ebc2d5c092565560339090207e1b432f"
+
+[[reviews]]
+path = "rec1/REVIEW_KERNEL_ROUTE.md"
+md5_published = "d348fddb0ecbe0283cc377c13dbe61d5"
+md5_original = "ddfbd530c71833b1dc4127c81152b47b"
+
+[[reviews]]
+path = "rec1/REVIEW_KT_REC1_v1.md"
+md5_published = "70c479c19d22a821fb78fb7b50feced8"
+md5_original = "eedc6e86654b67c2ea7f9ba818541330"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_A2.md"
+md5_published = "3540ff5e0d66a57b26a396bf970242b5"
+md5_original = "bde08405cf596b0b7c78e229c27f3cd4"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_P35.md"
+md5_published = "b8c340f6bbc71994e60c8c0a84834c13"
+md5_original = "edf5dddfdda4469b63b9933d27af395e"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_PAPER.md"
+md5_published = "315d74e324f5d71ad00270c8d0edbc77"
+md5_original = "3656bc99bb6f3b32591b74d1cb0209e4"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_PAPER_DELTA.md"
+md5_published = "1c42fb2018d88560b7d9171782b8bf45"
+md5_original = "3e920b9374840f341640aa1e0719890d"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_PAPER_DELTA2.md"
+md5_published = "140cb9d888323e7643516c1726fa75b1"
+md5_original = "712baaf8000ce3424d3c662194d68daf"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_PAPER_DELTA3.md"
+md5_published = "9f7493cf6ce820c19758b4d50a1c04ca"
+md5_original = "9f7493cf6ce820c19758b4d50a1c04ca"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_PLAN.md"
+md5_published = "67753ed555160737465cfba8e8c8427e"
+md5_original = "480c9a2ba983e18facf036ade66d9fce"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_R1CHECK.md"
+md5_published = "774520084c777ff4d14072a6c24adbc3"
+md5_original = "a9d68aa7be585ba0be61c298683943ce"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_R2.md"
+md5_published = "81338b24c665cd7654b86dc8dc718bef"
+md5_original = "0899e96031804496be823ca55434d4dd"
+
+[[reviews]]
+path = "rec1/REVIEW_REC1_STATEMENTS.md"
+md5_published = "fb1f7259a385b1da462373c0d1911669"
+md5_original = "0a695a407265c5d77d108424c3153187"
+
+[[reviews]]
+path = "cn1/REVIEW_F135.md"
+md5_published = "9c37ce8ed75d4aae08a5a67eab600849"
+md5_original = "84dcce8c47f847152bb5f9decd743a53"
+
+[[reviews]]
+path = "cn1/REVIEW_KT5.md"
+md5_published = "992b9a5eb7b682a2251f5f4ceb3e0842"
+md5_original = "640271c84e400b821a41d4d135e969a0"
+
+[[reviews]]
+path = "cn1/REVIEW_PLAN_CN1.md"
+md5_published = "f3be26599fe6a29b90749229c195aed9"
+md5_original = "5ca6f24117890ad20b710a30a60d7ff2"
+
+[[reviews]]
+path = "cn1/REVIEW_REPO.md"
+md5_published = "43c2784ec42729f2cb3d2f651faa219c"
+md5_original = "9c8e19a8d5bc54c522ddf080c9a0e3e5"
+
+[[reviews]]
+path = "cn1/REVIEW_WA.md"
+md5_published = "a1532b31c0147f51ab84af364784defb"
+md5_original = "ad7ec24714f9ba84c78d3b491b24d8dd"
+
+[[reviews]]
+path = "cn1/REVIEW_WB.md"
+md5_published = "5c4a74e4b59f60fac28d006a8afdac4a"
+md5_original = "e920fc629cb03c45a04afebad43775d5"
+
+[[reviews]]
+path = "cn1/REVIEW_WC.md"
+md5_published = "913c45ad8f36030c80c9fdfe05912e6f"
+md5_original = "60018a733ffa9f19521f160d693a7c8d"
+
+[[reviews]]
+path = "cn1/REVIEW_WD.md"
+md5_published = "c08c60405be0d03a8cb145dc8b49723a"
+md5_original = "93905b84546f5f5c1286f129b20a6774"
+
+[[reviews]]
+path = "cn1/REVIEW_WE.md"
+md5_published = "0053f1a666346497bebb5fa96e4fea53"
+md5_original = "c5ce49f5ca7bf1baf733777bd1708a8a"
+
+[[reviews]]
+path = "elem/REVIEW_ELEM_KT6_E0.md"
+md5_published = "d23886da98ef3a636447c80d709c3fb2"
+md5_original = "83a80800f25dc6cb19ef50f5a70ed212"
+
+[[reviews]]
+path = "elem/REVIEW_ELEM_KT6_E3B_FINAL.md"
+md5_published = "91d56dc24a3b07b3a2db2d738c1e5805"
+md5_original = "15e962fe9e75898d00e7184d546c875a"
+
+[[reviews]]
+path = "elem/REVIEW_ELEM_KT6_REPLAY.md"
+md5_published = "e3008e83b017e7133aff4874a9a8421b"
+md5_original = "1908a87e0e49e1e5834a391f70a3babb"
+
+[[reviews]]
+path = "elem/REVIEW_ELEM_KT6_W2.md"
+md5_published = "6ad1304a00337c186459f0629e324513"
+md5_original = "e36b766fa592b77cbf72eaafd93d730d"
+
+[[reviews]]
+path = "elem/REVIEW_PR1_DETERMINANT.md"
+md5_published = "385b0f2063c21aed04e22b9ac9d9056f"
+md5_original = "3bd8f5f34a5e04636ea8ea553c43f79d"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_CEN.md"
+md5_published = "dd9ab212d123806d6596a7f3ec2ee8d5"
+md5_original = "3ad64678d76517db27c0d143534c3d59"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_F.md"
+md5_published = "03945b96fc45a5dafb923ed34b97a7bf"
+md5_original = "11166111a3824eaa15dbe3ea2abf87e4"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_H0.md"
+md5_published = "d896bc5dfbabc7e4543e130dbc0d4c66"
+md5_original = "9c4d0772852b2eca954f1d3e3dd92e83"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_KT5_REPLAY.md"
+md5_published = "fd4e2deb58ecb982a45e9cbfc383899f"
+md5_original = "e71528592da033293609ed0ad714257b"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_PAPER.md"
+md5_published = "190108b4bafbf99edb510b8d88c919dc"
+md5_original = "2244098eef0a735585050de2d7ccf3bb"
+
+[[reviews]]
+path = "hcn/REVIEW_HCN_STAGING.md"
+md5_published = "379e9c085cd83be5ad77509c17050337"
+md5_original = "901b82ae225cbc6d347710ba63260fa1"
+
+[[reviews]]
+path = "ehc1/REVIEW_EHC1_COUNTED1_REPLAY.md"
+md5_published = "b7013b92cec4b1b317912355082ec11c"
+md5_original = "c2b08fd5e4ab1867bad6bb6dc310ed89"
+
+[[reviews]]
+path = "ehc1/REVIEW_EHC1_PAPER.md"
+md5_published = "4bda8304c8c5d26305b7a9cc97ce2a74"
+md5_original = "90593934fc7101e03ade24b5abac8486"
+
+[[reviews]]
+path = "ehc1/REVIEW_EHC1_PHASE1.md"
+md5_published = "1e5b1594c4c828145ac5f191d1772515"
+md5_original = "24e7c8638becb29374ba681ebf61cf05"
+
+[[reviews]]
+path = "ehc1/REVIEW_EHC1_RELEASE5.md"
+md5_published = "c6b3ffefb3fe04db2d2bc861e995d59d"
+md5_original = "01b7d7406ccbc1fa1405564ae4665a8c"
+
+[[reviews]]
+path = "ehc1/REVIEW_EHC1_V2.md"
+md5_published = "853e2bed2933972d481bca63394023d0"
+md5_original = "c8fb3cdee28e64a5d29b7e33830089f9"
+
+[[reviews]]
+path = "ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.0.md"
+md5_published = "21ec7a1b4efe7fad172185678dd11e44"
+md5_original = "f70db68a212647ed8cd50db0b73b12bc"
+
+[[reviews]]
+path = "ehc1/REVIEW_PUBLIC_RECORD_BOC_v2.0.1.md"
+md5_published = "f78f27d8f3b267ca1ee7bc788482f11b"
+md5_original = "d128084d8f3bc1570bdf9c30856867ca"
+
+[[reviews]]
+path = "cmp1/REVIEW_CMP1_DEEPER.md"
+md5_published = "2d4107038137c940db9f21cf0a5729cd"
+md5_original = "7a0417afcdd1024b3ec1127071df40d7"
+
+[[reviews]]
+path = "cmp1/REVIEW_CMP1_GRH.md"
+md5_published = "76a4c2e67fe1efa829f533666ca0161e"
+md5_original = "745594c4fcd0c234160ba43431e86aaf"
+
+[[reviews]]
+path = "cmp1/REVIEW_CMP1_PLAN.md"
+md5_published = "fb477f149893d2c00c8c720ee03c4e60"
+md5_original = "c8bcc87e930483047cc4b94c33799fd5"
+
+[[reviews]]
+path = "cmp1/REVIEW_CMP1_RCS.md"
+md5_published = "a1de781eb5dcc4078bff1be6de34582c"
+md5_original = "eebfc197838bb2762b7c449aceb36310"
+
+[[reviews]]
+path = "cmp1/REVIEW_CMP1_STEP0.md"
+md5_published = "02f88a58f62e0892a2e009a3ab08a7fd"
+md5_original = "20563c589736265e1d1be915a4d091b2"
+
+[[reviews]]
+path = "cmp2/REVIEW_CMP2_PLAN.md"
+md5_published = "74940799142efd840fa349181e2ef63c"
+md5_original = "5ca7bf102cdb2a39248da9c45c7c15db"
+
+[[reviews]]
+path = "cmp2/REVIEW_CMP2_R0_LOG.md"
+md5_published = "1f83bb6a5a134d798e73db088f65b063"
+md5_original = "bbf111f2de7fa317e21e63b7b62285d0"
+
+[[reviews]]
+path = "cmp2/REVIEW_CMP2_X1_DESIGN.md"
+md5_published = "f36b81a0eac2766c0d64f0d74698a149"
+md5_original = "744c95ce398318142942942ad8ec9b2b"
+
+[[reviews]]
+path = "cmp3/REVIEW_CMP3_PLAN.md"
+md5_published = "328e0f5e32f534e951ed2852c983c09d"
+md5_original = "cc60573d563601658410843ff0c6fdb2"
+
+[[reviews]]
+path = "kc1/REVIEW_KC1_PLAN_F0.md"
+md5_published = "ea09b2e80f076fbea296fae8587946ed"
+md5_original = "4c8f74975336d8b1d6c3468f8219e30a"
+
+[[reviews]]
+path = "chung331/REVIEW_331.md"
+md5_published = "e805a253eadfaad6b5c8b685163bf20e"
+md5_original = "21771d7c46b88179251046dd5558b484"
+
+[[reviews]]
+path = "q78/G/REVIEW_G_VARIATIONS.md"
+md5_published = "9dc63c4f6ed17a8419f7eef3c39fcb61"
+md5_original = "9cddcc1a02494df90b57fc81b61717ae"
+
+[[reviews]]
+path = "q78/G/memos/REVIEW_G1.md"
+md5_published = "7025449008b975c1a2d5ffcaae209462"
+md5_original = "7025449008b975c1a2d5ffcaae209462"
+
+[[reviews]]
+path = "q78/G/memos/REVIEW_G2.md"
+md5_published = "8b29aeb7a919d872e37047b4e003f571"
+md5_original = "8b29aeb7a919d872e37047b4e003f571"
+
+[[reviews]]
+path = "q78/G/memos/REVIEW_G3.md"
+md5_published = "e32485f9d68117ed8c30009d3a59073c"
+md5_original = "e32485f9d68117ed8c30009d3a59073c"
+
+[[reviews]]
+path = "q78/G/memos/REVIEW_G4.md"
+md5_published = "1c638fac90dee104b75cc9dcc13b96a5"
+md5_original = "1c638fac90dee104b75cc9dcc13b96a5"
+
+[[reviews]]
+path = "q78/REVIEW_G_PROGRAMME.md"
+md5_published = "10feb92dd378f212624ad7b5a6433d49"
+md5_original = "f2ca79cc33538fb6f816b795044c8fb5"

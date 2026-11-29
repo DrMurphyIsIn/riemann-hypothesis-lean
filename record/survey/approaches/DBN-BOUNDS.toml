@@ -1,0 +1,161 @@
+id = "DBN-BOUNDS"
+title = """de Bruijn–Newman bounds: the Polymath15 criterion at kernel heights, the kernel-checked range, and the Ingham direction"""
+family = "adjacent"
+question = """Can the Polymath15 criterion, at kernel-feasible heights, certify a de Bruijn–Newman bound Λ below the 9/32 already held (Gate A: Λ ≤ 0.27 at X/2 ≤ 1e5)? And, in the contrarian's synthesis of 2026-10-29, how do the half-plane, spectral-strip, heat-time and comb faces of one parameter α = θ − ½ stand in the kernel? And what did the synthesis's DH negative control and per-conductor phase-lock certificates establish?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+external = ["doi:10.5281/zenodo.23269135", "doi:10.5281/zenodo.23287833"]
+related = ["LAMBDA-CHI", "RK2-FLOORS", "CE-1"]
+dates = { opened = 2026-10-07, closed = 2026-10-31 }
+verdict = { text = """Adjacent results, not progress on RH. Gate A was NO-GO: in a floating-point search (nothing Arb-rigorous), at every kernel-feasible height the Polymath15 criterion certified no Λ below the 9/32 already held, and the binding hypothesis is the canopy, not the zero-free strip or the barrier. The kernel-checked range is 0 ≤ Λ ≤ 0.2811857 (entries 4–5; Liu's bound as qualified there); Λ = 0 is RH and is open. The Ingham direction is in the kernel, with no new mathematics (entries 7–9).""", source = "A/lambda_curve.md §Verdict" }
+
+[[established]]
+text = """At every kernel-feasible height of the brief the Polymath15 criterion cannot certify any Λ below 9/32; for X/2 ≤ 1e5 it cannot certify any Λ below de Bruijn's 1/2, the best point being Λ = 0.5099 at X/2 = 1e5 (0.4287 at X/2 = 6.4e5). With the canopy proved the Polymath15 way, Λ = 0.27 needs a barrier at X/2 ≈ 3.7e8 (interpolated in 1/log X), about 600 times beyond the 6.4e5 ladder."""
+label = "NOT-A-PROOF"
+scope = """numerical (floating), IEEE double plus mpmath, nothing Arb-rigorous: computed, not certified; the N → ∞ tail relies on numerical monotonicity; the barrier's t-direction is sampled, not bounded; the bisection assumes monotonicity in t0; the y0 grid is coarse at large heights; a scoper memo, not reviewed"""
+source = "A/lambda_curve.md §The table"
+
+[[established]]
+text = """Λ_min(X) ≈ 5.06/log(X/4π) − 0.012 on five points, and the reason X must be large: a bound on the canopy that cannot see the phase forces t0 ≳ c/log X; consistent with this, the zero-error column shows that a perfect H_t evaluator gains less than 0.002."""
+label = "NOT-A-PROOF"
+scope = """a heuristic fit; the mechanism is Polymath15 §10's heuristic, as the memo reads it"""
+source = "A/lambda_curve.md §Heuristic fit, and why X must be large"
+
+[[established]]
+text = """Λ ≤ 9/32: every zero of H_t is real for every t ≥ 9/32, by composing OpenAI's kernel-checked quasi-Riemann hypothesis (ζ(s) ≠ 0 for Re s > 7/8) with de Bruijn's 1950 heat-flow theorem as formalised on the Arda dbn island, in one Lean environment at OpenAI's Mathlib pin."""
+label = "CERTIFIED"
+scope = """kernel-checked (propext, Classical.choice, Quot.sound only), re-checked by nanoda through Comparator against a Mathlib-only challenge with a tampered challenge rejected, and judged in CI (the DOI record); trust chain: OpenAI's Lean proof at adc7f124 (its manuscript unrefereed), Mathlib's definitions, the dbn island; weaker than the numerical bounds 0.22 (Polymath15) and 0.2 (Platt–Trudgian); not yet refereed"""
+source = "doi:10.5281/zenodo.23269135 title"
+
+[[established]]
+text = """Newman's conjecture Λ ≥ 0 (Rodgers–Tao's theorem), along Dobner's 2020 proof: for every t < 0, H_t has a zero off the real axis (dbn_newman)."""
+label = "CERTIFIED"
+scope = """a known theorem, formalised; kernel-checked (propext, Classical.choice, Quot.sound only), read back by an independent operator, granted and judged by Comparator with nanoda against the registered statement (the DOI record); not yet refereed. With Λ ≤ 9/32 the kernel-checked range is 0 ≤ Λ ≤ 9/32, and Λ = 0 is not proved"""
+source = "doi:10.5281/zenodo.23287833 title"
+
+[[established]]
+text = """Λ ≤ 0.2811857, from Liu's half-plane Re s > 0.874957."""
+label = "CERTIFIED"
+scope = """kernel-checked, on main since #698: human operator read-back; Comparator with nanoda (run 38179118143); Liu's manuscript not refereed; that 0.874957 is the optimum of OpenAI's method at κ = ¾ is the explorer's analysis, not certified (synthesis §4); the synthesis itself did not re-run the check"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §1"
+
+[[established]]
+text = """One parameter α = θ − ½, three faces: a zero-free half-plane Re s > ½ + α gives the spectral strip |Im z| ≤ 2α for the zeros of H₀ and, by the heat flow, Λ ≤ 2α²; the comb face ψ(x) = x + O_ε(x^{½+α+ε}) is the one face not in the kernel when the synthesis was written. α = 3/8 is OpenAI's 7/8 and α = 15/32 is Cureton–Thorner at ℚ; RH is α = 0 on every face."""
+label = "NOT-A-PROOF"
+scope = """a synthesis (contrarian session, AI); the half-plane-to-strip and heat-flow steps are island theorems (KERNEL, READ); the comb face is CLASSICAL (Landau/Ingham); the Dyson reading is HEURISTIC"""
+source = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md §1"
+
+[[established]]
+text = """Ingham's direction, in the kernel: for ½ ≤ a < 1, if ζ(s) ≠ 0 whenever a < Re s, then for every ε > 0 there is C with |ψ(x) − x| ≤ C·x^{a+ε} for every x ≥ 2 (Ingham.ingham, on Mathlib's Chebyshev.psi and riemannZeta)."""
+label = "CERTIFIED"
+scope = """the classical Ingham direction, no new mathematics (bb); kernel-checked on Mathlib plus the Arda bricks and MellinFace, standard 3 axioms, bb's closure walk agreeing; tampers T1 (exponent 15/16) and T2 (∃C ∀ε) rejected; AI review, not an operator read-back"""
+source = "contrarian/synthesis_1029/bb/REVIEW_INGHAM.md Verdict"
+
+[[established]]
+text = """The instance at 31/32, CT-free conditional form (BbIng.psi_sub_le_thirtyone_div_thirtytwo): if ζ(s) ≠ 0 whenever 31/32 < Re s and s ≠ 1, then for every ε > 0 there is C with |ψ(x) − x| ≤ C·x^{31/32+ε} for x ≥ 2; no Cureton–Thorner or OpenAI code in the closure."""
+label = "CERTIFIED"
+scope = """replayed by bb: six checkers (the --paranoid set plus Lean's default kernel), the must-reject control rejected 6 of 6 in the valid run; no Comparator statement compare in that run (statement identity by bb's in-environment Expr.eqv checks); AI review, not an operator read-back"""
+source = "contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md title"
+
+[[established]]
+text = """Given Cureton–Thorner's main at 09afbb4 (six-kernel Comparator acceptance relayed; proof not replayed by the auditor): |ψ(x) − x| ≤ C·x^{31/32+ε} for x ≥ 2, with no openai/math module in the closure (static import-graph check)."""
+label = "CONDITIONAL"
+scope = """conditional on CT's main at 09afbb4, whose kernel acceptance is known only from relayed verdicts: Comparator --paranoid, six kernels, bwrap as uid 0 with all capabilities dropped, verdicts RELAYED (bb checked the relayed fields, not the logs); tamper 15/16 rejected; the CT@ℚ reduction to Mathlib's riemannZeta audited by bb, the proof of main not replayed (REVIEW_CTQ); 69 of CT's 3,867 files are adapted from openai/math code: independent as a formal witness, not as a method"""
+source = "pub_lambda_chi/REVIEW_CT_RERUNS.md §6"
+
+[[established]]
+text = """The Mellin face: for Re s > 1, ∫₁^∞ (ψ(x) − x)x^{−s−1}dx = −ζ′(s)/(sζ(s)) − 1/(s−1), which continues holomorphically to Re s > θ, for θ ≥ 0, exactly when ζ has no zeros there; kernel-checked in conditional form at 31/32 (MellinFace.lean, Mathlib only)."""
+label = "EQUIVALENCE"
+scope = """equivalent to the half-plane hypothesis through one identity (PROVED, standard); it does not give the ψ error exponent, so it is not comb temperedness (bb's scope note; the 'closes the triangle' wording was then withdrawn); replayed by bb, standard 3 axioms"""
+source = "contrarian/synthesis_1029/bb/REVIEW_P5_P3_SCOPE.md §2"
+
+[[established]]
+text = """The Davenport–Heilbronn negative control at proof level: DH's log-derivative coefficients leak at composite frequencies (18 of the 34 non-prime-power composites n ≤ 60), and the positivity Λ(n) + b(n) ≥ 0 that the Landau–Siegel prime-bias lemma consumes fails for DH (e.g. at n = 14); DHControl.lean kernel-checks sample values (b(6), b(14), Λ(14) + b(14) < 0); the 18-of-34 count is bb's exact recomputation in ℚ(κ)."""
+label = "CALIBRATION"
+scope = """the DH fake only; bb's exact recomputation in ℚ(κ): PASS with 3 corrections (the negative list at 22 and 33, the (B) witness, a pair count); DHControl.lean kernel-checked, standard 3 axioms, its existence SHOULD closed later (REVIEW_INGHAM); the 11/12 Step 3 row is not verified by bb (an outline READ only), and the LS rows agree with bb's earlier read FROM MEMORY"""
+source = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md §3"
+
+[[established]]
+text = """Per-conductor phase-lock certificates from the explicit formula: for real primitive χ, σ > 1 and a real zero β ∈ (½, 1), the partner-zero inequality 1/(σ − β) + 1/(σ − 1 + β) ≤ R(σ) with exact R; by this exact route, for D = −163 and −571 no real zero lies in [0.500001, 1), and for D = −2787 it gives (1 − b)·log q = 2.105685."""
+label = "CERTIFIED"
+scope = """for the three named conductors only; the inequality PROVED (standard; the explicit formula CITED-READ, Kedlaya ch. 11); Arb run in the contrarian's session only; bb read phaselock_exact.py and reproduced every value in mpmath (a check, not a certificate); the truncated-route values match to 8 digits; the |D| ≤ 3000 sweep (1820/1820) is RELAYED, its file not in the bundle; per-conductor finite checks that do not count toward T-565 (U3)"""
+source = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md §5"
+
+[[established]]
+text = """The first six-checker run of the CT-free compositions was VACUOUS: the exporter wrote 0 bytes and all six checkers accepted the empty files, the negative control included. It was discarded and guards were added (an empty export aborts; a control acceptance invalidates the run); the valid run rejected the control 6 of 6."""
+label = "NOT-A-PROOF"
+scope = """process record"""
+source = "contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md title"
+
+[[open_items]]
+text = """A Polymath15-criterion bound below 9/32 needs the canopy at X ≈ 3.9e8 (interpolated) and beyond."""
+source = "A/lambda_curve.md §Heuristic fit, and why X must be large"
+
+[[open_items]]
+text = """Kernel verification of hypothesis (i) at 1e9 is rated infeasible."""
+source = "A/lambda_curve.md §Cost of hypothesis (i) at each X"
+
+[[open_items]]
+text = """A rigorous barrier needs a ∂_t bound or a finer t-grid."""
+source = "A/lambda_curve.md §Rigor and caveats"
+
+[[open_items]]
+text = """The comb face at α = 3/8: the 7/8 form of Ingham's bound is a hypothesis on this island (OpenAI's theorem lives at another pin)."""
+source = "contrarian/synthesis_1029/bb/REVIEW_INGHAM.md §Reading"
+
+[[open_items]]
+text = """P6: for t ≥ Λ the zeros of H_t are real; is their counting measure a Fourier quasicrystal, and if not, which axiom fails?"""
+source = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md §5"
+
+[[evidence]]
+path = "A/lambda_curve.md"
+md5_published = "973c6f64dadcbab16072fe79f125890b"
+md5_original = "0395ddeafc597a3f86131a513ca7c70b"
+
+[[evidence]]
+path = "contrarian/synthesis_1029/SYNTHESIS_QUASICRYSTAL_QRH_LS_2026-10-29.md"
+md5_published = "3ab72527b8355d101d71c6dce59b7e5d"
+md5_original = "882aeb34df2f0c046425056b9567d5d7"
+earlier_md5 = ["5376b1815d60cbeea289fd08a150d576"]
+
+[[evidence]]
+path = "geometry/ASSESSMENT_RH_2026-10-12.md"
+md5_published = "ca295732eee7e30f73cb22559690b8dc"
+md5_original = "0a7b8d93302dd2d2583a588d17543c60"
+
+[[evidence]]
+path = "synthesis/SYNTHESIS.md"
+md5_published = "5c65700e4d369a16d5ec7e4c177f7493"
+md5_original = "77d6840902dcc3704e5d958741334c4c"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_CTFREE_KERNELS.md"
+md5_published = "e677cb6b197f17020898ac7bb9940e38"
+md5_original = "e677cb6b197f17020898ac7bb9940e38"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_INGHAM.md"
+md5_published = "8a82e9068304b949c01343be4fff19c3"
+md5_original = "25fea5a65d874c5f56073ba967d4c9a4"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_P1P6_BUNDLE.md"
+md5_published = "ce2ec42274ee07ae63ea180d0860a090"
+md5_original = "c8f47e7d0356d16a57a97d99fb07f72b"
+
+[[reviews]]
+path = "contrarian/synthesis_1029/bb/REVIEW_P5_P3_SCOPE.md"
+md5_published = "f974e73a3a0db1a381c2e70ee47011db"
+md5_original = "febe055140a43d532ac43a2b431d4d62"
+
+[[reviews]]
+path = "pub_lambda_chi/REVIEW_CT_RERUNS.md"
+md5_published = "0f2fc837ae290470c279d98f761b7129"
+md5_original = "ba18ea2fdbcb8cf879d05bccdcbf4c64"
+
+[[reviews]]
+path = "papers/2610.00200/ctq/REVIEW_CTQ.md"
+md5_published = "b490920e1327f600374690353b6642ce"
+md5_original = "8479d27805e1499b2d2da21eeab60e8b"

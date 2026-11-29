@@ -1,0 +1,66 @@
+id = "BRIDGE"
+title = """BRIDGE: a construction past the obstruction (theta-square, Fesenko–Suzuki)"""
+family = "gate0"
+question = """Past the published obstruction map: is there a sign that comes from geometry, established without passing through Weil positivity, acting on derived intersection numbers of graph classes including Δ² (matching Λ(n)n^{−1/2} on the Δ-row and c_∞ at u = 1), passing G2–G5 and the fake zoo, and first reproducing Weil's C×C sign over F_q? Tracks: van der Geer–Schoof theta-square (B1) and Fesenko's two-dimensional adelic analysis with Suzuki's positivity (B2)."""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["SEARCH-2", "PAPER", "RR-SQUARE", "DHZ-1"]
+dates = { opened = 2026-10-14, closed = 2026-10-14 }
+verdict = { text = """Both tracks NO. The theta-square fails function-field calibration and is not an RR-square model; Fesenko's theorem is Landau's lemma with the sign assumed, and Suzuki proves the sign only from GRH plus simple zeros and a moment bound (a collapse modulo these hypotheses). Net requirement: a sign source must use something EP5 lacks, essentially one Euler product built into the geometry, not just a functional equation, nonnegative sections and exact Riemann–Roch.""", source = "bridge/gates/gate0.md §Net requirement added by BRIDGE" }
+
+[[established]]
+text = """B1, function-field calibration fails: rank-2 van der Geer–Schoof data give B ≡ 0, Sym^n gives C × P¹ (a world-independent Gram), and only pr₁_* O(nD) reproduces Weil, which is C × C itself and needs the second leg as a curve over the first leg's function field, impossible over ℚ (ℤ ⊗ ℤ = ℤ); against the RRSquare axioms as written it fails effectivity, exact rr, the rank-2 degree bound and the domain clause."""
+label = "NOT-A-PROOF"
+scope = """same-session AI work, unreviewed (PROVED/COMPUTED parts per the memo); the impossibility over ℚ is definitional/heuristic, not a theorem (paper v1.2 minor correction B3, bb)"""
+source = "bridge/gates/gate0.md §B1 theta-square: NO (bridge/B1/theta_square.md)"
+
+[[established]]
+text = """Δ² = c_∞ from Poisson self-duality is the functional-equation identity: DH gets −0.62115 and FK5 gets (2 − 2g) log q, so matching c_∞ carries no sign."""
+label = "NOT-A-PROOF"
+scope = """computed (20 digits per the assessment), same-session"""
+source = "bridge/gates/gate0.md §B1 theta-square: NO (bridge/B1/theta_square.md)"
+
+[[established]]
+text = """A new fake, EP5, the Epstein zeta function of x² + 5y² = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅): it has h⁰ ≥ 0 and exact Poisson Riemann–Roch but off-line zeros, among them 0.93766690670 + 29.98339523516i, confirmed at 30 digits by the lead and independently by session 23; so h⁰ ≥ 0 plus exact RR is not a sign source."""
+label = "CALIBRATION"
+scope = """computed at 30 digits (mpmath) by two sessions, not certified here; the gate's count '18 off-line zeros for t < 200' was later found incomplete (see the next entry); the gate's 'first zero' is superseded: lowest off-line zero 0.932969697485 + 15.668249531278i (obstruction/CLAIMS.md row V1.2-B1c)"""
+source = "bridge/gates/gate0.md §B1 theta-square: NO (bridge/B1/theta_square.md)"
+
+[[established]]
+text = """Corrected in paper v1.2: EP5 has 35 off-line zeros with 0.5001 < σ ≤ 1.2, 0 < t ≤ 200; the earlier figure of 18 was incomplete."""
+label = "CALIBRATION"
+scope = """31 with σ > 0.6 Arb-boxed (arb_fakes, on an unpushed branch) and 4 in (0.5001, 0.6] float only, reproduced by two sessions; bb CONFIRMED"""
+source = "obstruction/CLAIMS.md row V1.2-B1b"
+
+[[established]]
+text = """B2: Fesenko's theorem is Landau's lemma (sign-constancy of the boundary function H⁗ plus no real zeros is a sufficient condition for GRH for L(E, s)), so the sign is assumed; Suzuki proves the sign only from GRH plus simple zeros and a moment bound, a collapse; ζ never enters (ζ_X = n·ζ(s)ζ(s − 1)/L(H¹, s) puts ζ's zeros as zeros, not poles); the only route to ζ, FRS Prop 6.1, is an analytic insertion whose sign comes from the double pole at ½; function-field calibration fails (it accepts FK1, FK5 and DH3 and rejects 2 of 20 true curves)."""
+label = "NOT-A-PROOF"
+scope = """same-session AI work, unreviewed; a reading of Fesenko and Suzuki (Suzuki from the arXiv text) plus computations"""
+source = "bridge/gates/gate0.md §B2 Fesenko-Suzuki: NO (bridge/B2/fesenko.md)"
+
+[[open_items]]
+text = """A sign source that encodes one Euler product geometrically: over F_q, C × C passes because its sections come from a genuine second curve, which over ℚ needs a nontrivial ℤ ⊗ ℤ."""
+source = "bridge/gates/gate0.md §Net requirement added by BRIDGE"
+
+[[evidence]]
+path = "bridge/B1/theta_square.md"
+md5_published = "321cb14b9155e4607aa3c94dfa1aa1f9"
+md5_original = "ccf9210df68f017d4fe1fc5a79db5999"
+
+[[evidence]]
+path = "bridge/B2/fesenko.md"
+md5_published = "5a7a3b78d9260d058bb4c9cfab17cba7"
+md5_original = "5a7a3b78d9260d058bb4c9cfab17cba7"
+
+[[evidence]]
+path = "bridge/PLAN.md"
+md5_published = "eef25c783e6e8dfdfb0e260c48bc0702"
+md5_original = "a3ea5b3b257102883aa9a344167febad"
+
+[[evidence]]
+path = "bridge/gates/gate0.md"
+md5_published = "ddb4699dca130adf35b296a724cfe22a"
+md5_original = "ddb4699dca130adf35b296a724cfe22a"

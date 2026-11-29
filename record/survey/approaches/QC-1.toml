@@ -1,0 +1,67 @@
+id = "QC-1"
+title = """The toric smooth-number model"""
+family = "transfer"
+question = """Can a toric (smooth-number) quasicrystal model combine a Riemann–Roch / genus polytope with Lee–Yang positivity, and converge to ζ with something proved?"""
+status = "CLOSED-NO"
+kt = ["KT67"]
+obstructions = ["sign-source-Z"]
+lean = []
+reviews = []
+open_items = []
+dates = { opened = 2026-10-17, closed = 2026-10-18 }
+verdict = { text = """NO. No candidate passes KT-QC1 v2: no candidate states a conclusion for ζ with anything PROVED about M_x → ζ, and the stage-0 screen clause also fires.""", source = "qc1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """A Kurasov–Sarnak functional equation forces the polynomial's support into a divisor box, so the design's simplex of y-smooth n ≤ x admits no Kurasov–Sarnak pair for x, y ≥ 3."""
+label = "PROVED"
+scope = """elementary; bb's QL1 is an independent unrefereed derivation"""
+source = "qc1/gates/gate0.md §What the round established item 1"
+
+[[established]]
+text = """The Lee–Yang regime and the regime that resembles ζ are disjoint (Q3 Lemma 1)."""
+label = "PROVED"
+scope = """the three boundaries on record agree only up to a power of log t"""
+source = "qc1/gates/gate0.md §What the round established item 2"
+
+[[established]]
+text = """Q4 Lemma 3: the prime content of any Kurasov–Sarnak-pair model at height T is at most log log log T + O(1)."""
+label = "PROVED"
+scope = """Lemma 3 bounds only the prime content"""
+source = "qc1/gates/gate0.md §What the round established item 3"
+
+[[established]]
+text = """Every Kurasov–Sarnak-pair model misses ζ's fluctuations (against the log log T variance of S(T))."""
+label = "NOT-A-PROOF"
+scope = """bb's sketch; Selberg's variance is FROM MEMORY"""
+source = "qc1/gates/gate0.md §What the round established item 3"
+
+[[evidence]]
+path = "qc1/PLAN.md"
+md5_published = "972b054c8371b79e3102360288b41c4a"
+md5_original = "ca4d871a393efd6c0bf3741379592c01"
+
+[[evidence]]
+path = "qc1/Q1/screen.md"
+md5_published = "50686277c71932fedcd7c09cd7a56c30"
+md5_original = "a8472dede5452a409229111859b02a83"
+
+[[evidence]]
+path = "qc1/Q2/toric.md"
+md5_published = "e842f6c7b543e4f451cee3f3dd48aa20"
+md5_original = "607bf54f57d8b5a414ec5209f04af4be"
+
+[[evidence]]
+path = "qc1/Q3/theory.md"
+md5_published = "a9fcce70210cb7b7b0b148a09e977e30"
+md5_original = "7298591046bc38d8157fc000c203dea0"
+
+[[evidence]]
+path = "qc1/Q4/density_product.md"
+md5_published = "9643ac3752ed5a4306d5bf4e31010894"
+md5_original = "bc450feea603ea0195c7f6b11afa3d1a"
+
+[[evidence]]
+path = "qc1/gates/gate0.md"
+md5_published = "bab4926b1647ce6e91ce6bd3ca5d5751"
+md5_original = "1ec8ba30760dc125c57be97cb1a04030"
+earlier_md5 = ["babd3fd6"]

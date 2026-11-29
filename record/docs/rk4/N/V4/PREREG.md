@@ -1,0 +1,5 @@
+# V4(a2) PREREG (rk4-N, 2026-11-07; PLAN_II §5.1 72579e69; written before any run). conjecture1_proved = False.
+Question: does V2-B's admissible Andersson progression (target ½+η, η = ½−ε, plus 2n companions at the SAME η, heights T + A·k/n, k = ±1..±n, n = n_adm(A, ε, T) from N/V2/v2_admiss.py) give sup over 𝒟 of F ≤ 0? 𝒟 = all 4 P, δ ∈ {0.2,…,log 2}, a ∈ {0.75,…,1.5}, L ∈ [1.5δ, 1.2·L_hi], v on a grid; fixed M/V1/v1_float.py F, imported.
+Grid: T ∈ {3e12, 1e20, 1e100} × ε ∈ {ε_adm, 2ε_adm, 4ε_adm} (M/V1/out/kD.out) × A ∈ {0.1, 0.3}. COMPUTED float.
+Prediction (P = 0.75): NO. Some detector fires (sup F > 0) at every (T, ε), because equal-η companions in an equal-spaced progression do not track the two-bump phases and n_adm is small; then V4 is OPEN with (a1). FAIL of the prediction: sup F ≤ 0 at all 9 (T, ε) for some A, giving a joint barrier for 𝒟 ∪ (R2, ν/n ∈ (0, 2π)), COMPUTED.
+Control: with n = 0 (target only), F must fire at every (T, ε) (kD: ε ≥ ε_adm lies in the detection window); FAIL of the control voids the run.

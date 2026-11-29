@@ -1,0 +1,80 @@
+id = "RK-1"
+title = """Certified positivity of Weil's form R_K on whole window classes, K imaginary quadratic"""
+family = "rk"
+question = """Can Weil's Hermitian form R_K be certified positive on a WHOLE window class V_L = C_c^∞(−L, L) for an imaginary quadratic field K, with no zero data?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+dates = { opened = 2026-11-05, closed = 2026-11-06 }
+verdict = { text = """No gate: the round certified FIXED windows only (bb REVIEW_RK1: PASS, CONFIRMED). R_K ≥ 0 on every window V_L is GRH for ζ_K (Weil's criterion), and nothing here approaches it.""", source = "rk1/MEMO.md §7" }
+
+[[established]]
+text = """Theorem RK gives a computable sufficient condition for R_K ≥ c‖g‖² on the whole class V_L, with no zero data: Y1's chain (C1)–(C9) rebuilt for ζ_K."""
+label = "PROVED"
+scope = """imaginary quadratic K; fixed windows V_L"""
+source = "rk1/MEMO.md §2"
+
+[[established]]
+text = """R_K(g) ≥ c‖g‖² for every complex g ∈ C_c^∞(−L, L), certified for ℚ(i), ℚ(√−3), ℚ(√−5) and ℚ(√−23) at windows from L = 1.0 to 2.4 (2.25 for ℚ(√−3)); the L = 1.0 head floors are also kernel-checked."""
+label = "CERTIFIED"
+scope = """the tabled fields and windows only (ARB); the Lean theorems are conditional on named ARB/PROVED hypotheses; L > 1.75 entries are ζ_K windows, not ζ windows"""
+source = "rk1/MEMO.md §0"
+
+[[established]]
+text = """Every control behaved as registered: EP5 is refused at its certified crossing L* = 1.493945 while ζ_{ℚ(√−5)} passes with the same parameters; EP5 below its crossing passes; DH at 1.75 is refused."""
+label = "CALIBRATION"
+scope = """the method certifies windows; it does not detect the Euler product"""
+source = "rk1/MEMO.md §4"
+
+[[open_items]]
+text = """Kernel head floors at L ≥ 2 (the row-sum check is O(m³) in the kernel)."""
+source = "rk1/MEMO.md §8"
+
+[[open_items]]
+text = """A kernel Schur bound, and Ω_K and tail brackets in Lean."""
+source = "rk1/MEMO.md §8"
+
+[[open_items]]
+text = """The K-3 L = 2.4 cell, not run under the stretch rule."""
+source = "rk1/MEMO.md §8"
+
+[[evidence]]
+path = "rk1/MEMO.md"
+md5_published = "3a49725f2e27c7dc32a0950e6c4d0c5d"
+md5_original = "1a52a8168b668b5ac9c3083e148ecc36"
+
+[[evidence]]
+path = "rk1/PREREG.md"
+md5_published = "e73242d09d2952217c5e12daa82f4b1b"
+md5_original = "c475c3579f5bb94604bbf0d6db7708b8"
+
+[[evidence]]
+path = "rk1/PREREG_AMEND1.md"
+md5_published = "e020fad7c278032f70a59e2a1d5487df"
+md5_original = "033763631b24992bd84ce8c740c27f1f"
+
+[[evidence]]
+path = "rk1/PREREG_AMEND2.md"
+md5_published = "bfc2f9d4c0b07cb9195f899f7f28c591"
+md5_original = "8708230c1d0f5e3b75f25b1012efe453"
+
+[[evidence]]
+path = "rk1/PREREG_AMEND3.md"
+md5_published = "f6d2cca7fcd7e5a21458ad621abb8220"
+md5_original = "f6d2cca7fcd7e5a21458ad621abb8220"
+
+[[evidence]]
+path = "rk1/PREREG_LEAD.md"
+md5_published = "d00ca501bdaaed83497925632f5156d4"
+md5_original = "31ff233c5ed00d2bcc3d20717b5c833f"
+
+[[evidence]]
+path = "rk1/PREREG_LOG.md"
+md5_published = "0699c5cf7a98e930639466cc00f7104a"
+md5_original = "af0fdf2e889157de5faf4f9d10ac57ed"
+
+[[reviews]]
+path = "rk1/REVIEW_RK1.md"
+md5_published = "d25c1d666103663ad993e06b8fc84d95"
+md5_original = "cc014a4268a588b9d1ad884d30b7f31a"

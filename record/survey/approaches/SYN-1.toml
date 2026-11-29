@@ -1,0 +1,64 @@
+id = "SYN-1"
+title = """Synthesis of the walls"""
+family = "synthesis"
+question = """After WALL-1 to CE-1, what has the programme established, how do the walls group by family, and are they faces of one gap?"""
+status = "CLOSED-NO"
+kt = ["KT73"]
+obstructions = []
+lean = []
+related = ["CE-1", "PAR-1"]
+dates = { opened = 2026-10-19, closed = 2026-10-19 }
+verdict = { text = """SYN-1 is CLOSED on the user's decision after the auditor's review. RH is open. The synthesis states the positive record, the walls by family, a classification of twenty mechanisms (not exhaustive), and the hypothesis, labelled SYNTHESIS and unproved, that the walls are four faces of one gap. The 'one wall' is not in CORE's standing-obstruction list (the user's decision).""", source = "synthesis/SYN1_RECORD.md title" }
+
+[[established]]
+text = """The walls, by family, and a classification of twenty mechanisms."""
+label = "NOT-A-PROOF"
+scope = """a synthesis; not exhaustive"""
+source = "synthesis/SYNTHESIS.md §3"
+
+[[established]]
+text = """The hypothesis that the walls are four faces of one gap (precision, phase, sign source, direction)."""
+label = "NOT-A-PROOF"
+scope = """labelled SYNTHESIS, unproved; tested by PAR-1, which did not support the parity reading"""
+source = "synthesis/SYNTHESIS.md §4"
+
+[[established]]
+text = """KT-SYN: a combined kill test for future rounds (KT73)."""
+label = "NOT-A-PROOF"
+scope = """a test, adopted on the user's approval"""
+source = "synthesis/SYNTHESIS.md §5"
+
+[[open_items]]
+text = """What the synthesis does not establish."""
+source = "synthesis/SYNTHESIS.md §7"
+
+[[evidence]]
+path = "synthesis/ATLAS.md"
+md5_published = "13e2b7d3b3232a2a10a451da6b04882e"
+md5_original = "ef00b6525ed343bbf9ce48da563fd424"
+
+[[evidence]]
+path = "synthesis/SYN1_RECORD.md"
+md5_published = "f42d54eeb1449d3356cffdba605c94c4"
+md5_original = "d12d71ff1477106db20b2ef6b0f6d06d"
+
+[[evidence]]
+path = "synthesis/SYNTHESIS.md"
+md5_published = "5c65700e4d369a16d5ec7e4c177f7493"
+md5_original = "77d6840902dcc3704e5d958741334c4c"
+
+[[evidence]]
+path = "core/CORE.md"
+md5_published = "93f889a822ca5e781efdde94160a9848"
+md5_original = "066f9c3515661afeaa01fa21e4cff396"
+
+[[evidence]]
+path = "core/KT_INDEX.md"
+md5_published = "5dfea0fe493ccc4e4ba98ccc1eb891ac"
+md5_original = "a3a0b9801fcbe0714cc4fce174fd9f8e"
+earlier_md5 = ["9859ad51ebbdf6e4de1e83660fb9f566"]
+
+[[reviews]]
+path = "synthesis/REVIEW_SYN2_WITNESSES.md"
+md5_published = "ef36751fa158b765e541510d62d8fc84"
+md5_original = "a35bc2de7bf328e5e71f55eb6b2b944c"

@@ -1,0 +1,97 @@
+id = "Y1-LADDER"
+title = """The zero-free full-class Weil ladder: certified rungs to L = 1.75"""
+family = "adjacent"
+question = """Is there a zero-FREE rung of X1's ladder, full-class Weil positivity Q(g) ≥ c‖g‖² for every complex g ∈ C_c^∞(−L, L) from the prime and archimedean sides only, and how far does it reach towards Davenport–Heilbronn's window at L = 1.75?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = ["precision"]
+lean = []
+related = ["DQ-1", "WEIL-WINDOWS", "RK-1"]
+dates = { opened = 2026-11-01, closed = 2026-11-03 }
+verdict = { text = """An adjacent result, not progress on RH and not banking: POS(L) at a fixed L is a finite fragment (RH ⇔ POS(L) for every L), and nothing here is a step from L to L + δ, so KT-WW1's no-inductive-step verdict is untouched. The zero-free full-class rungs are CERTIFIED (Arb) to L = 1.495 and at L = 1.75, where the identical pipeline refuses Davenport–Heilbronn.""", source = "dq1/Y1/memo.md §7" }
+
+[[established]]
+text = """For every complex g ∈ C_c^∞(−L, L), Q(g) ≥ c(L)‖g‖² with no zero input: c = 3.9736e−30 at L = 1.0, 1.4208e−43 at 1.15, 5.8947e−78 at 1.4, 2.9648e−96 at 1.495 (and at 0.5, 0.555, 0.8, 17/16, 1.2, 1.3)."""
+label = "CERTIFIED"
+scope = """Arb trust class, same-session code; bb PASS (AI review, not an operator read-back); a same-code rerun of the 1.495 certificate from copies REPRODUCED (no independent evaluator for the full head); bb independently recomputed the scalars (mpmath) and read the code; inputs Λ(n) for log n ≤ 2L′, the digamma function and an Arb Schur bound on λ_max(P_L′); Zhu (13) for the tail and coupling; no zero, RH-to-height or zero count"""
+source = "dq1/REVIEW_Y1.md Verdict"
+
+[[established]]
+text = """The DH window: for every complex g ∈ C_c^∞(−1.75, 1.75), Q(g) ≥ 1.8266·10⁻¹⁶⁷‖g‖², from Λ(n), the digamma function and λ_max(P_1.81) only, while the identical pipeline refuses DH at its head (indefinite at −2.6897e−23 even and −7.7812e−21 odd)."""
+label = "CERTIFIED"
+scope = """Arb trust class: certified by Y1; bb reproduced the prep and post-product stages and spot-checked the head products, not a full re-run (CONFIRMED, an AI review, not an operator read-back; the fixes T1, T2, D1, P1 delta-checked PASS); the DH-twin refusal was code-read by bb, not re-run, and is a statement about the pipeline, not about Q; a user-approved run"""
+source = "dq1/REVIEW_Y1_L175.md Verdict"
+
+[[established]]
+text = """The chain C1–C9 is X1's band inequality with the low band read on the prime side: Q ≥ POLE + (β − η)‖g‖² + (1/2π)∫_{|t|<T♯}|ĝ|²(W₁ − β), with W = Ω − φ·comb − ψ²λ_max(P_L′)."""
+label = "PROVED"
+scope = """re-derived step by step by bb (AI review); the explicit formula read from the prime side; Zhu (13) cited"""
+source = "dq1/REVIEW_Y1.md §1"
+
+[[established]]
+text = """Lemma B: a form with a compactly supported symbol is PSD on PW_L only if the symbol is ≥ 0 a.e., so separately certified band splits fail even with every local margin positive (a coupled multi-band certificate remains open); and λ_max is twist-invariant, so better Schur weights gain at most about 1% (with the Ritz lower bound)."""
+label = "PROVED"
+scope = """re-derived by bb; the Lean name psd_compact_symbol_iff_nonneg states only the ⇒ direction (statements only, nothing built)"""
+source = "dq1/REVIEW_Y1.md §3"
+
+[[established]]
+text = """Calibration with identical parameters: ζ passes and the fake is refused at Gdiv (0.555) and H (1.15, H certified negative at −0.31011 zero-free); at class level V_192 at 1.75, ζ ≥ 7.9431e−101 and DH ≤ −2.2132e−23. This is the first full-class zero-free separation from a fake without Euler product on the team's record."""
+label = "CALIBRATION"
+scope = """the named fakes and windows only; it does not show that the Euler product is the cause, since DH and EP5 also differ from ζ in Γ-data and conductor; 'first' relative to the team's records and X1's literature list"""
+source = "dq1/Y1/memo.md §7"
+
+[[established]]
+text = """EP5 (1.495): ζ certified with the same parameters; the EP5 twin was not built, and EP5 is certified negative from W1's crossing 1.493945, so a sound pipeline must refuse it."""
+label = "CALIBRATION"
+scope = """the EP5 fake only; the refusal is inferred from W1's independent certified negativity (support monotonicity), not a run of the pipeline on an EP5 twin; bb: refusal is automatic for a sound certificate"""
+source = "dq1/REVIEW_Y1.md Verdict"
+
+[[established]]
+text = """The rung ladder's structure is reproduced (log₁₀ c(L) has slope 62 → 193 per unit L on [0.8, 1.495]); the limit is a cost wall (T_op(L′) and the split distance), not a verification height; and, in the memo's reading of the measured costs, the zeros never bought reach, the operator bound did."""
+label = "NOT-A-PROOF"
+scope = """a reading of the measured runs; costs MEASURED or COMPUTED"""
+source = "dq1/Y1/memo.md §7"
+
+[[established]]
+text = """Towards L = 1.86: DH is refused there by the identical pipeline, robustly (Rayleigh quotients −0.0551 even, −0.0942 odd); a Kaiser–Bessel tail defect found on the DH twin is a precision defect, not a soundness one, and the 1.75 certificate is unaffected."""
+label = "CALIBRATION"
+scope = """the DH twin only, CERTIFIED refusal; bb read the refusal outputs and re-ran nothing (proportionate); the ζ rung at 1.86 was not run"""
+source = "dq1/REVIEW_L186.md §(b) DH refused at 1.86"
+
+[[open_items]]
+text = """The full-class ζ rung at 1.86 (or the 1.81 fallback): it needs the block-column product split and Cholesky checkpointing; a full ζ run has an expected floor of about 2e−211 (COMPUTED)."""
+source = "dq1/Y1/L186/L186_memo.md §Review"
+
+[[open_items]]
+text = """Before any run with T♯ + T ≳ 9000: port the Kaiser–Bessel fix to Y1 and add an R-prec guard."""
+source = "dq1/Y1/L186/L186_memo.md §Review"
+
+[[evidence]]
+path = "dq1/Y1/L186/L186_memo.md"
+md5_published = "025a5027549fab322129f8ae82b4fd60"
+md5_original = "01014c6526434edd9316b9e6d084ef34"
+
+[[evidence]]
+path = "dq1/Y1/memo.md"
+md5_published = "3f90c9c69adbd72f13d0c63d5caec8a8"
+md5_original = "d31309bde72c3642062b863fb6a0e370"
+
+[[reviews]]
+path = "dq1/REVIEW_L186.md"
+md5_published = "84b9f868d24ef5f720f15c7e8829a9bb"
+md5_original = "29def0ed7af22393d3b7d97130f787c6"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1.md"
+md5_published = "1fe33bf3bead6c9bcd8bd85474142e48"
+md5_original = "5dcc2b16a554b6996fd0339eedd9fa85"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1_L175.md"
+md5_published = "884bb815026db97e142e30849f6d4cca"
+md5_original = "965a9b4cd4b965144a90ced5abf98b01"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1_L175_DELTA.md"
+md5_published = "69260ebaab1771eb16a4f06097b72a13"
+md5_original = "69260ebaab1771eb16a4f06097b72a13"

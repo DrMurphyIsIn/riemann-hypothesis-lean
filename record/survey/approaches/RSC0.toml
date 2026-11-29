@@ -1,0 +1,90 @@
+id = "RSC0"
+title = """A sharper Riemann–Siegel remainder constant, kernel-checked (RSC0, Arda PR #751)"""
+family = "adjacent"
+question = """The Riemann–Siegel C0 remainder constant, read from the kernel proofs: where does the proved bound (2·t^{−3/4} for t ≥ 10000, 13/5 at the seam t ≥ 509) lose its slack, how far do elementary edits lower it, and what does a sharper constant buy the zero-verification lanes?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["ZERO-LADDER", "CE-1"]
+dates = { opened = 2026-10-15, closed = 2026-10-16 }
+verdict = { text = """An adjacent engineering result for finite-height verification, not progress on RH: the remainder bound is lowered in the kernel to (3/5)·t^{−3/4} for t ≥ 4250 and to (21/25)·t^{−3/4} at the seam t ≥ 509, merged as Arda PR #751 (d612435cb). The contrarian's read-back is PASS with four non-blocking nits; at that read-back (2026-10-16) the two registry nodes were DRAFT, with no read-back block and no grant (their later status is not in rsc0's documents; am_ladder/REVIEW_bb records AND_rs_remainder_c0_sharp as PROVED in the MAP inventory).""", source = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md title" }
+
+[[established]]
+text = """RSInt.rs_remainder_C0′ and RSSeam.rs_remainder_C0_seam′: |2 Re(e^{iφ} rsRem t) − (−1)^{N+1}(t/2π)^{−1/4}Ψ(p)| ≤ (3/5)·t^{−3/4} for t ≥ 4250 (was 2, t ≥ 10000), and ≤ (21/25)·t^{−3/4} for t ≥ 509 (was 13/5), under 0 < p, cos 2πp ≠ 0 and |φ − θ_main(t)| ≤ 1/t; the Z-level forms rs_Z_C0′ and rs_Z_C0_seam′ discharge the phase hypothesis, and the old headline statements are re-derived from the new ones."""
+label = "CERTIFIED"
+scope = """kernel-checked: 71 new theorems, each with only propext, Classical.choice and Quot.sound, no sorry, no native_decide; built and guarded in CI (zeta-reflection-compiles); nanoda through Comparator v4.32.0 on a local, pending variant-B bridge (not recorded; variant B: shadowing coverage = RS closure only); registry nodes DRAFT, no grant, at the read-back; the node statements bound the contour-integral remainder rsRem on mirrored definitions, and the link to Hardy's Z (rs_Z_C0′) is not a registry node (read-back N3); the read-back is textual, arithmetic and CI-log only, with no kernel replay"""
+source = "rsc0/PLAN.md §12"
+
+[[established]]
+text = """Where the old constant came from: 90% of it is one lemma chain, inflated by the triangle inequality between two leading amplitude terms of opposite sign (factor 1.75), a log-Taylor cubic coefficient 2/3 for the true 1/3 (1.25), a weakened Gaussian (1.26) and rounding (1.08)."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED from the Lean text (mpmath numerics, untrusted, design only)"""
+source = "rsc0/PLAN.md §2"
+
+[[established]]
+text = """The floors: any bound of the shape |2 Re(e^{iφ} rsE1)| ≤ 2|rsE1| cannot go below 0.303·t^{−3/4}; only a phase-aware (Gabcke-type) bound goes lower, to 0.121·t^{−3/4} (|C1(0)| = 0.0306 in the a-form), where C1(p) := 2 Re(e^{−iπ/8}F(p)) agrees with Gabcke's −Ψ‴(p)/(96π²) to five digits at 18 points."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED; the phase-aware floor as corrected by bb (R1); Gabcke's formula FROM MEMORY"""
+source = "rsc0/PLAN.md §2.3"
+
+[[established]]
+text = """Tier 0 mechanics with the 3/5 constant, and the two hardest known pairs: at n = 87761 and n = 95248 the old 13/5 margin rejects the sample and the new 3/5 margin accepts it, with the sign of Z kernel-checked, which turns the Tier-1 payoff there from COMPUTED into kernel-checked."""
+label = "CERTIFIED"
+scope = """every predicate verdict decide +kernel; certificates from the hard-pairs measurement; the read-back is TEXTUAL + CI-LOG only; the two hardest known pairs among the first 10⁵ zeros only; the seam constant 21/25 is proved but not wired into the lane"""
+source = "rsc0/PLAN.md §16"
+
+[[established]]
+text = """The payoff, per-band refusal probability at the H11K height: as emitted 0.51 (scatter) / 0.35 (sharp); with 21/25 below 10⁴ and 3/5 above, about 0.07 (sharp threshold, band-weighted 0.072) or 0.119 by T's corrected scatter-calibrated law (0.124 before correction); with the whole band at 3/5, which t ≥ 4250 delivers, 0.030 (0.035 before correction)."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED; T's §8 adds that the GUE-density per-band figures likely over-predict by about 1.9x"""
+source = "rsc0/PLAN.md §5"
+
+[[established]]
+text = """The read-back: the change adds 9 Lean modules and modifies only lakefile.toml (additions only), the CI workflow (one added step), Statements.lean (3 imports) and 4 Python emitters; no existing Lean module, certificate, node or registry record changed; ANDDefs.lean is byte-identical, the nine mirrored definitions are verbatim, and both statements match the proved theorems."""
+label = "NOT-A-PROOF"
+scope = """a read-back by the contrarian session: TEXTUAL + ARITHMETIC + CI-LOG only, no Lean toolchain; an independent second reading after bb's"""
+source = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md §Checks and results"
+
+[[open_items]]
+text = """A phase-aware bound below 0.303·t^{−3/4} needs Gabcke's full analysis (out of scope)."""
+source = "rsc0/PLAN.md §4"
+
+[[open_items]]
+text = """At the read-back, recording its result in the nodes and any grant was pending; the Z-level bridge is not a registry node, so a public summary should not call these a bound on ζ unless it is registered too."""
+source = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md §Non-blocking nits"
+
+[[open_items]]
+text = """A statement's hash does not cover the local definitions files it imports, so drift in a shared defs file would change what granted statements say without any hash noticing."""
+source = "rsc0/PLAN.md §16"
+
+[[evidence]]
+path = "rsc0/C0_CONSTANT_SCOPING_2026-10-15.md"
+md5_published = "9173a42ef891048132e7502bffcc97ae"
+md5_original = "4fbc095990eb671ba5ae18161e2979b0"
+
+[[evidence]]
+path = "rsc0/PLAN.md"
+md5_published = "0fe7438237b5a0cbb528c94d650b4e47"
+md5_original = "828b5500657e97c1e39721fa8b41c5d6"
+
+[[evidence]]
+path = "rsc0/THRESHOLD_AUDIT_2026-10-15.md"
+md5_published = "f6bfc186aeb933b090eee08e5686856f"
+md5_original = "ba29a800f9f34ec3bfddd84a4ce559dd"
+
+[[evidence]]
+path = "rsc0/TIER0_SKELETON_2026-10-15.md"
+md5_published = "ead0be04b966926ce95874b4542b59eb"
+md5_original = "bde4937744dcf2d873fe53949ff159c2"
+
+[[evidence]]
+path = "rsc0/T_tier0_check.md"
+md5_published = "506e1716c554c6c3a89cd0d2adc841e4"
+md5_original = "b6142e4624cba7c4c28cde03f0d5fe5b"
+
+[[evidence]]
+path = "rsc0/readbacks/READBACK_RSC0_PR751_contrarian_2026-10-16.md"
+md5_published = "1cf3256ac06f7f417abc0cb5ac374c06"
+md5_original = "1d7ee4afa96979c62ef7d39507a358af"

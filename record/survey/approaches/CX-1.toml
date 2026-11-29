@@ -1,0 +1,79 @@
+id = "CX-1"
+title = """The WW-1 crux, attacked directly"""
+family = "transfer"
+question = """Is there a class theorem over a non-collapsing class, or a uniform ζ-only inequality, that beats the radical bound beyond 2L = 1.07?"""
+status = "CLOSED-NO"
+kt = ["KT68"]
+obstructions = ["precision"]
+lean = []
+reviews = []
+related = ["WW-1"]
+dates = { opened = 2026-10-17, closed = 2026-10-18 }
+verdict = { text = """NO. No Type (A) class theorem over a non-collapsing class and no Type (B) uniform ζ-only inequality passes KT-CX1 v2; the round's output is X4's obstruction, in the class form only.""", source = "cx1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Positivity pins Λ(2) upward to a relative tolerance of at most 6.3e−6 at L = 0.54, falling to 1.2e−28 at 2L = 2; ζ's certified margin is 10⁷–10¹⁶ times smaller than W3's radical envelope on the T2 grid."""
+label = "CERTIFIED"
+scope = """certified upper bounds (X3 Table 2, not re-run by bb); bb re-certified only certificate (a) at 0.54/0.549 and X1a's pinning at both T1 ends"""
+source = "cx1/gates/gate0.md §What the round established item 2"
+
+[[established]]
+text = """Theorem T1: at T1 the admissible set of c(2) collapses onto log 2 in ζ's frame (log 2 + [−1.19e−4, +6.5e−6] at 2L = 1.07), so any class theorem there containing ζ is ζ's own positivity plus statements about other frames."""
+label = "CERTIFIED"
+scope = """outer bounds certified; both ends re-certified by bb"""
+source = "cx1/gates/gate0.md §What the round established item 3"
+
+[[established]]
+text = """Theorem P: no inequality whose premises admit the comb Λ + 2^{−k}δ_{log 2} proves positivity at any L ≥ 0.4; every pointwise PNT bound valid for ζ on the range admits Λ + tδ_{log 2} for 0 ≤ t ≤ 0.9057 (Lemma P)."""
+label = "CERTIFIED"
+scope = """Lemma P PROVED (constant-free); the windows certified; the class form only, per the scope sentence (the method cannot refute inequalities that use ζ's exact data)"""
+source = "cx1/gates/gate0.md §What the round established item 4"
+
+[[open_items]]
+text = """The full obstruction is NOT reached: nine lattice nodes keeping Λ ≥ 0 and the Γ-FE have no fake on record and no collapse theorem read."""
+source = "cx1/gates/gate0.md Verdict"
+
+[[evidence]]
+path = "cx1/PLAN.md"
+md5_published = "e90d378a276e52ce3e908386963366ac"
+md5_original = "e45cf3fa333dbfd3e0536e8cacf640ac"
+
+[[evidence]]
+path = "cx1/X1a/cstar.md"
+md5_published = "7d40af5e68abca4dd9cb10f6327104bb"
+md5_original = "4cd6221f7c4e1514c2eb01e6d558b05a"
+
+[[evidence]]
+path = "cx1/X1b/lattice.md"
+md5_published = "23b5fced77dbbddc4f96166e2ff7b83d"
+md5_original = "04279fc6d7d50c63c30eae2cd98a8579"
+
+[[evidence]]
+path = "cx1/X2/scoring.md"
+md5_published = "2139140f2a742cc89bbf51fdc75e3b58"
+md5_original = "73bd2984eceeb24ae65a4501504742a8"
+
+[[evidence]]
+path = "cx1/X3/ledger.md"
+md5_published = "1a023a7dd3dfea96af862342168ee1e1"
+md5_original = "69be69f969028bbc390996549a2ca64b"
+
+[[evidence]]
+path = "cx1/X4/obstruction.md"
+md5_published = "467e7939fbf4eb61b7c00a25b82a1908"
+md5_original = "97f38c8d1122335ce2052c691b1cf33e"
+
+[[evidence]]
+path = "cx1/X5/rigidity.md"
+md5_published = "44e586277f960b65f561eb961e12eebf"
+md5_original = "b579e2c97173733d9b7ae6e7f2f31c2d"
+
+[[evidence]]
+path = "cx1/gates/gate0.md"
+md5_published = "e3121ba3c868a92e733006f9a6d4ad94"
+md5_original = "9c270b4bc2998bd68cd38277b0e9671e"
+
+[[evidence]]
+path = "cx1/notes/rigidity.md"
+md5_published = "6ac85b9b35e634c4c917e96d28ffe046"
+md5_original = "b8a3b17a362b9768a257bd7072da4d17"

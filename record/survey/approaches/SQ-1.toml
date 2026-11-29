@@ -1,0 +1,178 @@
+id = "SQ-1"
+title = """The square construction"""
+family = "surface"
+question = """Can a construction supply ESC-1's remaining target, (α) horizontal components meeting every prime, (β) closed curves beyond fibres and (γ) a pairing built from the Euler product and not read off R, together with Theorem T's (W1)–(W4), when ζ has infinitely many zeros and Theorem T uses bounded rank?"""
+status = "CLOSED-NO"
+kt = ["KT81"]
+obstructions = ["sign-source-Z"]
+lean = []
+related = ["ESC-1", "HE-THETA", "SQ-2"]
+dates = { opened = 2026-11-05, closed = 2026-11-05 }
+verdict = { text = """NO under KT-SQ1 v2.1 (KT81): no construction meets items 2–7. Item 4 fails for the Hecke towers (Lemma H′), for the cyclotomic/Habiro completion (Theorem H1, with the trace-formula kernel) and for rr (§4.3). bb PASS (REVIEW_GATE_SQ1); closed NO on the user's approval. Not progress on RH.""", source = "sq1/GATE_SQ1.md §3" }
+
+[[established]]
+text = """Lemma W: Weil's form R has infinite rank on every window, so a finite-genus level pairing is a finite-rank approximation of −R; truncation by zeros is KT1, and truncation by primes does not truncate zeros. The burden is a prime-defined, finite-rank level pairing converging pointwise to −R with an archimedean part fixed by the geometry."""
+label = "PROVED"
+scope = """bb ✓ (REVIEW_SQ1_GROWTH, Delta): the truncated rank equals the number of distinct non-real zeros with ρ, ρ̄ counted separately (bb's first precision withdrawn)"""
+source = "sq1/growth/MEMO.md §6.4"
+
+[[established]]
+text = """Theorem Z: for a square of the pre-registered type S, the case is decided by liminf N(T(n))/n = 0 (B_n bounded away from 0): for couplings with N(T(n)) = o(n) (towers) the forced rank growth is below the tolerated growth, so infinite genus (W2) is not the obstruction for towers; for N(T(n)) ≥ ηn the Theorem-T route for type S closes (Theorem S), as an inference, not a statement about squares."""
+label = "CONDITIONAL"
+scope = """a conditional theorem (bb): its positivity conclusion holds only if a type-S square exists, which is the whole problem; early stop (a) correctly NOT triggered"""
+source = "sq1/growth/MEMO.md §6.2"
+
+[[established]]
+text = """Lemma H′: Hecke-generated configurations on modular towers cannot match R: Hecke self-adjointness and T_mT_n = Σ d T_{mn/d²} are incompatible with the dilation group, with error floors ≥ 0.027 (prime comb) and ≥ 0.034 (smeared window target), uniformly in odd level, class, spectral weights and global normalisation."""
+label = "CONDITIONAL"
+scope = """CONDITIONAL, for non-squarefree odd N, on Menares Cor 3.8 / Shimura Prop 3.32 (unread); N squarefree PROVED (towers along prime levels closed, bb Q1); odd levels only; both floors Arb-certified; for the canonical label scalings m^{−1/2} and σ(m)^{−1/2}, other label scalings K1-excluded; bb: theorem-grade for both targets (REVIEW_SQ1_TOWER, Delta); the scattering-function sentence is the track's CITED-READ, not read by bb"""
+source = "sq1/GATE_SQ1.md §1"
+
+[[established]]
+text = """Theorem H1: on the cyclotomic/Habiro configuration, R*_+-equivariance of the radial completion forces the Toeplitz form in log(n/m), blind to deg C_n = φ(n); equivariance fixes the form, not the kernel."""
+label = "PROVED"
+scope = """bb ✓ by hand, with Q1: the kernel's uniqueness comes only from the cited trace formula; the datum assignment (scaling by n) is W2 §5.2's design, CITED-RECORD (bb)"""
+source = "sq1/GATE_SQ1.md §1"
+
+[[established]]
+text = """With the kernel of the cited trace formula (Weil's Γ_ℝ term), the candidate Gram R0 has λ_min(ζ) < 0 on 7 of 12 distinct window families (R0 passes F8–F12); any other kernel, including a conductor shift that passes every family for c > 1.26, is a parameter not fixed by the geometry (K1). The radial completion raises the numerical rank to full: the rank is not the issue, the sign is lost."""
+label = "CERTIFIED"
+scope = """λ_min certified on the listed families; the kernel identification is CITED-RECORD (Connes 1999 / Meyer 2005 as transcribed in W2), which bb did not read; R0 does not fail at every informative window (bb E1)"""
+source = "sq1/habiro/MEMO.md §4"
+
+[[established]]
+text = """Theorem R: for the cyclotomic configuration and every effective D, deg R_D = h⁰_θ − h¹_θ = −½(D, D + K) with the cyclotomic Gram, where (K + C_n)·C_n = log|d_n| (the different) and K_λ·C_n = φ(n) log λ is archimedean; the cyclotomic Gram is the gluing (CRT) index of the structure orders. It is the first RR-type identity on this round's record with a prime-defined quadratic term and no fitted parameter."""
+label = "PROVED"
+scope = """EXACT on 1248 divisors; bb by hand and by independent exact computation; 'the first on this round's record' is bb's scope (G5)"""
+source = "sq1/rr/MEMO.md §3"
+
+[[established]]
+text = """The He-shape surface Riemann–Roch fails on A¹_ℤ: the surface quadratic term is the normal-bundle degree, algebraically trivial and so purely archimedean, and no C¹ metric on the unit-circle fibre reproduces the cyclotomic cross terms."""
+label = "PROVED"
+scope = """for C¹ metrics (orbit-sum / Möbius argument, bb's proof); merely continuous metrics are open; the needed jet scale λ_N ≳ N^0.82 at N = 2520 is COMPUTED, ratio rising, not proved unbounded"""
+source = "sq1/rr/MEMO.md §4"
+
+[[established]]
+text = """The W2 §4.2 Habiro negative on F1 (labels 1–12, s = 0.04; the baseline window Gram fails on ζ) is kernel-checked (witness v), so any future positive window Gram on that window is measured against a kernel-checked negative."""
+label = "CERTIFIED"
+scope = """KERNEL-CHECKED (Lean v4.34.1 + nanoda), one W2 §4.2 window only (habiro_w12_s004); the other §4.2 families are Arb-certified, not kernel-checked; bb PASS; the seam is the Arb enclosure of the W2 formula as coded"""
+source = "sq1/telp/MEMO.md §4"
+
+[[open_items]]
+text = """CM-discriminant configurations on modular curves (no mechanism); a dilation-structured configuration whose geometry-fixed archimedean completion gives the right sign; Theorem R's identity extended to a surface Riemann–Roch on an ambient other than A¹_ℤ; whether rr's 'no C¹ metric' extends to continuous metrics."""
+source = "sq1/GATE_SQ1.md §4"
+
+[[evidence]]
+path = "sq1/GATE_SQ1.md"
+md5_published = "47bc9c3532aa2254fc0541a3f2e65f1e"
+md5_original = "f8b35849cf370fd9913f10b02e62ca61"
+
+[[evidence]]
+path = "sq1/PLAN.md"
+md5_published = "eed2a04fff6c2985ded77b62af5d9851"
+md5_original = "29e839d7e782d35753904c0b636671df"
+
+[[evidence]]
+path = "sq1/RULES.md"
+md5_published = "ebe72b5b5393cd7cff7f091d836ede68"
+md5_original = "22f8466938d6b6913401839fbebe5113"
+
+[[evidence]]
+path = "sq1/growth/MEMO.md"
+md5_published = "3719d966b8b800d44005ea807cd9d03b"
+md5_original = "406500182afd14c7619e60138ab0ca71"
+
+[[evidence]]
+path = "sq1/growth/PREREG.md"
+md5_published = "379f9b0c3d1fac7e997ac41639374bd7"
+md5_original = "06a0446640a2fa39d0504b810ce3d4a4"
+
+[[evidence]]
+path = "sq1/habiro/MEMO.md"
+md5_published = "5c571a7c516b47f58d62951e9e6e631e"
+md5_original = "ace0e620047f951673bde566b618500c"
+
+[[evidence]]
+path = "sq1/habiro/PREREG.md"
+md5_published = "500156589f30685c064022c2ef278492"
+md5_original = "9f3524b8b8b90817851de9dfd9d5622d"
+
+[[evidence]]
+path = "sq1/habiro/PREREG_AMEND.md"
+md5_published = "fc9bcfc7336b9ad8374d85ebf456fbb3"
+md5_original = "fc9bcfc7336b9ad8374d85ebf456fbb3"
+
+[[evidence]]
+path = "sq1/rr/MEMO.md"
+md5_published = "87b08ed0579c3276f82ccf3624f6e586"
+md5_original = "d91281d9c95aca51926c86d17f17f0c2"
+
+[[evidence]]
+path = "sq1/rr/PREREG.md"
+md5_published = "0e03616a6093526cc2c8383fe8cc446b"
+md5_original = "6793dcb581df3b2ea977dbc909864d70"
+
+[[evidence]]
+path = "sq1/telp/MEMO.md"
+md5_published = "f5db1c31dfba9b9e6781f8a9a5892906"
+md5_original = "a428944d438816ef993dc1ee48e2911c"
+
+[[evidence]]
+path = "sq1/telp/PREREG.md"
+md5_published = "2c050a5f18ab4d017a6a4906f7ef404f"
+md5_original = "759a5e832bdac7e933103592465ce342"
+
+[[evidence]]
+path = "sq1/tower/MEMO.md"
+md5_published = "c5af59f95f340c0958d51e1ea217e2ed"
+md5_original = "a88c7eb9d5b8ed4c16be285f86f5443f"
+
+[[evidence]]
+path = "sq1/tower/PREREG.md"
+md5_published = "f2d07cb6e2d76df9e138c59cf5529800"
+md5_original = "d01cb2b8718c3b9baf1af6921d3a4193"
+
+[[evidence]]
+path = "sq1/tower/PREREG_AMEND.md"
+md5_published = "927d50d45d0bb03b14cd20b94be24046"
+md5_original = "927d50d45d0bb03b14cd20b94be24046"
+
+[[reviews]]
+path = "sq1/REVIEW_GATE_SQ1.md"
+md5_published = "7c36b8dec4e2e06062325a4ed32d6d68"
+md5_original = "dab118bdfd10b38a801239d5bcc3bad0"
+
+[[reviews]]
+path = "sq1/REVIEW_KT_SQ1.md"
+md5_published = "e9e56108e3fd046e73bc819f3b4ec112"
+md5_original = "b5103e7ec6344166f3b8c96c7ab262da"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_CLOSURE.md"
+md5_published = "89c6414b09e6cc8ef9ae0d87b093f09c"
+md5_original = "9caf069bfd634fdfb1190e6c937a40ad"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_GROWTH.md"
+md5_published = "83e5544de0e3cf2ebc2a5ca0b7052190"
+md5_original = "83e5544de0e3cf2ebc2a5ca0b7052190"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_HABIRO.md"
+md5_published = "eaae818115e5a82801e52ad4c804a300"
+md5_original = "d367cb55f2f0fa036538758b3f2313cf"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_RR.md"
+md5_published = "afb7f78187b5ed330eecc75efb7104de"
+md5_original = "63e79a6cb3101c0614902eb32a520bfa"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_TELP.md"
+md5_published = "6a194b946022703cb02f92284398dc30"
+md5_original = "6a194b946022703cb02f92284398dc30"
+
+[[reviews]]
+path = "sq1/REVIEW_SQ1_TOWER.md"
+md5_published = "e3488198ddd6b3a324e59c590eb36425"
+md5_original = "e3488198ddd6b3a324e59c590eb36425"

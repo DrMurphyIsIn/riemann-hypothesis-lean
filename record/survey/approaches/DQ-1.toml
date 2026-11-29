@@ -1,0 +1,747 @@
+id = "DQ-1"
+title = """Heat-flowed Dyson quasicrystals, and the waves that followed"""
+family = "heatflow"
+question = """For ζ-specific finite models f_N (built from n ≤ N or p ≤ y), how does the de Bruijn–Newman constant Λ(f_N) of the heat-flowed model behave as N → ∞, and does it relate to Λ(ζ) in a way the zoo fakes do not share? Kept open by the user after the first dive, the round became a sequence of waves: a creative way around every obstruction, and combinations of all the prior rounds."""
+status = "CLOSED-NO"
+kt = ["KT74", "KT75", "KT76"]
+obstructions = ["precision", "sign-source-Z", "reach", "phase"]
+lean = []
+related = ["DHZ-1", "SYN-1", "Y1-LADDER", "LAMBDA-CHI"]
+dates = { opened = 2026-10-31, closed = 2026-11-03 }
+verdict = { text = """No route to RH. DQ-1 has no gate. Its waves produced certified records, proved lemmas, sharpened obstructions and new calibration objects, each claim in the synthesis AI-reviewed by bb, none an operator read-back; nothing here is progress on RH. The round is CLOSED NO on the user's census answer.""", source = "dq1/SYNTHESIS_WAVES.md title" }
+
+[[established]]
+text = """Theorem M (P2, the LY-1 repair): the Cesàro Euler-model margin equals a sum over the zeros of ζ of the kernel K_L(u) = (e^{uL} − 1)/(u²L) (plus pole and trivial-zero terms), so it is Weil's form on modulated boxes, the object LY-1 Gate 9 asked for; its sign is RH-equivalent and unconditional control stops at the alignment wall (O11: PARTIAL)."""
+label = "PROVED"
+scope = """standard as an identity (the Cesàro twin of Gonek's (44)); its use is new; an AI proof, bb PASS (REVIEW_P2 item 1, re-derived step by step); one AI reviewer; COMPUTED check to 1e-5"""
+source = "dq1/P2/memo.md §2.2"
+
+[[established]]
+text = """Full-class Weil positivity at L = 1.15 using zeros: Q(g) ≥ 1.4125·10⁻⁴³‖g‖² for every complex g ∈ C_c^∞(−1.15, 1.15), with 1.4125e−43 ≤ λ*(1.15) ≤ 4.8118e−43, past Liu's 17/16 and past the H fake's crossing 1.1295; H is certified negative at the same L with identical parameters. Also 3.7558e−35 ≤ λ*(17/16) ≤ 7.5211e−35."""
+label = "CERTIFIED"
+scope = """Arb (python-flint), not Lean; inputs: the kernel-checked RH to 11 000, FLINT's isolated indexed zero positions (FLINT trust class), Trudgian's N(T) (CITED-READ); banking: it consumes the kernel-checked RH to height 11 000; bb reproduced it (REVIEW_X1_FINAL PASS), one AI reviewer; the operator-norm lever is Liu's (prior art); 'first' is relative to the literature read; kept internal at the time"""
+source = "dq1/X1/memo.md §18"
+
+[[established]]
+text = """The zero-free ladder (Y1): full-class Weil positivity certified with no zero input on L ∈ [0.5, 1.495] (floor 2.9648e−96 at 1.495, past EP5's crossing), then at L = 1.75, Q(g) ≥ 1.8266·10⁻¹⁶⁷‖g‖² for every complex g ∈ C_c^∞(−1.75, 1.75), while the identical pipeline refuses the DH twin at its head. Recorded in full as Y1-LADDER."""
+label = "CERTIFIED"
+scope = """Arb trust class; bb PASS (REVIEW_Y1) and CONFIRMED at 1.75 (REVIEW_Y1_L175), AI reviews, not operator read-backs; at 1.75 bb reproduced the prep and post-product stages and spot-checked the head products (not a full re-run), and the DH-twin refusal was code-read, not re-run (REVIEW_Y1_L175); the 1.495 rung was independently re-run (REVIEW_Y1); a finite fragment with no inductive step; it does not isolate the Euler product as the cause"""
+source = "dq1/Y1/memo.md §0"
+
+[[established]]
+text = """W1's visibility-length law with explicit constants (Theorem A): an off-line zero ½ + η + iγ₀ (0 < η ≤ ½, γ₀ ≥ 14) whose companions are all on the line makes Weil's form indefinite on every window longer than L once ηL ≥ max{2, ½ log(4.7 log(γ₀/2π) + 33.1)}. By this law the certified 1.75 rung excludes nothing: at γ₀ = 3·10¹² an exclusion would need L ≥ 5.07 (η = ½)."""
+label = "PROVED"
+scope = """isolation-conditional; constants rounded outward per bb R1; Binet's formula CITED (re-derived by bb); bb PASS (REVIEW_W1C (a) and (e)), one AI reviewer; the cluster law is SKETCH"""
+source = "dq1/REVIEW_W1C.md Verdict"
+
+[[established]]
+text = """Local, configuration-conditional exclusions just above 10¹³, not zero-free regions: P2 certified m_{10⁷}(t) > 0 on [10¹³, 10¹³ + 1000], which excludes a zero with γ₀ ∈ [10¹³ + 50, 10¹³ + 950] and β₀ − ½ ≥ 0.4347 whose neighbours within 1000 lie on the critical line; Z2's Theorem E-iso, from prime-side equality data, lowers the threshold to η* ≤ 0.1522 on [10¹³ + 437.4875, 10¹³ + 562.5125] under the same isolation hypothesis."""
+label = "CERTIFIED"
+scope = """Arb (Telperion trust class, not Lean) with cited explicit inputs (HSW, MTY); isolation-conditional; does not beat MTY/VK and says nothing about clusters; a certificate TYPE: on this window it is superseded by the FLINT verification (η* = 0, no isolation clause), so the conclusion is vacuous for ζ; P2's window batch was not re-run by bb (ledger, coverage and the η* table checked); bb PASS (REVIEW_P2_S14) and CONFIRMED (REVIEW_Z2), one AI reviewer"""
+source = "dq1/Z2/memo.md §0"
+
+[[established]]
+text = """Every zero of ζ in the window 10¹³ ≤ γ ≤ 10¹³ + 1000 (4471 zeros) is on the critical line and simple."""
+label = "CERTIFIED"
+scope = """FLINT trust class: it rests on FLINT's own rigour as FLINT documents it and is not independently certified; the Riemann–Siegel remainder bound and the Turing driver are FLINT 3.0.1's own; bb's independent sign driver shares FLINT's RS evaluator (REVIEW_Y2_FLINT W1); the only implementation-independent check (mpmath) is non-rigorous; bb CONFIRMED in the FLINT trust class (REVIEW_Y2_FLINT); local verification, classical in kind and not new"""
+source = "dq1/REVIEW_Y2_FLINT.md Verdict"
+
+[[established]]
+text = """Unconditional Λ_χ < 9/32 for every real primitive χ of odd conductor m ≥ 9.5·10⁶ or even m ≥ 2.1·10⁷: Λ_χ ≤ 0.2807684 (odd) and ≤ 0.2807632 (even) on the stepped ledgers to 10⁸ (Theorem Z3-U), and Λ_χ ≤ 0.2764282 for m ≥ 10⁸ (C2)."""
+label = "CERTIFIED"
+scope = """Arb class on trust class T3 (AI-written proofs reviewed by one AI reviewer) plus the FGMPS reading (Thm 4.3 / Prop 4.18 beyond 4·10⁵, checked only by the auditor; unrefereed preprints (T4), FGMPS among them); bb CONFIRMED (REVIEW_Z3; R1 scope edit PASS, REVIEW_Z3_R1); reported to the lead, not published; bounds on Λ_χ, not GRH"""
+source = "dq1/Z3/memo.md §0"
+
+[[established]]
+text = """Theorem NG (Y4), the basis of KT76 = KT-LF: for a Hilbert–Pólya datum and a finite, 1−ρ̄-closed set S of simple zeros with LF and P₊ on S and ND on the eigen-span, the negative index of B on span{v_ρ} is #{ρ ∈ S : Re ρ > ½}, so every location-free construction is inertia-equivalent to Weil's form there; and the domains on which LF, ND and P are proved must intersect in a fake-free class."""
+label = "PROVED"
+scope = """elementary lemmas, bb PASS re-derived (REVIEW_Y4 item 1), one AI reviewer; P₊ and ND on the span added per bb N-3; NG (d) is conditional only"""
+source = "dq1/REVIEW_Y4.md Verdict"
+
+[[established]]
+text = """Theorem HI with Theorem K∞: for the pole-removed part R of Weil's form, ν₋(R) ≥ 1 unconditionally, and RH ⇔ ν₋(R) = 1."""
+label = "EQUIVALENCE"
+scope = """Weil's criterion restated (a reformulation), not a sign source and not a weaker target; the ⇐ direction uses Theorem K∞ (bb CONFIRMED, REVIEW_Z1), trust class T3: an AI proof reviewed by one AI reviewer"""
+source = "dq1/KT76_KT-LF.md KT76"
+
+[[established]]
+text = """M1, the Connes route, the classical equivalences it rests on: equality of the global positivity object with Weil's form ⇔ RH (Connes 1999 Thm 5, §VIII); trivial inner factor ⇔ RH (Nyman 1950, Beurling 1955)."""
+label = "EQUIVALENCE"
+scope = """classical, cited (Connes 1999 Thm 5 and §VIII; Nyman 1950; Beurling 1955), as bb required (REVIEW_M1_S22_23 R1); not new; no new lever"""
+source = "dq1/M1/memo.md §23"
+
+[[established]]
+text = """M1's global positivity object is positive by construction, and its RH content is the Nyman–Beurling outerness criterion (Beurling outerness, trivial inner factor); using it needs an independent handle on the inner factor, which the prime side does not supply."""
+label = "NOT-A-PROOF"
+scope = """SKETCH reformulation (bb R1), not new: the identification of the global object's limit with Beurling outerness is argued only as a sketch; lead-authored"""
+source = "dq1/REVIEW_M1_S22_23.md (c)"
+
+[[open_items]]
+text = """The cluster clause: window positivity excludes isolated off-line zeros, not clusters. Y2 located it (blind-zone theorem: below X = √(t/2π) no positivity test, nor an equality test without far-field control, tells non-local off-line lattices from on-line ones) but did not escape it."""
+source = "dq1/SYNTHESIS_WAVES.md §11"
+
+[[open_items]]
+text = """The obstructions that recurred across agents, offered as CORE-line candidates: location-free eigenvector versus positivity; the isolation/cluster clause; faithful versus easy; dive 1's three-way reason (the first is now Theorem NG / KT76)."""
+source = "dq1/SYNTHESIS_WAVES.md §4"
+
+[[open_items]]
+text = """The next rung of the zero-free ladder: the cost of a rung grows doubly exponentially in L (a next rung at L ≈ 1.86 is about 10× the 1.75 cost, COMPUTED extrapolation), and there is no inductive step."""
+source = "dq1/Y1/memo.md §13.4"
+
+[[open_items]]
+text = """Λ_χ < 9/32 below the unconditional wall: for 3 ≤ m ≤ 4·10⁵, Theorem Z3-B gives ≤ 0.27462 only for characters whose barrier (B) is verified, and the per-character barrier project is costed, not run; for 4·10⁵ < m below the wall it also needs a per-character GRH verification to height (X+1)/2, X ≈ 9.2·10⁷/m, besides (B)."""
+source = "dq1/Z3/memo.md §5"
+
+[[open_items]]
+text = """M1's escape (1) survives only for a non-toric theta-type arithmetic surface whose section modules grow in rank and whose height pairing is forced at infinitely many places; no such construction is known."""
+source = "dq1/M1/memo.md §30"
+
+[[evidence]]
+path = "dq1/COMBINATION_WAVE.md"
+md5_published = "71a4b8a60a2372cb6ceb5be1b4d663b1"
+md5_original = "1d8aeb859a1e34130f5633bbe2fdd631"
+
+[[evidence]]
+path = "dq1/KT76_KT-LF.md"
+md5_published = "abf5dce08d8ab09bd3f9dfb9a122e731"
+md5_original = "f88ef9574aadc8936ca093d1da26f165"
+
+[[evidence]]
+path = "dq1/LEAN/REPORT.md"
+md5_published = "6926cfea95450956ef7a0a0c7d2332d4"
+md5_original = "ff28f1184367a1b170f5c9a94be4a449"
+
+[[evidence]]
+path = "dq1/M1/memo.md"
+md5_published = "107743529e4f0a5a313b96e4cb49cb4c"
+md5_original = "44fbc805d0e48a4c02b46945e44746ff"
+
+[[evidence]]
+path = "dq1/P1/memo.md"
+md5_published = "17c2aa35899acf7946faa1c37a1700ee"
+md5_original = "c3fb1a427555cbe5f78b7155fd6066a6"
+
+[[evidence]]
+path = "dq1/P2/memo.md"
+md5_published = "9dfd69fa1880ad291986148149748205"
+md5_original = "85ac1daa28897ecb66f0194ed2877fdc"
+
+[[evidence]]
+path = "dq1/P3/memo.md"
+md5_published = "674a089e0a69b8f23adf7a50c9d0721f"
+md5_original = "bc247d4c63125256acfde51efc86eba5"
+
+[[evidence]]
+path = "dq1/P4/memo.md"
+md5_published = "58c1482bca67883c278440b692afef62"
+md5_original = "93035d9ed5fc679ae2c3de06eade5fc7"
+
+[[evidence]]
+path = "dq1/P5/SUPERSEDED.md"
+md5_published = "f723042e02fb4f0bdc124c31ec22dcbc"
+md5_original = "f723042e02fb4f0bdc124c31ec22dcbc"
+
+[[evidence]]
+path = "dq1/P5/memo.md"
+md5_published = "f04c406f04d88cdb86f8fa7282a00507"
+md5_original = "e3676c4cd7e0dd16a68e1d04c8d33511"
+
+[[evidence]]
+path = "dq1/PLAN.md"
+md5_published = "ba742efc97d97409aaa30bb8a7ec286e"
+md5_original = "a6cb431c9305bb9dec72c970518ddf2a"
+
+[[evidence]]
+path = "dq1/R1/memo.md"
+md5_published = "8e9790c621a4ca4ce4bfb371554127cc"
+md5_original = "9b8b7c3dc7ae51ef6911e970cd95ce2a"
+
+[[evidence]]
+path = "dq1/R2/memo.md"
+md5_published = "70b9cf6474f6cd3a952bc0f462b13e31"
+md5_original = "7db5a160d12c37213b24c7e85c1e64a7"
+
+[[evidence]]
+path = "dq1/R3/memo.md"
+md5_published = "db5abc96bceccb30162c0dae4cdbd4b5"
+md5_original = "8953356b345b3d0cc01750e6ce7bb4da"
+
+[[evidence]]
+path = "dq1/R4/memo.md"
+md5_published = "e37937fa035f0d0605ce88b104088845"
+md5_original = "ee94b4abd44c6af6e1fc6bd8caef4e8e"
+
+[[evidence]]
+path = "dq1/REPAIR_WAVE.md"
+md5_published = "56874ec700584325b4159f8fb0ad8a77"
+md5_original = "80372801cc2a0fe6f4f4da5dc986f142"
+
+[[evidence]]
+path = "dq1/RESEARCH_DIVE.md"
+md5_published = "743ab78ce01f43dc61e3ed6043be4ed4"
+md5_original = "9febf88ed0ff1a05c0b51fa905d6d838"
+
+[[evidence]]
+path = "dq1/RESEARCH_DIVE_2.md"
+md5_published = "4ff37f975ade40a0dc9594d50d9a0b61"
+md5_original = "5e06c5ba9e70332401bb0099f5b7dac7"
+
+[[evidence]]
+path = "dq1/S1/memo.md"
+md5_published = "227d998839ed0da6c17c3eca6197dfd5"
+md5_original = "117d576a6878239d02674f275a63fb7f"
+
+[[evidence]]
+path = "dq1/S2/memo.md"
+md5_published = "eb28a2b5c7aa08e86949f97d22c4e3fd"
+md5_original = "7802741e79d0be4db483e384b59627e6"
+
+[[evidence]]
+path = "dq1/S3/memo.md"
+md5_published = "115b39e9759d22d1363d5a12626c7ddd"
+md5_original = "f60377f125724e1f7f407fe19be8b0c4"
+
+[[evidence]]
+path = "dq1/S4/memo.md"
+md5_published = "fb8a70129d1898fec0eb77924052725d"
+md5_original = "bed7b9c58008bf37014a41e95dbdb2bc"
+
+[[evidence]]
+path = "dq1/SYNTHESIS.md"
+md5_published = "c0c3ad097930e432739d95028cd38fe2"
+md5_original = "c0c3ad097930e432739d95028cd38fe2"
+
+[[evidence]]
+path = "dq1/SYNTHESIS_WAVES.md"
+md5_published = "4f612e9dd2c2454c089f58cc97a5e210"
+md5_original = "22757f67ff714449fa76bdc56ebff6fc"
+
+[[evidence]]
+path = "dq1/W1/W1C_memo.md"
+md5_published = "8a4799c8817cbfd8e15439a1b760b277"
+md5_original = "c810a8ca272cb37747636befe882c011"
+
+[[evidence]]
+path = "dq1/W1/memo.md"
+md5_published = "97d0a3ce0f5db77b85dcbbdfb7a32faa"
+md5_original = "97d0a3ce0f5db77b85dcbbdfb7a32faa"
+
+[[evidence]]
+path = "dq1/WAVE4.md"
+md5_published = "fb09d7a251ed63d2bb2ba8af013e97d2"
+md5_original = "1a847b4fc37057bc6c3072c97fff6e0c"
+
+[[evidence]]
+path = "dq1/WAVE5.md"
+md5_published = "198349f4b3a2abbe7d9c846a2ea9d91f"
+md5_original = "2ad590b48a2ecf58d26527952f4da759"
+
+[[evidence]]
+path = "dq1/WAVE6.md"
+md5_published = "11c238cf32b45ed203d1e765200fbe9f"
+md5_original = "7e1757237f8ada7a5f75c870784fc5f1"
+
+[[evidence]]
+path = "dq1/X0/matrix.md"
+md5_published = "411c5f3139bffb1fe60a032228490b56"
+md5_original = "114581a5f0b54035a53c2d6bdc4bbe4b"
+
+[[evidence]]
+path = "dq1/X1/memo.md"
+md5_published = "5ff68924f355d306bf6edbcda0507add"
+md5_original = "1a36b1d3b157bf18443a8c24c7aeeb10"
+
+[[evidence]]
+path = "dq1/X2/memo.md"
+md5_published = "6e7d2de3d4c4d275282dbb433c40dabb"
+md5_original = "194b3384d9c9e7aebe119def5075a70c"
+
+[[evidence]]
+path = "dq1/X3/memo.md"
+md5_published = "486e1b5c38715fbc5c90ea2cb220a048"
+md5_original = "c75f22571284cdf9a70099fea2efb00d"
+
+[[evidence]]
+path = "dq1/X4/memo.md"
+md5_published = "4a44b772d304a384827991b234c9b2c0"
+md5_original = "c9cfae36a7b9bfe683fbe67d9184b9f9"
+
+[[evidence]]
+path = "dq1/Y0/matrix_v2.md"
+md5_published = "a558cf496ddeaf17e7c87036f68ed286"
+md5_original = "05088ff269c4350568eb16a1b0e336bc"
+
+[[evidence]]
+path = "dq1/Y1/L186/L186_memo.md"
+md5_published = "025a5027549fab322129f8ae82b4fd60"
+md5_original = "01014c6526434edd9316b9e6d084ef34"
+
+[[evidence]]
+path = "dq1/Y1/memo.md"
+md5_published = "3f90c9c69adbd72f13d0c63d5caec8a8"
+md5_original = "d31309bde72c3642062b863fb6a0e370"
+
+[[evidence]]
+path = "dq1/Y2/memo.md"
+md5_published = "fe353c9000ffebad576c421657318211"
+md5_original = "f4b0133c1250c59580943d2685534e7b"
+
+[[evidence]]
+path = "dq1/Y3/memo.md"
+md5_published = "4c1eb14e16f0d494c50789814facb596"
+md5_original = "3779ce49220e4f1c934afcfa6722037a"
+
+[[evidence]]
+path = "dq1/Y4/memo.md"
+md5_published = "2672ef649cefbfedbf675970edd74353"
+md5_original = "9d9dbd1b4c3ca745d16e4781c40ae535"
+
+[[evidence]]
+path = "dq1/Z0/memo.md"
+md5_published = "c36e116848b95b04ba51aba8d11dc6bc"
+md5_original = "0f4f86b3b5faeb4aa0bde716bf9d59dd"
+
+[[evidence]]
+path = "dq1/Z1/memo.md"
+md5_published = "2ceea1e0ca9a1140fed732593636c3bb"
+md5_original = "08a73ccc0f238a19c315ce3900e9cf6b"
+
+[[evidence]]
+path = "dq1/Z2/memo.md"
+md5_published = "5499196c4c9a59eae094e3a45324bbd2"
+md5_original = "47a3be53082f08f90fb7f068a864a548"
+
+[[evidence]]
+path = "dq1/Z3/W2B3_memo.md"
+md5_published = "fb16dad8d9c5be63eefb7f60f1257214"
+md5_original = "c5cd8f39d9a8fa9482d1c36e49763a74"
+
+[[evidence]]
+path = "dq1/Z3/W2M_memo.md"
+md5_published = "111bc8b4bbd65433d849ff4a5bff7337"
+md5_original = "6aedc0f075db04b84a54e77a0c65e995"
+
+[[evidence]]
+path = "dq1/Z3/memo.md"
+md5_published = "bb1ccab1b048be2e47be6bef3016a975"
+md5_original = "44cd52585123a7676731db99e24c75ae"
+
+[[evidence]]
+path = "dq1/Z4/memo.md"
+md5_published = "75ad9f8ecfcf0f5e6618ceed58810d85"
+md5_original = "1227506ad10ca152ece2bcbb2253292d"
+
+[[evidence]]
+path = "dq1/Z5/memo.md"
+md5_published = "1c49f217b6916e5122688df4f24b0f1d"
+md5_original = "04c48458652bc71670b3e08406b6dd92"
+
+[[reviews]]
+path = "dq1/REVIEW_CORE_V15_DELTA.md"
+md5_published = "3a8dc7e5337244b8cb11e7400b36bd44"
+md5_original = "3e7e0693b3b8f5df6d4fd5a4ccfdf36b"
+
+[[reviews]]
+path = "dq1/REVIEW_DQ1_DIVE.md"
+md5_published = "085b74b9d5bcfba0a8211931c2b285fd"
+md5_original = "079d10c56d20b0c84fdec4bde3242388"
+
+[[reviews]]
+path = "dq1/REVIEW_KT74_DELTA.md"
+md5_published = "ba83f6a16ca93f93dd5fb85efb576322"
+md5_original = "ba83f6a16ca93f93dd5fb85efb576322"
+
+[[reviews]]
+path = "dq1/REVIEW_KT75_DELTA.md"
+md5_published = "ecad874b9240a79eec908183434e002e"
+md5_original = "e51829a5606c6be367c821fcbe1e075a"
+
+[[reviews]]
+path = "dq1/REVIEW_KT76_DELTA.md"
+md5_published = "d33b9b8b5bd9022282f278afcc7740a0"
+md5_original = "d33b9b8b5bd9022282f278afcc7740a0"
+
+[[reviews]]
+path = "dq1/REVIEW_L186.md"
+md5_published = "84b9f868d24ef5f720f15c7e8829a9bb"
+md5_original = "29def0ed7af22393d3b7d97130f787c6"
+
+[[reviews]]
+path = "dq1/REVIEW_LEAN_DQ1.md"
+md5_published = "df0a5b85008425a7794d10ef8d5326a5"
+md5_original = "e4e1487784cc2590708d0604a9de83d6"
+
+[[reviews]]
+path = "dq1/REVIEW_M1.md"
+md5_published = "ae2b7b7c8820056d3468475d1cc0075a"
+md5_original = "ae2b7b7c8820056d3468475d1cc0075a"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S14.md"
+md5_published = "f6dfb466ce7e6cd33fffa2125f1c637a"
+md5_original = "f6dfb466ce7e6cd33fffa2125f1c637a"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S15.md"
+md5_published = "51c7475ba391408d4c1aa7996ca84d55"
+md5_original = "4d90aed0662de851f0c0547838aff879"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S16.md"
+md5_published = "3b434f32b24a84571f2135dbe32a1807"
+md5_original = "96347d2cf8c11129a501aec883429742"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S17.md"
+md5_published = "1c5c50ed6e993f9c9f2c4f578e296faa"
+md5_original = "2deb682b99f87a3ae7ad5ec989a8a755"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S19.md"
+md5_published = "21bb7a001105d78cd0379c3132b96c16"
+md5_original = "5754ce8cbdc6642607c878373c374b95"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S20.md"
+md5_published = "fa28847d2183774182b173f388755b3b"
+md5_original = "cd6e8d57832f71a209bb875ee0909900"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S21.md"
+md5_published = "728569a3a5be2ec7d2d510af7f2ff5de"
+md5_original = "3ab29b62b3e5b507c4d4514f7ddd8ea0"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S22_23.md"
+md5_published = "6249426f42d698905d984ca0410e7584"
+md5_original = "6249426f42d698905d984ca0410e7584"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S24.md"
+md5_published = "5f4d5a286859888934530af03359c691"
+md5_original = "5f4d5a286859888934530af03359c691"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S25.md"
+md5_published = "e0fa7427cae2d09d99f1581493df55a6"
+md5_original = "e0fa7427cae2d09d99f1581493df55a6"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S27.md"
+md5_published = "5d678e12a0dcdf4989d13348ac246125"
+md5_original = "c05130ca929dbd702d2fbd68ef8decaf"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S28.md"
+md5_published = "2d9f300936d205055f3987f961abe066"
+md5_original = "2d9f300936d205055f3987f961abe066"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S29.md"
+md5_published = "3076606cdb65cc05740ea0893f1f2771"
+md5_original = "3076606cdb65cc05740ea0893f1f2771"
+
+[[reviews]]
+path = "dq1/REVIEW_M1_S30.md"
+md5_published = "063728c43b7fd6741b85d171e15e4a9d"
+md5_original = "063728c43b7fd6741b85d171e15e4a9d"
+
+[[reviews]]
+path = "dq1/REVIEW_P1.md"
+md5_published = "e21ba38cfa3b69af3dcbbb663a55db29"
+md5_original = "6d519383545e1f537360271bb93813ba"
+
+[[reviews]]
+path = "dq1/REVIEW_P2.md"
+md5_published = "8732dec5d8997fde6b28fc34c0a4c1bf"
+md5_original = "af9bf132650398f76ddb2dcdeb1e93d7"
+
+[[reviews]]
+path = "dq1/REVIEW_P2_S14.md"
+md5_published = "9567ea78f4e287263b4b28e8f18afd15"
+md5_original = "5b52d05c672712879ab646903ed76a23"
+
+[[reviews]]
+path = "dq1/REVIEW_P3.md"
+md5_published = "9e0949aa25ac6776b92635efa7a57942"
+md5_original = "d24f063ac194c087a75aec7ce48e5025"
+
+[[reviews]]
+path = "dq1/REVIEW_P3_DELTA.md"
+md5_published = "3454f20d90dc7e13613cda35ab8f9d50"
+md5_original = "3454f20d90dc7e13613cda35ab8f9d50"
+
+[[reviews]]
+path = "dq1/REVIEW_P4.md"
+md5_published = "59274f74e444bbdb34f7be2483d0082f"
+md5_original = "1444e9258228589bf5860eb9a3ef7059"
+
+[[reviews]]
+path = "dq1/REVIEW_P5.md"
+md5_published = "98be085aa8fde000125ad968ec015510"
+md5_original = "e909a59c66f979ca66c1198579ba3ce1"
+
+[[reviews]]
+path = "dq1/REVIEW_P5_A11.md"
+md5_published = "804058c5206f06fa6d84599fe90e6273"
+md5_original = "e570fc33bbb712272d522bcd72643e88"
+
+[[reviews]]
+path = "dq1/REVIEW_P5_A12.md"
+md5_published = "0970638705dfc635330f67dfe12c6b47"
+md5_original = "f6cade5446ee9202b103447e8d5367e4"
+
+[[reviews]]
+path = "dq1/REVIEW_P5_DELTA.md"
+md5_published = "62fd67650d728a346d16e36dacfdf92e"
+md5_original = "206b88e76dfe510c9e22b325f5de009a"
+
+[[reviews]]
+path = "dq1/REVIEW_P5_FINAL.md"
+md5_published = "574c9ef19e3625d7cd8bc4a0bc45cac2"
+md5_original = "9ae4f16c0ad5e14730e683a4b7948e4f"
+
+[[reviews]]
+path = "dq1/REVIEW_PLAN_DQ1.md"
+md5_published = "27908ac3833aeee37934e928f8508f7e"
+md5_original = "1edd7c26feee885e2f76746589176d22"
+
+[[reviews]]
+path = "dq1/REVIEW_S1.md"
+md5_published = "7063e8a03001dfb2249678c9c1313a16"
+md5_original = "79c367550dc2ff86a42c320c4246f172"
+
+[[reviews]]
+path = "dq1/REVIEW_S1_DELTA.md"
+md5_published = "0f63d08e46fdaf70303559c53d47c0b1"
+md5_original = "0f63d08e46fdaf70303559c53d47c0b1"
+
+[[reviews]]
+path = "dq1/REVIEW_S2.md"
+md5_published = "d601138cf34a3997594bd9f4362b8a85"
+md5_original = "ac702e36f51a74acceb9c499c365cbe6"
+
+[[reviews]]
+path = "dq1/REVIEW_S2_DELTA.md"
+md5_published = "1fc3308e323b5bc0466891cd121b3292"
+md5_original = "1fc3308e323b5bc0466891cd121b3292"
+
+[[reviews]]
+path = "dq1/REVIEW_S3.md"
+md5_published = "c52ac1204f347ff118941165684eca01"
+md5_original = "4acc87ec719d26120267f94a84770e06"
+
+[[reviews]]
+path = "dq1/REVIEW_S3_DELTA.md"
+md5_published = "08b98e9a82d08cf34cab498bf8f5d9f6"
+md5_original = "08b98e9a82d08cf34cab498bf8f5d9f6"
+
+[[reviews]]
+path = "dq1/REVIEW_S4.md"
+md5_published = "8e36b6541ec7a97b0d7ccdd165c90b02"
+md5_original = "03103ace318ca3b10b08897e03f1226d"
+
+[[reviews]]
+path = "dq1/REVIEW_S4_DELTA.md"
+md5_published = "0e5cc462a94fcec1b8c171c24a16127f"
+md5_original = "ef18cfbcd19b9320d8e61427710d0f85"
+
+[[reviews]]
+path = "dq1/REVIEW_W1.md"
+md5_published = "32aa2aa36aa72d747e1744d9b12a223c"
+md5_original = "438ebc16da38d17bdfcee2f971370d02"
+
+[[reviews]]
+path = "dq1/REVIEW_W1C.md"
+md5_published = "b3049b17088277ca0f87e8d6f25171ac"
+md5_original = "aee8db6e7a6559c2c4caa1a9d2b59fad"
+
+[[reviews]]
+path = "dq1/REVIEW_W1_S12_PRECHECK.md"
+md5_published = "015d25d29661e222a1422f5927def0ac"
+md5_original = "015d25d29661e222a1422f5927def0ac"
+
+[[reviews]]
+path = "dq1/REVIEW_W2B3.md"
+md5_published = "1782f6bdf629dc1ea0046cb53293e7d1"
+md5_original = "e195ebaaa87168742940cc674019cdd2"
+
+[[reviews]]
+path = "dq1/REVIEW_WAVE5_BRIEF.md"
+md5_published = "2aa321120f93e964b475cb61a2d65dce"
+md5_original = "2aa321120f93e964b475cb61a2d65dce"
+
+[[reviews]]
+path = "dq1/REVIEW_X1.md"
+md5_published = "3c1f5f871a7dad21da43afddd64272aa"
+md5_original = "84b1b1aa6e25c1615dba9ab49b002735"
+
+[[reviews]]
+path = "dq1/REVIEW_X1_D13.md"
+md5_published = "041ba5a85f68a9f1eaa5f3b936a1094c"
+md5_original = "f739878ad23feed84cd85e09c4b01e00"
+
+[[reviews]]
+path = "dq1/REVIEW_X1_FINAL.md"
+md5_published = "4970bd6f2a105a1b4833c759b3830a58"
+md5_original = "abf22096b9b7a04a504c66bb5c27a365"
+
+[[reviews]]
+path = "dq1/REVIEW_X1_PILOT.md"
+md5_published = "39fd9b9d0313fce6ae79ba5ec3e0416c"
+md5_original = "b7f4c8e0fd0dcc192f579b77eb02dd3d"
+
+[[reviews]]
+path = "dq1/REVIEW_X1_S1517.md"
+md5_published = "4545110b7a2ebae8764ae4be099fe932"
+md5_original = "427b1cdc51d4a2cd494d612762cfe0c1"
+
+[[reviews]]
+path = "dq1/REVIEW_X2.md"
+md5_published = "6c2dde14339e0cdcd4df6a96e9ede630"
+md5_original = "0445278efc5c7ee09804165dabc891d1"
+
+[[reviews]]
+path = "dq1/REVIEW_X2_D13.md"
+md5_published = "513a3e5c8afa97eb687bff6d90883c13"
+md5_original = "1ea31cf47ac3ed0ecaabb462bb81f5cd"
+
+[[reviews]]
+path = "dq1/REVIEW_X2_FINAL.md"
+md5_published = "a40082bb39f99ec1477820508861d40b"
+md5_original = "6a150aeab33ad060fa5e2494f52a2e21"
+
+[[reviews]]
+path = "dq1/REVIEW_X2_S10.md"
+md5_published = "32ad8f7c45e5e50ab6a7f6b886ea3e21"
+md5_original = "73f3c3aa99c2ff4ff21dbc219199fee0"
+
+[[reviews]]
+path = "dq1/REVIEW_X3.md"
+md5_published = "812b15c063a576eee4f9cb61c3d7f107"
+md5_original = "f9572d449937a3f6e40fb935b7b6f492"
+
+[[reviews]]
+path = "dq1/REVIEW_X3_DELTA.md"
+md5_published = "dd2678d4a1987b312a7c1e2551784aa9"
+md5_original = "32773aa8af0ed7bb4b5e7c4b850728d0"
+
+[[reviews]]
+path = "dq1/REVIEW_X4.md"
+md5_published = "78544da9add0ad66eed4351906073721"
+md5_original = "e711f7e9109da0a39633d1fc0b5dadf8"
+
+[[reviews]]
+path = "dq1/REVIEW_X4_DELTA.md"
+md5_published = "9d098af8d3ec435e0abe9b0ce60e68cc"
+md5_original = "9d098af8d3ec435e0abe9b0ce60e68cc"
+
+[[reviews]]
+path = "dq1/REVIEW_Y0.md"
+md5_published = "a91a1b5a9fd6a87b36af93a4c4645d47"
+md5_original = "50ce95950527b54cde672d7450a4e800"
+
+[[reviews]]
+path = "dq1/REVIEW_Y0_DELTA.md"
+md5_published = "c6c4714e8f228593d8a3b6a06f96c9ee"
+md5_original = "c6c4714e8f228593d8a3b6a06f96c9ee"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1.md"
+md5_published = "1fe33bf3bead6c9bcd8bd85474142e48"
+md5_original = "5dcc2b16a554b6996fd0339eedd9fa85"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1_L175.md"
+md5_published = "884bb815026db97e142e30849f6d4cca"
+md5_original = "965a9b4cd4b965144a90ced5abf98b01"
+
+[[reviews]]
+path = "dq1/REVIEW_Y1_L175_DELTA.md"
+md5_published = "69260ebaab1771eb16a4f06097b72a13"
+md5_original = "69260ebaab1771eb16a4f06097b72a13"
+
+[[reviews]]
+path = "dq1/REVIEW_Y2.md"
+md5_published = "880b45f602afad6208a2142ee5b6d994"
+md5_original = "eb9a3c062c1bc613bbc1fc49aad153ff"
+
+[[reviews]]
+path = "dq1/REVIEW_Y2_DELTA.md"
+md5_published = "cc2ecf97cd7778b187334af7ac51c30c"
+md5_original = "cc2ecf97cd7778b187334af7ac51c30c"
+
+[[reviews]]
+path = "dq1/REVIEW_Y2_FLINT.md"
+md5_published = "6d7d947b46ed09151000a42348e46b38"
+md5_original = "8324f5434ab216ed44adafd1d483c172"
+
+[[reviews]]
+path = "dq1/REVIEW_Y2_FLINT_DELTA.md"
+md5_published = "1c4096e127786ab556f008b9a4e23a31"
+md5_original = "1c4096e127786ab556f008b9a4e23a31"
+
+[[reviews]]
+path = "dq1/REVIEW_Y3.md"
+md5_published = "b1104f8dd6c3b8e4b251c58d43d36fd8"
+md5_original = "799a8fa88bc437435d3aa4eb574d9bcf"
+
+[[reviews]]
+path = "dq1/REVIEW_Y3_G1.md"
+md5_published = "78574ecaa602d67234bd1711591a1ac2"
+md5_original = "4b4d8aabe932c3e4d2ab675c9e65b8cd"
+
+[[reviews]]
+path = "dq1/REVIEW_Y4.md"
+md5_published = "13b5ee165b8d4f0a2afe0bc9d35386e0"
+md5_original = "bd73844d4c8aea3bbe1c5f3ceaa07d55"
+
+[[reviews]]
+path = "dq1/REVIEW_Z0.md"
+md5_published = "6c80a85f03faa6b88a87b06abebfe2ab"
+md5_original = "888493ecda5cc397f10382b53018aa60"
+
+[[reviews]]
+path = "dq1/REVIEW_Z0_DELTA.md"
+md5_published = "b016b60a54fc1a780cdf3e16a7ef3010"
+md5_original = "b016b60a54fc1a780cdf3e16a7ef3010"
+
+[[reviews]]
+path = "dq1/REVIEW_Z0_DELTA2.md"
+md5_published = "ace210cef5b62094a3af26b8804f9690"
+md5_original = "6f7fd501974cbb9040174c00a2c50ef3"
+
+[[reviews]]
+path = "dq1/REVIEW_Z1.md"
+md5_published = "294268a582184f96e8df8afda5c12f6d"
+md5_original = "f143d3a53f9b01d41a3e26d554b52692"
+
+[[reviews]]
+path = "dq1/REVIEW_Z2.md"
+md5_published = "1ea4b101405e2bc064dfcd100074b9b9"
+md5_original = "8fdd48ca491a49c382ff19cdeee9350a"
+
+[[reviews]]
+path = "dq1/REVIEW_Z3.md"
+md5_published = "715357576b338517f728eb2bc5aa8e2a"
+md5_original = "e9cdbb5269b0307346f041f953974d12"
+
+[[reviews]]
+path = "dq1/REVIEW_Z3_R1.md"
+md5_published = "11fafbda2773dfefc07fe2599cb6e3d0"
+md5_original = "11fafbda2773dfefc07fe2599cb6e3d0"
+
+[[reviews]]
+path = "dq1/REVIEW_Z4.md"
+md5_published = "be38a21709e6946b5b83da4f17b02937"
+md5_original = "d69ebee912cc2b49fa3adfb95b1fb2db"
+
+[[reviews]]
+path = "dq1/REVIEW_Z5.md"
+md5_published = "a23901beaafa41b11643ea44a28e67e4"
+md5_original = "b56b785f8ea3be390810205bc05a897c"
+
+[[reviews]]
+path = "dq1/REVIEW_Z5_R1.md"
+md5_published = "c3880428b0c9703a18c478229ab1924d"
+md5_original = "c3880428b0c9703a18c478229ab1924d"

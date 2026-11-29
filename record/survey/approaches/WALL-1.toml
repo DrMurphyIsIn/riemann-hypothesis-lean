@@ -1,0 +1,58 @@
+id = "WALL-1"
+title = """Locating the wall: density versus amplification"""
+family = "wall"
+question = """Where exactly does RH resist: does it split into a provable part and a single hard step, and what ingredient separates ζ from the calibration fakes?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+dates = { opened = 2026-10-14, closed = 2026-10-14 }
+verdict = { text = """WALL LOCATED (the hypothesis is PARTIAL-CONFIRMED). Not a GO towards RH. RH splits as [density] + [amplification], and the wall is the second half: the step from density zero to empty.""", source = "wall1/gates/gate0.md Verdict" }
+
+[[established]]
+text = """Density: N(σ, T) = o(T) for every σ > 1/2 (Carlson; Selberg's N ≪ T^{1−(σ−1/2)/4} log T); it separates ζ from EP5, EPQ2 and DH."""
+label = "PROVED"
+scope = """classical theorems, cited; the DH separation is CITED-ABS, second-hand"""
+source = "wall1/gates/gate0.md Verdict"
+
+[[established]]
+text = """Amplification ≡ RH, given density (Bagchi's proof structure); amplification also holds for the fakes, so it is the part that cannot tell ζ from the fakes."""
+label = "EQUIVALENCE"
+scope = """given density"""
+source = "wall1/gates/gate0.md Verdict"
+
+[[established]]
+text = """A SUFFICIENT ingredient set is (R), coefficients of 1/F ≪ n^ε, together with (F), separated frequencies (Broucke 2024 Thm 1.3); an Euler product is sufficient for (R) but not necessary."""
+label = "NOT-A-PROOF"
+scope = """a literature reading; necessity is not shown"""
+source = "wall1/gates/gate0.md Verdict"
+
+[[open_items]]
+text = """Necessity of (R) + (F) is not shown; uniform self-approximation as d → 0 would imply strong recurrence, and the converse is unproved (a GAP)."""
+source = "wall1/gates/gate0.md Verdict"
+
+[[evidence]]
+path = "wall1/A/density.md"
+md5_published = "50e00b9ab03289a9023166e98389c5fb"
+md5_original = "8d59375bd6bf9618be1c4de5a6fd98c3"
+
+[[evidence]]
+path = "wall1/B/amplification.md"
+md5_published = "edcd154f105e9873a3d06ed4665bf27c"
+md5_original = "0ebbfb774354b055edffb461f692802e"
+
+[[evidence]]
+path = "wall1/C/counts.md"
+md5_published = "9eb60df198be57bd605254b13054e0f4"
+md5_original = "5de7ffc3a93bfa3d00591dac805f068d"
+
+[[evidence]]
+path = "wall1/PLAN.md"
+md5_published = "e658a3f2ef99a73facde87bf9195ecb0"
+md5_original = "b4fa02626ec0571454fce1cf4f4d4565"
+
+[[evidence]]
+path = "wall1/gates/gate0.md"
+md5_published = "5ee2517b6f67149290ec821f84167701"
+md5_original = "61fbbf3883e4e9a7b9b44af59d91eab0"

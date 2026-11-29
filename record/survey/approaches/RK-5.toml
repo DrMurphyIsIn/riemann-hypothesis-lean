@@ -1,0 +1,121 @@
+id = "RK-5"
+title = """Joint consolidation: a band-restricted barrier and the misalignment read"""
+family = "rk"
+question = """From a blind three-way exchange: is there one companion configuration that no detector of RK-4's class can see past (an ∃∀ barrier), and is there an unconditional misalignment theorem that would move the ceiling?"""
+status = "HELD-OPEN"
+kt = []
+obstructions = []
+lean = []
+related = ["RK-4"]
+dates = { opened = 2026-11-07 }
+verdict = { text = """NO under KT-RK5. There is no exclusion and no candidate. The barrier of §2.1 is proved AT THE TWO HEIGHTS T = 10¹⁰⁰ and 10¹⁰⁰⁰ (calibration, not T-uniform) for the trimmed class.""", source = "rk5/GATE_RK5.md §3" }
+
+[[established]]
+text = """One explicit companion configuration (a Gaussian-profile pair lattice) is non-firing on every detector of the trimmed linear class (two-bump detectors, the N-cone, and S_L(4) off the cone with L ≤ 29.17; Turán detectors excluded) at T = 10¹⁰⁰ and 10¹⁰⁰⁰, in the band L ≤ min(8 log log T, 0.95·¼ log(T/2π)), at all registered depths."""
+label = "CALIBRATION"
+scope = """two heights only; method scope, nothing about ζ's actual zeros; admissibility against KLN, Bellotti, HSW and Littlewood (2.3); the 10¹⁰⁰ DMV check was not performed; bb audited the lemmas as the single auditor"""
+source = "rk5/GATE_RK5.md §2 item 1"
+
+[[established]]
+text = """No unconditional misalignment theorem in the seven sources read (two OPEN) reaches the ceiling's range; moving the ceiling would need forced misalignment on at least K_min = 31 (10¹⁰⁰) / 611 (10¹⁰⁰⁰) primes and a weighted mean of (1 − cos) of at least 0.041 / 0.014."""
+label = "NOT-A-PROOF"
+scope = """a literature read of seven sources; the arithmetic pre-check is certified"""
+source = "rk5/GATE_RK5.md §2 item 3"
+
+[[established]]
+text = """The blind three-way exchange worked; its breaches, W's post-observation fixes, and two overwritten first versions are all disclosed, and none changes a verdict."""
+label = "NOT-A-PROOF"
+scope = """process record"""
+source = "rk5/GATE_RK5.md §2 item 4"
+
+[[open_items]]
+text = """Arm 2, the Turán detectors: the decider closes only for ν ≤ 2·10⁴ (calibration only, unaudited)."""
+source = "rk5/GATE_RK5.md §2 item 2"
+
+[[open_items]]
+text = """RK-4 V4's joint 𝒟 ∪ (R2) item stays OPEN."""
+source = "rk5/GATE_RK5.md §2 item 1"
+
+[[open_items]]
+text = """A Lean statement of the barrier (phase 2) is not made; an independent re-audit is optional."""
+source = "rk5/GATE_RK5.md §4"
+
+[[open_items]]
+text = """Note on the published RK-5 plan and its review: their 'classical Turán, known' scoring (PLAN §1a crossover; REVIEW_RK5_PLAN R-10(iii)) was WITHDRAWN by the auditor on 2026-11-08 in the RK-6 review (a window-currency ∀Z∃d at depth ε ≥ ε₁ is never 'known': it is a STOP or an admissibility defect). No RK-5 result used it, so no RK-5 entry changes."""
+source = "rk6/REVIEW_RK6_PLAN.md §1"
+
+[[evidence]]
+path = "rk5/D2/MEMO.md"
+md5_published = "2ffc4d2421a4835b36455d350852ee35"
+md5_original = "8de692c1c9187f4f2dc066ec99c2a737"
+
+[[evidence]]
+path = "rk5/D2/PREREG.md"
+md5_published = "5b84d792c0150dd613d0142ac351420e"
+md5_original = "92023f0fae89f1fb9d1c8bcd894be421"
+
+[[evidence]]
+path = "rk5/GATE_RK5.md"
+md5_published = "f7cabc391861fe3edd867f6ea3a1f512"
+md5_original = "9c4c3ff128dca57da71e0e0fb3082eb1"
+
+[[evidence]]
+path = "rk5/LOG.md"
+md5_published = "5e4fa1592a0da94782c31b1e90a08668"
+md5_original = "dc6e53c4663862233aafb1c6a75c3f73"
+
+[[evidence]]
+path = "rk5/PLAN.md"
+md5_published = "4e737077a597b25531e33ddb118b874a"
+md5_original = "ff1616adbdd0faf1e04bc0cd1b6aa68b"
+
+[[evidence]]
+path = "rk5/W/MEMO.md"
+md5_published = "982fdb17440731b3952e61dc8bf9dadd"
+md5_original = "edca717189d9d06802fba5c855003db7"
+earlier_md5 = ["70373c15b8241f1d0b7a77f0e1845274"]
+
+[[evidence]]
+path = "rk5/W/PREREG.md"
+md5_published = "07adfdcdee6485b9220080b557fb7308"
+md5_original = "1e2e96ea72435cedcb5a2e854d5caeb8"
+
+[[evidence]]
+path = "rk5/W/PREREG_AMEND.md"
+md5_published = "27134d545036274f45c1b2664545d879"
+md5_original = "27134d545036274f45c1b2664545d879"
+
+[[reviews]]
+path = "rk5/REVIEW_GATE_RK5.md"
+md5_published = "9dbe8eeccd046ec95de758be86f11adf"
+md5_original = "1e84bc48a498522c9020ae88c724a9d4"
+
+[[reviews]]
+path = "rk5/REVIEW_RK5_D2_MEMO.md"
+md5_published = "93f6c449ebf6a3b1d40bdc41bd087bf4"
+md5_original = "1b62441aec84061622b65fc4b5388e60"
+
+[[reviews]]
+path = "rk5/REVIEW_RK5_D2_PREREG.md"
+md5_published = "b6f8355c1af1e6563c0c70704a07e1ae"
+md5_original = "b6f8355c1af1e6563c0c70704a07e1ae"
+
+[[reviews]]
+path = "rk5/REVIEW_RK5_PLAN.md"
+md5_published = "27211569fef4fe3b27a74f64f1b5debc"
+md5_original = "ad5fdbb2e92ea7c167f067527108a53e"
+
+[[reviews]]
+path = "rk5/REVIEW_RK5_W_MEMO.md"
+md5_published = "b3ed340abae59e35176e962085a271c7"
+md5_original = "2c242dd76f4749e1c63c142066ff384a"
+
+[[reviews]]
+path = "rk5/REVIEW_RK5_W_PREREG.md"
+md5_published = "ccb099e74b8580ceb20689216c5ec1e3"
+md5_original = "ad89fc4a966af041a12a40d5fc7fec51"
+
+[[reviews]]
+path = "rk6/REVIEW_RK6_PLAN.md"
+md5_published = "38da4f2d5622efffc2ec3d6035d9beee"
+md5_original = "b482ed7cce39f85b996bcc0e24b4885e"

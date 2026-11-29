@@ -1,0 +1,60 @@
+id = "RR-SQUARE"
+title = """The Riemann–Roch-square criterion (RR-□), kernel-checked"""
+family = "gate0"
+question = """Over ℚ, Weil's proof first fails at the Hodge index. Is Conjecture RR-□ (a constructed square with divisors, principal divisors, section spaces with type-II dimensions, 'sections ⇒ effective' and a Riemann–Roch index identity whose leading term is Weil's form) a precise sufficient target, and what exactly do its axioms imply when stated and checked in Lean?"""
+status = "ADJACENT-RESULT"
+kt = []
+obstructions = []
+lean = []
+evidence = []
+reviews = []
+external = ["doi:10.5281/zenodo.23352050", "doi:10.5281/zenodo.23352051", "doi:10.5281/zenodo.23365216", "doi:10.5281/zenodo.23382724"]
+related = ["GEOMETRY-GATES", "SCALE-1", "TWOLEG", "PAPER"]
+dates = { opened = 2026-10-12, closed = 2026-10-14 }
+verdict = { text = """An adjacent result, not progress on RH. The RR-□ axioms with a degree bound, or with no zero divisors alone, imply the Hodge index; the existence of a family of RR-□ windows covering every pole-free test is equivalent to RH, the windows that RH supplies being trivial (`collapse`), so no bare existence statement can be the target: the open content is unchanged, a construction.""", source = "obstruction/CLAIMS.md row E13" }
+
+[[established]]
+text = """RRSquare.hodge_index: degree maps, effectivity, compatibility, the Riemann–Roch index identity with Serre duality and h¹ ≥ 0, plus a degree bound h⁰(X) ≤ β(deg X), imply the Hodge index on the primitive part; RRSquare.hodge_index_of_domain: the no-zero-divisor clause alone (h⁰X > 0 ⇒ h⁰Y ≤ h⁰(X + Y)) suffices, with no degree bound."""
+label = "CERTIFIED"
+scope = """kernel-checked (Lean island, standard axioms only, no sorry), merged to Arda main as PR #711; AI work (e9 session), not reviewed when recorded; later ported as the registry shapes rr_square_hodge_index and rr_square_hodge_index_domain: granted, judged, AI read-back; the PR, axiom and review details are from the assessment's gate-6 synthesis, the kernel names from the row"""
+source = "obstruction/CLAIMS.md row E10"
+
+[[established]]
+text = """RRSquare.countermodel: without the degree bound, the dimension-level axioms (a)–(d) have a model on ℝ³ (a hyperbolic plane plus a positive direction) violating the Hodge index, which exposed a gap in the gate-6 transport memo's derivation (g6_transport §4)."""
+label = "CERTIFIED"
+scope = """kernel-checked (obstruction/CLAIMS.md row E11); not a registry node; the gap is recorded in the assessment's gate-6 synthesis"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-6 synthesis (session 23, 2026-10-12)"
+
+[[established]]
+text = """RRSquare.collapse: with Div = V the bounded axioms are satisfiable iff the Hodge index holds (Lemma B), so no bare existence statement can be the target."""
+label = "EQUIVALENCE"
+scope = """kernel-checked; e9-authored; registry shape rr_square_collapse, granted, judged, AI read-back"""
+source = "obstruction/CLAIMS.md row E12"
+
+[[established]]
+text = """rh_of_rr_windows: a family of RR-□ windows (degree-bound or no-zero-divisor form, with B(v, v) = −c Re weilForm(autocorr(τv))) covering all pole-free tests implies Mathlib's RiemannHypothesis, with Weil positivity per window derived from the axioms; conversely RH gives such a family trivially (rh_iff_exists_rr_windows)."""
+label = "EQUIVALENCE"
+scope = """kernel-checked (rvm_bridge PFConverseA/B/C, PR #712, AI work, not independently reviewed when recorded); the first is the registry shape rr_windows_imply_rh, granted; the iff's node was drafted and read back, not yet granted or merged, in the CLAIMS table; the PFConverse, review and B(v, v) details are from the assessment (gate-6 synthesis; §12)"""
+source = "obstruction/CLAIMS.md row E13"
+
+[[established]]
+text = """Function-field instances: the genus-2 curve over F₅ has an exact SOS Hodge certificate on its graph span and a model; the off-circle fake FK2 has an explicit violating vector and no model; the on-circle fake FK3 (N₁ = −1) also has a model, so graph effectivity is invisible to the axioms and needs its own axiom."""
+label = "CERTIFIED"
+scope = """kernel-checked for the named curve and fakes (RRSquare.FF); not registry nodes"""
+source = "obstruction/CLAIMS.md row E14"
+
+[[established]]
+text = """In characteristic one the domain property is automatic: Connes–Consani's periodic orbit C_p passes vanishing in negative degree, the degree bound and no zero divisors, so the zero-divisor tension applies to Hilbert-module realisations, not to CC's Dim_ℝ; shown on C_p, a curve-type object, not on a square."""
+label = "NOT-A-PROOF"
+scope = """an e9 addendum, AI work, not reviewed; the Engelking monotonicity step was first FROM MEMORY and then pinned"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-6 synthesis (session 23, 2026-10-12)"
+
+[[established]]
+text = """Kill test 10 of the obstruction paper: a candidate that claims a Riemann–Roch identity must also supply a degree bound or the no-zero-divisor property (`countermodel`); kill test 1 (KT1) killed RR-square existence."""
+label = "NOT-A-PROOF"
+scope = """a kill test"""
+source = "core/KT_INDEX.md KT10"
+
+[[open_items]]
+text = """The construction: in characteristic one, a square with ℝ_max-function sections, a Riemann–Roch index identity plus Serre duality with Weil's form as its leading term, graph-cone effectivity (the Euler product), and compatibility."""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §Gate-6 synthesis (session 23, 2026-10-12)"

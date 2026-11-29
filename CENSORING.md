@@ -104,3 +104,23 @@ These are absent from the copy and are not counted as changes:
   `fixed_width_band.py`), because their code hard-codes a machine-specific scratch directory as the default
   output location. Changing that would be a code change, so they were left out instead;
 - compiled Python caches (`__pycache__`) that the development repository had committed.
+
+## Survey record: categories (vi)–(ix)
+
+The survey record (`record/`) extends the five categories above. Its ledger is `record/CENSOR_LEDGER.tsv`. The removed text is
+never quoted.
+
+- **(vi) identities.** Private individuals, peer auditors and sessions are named by role only. Published authors are cited as
+  bibliography.
+- **(vii) third-party licensed code** removed from a published copy.
+- **(viii) internal operating detail removed.** Agent rules, internal tooling names, machine figures and internal process detail
+  are removed, as are operations-only documents and sections addressed to the author. Research-process provenance stays: the
+  order of pre-registration, reviews before runs, control outcomes, re-run and review status (single auditor, same-session,
+  relayed), trust classes, and the labelling of AI reviews.
+  - Stated exception (the user approved, 2026-11-29): `record/docs/external/grh_lean/AUDIT.md` is published as reviewed,
+    with its machine figures and internal process detail.
+- **(ix) the author's own messages paraphrased.** Approvals read "the user approved (date)". Status-setting decisions are kept in
+  paraphrase. Private goals and release sequencing are dropped.
+
+Categories (vii)–(ix) have no scanner pattern. Each change is a declared edit, anchored by its content, and counted in the
+ledger. A contiguous omitted block carries one visible marker.

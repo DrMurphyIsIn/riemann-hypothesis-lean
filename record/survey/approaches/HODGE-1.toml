@@ -1,0 +1,86 @@
+id = "HODGE-1"
+title = """Weil positivity with one prime inside, by structure"""
+family = "gate0"
+question = """Is there a conceptual proof (Connes–Consani style: Sonin space, prolates or a semilocal trace formula, not a numerical certificate) of Weil positivity for tests supported in [−L, L] with (log 2)/2 < L < (log 3)/2, where the only prime term is p = 2: the semilocal case S = {∞, 2}?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["GATE0", "GEOMETRY-GATES", "Q2-FF"]
+dates = { opened = 2026-10-12, closed = 2026-10-13 }
+verdict = { text = """Full one-prime Weil positivity by structure: NO-GO; no candidate reaches it on any interval of the window. The pole-free one-prime theorem was GO with its value restated: its positivity statement is not a new range (KWin2 covers the full class for L ≤ 1/2), and what is new is the method; the GO target was completed by certificate (H45), not by a conceptual proof of (ARCH). Phase 1b-B later added a certificate on the pole-free class to L ≤ 0.5493, a new range by certificate, not a conceptual result.""", source = "hodge1/gates/gate0.md §Decision" }
+
+[[established]]
+text = """Hodge1.weil_positivity_poleFree2_window45: 0 ≤ Re weilForm(autocorr g) for every Weil test g with PoleFree2 g (paperFT g(±i/2) = 0) and support in [−L, L], L ≤ 9/20; with it the exact one-prime identity on the pole-free class for 2L ≤ log 3 and the prime-free strip inequality with margin 3/100."""
+label = "CERTIFIED"
+scope = """kernel-checked: all 25 guard lines [propext, Classical.choice, Quot.sound], no sorry, admit or native_decide; a KWin2-style certificate (instance H45) with a strip block; on a local branch, not pushed, at the time of the gate; verified by the lead; not a new range (KWin2 covers L ≤ 1/2); (ARCH) is prime-agnostic (gate §Value of the GO target), and the positivity target also holds for fake q near 2 (hodge1/PLAN.md)"""
+source = "hodge1/gates/gate0.md §Phase 1 COMPLETE (2026-10-12): kernel-checked, verified by the lead"
+
+[[established]]
+text = """Hodge1.weil_positivity_poleFree2_window5493: positivity on PoleFree2 for every L ≤ 5493/10000, a new range past KWin2's 1/2, with margin (1/2000)‖g‖² at L*; the negative controls q = 2.1 (−0.0716) and weight 1.05·c₂ (−0.00684) are kernel-checked false, so this positivity is specific to the prime 2 and its weight."""
+label = "CERTIFIED"
+scope = """kernel-checked: 36 guard lines, standard axioms; verified by the lead (same session); a direct certificate with the p = 2 comb inside the symbol and the pole terms replaced by a penalty; merged as PR #710 on the operator's instruction; a certificate, not a conceptual result; verification, not progress on RH"""
+source = "hodge1/gates/gate0.md §Phase 1b-B COMPLETE (2026-10-12)"
+
+[[established]]
+text = """Composed with the kernel-checked pole-free converse on main (weil_positivity_poleFree_implies_rh), window5493 gives: RH ⇔ PoleFree2 Weil positivity for supports L > 5493/10000."""
+label = "EQUIVALENCE"
+scope = """a reformulation, not progress, in the gate's words; the converse is e9's PFConverse work; the composition is the gate's own, same-session; the Lean corollary module Hodge1_RHReduction and the registry nodes were only proposed at the gate; later kernel-checked: obstruction/CLAIMS.md row E5 (§2. Exact equivalences), Hodge1.rh_iff_poleFree2_outside_window5493 (AI read-back #721)"""
+source = "hodge1/gates/gate0.md §Merged and composed (2026-10-13)"
+
+[[established]]
+text = """Positivity splits into (H), positivity on the two-condition pole-free class, and (S), one Schur scalar per sector. (H) has a structural route: the strip bound |Q2(g)| ≤ ‖g 1_strips‖² for L < log 2 plus a prime-free inequality (ARCH) that holds numerically to L1 = 0.47755. (S) has none: its margin falls from 1.2e-3 at L = 0.3466 to 4.3e-8 at 0.549, roughly like exp(−57L²), and every fake input (q = 1.9, 2.1, 2.5; 1.05 w₂) breaks (S) only, so the prime-specific content lives in (S)."""
+label = "NOT-A-PROOF"
+scope = """the strip bound is PROVED in the gate (confirmed by C, the same session's adversarial implementation) and kernel-checked in the Phase 1 chain (gate §Phase 1 COMPLETE); the (ARCH) values are Ritz upper bounds (a proof needs lower bounds), stable in C's basis from n = 72 to 1020; the (S) margins are computed, not certified"""
+source = "hodge1/gates/gate0.md §Evidence"
+
+[[established]]
+text = """The pure Sonin route is dead: K − w₂Q₂ ≥ SoninTr fails everywhere on the window, ‖P_S θ(2) P_S‖ = 1, and the Sonin split reaches only L = 0.390."""
+label = "NOT-A-PROOF"
+scope = """both PROVED in the gate, same-session; the SoninTr failure CONFIRMED (PROVED) by the same session's adversary C; the norm statement is B's alone; not independently reviewed; the reach is numerical"""
+source = "hodge1/gates/gate0.md §Evidence"
+
+[[established]]
+text = """Below (log 3)/2 the positivity cone is an interval in the prime-2 weight b(2): the upper wall is the even pole Schur step (S), the thinnest wall, and the lower wall is the odd sector, 10 to 26 times farther out; the one-condition 'cross-sector help' is that lower wall seen on a smaller class, not an independent prime signal (the recommendation to study it was withdrawn)."""
+label = "NOT-A-PROOF"
+scope = """numerical cross-check from the geometry session's cone experiment, reproducing the anchors to 3–4 digits"""
+source = "hodge1/gates/gate0.md §Cross-check from 23's cone experiment (exp2 section 6, 2026-10-12)"
+
+[[open_items]]
+text = """(S) is a pole problem, open conceptually even without a prime; the Temple bound on it would need a rigorous L² residual and a rigorous lower bound on μ₂, so it would be computer-assisted."""
+source = "hodge1/gates/gate0.md §Evidence"
+
+[[open_items]]
+text = """A conceptual or cheap proof of (ARCH), which is prime-agnostic, remains open: the Sonin route was dropped at 0.389, and Phase 1b went ahead by certificate."""
+source = "hodge1/gates/gate0.md §Value of the GO target (C's caveat, accepted)"
+
+[[evidence]]
+path = "hodge1/A/literature_map.md"
+md5_published = "8a6dc7535bc3d6c43ced557694c7c5fc"
+md5_original = "a130004d495136a93b09ea8ecb1c0228"
+
+[[evidence]]
+path = "hodge1/B/structure.md"
+md5_published = "fb73bba8cc62a93099464502b73e7528"
+md5_original = "20920b098bd9dfbf6ae5b58e2ce30ec9"
+
+[[evidence]]
+path = "hodge1/C/verdicts.md"
+md5_published = "a1401358ed173707bb769ced2edfc065"
+md5_original = "2a68bf24aa5820e819c9bb76a410e9d5"
+
+[[evidence]]
+path = "hodge1/D/design.md"
+md5_published = "b96faac6613bd9a6be924475fead1663"
+md5_original = "c9789cd9eb33ce110b5620a8053d951e"
+
+[[evidence]]
+path = "hodge1/PLAN.md"
+md5_published = "b52177563897d593509a5e5de6de71bc"
+md5_original = "5e8ddc03f9e56bd044299e8efdfbe12a"
+
+[[evidence]]
+path = "hodge1/gates/gate0.md"
+md5_published = "2a24992a805b80ef8fcc495ec4fe3587"
+md5_original = "26b2d21388598f0fdf4c52b625f1871c"

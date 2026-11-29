@@ -1,0 +1,98 @@
+id = "TWOLEG"
+title = """The two-leg object over ℚ"""
+family = "gate0"
+question = """Can the two-leg object over ℚ be found or designed: the analogue of a curve times itself with a separate Frobenius on each factor (two commuting partial scalings), carrying a derived intersection pairing and a sign that constrains the phases?"""
+status = "CLOSED-NO"
+kt = []
+obstructions = []
+lean = []
+reviews = []
+related = ["SCALE-1", "LY-1", "RR-SQUARE", "GEOMETRY-GATES"]
+dates = { opened = 2026-10-13, closed = 2026-10-13 }
+verdict = { text = """NO for Gate 1: the Witt/Habiro route gives no derived Δ², no end term and no useful ample class. Every two-leg candidate found so far is a local two-leg base with no intersection theory (Fargues–Scholze), a one-dimensional or ruled object whose sign-bearing classes are only the pole plane (Witt/Habiro/cyclotomic), or reproduces Weil by construction (the Lefschetz square). TWOLEG Phase 1 CLOSED.""", source = "twoleg/gates/gate1.md §Verdict" }
+
+[[established]]
+text = """Weil's function-field sign is a modulus constraint: 'T_N ⪰ 0 for all N' ⇔ |z_j| = 1, for all phases; the phases are pinned by derivation (Gram entries are intersection numbers of real, effective cycles), so twist sensitivity (G5) is a property of the derived pairing, not of the sign."""
+label = "NOT-A-PROOF"
+scope = """PROVED in A §1.2; same-session check only (obstruction/CLAIMS.md row O31)"""
+source = "twoleg/gates/gate0.md §Findings"
+
+[[established]]
+text = """FK5 (q = 5, g = 1, P = 1 − 5T + 5T²) has the functional equation (αβ = q) and positive point counts N_n = 5ⁿ + 1 − αⁿ − βⁿ > 0, but real roots (5 ± √5)/2, so it violates the curve RH: effectivity (E) is strictly weaker than RH and not sufficient."""
+label = "CALIBRATION"
+scope = """a fake at named parameters; confirmed by the lead by hand"""
+source = "twoleg/gates/gate0.md §Lead re-verification"
+
+[[established]]
+text = """The calibration harness: on span{f₁, f₂, Γ_n, |n| ≤ 4} all 20 curves pass the C×C Hodge index, FK1, FK2, FK4 and DH1–DH3 fail, and FK3 (on the circle, N₁ = −1) passes, effectivity being invisible; both the ℚ Weil sign and the function-field Hodge sign break at first order in the phases, because the true object sits on the boundary of the cone."""
+label = "CALIBRATION"
+scope = """COMPUTED; the agreement with gate 6's exact computation is a cross-check, not an independent session; the duality reading is CONJECTURED; the harness output lists 20 true-curve worlds (twoleg/C/out/calibrate.txt); the 21 in KT2 and CLAIMS G10 is the harness's own G2 guard counter ('true curves pass 21/21'), off by one against its 20 listed curves"""
+source = "twoleg/C/harness.md §2. Calibration (`calibrate.py`, `out/calibrate.txt`; all COMPUTED)"
+
+[[established]]
+text = """Design (i), the partial-scaling Lefschetz square, has a derived T2 and passes G2–G5, but its primitive Gram is exactly −Weil, Connes's reformulation."""
+label = "EQUIVALENCE"
+scope = """COMPUTED (residual 1e-14), same-session; killed by kill test 1"""
+source = "twoleg/gates/gate0.md §Findings"
+
+[[established]]
+text = """Design (ii), the Bohr square, has a sign that is false for ζ: it fails in 85% of regime windows, ranks ζ below DH, and the archimedean-only form passes."""
+label = "NOT-A-PROOF"
+scope = """COMPUTED, same-session; DEAD"""
+source = "twoleg/C/harness.md §4"
+
+[[established]]
+text = """In Borger's Spec W(ℤ), the ghost graphs Γ_m, Γ_n meet with length (1 + min v_p) log p when n/m = p^{±k} and are disjoint otherwise, so the Δ-row is exactly Λ(n)n^{−1/2}, a derived prime side; but the object is one-dimensional, with no fibres, no Δ² and no ample class."""
+label = "NOT-A-PROOF"
+scope = """PROVED via Dwork plus COMPUTED (852 pairs, re-run by the lead); same-session"""
+source = "twoleg/gates/gate0.md §Findings"
+
+[[established]]
+text = """The surface around the ghost graphs is A¹_ℤ ⊃ μ_∞ (the cyclotomic curves; q-Witt and Habiro are its completions), a ruled surface with NS of rank 2 (|Res(Φ_a, Φ_b)| = p^{φ(a)} when b/a = p^k, on 150 divisible pairs); its Arakelov ample class cancels the finite lengths through the product formula, no derived constant matches ψ(1/4) − log π, and over F_q[t] Borger's W_S(S) reproduces the Δ-row but maps into S ×_k S only through equal-characteristic Teichmüller."""
+label = "NOT-A-PROOF"
+scope = """PROVED+COMPUTED in W1/W2, same-session; the cyclotomic intersections are CONFIRMED by the lead (sympy); W1's 1,710 function-field pairs and W2's harness runs were not re-run by the lead"""
+source = "twoleg/gates/gate1.md §Findings"
+
+[[open_items]]
+text = """The missing ingredient: an arithmetic analogue of the absolute point Spec k over which Spec ℤ × Spec ℤ is a genuine product, with fibres and Δ²; Borger states that no such analogue is known (treated in the paper as a heuristic analogy)."""
+source = "twoleg/gates/gate1.md §Verdict"
+
+[[evidence]]
+path = "twoleg/A/landscape.md"
+md5_published = "cb2e3b2a103949aa71ba4fff8f2ed603"
+md5_original = "99106862b18c2842e90553965f84182c"
+
+[[evidence]]
+path = "twoleg/B/local.md"
+md5_published = "6a8887d4021df5a8b856dd2f0fff3636"
+md5_original = "7b9ad005a827a61545b0bda08d0f8640"
+
+[[evidence]]
+path = "twoleg/C/harness.md"
+md5_published = "6843440c659f62e28d9925ebc0d248ee"
+md5_original = "e1f25f52651238e05b810dce7a49deed"
+
+[[evidence]]
+path = "twoleg/PLAN.md"
+md5_published = "1e4f46e94bd6be10fa842a13fd92c1cd"
+md5_original = "6cdb7a75ecd5049e78c650bd24d17b82"
+
+[[evidence]]
+path = "twoleg/W1/witt_ff.md"
+md5_published = "2cd4e062cffde491bc27806d3e29d0ef"
+md5_original = "bf968ad8c6fdf6ca9c2fb7b0d98fc55e"
+
+[[evidence]]
+path = "twoleg/W2/witt_surface.md"
+md5_published = "3c6a85eb9358e729dce771599b4094c2"
+md5_original = "53157e304d5a5057d2f42c1a18b40765"
+
+[[evidence]]
+path = "twoleg/gates/gate0.md"
+md5_published = "46d42a69a323ea05398baea5cf50ab85"
+md5_original = "927135bcbc3cf6e60b3ad8cad50d250e"
+
+[[evidence]]
+path = "twoleg/gates/gate1.md"
+md5_published = "7d890e698bcbef16669284be6e9a80b8"
+md5_original = "7d890e698bcbef16669284be6e9a80b8"

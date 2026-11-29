@@ -1,0 +1,78 @@
+id = "PAPER"
+title = """The obstruction-map paper: what a Weil-type geometric construction must supply"""
+family = "gate0"
+question = """What must a Weil/Grothendieck-type geometric construction over ℚ supply, as mapped by the machine-checked and computational experiments of gates 0–12 and the rounds after them, and which kill tests must every candidate pass?"""
+status = "ADJACENT-RESULT"
+kt = ["KT1", "KT2", "KT3", "KT4", "KT5", "KT6", "KT7", "KT8", "KT9", "KT10", "KT11", "KT12", "KT13"]
+obstructions = []
+lean = []
+reviews = []
+external = ["doi:10.5281/zenodo.23382261", "doi:10.5281/zenodo.23374028", "doi:10.5281/zenodo.23369683"]
+related = ["GEOMETRY-GATES", "HODGE-1", "RR-SQUARE", "SEMILOCAL", "THM-N", "BRIDGE", "SEARCH-2", "WALL-1", "WALL-2"]
+dates = { opened = 2026-10-14, closed = 2026-10-15 }
+verdict = { text = """An obstruction map, not progress on RH. Version 1.2 applies the user-approved scope (the five required corrections, the minor corrections, and a new section locating and mapping the wall from WALL-1 and WALL-2, with kill tests 14, 15, 17, 18, 19 (KT16 folded into KT14)); its reviews are AI reviews by session bb, not human review.""", source = "obstruction/V1.2_APPLIED.md title" }
+
+[[established]]
+text = """Version 1.0 was published on the user's instruction (Zenodo 10.5281/zenodo.23369683), with its scope narrowed, per e9's independent review R1, to Weil/Grothendieck-type constructions (an analytic proof need not supply Δ²)."""
+label = "NOT-A-PROOF"
+scope = """a survey paper compiled from a claim-to-source table; two co-author accuracy checks by the geometry session and e9's independent cross-session AI review; no human review"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §21. Obstruction paper published (2026-10-14, user's instruction, via Riemann)"
+
+[[established]]
+text = """Version 1.1 (Zenodo 10.5281/zenodo.23374028) adds BRIDGE and SEARCH-2 (claims B1–B12) and kill tests 12–13."""
+label = "NOT-A-PROOF"
+scope = """the co-author's v1.1 check and e9's independent cross-session AI review; no human review"""
+source = "geometry/ASSESSMENT_RH_2026-10-12.md §24. Obstruction paper v1.1 published (user-approved after checks, via Riemann)"
+
+[[established]]
+text = """The exact equivalences the paper records, each kernel-checked: RH ⇔ pole-free Weil positivity; RH ⇔ positivity for supports not inside [−0.5493, 0.5493]; RH ⇔ the existence of a covering family of RR-□ windows; and, for every c, the pole-free form plus c‖g‖² is semibounded ⇔ RH."""
+label = "EQUIVALENCE"
+scope = """kernel-checked; the review state of each (registry shape granted and judged with an AI read-back, or read-back only, or a node drafted and not granted, or an operator grant with an AI read-back (E18)) is as in the claims table; the semiboundedness equivalence is probably known, with no novelty claim"""
+source = "obstruction/CLAIMS.md §2. Exact equivalences (E)"
+
+[[established]]
+text = """The missing piece (M1): a semilocal or global construction coupling the primes to ∞, with derived intersection numbers including Δ² and a sign that comes from geometry, not from the δ constant, and is not RH-equivalent by collapse."""
+label = "NOT-A-PROOF"
+scope = """CONJECTURED, as a necessary target for a Weil/Grothendieck-type construction of the paper's §2.3 type only; the absolute-point version appears only as a labelled heuristic analogy"""
+source = "obstruction/CLAIMS.md row M1"
+
+[[established]]
+text = """The v1.0 kill tests (KT1–KT11, with KT8 and KT9 as amended before the v1.0 deposit) and the v1.0 obstruction table are compiled from the tagged claims and carry no new claims; later, KT12–KT13 were added in v1.1 and KT13 amended in v1.2."""
+label = "NOT-A-PROOF"
+scope = """kill tests; each claim keeps its own status and review label in the table (unrev, same-session, cross-session AI, human)"""
+source = "obstruction/CLAIMS.md §5. Missing piece and kernel table (M, K)"
+
+[[established]]
+text = """The v1.2 required corrections of v1.1 errors: A1, a false universal (zero-density estimates carry single-Euler-product specificity to every σ > 1/2 in measure; KT13 now 'pointwise, not only in measure'); A2, EP5's off-line count in 0.5001 < σ ≤ 1.2, 0 < t ≤ 200 is 35, not 18 (float argument principle, two sessions); A3, Gonek's theorems misstated; A4, the B9 'precise break' too broad; A5, Theorem N's covering corollary replaced by Corollary N′."""
+label = "NOT-A-PROOF"
+scope = """process record; each item cites the AI review by session bb that requires it"""
+source = "obstruction/V1.2_CHANGES.md §A. Required corrections (errors in v1.1)"
+
+[[established]]
+text = """The co-author accuracy checks found and fixed four overstatements before v1.0 (the 'at most two' of gate 9 restricted to SCALE-1's five candidates; the 'arithmetic absolute point' made a labelled heuristic; Theorem Q's scope narrowed; Theorem N in kill test 9 marked 'under Deninger's dictionary ... not a proved no-go here; unreviewed'); Theorem N was removed from the list later, in revision 3, after the referee's verdict."""
+label = "NOT-A-PROOF"
+scope = """process record; an accuracy check by the co-author session, not independent review"""
+source = "obstruction/CLAIMS.md §Revision log (co-author accuracy check, 2026-10-14)"
+
+[[open_items]]
+text = """Bibliographic details taken from memory, not from any source file (Davenport–Heilbronn 1936, Titchmarsh §10.25, Saias–Weingartner, Candel 1993, the Fargues–Scholze arXiv number, the Hansen–Kaletha–Weinstein title, the identification of DH as the χ(2) = i combination) were still unchecked at the v1.0 release (rev-5 log, E6)."""
+source = "obstruction/CLAIMS.md §Claims I could not trace to a source file"
+
+[[open_items]]
+text = """The paper cites riemann-hypothesis-lean v1.0.1 for its Lean sources, whose vendored Telperion copy carries the superseded arb_dh winding code; a footnote noting the superseded code was added in round 3; the citation still points at v1.0.1, and the user may want it pointed at a corrected version."""
+source = "obstruction/V1.2_APPLIED.md §Not applied, or needing a decision"
+
+[[evidence]]
+path = "obstruction/CLAIMS.md"
+md5_published = "af819d76734ee85cfa74f3fd10779177"
+md5_original = "e5284b46bf5de75c725db91927def9c2"
+
+[[evidence]]
+path = "obstruction/V1.2_APPLIED.md"
+md5_published = "645ae895659733d66c05f293e6d5b117"
+md5_original = "6c82ed81fc445c692a84f3108d82c4da"
+
+[[evidence]]
+path = "obstruction/V1.2_CHANGES.md"
+md5_published = "f7f2c756b20800a0bddf89a49c7aaeda"
+md5_original = "43417754174480852e6477768de4849d"

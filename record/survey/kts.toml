@@ -1,0 +1,493 @@
+# The kill-test index, one [[kt]] per kill test. Filled by the census (Plan 2).
+
+[[kt]]
+id = "KT1"
+round = "PAPER"
+summary = """(paper v1.0, guard G1, derivation) Write down the pairing on the graph span from the candidate's geometry before comparing with Weil: if the primitive Gram is −Weil by definition, or the construction's existence follows from RH by `collapse`, it is dead. Killed: SCALE-1 route B; the partial-scaling Lefschetz square; RR-square existence. 'Not RH-equivalent by collapse' = a sign established without passing through Weil positivity."""
+source = "core/KT_INDEX.md KT1"
+
+[[kt]]
+id = "KT2"
+round = "PAPER"
+summary = """(paper v1.0, guard G2, positions) Build the function-field version: it must accept every true curve (the 21-curve harness) and reject FK1, FK2, FK4, FK5 and DH1–DH3 by its sign, FK3 by effectivity. Killed: polarized dynamics, Carlitz, trace-type genera, the Krein swap form, prolate counts. VACUOUS for density mechanisms (WALL-1)."""
+source = "core/KT_INDEX.md KT2"
+
+[[kt]]
+id = "KT3"
+round = "PAPER"
+summary = """(paper v1.0, effectivity is not the sign) FK5 has the functional equation and an Euler product with positive integer multiplicities; the candidate's sign must still reject it. Killed: any argument locating the sign in effectivity of local terms (SCALE-1's 764 integer Euler products)."""
+source = "core/KT_INDEX.md KT3"
+
+[[kt]]
+id = "KT4"
+round = "PAPER"
+summary = """(paper v1.0, guard G3, Davenport–Heilbronn) At matched parameters the construction must not exist for DH, or must fail for DH at a definite step (on windows DH's form first fails at L ≈ 1.713, through the zero 0.8085 + 85.70i); data identical to L(s, χ₅)'s, with the same end constant −0.62115, cannot pass."""
+source = "core/KT_INDEX.md KT4"
+
+[[kt]]
+id = "KT5"
+round = "PAPER"
+summary = """(paper v1.0, guard G4, band) On a window of half-width L, exhibit how the prime terms cancel the ≈ 2Lr₀/π archimedean negative directions (r₀ = 6.2898); an archimedean-only mechanism, or a local extension at u = 1, cannot. Killed: Burnol's operator alone; every c in Lévy + cδ."""
+source = "core/KT_INDEX.md KT5"
+
+[[kt]]
+id = "KT6"
+round = "PAPER"
+summary = """(paper v1.0, guard G5, twists, as a derivation property) Twist the primes by e^{iθ_p} off the Kronecker line: the candidate's Gram must change and its sign must fail at first order in θ (saturation), as the genus-2 curve's does in 20 of 20 draws. Killed: torus-wide Lee–Yang; the archimedean end; per-prime conformality."""
+source = "core/KT_INDEX.md KT6"
+
+[[kt]]
+id = "KT7"
+round = "PAPER"
+summary = """(paper v1.0, derived Δ² and end constant) The construction must produce Δ², or its regularised analogue, from its own geometry, matching the archimedean distribution W_∞ (kernel plus constant), not just the scalar c_∞, which is the functional equation (FK5 matches its analogue). Killed: Witt/Habiro; Arakelov (gives 0); ζ-regularised counts."""
+source = "core/KT_INDEX.md KT7"
+
+[[kt]]
+id = "KT8"
+round = "PAPER"
+summary = """(paper v1.0, amended before the v1.0 deposit in CLAIMS revision 3, which KT_INDEX labels v1.1; semilocal Gram residual) Beat the Gram-point residual 0.237 on ζ's zeros while failing on DH at matched parameters; amended after SEMI-1, since Gonek's finite Euler product and the zeta spectral triple pass with no sign: a candidate must also supply a derived sign that is not RH-equivalent by collapse. The residual test alone is necessary but not sufficient."""
+source = "core/KT_INDEX.md KT8"
+
+[[kt]]
+id = "KT9"
+round = "PAPER"
+summary = """(paper v1.0, amended before the v1.0 deposit, which KT_INDEX labels v1.1; structural no-gos, PROVED unless stated) The candidate must not be: a constant term of a maximal parabolic of a split group with trivial Levi data and spherical vector; a compact object with Cartier graph classes and a scaling holonomy; ζ as an Euler factor of a pure odd-weight H¹; a base whose π₀ is ℤ, such as the sphere spectrum; a real-coefficient Weil cohomology for Spec O_K; a compact Kähler object with a continuous flow. Amended before the v1.0 deposit: Theorem Q's scope narrowed (co-author accuracy check); Theorem N removed and the sphere spectrum added (CLAIMS revision 3)."""
+source = "core/KT_INDEX.md KT9"
+
+[[kt]]
+id = "KT10"
+round = "PAPER"
+summary = """(paper v1.0, the Riemann–Roch clause) A candidate claiming a Riemann–Roch identity must also supply a degree bound or the no-zero-divisor property (`countermodel`); Hilbert-module (type II₁) realisations have zero divisors, while characteristic-one Dim_ℝ on C_p has the domain property."""
+source = "core/KT_INDEX.md KT10"
+
+[[kt]]
+id = "KT11"
+round = "PAPER"
+summary = """(paper v1.0, exactness) The sign must be exact: on a window of half-width L the true margin is of order e^{−57L²} and inf W = 0, so any mechanism with a uniform positive margin on all windows is wrong for ζ."""
+source = "core/KT_INDEX.md KT11"
+
+[[kt]]
+id = "KT12"
+round = "PAPER"
+summary = """(paper v1.1, sums of Euler products; the bridge rounds) Run the candidate on EP5 and EPQ2 (one functional equation, a sum of two Euler products, off-line zeros; EP5 with a natural geometric origin): the sign must reject both. Killed: theta-function sections with exact Poisson RR; 'Ξ is a characteristic function'; self-adjoint automorphic families. Does not bite on WALL-1's amplification half by itself."""
+source = "core/KT_INDEX.md KT12"
+
+[[kt]]
+id = "KT13"
+round = "PAPER"
+summary = """(paper v1.1, amended v1.2, reaching the line pointwise, not only in measure) State where the candidate's ζ-specificity lives relative to s = 1 and whether it constrains zeros pointwise or only in measure; if it holds only where the Euler product converges, or crosses the pole but constrains only a region near Re s = 1 or a quasi-RH half-plane, it does not reach the line; a mechanism that reaches the line only in measure must also supply the step from density zero to empty, a step that must fail for DMV-type Beurling Euler products, and has a vacuous function-field test. The v1.1 wording is superseded (amendment from WALL-1)."""
+source = "core/KT_INDEX.md KT13"
+
+[[kt]]
+id = "KT14"
+round = "WALL-2"
+summary = """Name ingredients; fail on every fake lacking one; refutes only."""
+source = "core/KT_INDEX.md KT14"
+
+[[kt]]
+id = "KT15"
+round = "WALL-2"
+summary = """Definability at unbounded height, or u.a.p. shadow outputs 'finitely many': dead."""
+source = "core/KT_INDEX.md KT15"
+
+[[kt]]
+id = "KT16"
+round = "WALL-2"
+summary = """Run as KT14; say where FE or integrality enters approximation. FOLDED: the index records that there is no kill test 16."""
+source = "core/KT_INDEX.md KT16"
+
+[[kt]]
+id = "KT17"
+round = "WALL-2"
+summary = """Say what is extracted beyond the tempered spectrum; else collapse. (a)'s calibration is FROM MEMORY; DQ-1 X3's evidence for (c) is folded in, not numbered."""
+source = "core/KT_INDEX.md KT17"
+
+[[kt]]
+id = "KT18"
+round = "WALL-2"
+summary = """All ζ-inputs Möbius-, rotation- or Haar-a.e.-invariant: dead."""
+source = "core/KT_INDEX.md KT18"
+
+[[kt]]
+id = "KT19"
+round = "WALL-2"
+summary = """Only input at the ball a limit theorem with error terms: dead. Scoped to objects with density o(T); kills no true theorem."""
+source = "core/KT_INDEX.md KT19"
+
+[[kt]]
+id = "KT20"
+round = "WALL-3"
+summary = """Upper bound derived from a zero-free region containing ρ₀: dead."""
+source = "core/KT_INDEX.md KT20"
+
+[[kt]]
+id = "KT21"
+round = "WALL-3"
+summary = """Positivity plus uniform growth only: reach r*(t) → 0, no exclusion, even under RH-strength uniform growth (PROVED-SKETCH)."""
+source = "core/KT_INDEX.md KT21"
+
+[[kt]]
+id = "KT22"
+round = "WALL-3"
+summary = """FE enters only via reflection, AFE coincidence or χ: dead. Scoped: the named classical uses (Hardy, Selberg, Levinson, Conrey and others) are carved out."""
+source = "core/KT_INDEX.md KT22"
+
+[[kt]]
+id = "KT23"
+round = "WALL-3"
+summary = """Main term a ν_R-expectation at a Haar-null ball: zero, dead."""
+source = "core/KT_INDEX.md KT23"
+
+[[kt]]
+id = "KT24"
+round = "WALL-3"
+summary = """Run on TW/TWI; FE, integer coefficients or θ ≤ 0.382 escape. The refutation by TW is conditional on RH, and by TWI on RH plus Lemma L."""
+source = "core/KT_INDEX.md KT24"
+
+[[kt]]
+id = "KT25"
+round = "WALL-3"
+summary = """Strict mean-square twist-line claim: refuted by TW (equality case), conditional on RH."""
+source = "core/KT_INDEX.md KT25"
+
+[[kt]]
+id = "KT26"
+round = "WALL-4"
+summary = """S-axioms + density only: exhibit the step failing for L(s,Δ)."""
+source = "core/KT_INDEX.md KT26"
+
+[[kt]]
+id = "KT27"
+round = "WALL-4"
+summary = """All inputs on the TW_fix list: dead; name one TW_fix lacks. PROVED, conditional on RH for TW_fix's growth inputs only."""
+source = "core/KT_INDEX.md KT27"
+
+[[kt]]
+id = "KT28"
+round = "WALL-4"
+summary = """All inputs held by Z_Γ, BZ, N8 or ζ_A (unconditional), TW (under RH) or BDR-deletion (under QRH(1 − α/2)): dead."""
+source = "core/KT_INDEX.md KT28"
+
+[[kt]]
+id = "KT29"
+round = "WALL-4"
+summary = """Recurrence inferred from a zero count alone: dead (W2)."""
+source = "core/KT_INDEX.md KT29"
+
+[[kt]]
+id = "KT30"
+round = "WALL-5"
+summary = """'Γ matters because it excludes FF/periodic' claims: redundant, dead. Re-scoped: the old clause (b) was withdrawn."""
+source = "core/KT_INDEX.md KT30"
+
+[[kt]]
+id = "KT31"
+round = "WALL-5"
+summary = """Constructive TW-type object from η ≥ 3/4: wrong."""
+source = "core/KT_INDEX.md KT31"
+
+[[kt]]
+id = "KT32"
+round = "WALL-5"
+summary = """TW-feasibility from HT(3/4), or '3/4 = 3/4' as identity: wrong."""
+source = "core/KT_INDEX.md KT32"
+
+[[kt]]
+id = "KT33"
+round = "WALL-5"
+summary = """No integer multiplicities or sparsity used: refuted by N8/ζ_A; with support ⊆ ℙ, by BDR-deletion, conditional on QRH(η) with η < 1 − α/2."""
+source = "core/KT_INDEX.md KT33"
+
+[[kt]]
+id = "KT34"
+round = "WALL-5"
+summary = """Controlled ratio beating σ+κ/2 or 2σ: error; also check (i),(ii)."""
+source = "core/KT_INDEX.md KT34"
+
+[[kt]]
+id = "KT35"
+round = "WALL-5"
+summary = """Recover ITW's planted η-pole: k ∈ [0.8,1.2]; controls ≤ 0.15."""
+source = "core/KT_INDEX.md KT35"
+
+[[kt]]
+id = "KT36"
+round = "WALL-5"
+summary = """Discrete-conjecture proof must imply β₀ ≥ 1/2 for DZ ch. 17."""
+source = "core/KT_INDEX.md KT36"
+
+[[kt]]
+id = "KT37"
+round = "WALL-5"
+summary = """Run on BDR-deletion; M_P slope α ± 0.02; N-detectors must not separate. The refutation is conditional on QRH(1 − α/2)."""
+source = "core/KT_INDEX.md KT37"
+
+[[kt]]
+id = "KT38"
+round = "WALL-6"
+summary = """Name the FQ hypothesis ζ satisfies; check against F0. Its zero-density clause is under RH (the prime-side mass is unconditional)."""
+source = "core/KT_INDEX.md KT38"
+
+[[kt]]
+id = "KT39"
+round = "WALL-6"
+summary = """Input defined without RH, and must visibly break on DH."""
+source = "core/KT_INDEX.md KT39"
+
+[[kt]]
+id = "KT40"
+round = "WALL-6"
+summary = """Joint twist invariance ⇒ ζ-blind; check the GM ζ₃ zero."""
+source = "core/KT_INDEX.md KT40"
+
+[[kt]]
+id = "KT41"
+round = "WALL-6"
+summary = """Temperedness pre-check; run verbatim on DH first, then TW."""
+source = "core/KT_INDEX.md KT41"
+
+[[kt]]
+id = "KT42"
+round = "WALL-6"
+summary = """Survive Lee–Yang CUE quasicrystals and DH/EP5 GUE statistics."""
+source = "core/KT_INDEX.md KT42"
+
+[[kt]]
+id = "KT43"
+round = "WALL-6"
+summary = """P crystalline, RH-restating, prime-side-stable or single-fake-held: dead."""
+source = "core/KT_INDEX.md KT43"
+
+[[kt]]
+id = "KT44"
+round = "WALL-6"
+summary = """Run on ζ's natural holes; ζ flags ≥ fake's flags: fail."""
+source = "core/KT_INDEX.md KT44"
+
+[[kt]]
+id = "KT45"
+round = "WALL-6"
+summary = """δ > 0 must survive mesh refinement at Lehmer pairs."""
+source = "core/KT_INDEX.md KT45"
+
+[[kt]]
+id = "KT46"
+round = "WALL-6"
+summary = """Name the input separating ζ from DH; 'δ(B) = 0 ∀B' circular."""
+source = "core/KT_INDEX.md KT46"
+
+[[kt]]
+id = "KT47"
+round = "WALL-6"
+summary = """Match DH near-line hole data (β − 1/2 = 0.016–0.045)."""
+source = "core/KT_INDEX.md KT47"
+
+[[kt]]
+id = "KT48"
+round = "WALL-6"
+summary = """Height-only statistics are β-blind; escapes equal RH ∧ simple zeros."""
+source = "core/KT_INDEX.md KT48"
+
+[[kt]]
+id = "KT49"
+round = "WALL-6"
+summary = """Fixed-resolution averages miss o(√N) defects: cannot imply RH. Restricted (unfolded units; the √N constant 0.6–0.85 is COMPUTED)."""
+source = "core/KT_INDEX.md KT49"
+
+[[kt]]
+id = "KT50"
+round = "WALL-6"
+summary = """L²/correlation argument confined to α ≤ 1: killed. Restricted to L² statements; its '⇔ RH' splits into two directions of different status."""
+source = "core/KT_INDEX.md KT50"
+
+[[kt]]
+id = "KT51"
+round = "WALL-6"
+summary = """Gap-size detection killed asymptotically; count against N(T) instead."""
+source = "core/KT_INDEX.md KT51"
+
+[[kt]]
+id = "KT52"
+round = "WALL-6"
+summary = """Euler product used only against sums: a calibration, not a kill test (G and TW calibrate it)."""
+source = "core/KT_INDEX.md KT52"
+
+[[kt]]
+id = "KT53"
+round = "WALL-7"
+summary = """Run on ζ_K: name the d = 1 step or the Siegel-excluding step. The run assumes QRH(0.6) for ζ only, never for ζ_K."""
+source = "core/KT_INDEX.md KT53"
+
+[[kt]]
+id = "KT54"
+round = "WALL-7"
+summary = """Name the non-S♯ input and its line; run identification on DH."""
+source = "core/KT_INDEX.md KT54"
+
+[[kt]]
+id = "KT55"
+round = "WALL-7"
+summary = """Locate integrality and size steps; c ≤ 0.86441; calibrate on G/BDR. Scoped to one variable; several-variable mechanisms are not in scope."""
+source = "core/KT_INDEX.md KT55"
+
+[[kt]]
+id = "KT56"
+round = "WALL-7"
+summary = """CI-density small gaps claimed: SUSPECT; 'infinitely often' does not trigger."""
+source = "core/KT_INDEX.md KT56"
+
+[[kt]]
+id = "KT57"
+round = "WALL-7"
+summary = """Which bound on Λ; where is the reversal step; none known. Its (W) clause is conditional on a hypothetical off-line zero."""
+source = "core/KT_INDEX.md KT57"
+
+[[kt]]
+id = "KT58"
+round = "WALL-5"
+summary = """Run on ℚ(√D)'s ideal system; constraining L(s,χ_D) beyond 2/3 ⇒ KT53(b)."""
+source = "core/KT_INDEX.md KT58"
+
+[[kt]]
+id = "KT59"
+round = "WALL-8"
+summary = """Six items in writing before the ζ-run; any item fails: no control."""
+source = "core/KT_INDEX.md KT59"
+
+[[kt]]
+id = "KT60"
+round = "WALL-8"
+summary = """Declare the Siegel claim first; (α) dead; (β)/(γ)/(δ) list-checked, synthetic-tested."""
+source = "core/KT_INDEX.md KT60"
+
+[[kt]]
+id = "KT61"
+round = "WALL-8"
+summary = """Name the support-side input; a mass bound offered as a support bound: FAIL."""
+source = "core/KT_INDEX.md KT61"
+
+[[kt]]
+id = "KT62"
+round = "WALL-9"
+summary = """Siegel-excluding steps (not lacunarity) must fail on BZ-real/BDR/INFL."""
+source = "core/KT_INDEX.md KT62"
+
+[[kt]]
+id = "KT63"
+round = "WALL-9"
+summary = """Name the failing brick clause on N8, ζ_A, Révész/BZ, Z_Γ."""
+source = "core/KT_INDEX.md KT63"
+
+[[kt]]
+id = "KT64"
+round = "WALL-9"
+summary = """Declare Mellin or x-space (F); BDR-deletion(α = β) refutes window real-zero exclusions, under QRH(1 − α/2) for ζ only; restricted."""
+source = "core/KT_INDEX.md KT64"
+
+[[kt]]
+id = "KT65"
+round = "FF-1"
+summary = """Bombieri–Stepanov over Spec Z; provisional label KT-FF1 v2, with errata E1, E2"""
+source = "core/KT_INDEX.md KT65"
+
+[[kt]]
+id = "KT66"
+round = "WW-1"
+summary = """Weil positivity window by window; provisional label KT-WW1 v2, with erratum Ew1"""
+source = "core/KT_INDEX.md KT66"
+
+[[kt]]
+id = "KT67"
+round = "QC-1"
+summary = """toric smooth-number model; provisional label KT-QC1 v2, with errata Eq1 superseded, Eq2"""
+source = "core/KT_INDEX.md KT67"
+
+[[kt]]
+id = "KT68"
+round = "CX-1"
+summary = """the WW-1 crux; provisional label KT-CX1 v2, with errata Ec1, Ec2"""
+source = "core/KT_INDEX.md KT68"
+
+[[kt]]
+id = "KT69"
+round = "KF-1"
+summary = """Krein layer flow; provisional label KT-KF1 v2"""
+source = "core/KT_INDEX.md KT69"
+
+[[kt]]
+id = "KT70"
+round = "LV-1"
+summary = """large values and zero density; provisional label KT-LV1 v2, §B "Allow, labelled", §C restriction"""
+source = "core/KT_INDEX.md KT70"
+
+[[kt]]
+id = "KT71"
+round = "MQ-1"
+summary = """structured large values below 9/13; provisional label KT-MQ1 v2; requires KT70 items 0–7 + Q1–Q4"""
+source = "core/KT_INDEX.md KT71"
+
+[[kt]]
+id = "KT72"
+round = "CE-1"
+summary = """the counterexample side; provisional label KT-CE1 v2 = §3 as amended by Addendum 1, in force by Addendum 2, with Erratum 1 and Addendum 3"""
+source = "core/KT_INDEX.md KT72"
+
+[[kt]]
+id = "KT73"
+round = "SYN-1"
+summary = """combined test for future rounds; provisional label KT-SYN"""
+source = "core/KT_INDEX.md KT73"
+
+[[kt]]
+id = "KT74"
+round = "DQ-1"
+summary = """Kronecker–Hurwitz twist-invariance of log-n-frequency real-rootedness; bb's lemma, published (⇒) form Alon–Cohen–Vinzant 2303.03201 Cor 3.3; classical. Defining text dq1/REVIEW_DQ1_DIVE.md §6 "Proposed row"."""
+source = "core/KT_INDEX.md KT74"
+
+[[kt]]
+id = "KT75"
+round = "DQ-1"
+summary = """(DQ-1 S4, Lemma E) Unitary axis = Euler edge: self-adjoint / Lax–Phillips positivity of Eisenstein spectral theory on a congruence surface reaches only Re w ≥ 1; run on the Blaschke fakes b = 0.8, 0.55 and on DH; escape = put the critical line on a unitary axis via CM periods / BG and supply completeness or lower-bound positivity, failing on EP5 = E(i√5,s) at ψ-isotypy. See also KT17(c)."""
+source = "core/KT_INDEX.md KT75"
+
+[[kt]]
+id = "KT76"
+round = "DQ-1"
+summary = """(DQ-1 Y4) Location-free eigenvector test KT-LF: a Hilbert–Pólya-type sign source states its validity domain for LF, ND and P and names the failing clause for every zoo fake in the triple intersection, which must be fake-free (NG (c)); conditional continuity clause NG (d); calibrators DH κ(1.75) ≥ 2 CERTIFIED, Blaschke F_{1,0.3} COMPUTED, homotopy members; escape = P per arithmetic object, HI as pointer only."""
+source = "core/KT_INDEX.md KT76"
+
+[[kt]]
+id = "KT77"
+round = "DHZ-1"
+summary = """Kernel-checked off-line zero of the EP5 fake F = ζ·L(χ₋₂₀) + L(χ₋₄)·L(χ₅): 22 frozen statements incl. F_offline_zero, F_offline_zero_unique, the proved FE (degree 2, conductor 20, root number 1), F_no_euler_product and `barrier`; Comparator ACCEPT on Lean's kernel and nanoda 37cb87b7; must-reject controls; DH target 2 deferred. Defining text dhz1/DHZ1_SCOPE.md §7 KT-DHZ1 v2 with the dated F2 note."""
+source = "core/KT_INDEX.md KT77"
+
+[[kt]]
+id = "KT78"
+round = "CLASS-NUMBER-ARC"
+summary = """(REC-1) KT-REC1: imaginary quadratic fields with h ≤ 3500 under Kimura's (K); four ranges, Jaswal's method, an independent re-implementation, and reproduction of Jaswal's and Kimura's lists and of Jaswal's sieve counts; not kernel-checked as a whole. In force 2026-11-01 on the user's approval; bb REVIEW_REC1_P35 range (3) CONFIRMED; published as boundaries-of-class entry 6. Defining text rec1/KT_REC1_v2.md."""
+source = "core/KT_INDEX.md KT78"
+
+[[kt]]
+id = "KT79"
+round = "HAR-1"
+summary = """Haran's ℤ ⊗_F ℤ as M1 escape (1); provisional label KT-HAR1 v2.1, items 0–8 incl. the function-field calibration and the early stop "no new pairing"; round CLOSED at KT1 by its own no-new-pairing stop"""
+source = "core/KT_INDEX.md KT79"
+
+[[kt]]
+id = "KT80"
+round = "NIP-1"
+summary = """non-invariant positivity as M1 escape (2); provisional label KT-NIP1 v1, items 0–7; Theorem N1: a state-type sign source on window L exists iff the window form is PSD; round closed negative"""
+source = "core/KT_INDEX.md KT80"
+
+[[kt]]
+id = "KT81"
+round = "SQ-1"
+summary = """a construction supplying ESC-1's target (α) every prime met, (β) curves beyond fibres, (γ) a pairing with finite and archimedean parts fixed by the geometry, plus Theorem T's (W1)–(W4) or the growth version (W2′); provisional label KT-SQ1 v2.1, items 0–8, closure rule (i)–(v); round CLOSED NO"""
+source = "core/KT_INDEX.md KT81"
+
+[[kt]]
+id = "KT82"
+round = "SQ-2"
+summary = """KT81 applied verbatim to a construction from commuting Frobenius lifts on CM abelian schemes, with S1 ζ/ζ_K content, S2 a genuine cited Hodge index, S3 a locator for the trivial character, S4 the EP5 guard on ℚ(√−5) (End(E)-only must fail; the isogeny-class sum may pass), and the T3 conditions on R_K; round CLOSED NO"""
+source = "core/KT_INDEX.md KT82"
