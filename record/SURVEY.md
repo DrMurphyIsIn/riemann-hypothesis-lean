@@ -725,6 +725,7 @@ Is there a quasicrystal or moiré property that ζ has (under RH) and every cali
 - [PROVED] ζ is not a quasicrystal in any strict sense, even under RH: the prime-side measure has mass ≍ 4e^{R/2} on [−R, R] and the zero density grows like log T, which Olevskii–Ulanovskii Prop. 1 forbids for a Fourier quasicrystal. Scope: known (Arias de Reyna; Kurasov–Sarnak), CITED-READ. (wall6/gates/gate0.md Verdict item 1)
 - [NOT-A-PROOF] Every applicable framework is either a restatement of RH or blind to the fakes. Scope: a literature reading (Q2). (wall6/gates/gate0.md Verdict item 2)
 - [PROVED] New calibrator G = ζ·Z_fake(3^{−s}): positive integer Bragg atoms plus a Γ-FE do not force RH; Lemma G1: any single-prime graft with non-negative weights and an off-line zero forces an infinite pole row. Scope: G is ARB-certified; Lemmas G0 and G1 PROVED, G1 bb-checked. (wall6/gates/gate0.md Verdict item 3)
+- [CALIBRATION] CM58-1 (2026-11-29): the two-character explicit-formula identity behind Gonçalves's Remark 6 pair (χ5, χ8), in our normalization, agrees with computed zeros to 1e-31 at three Gaussian widths (floating point; zero counts to height 120 in the Arb class). Checks the formula's constants only; the crystalline-pair reading stays conditional on GRH. Scope: one run at σ = 2, 5, 10 and height 120; Arb-class zero counts, floating-point sums; not a GRH test and not progress on RH; the independent content is the single-character checks and the odd-character control; the source's cosh term is read as a slip. (wall6/CM58/MEMO_CM58.md §Record line)
 
 *Open:*
 
@@ -739,6 +740,7 @@ Is there a quasicrystal or moiré property that ζ has (under RH) and every cali
 - [`wall6/Q3/moire.md`](docs/wall6/Q3/moire.md) md5 9f5d65db920b6c4e520284942d0eadeb (original 964c98dbb12a01d35cf47893d4b3271a)
 - [`wall6/Q4/turing_moire.md`](docs/wall6/Q4/turing_moire.md) md5 ed5cc2ebe5a6f8f96f345cb714c66c91 (original 60e281d0a54872fc8226d823b45e087b)
 - [`wall6/gates/gate0.md`](docs/wall6/gates/gate0.md) md5 fb8002f43f5e16de5f1a5125a5048dd4 (original ba4dd3b1f36fcb207b76c29cf06ba5c7)
+- [`wall6/CM58/MEMO_CM58.md`](docs/wall6/CM58/MEMO_CM58.md) md5 e322049fab0c389fea1ab32e4dfed90f (original e322049fab0c389fea1ab32e4dfed90f)
 
 ### WALL-7: What P* is, and what the integers alone can give
 
