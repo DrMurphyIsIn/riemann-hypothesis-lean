@@ -8,7 +8,7 @@ obstructions = []
 lean = []
 external = ["https://drmurphyisin.github.io/Arda/explorer/", "doi:10.5281/zenodo.24053448", "doi:10.5281/zenodo.20803093", "doi:10.5281/zenodo.21910255", "https://github.com/AxiomMath/DedekindZetaZeroFree", "https://github.com/lsernau/grh-lean"]
 related = ["DHZ-1", "RK2-FLOORS", "LAMBDA-CHI", "DBN-BOUNDS"]
-dates = { opened = 2026-10-12, closed = 2026-11-29 }
+dates = { opened = 2026-10-12, closed = 2026-11-30 }
 verdict = { text = """Calibration and tool-soundness results, not progress of ours on RH. A mechanism passes the calibration set only if it fails on each zoo fake at the axiom that fake breaks, and an empty calibration set is never passed. In the seven external-claims audits, about each artefact at its version or DOI: the Cathedral package derives RH only from an axiom of RH strength or more; the surveyed records that state their result as conditional end at an RH-equivalent gate; the DH census agrees with ours wherever the two overlap; and the AxiomMath/DedekindZetaZeroFree proof at 284348a4 replays under both kernels, while its shipped Challenge/Solution pair fails Comparator on an instance path (a packaging defect, not a soundness problem); and lsernau/grh-lean at 72fead10 is accepted by Comparator under a reduced five-kernel set (lean4lean not run; the tool's own sandbox off), within limits stated with that entry, with no mathematician having read the proof through (the repository's own statement).""", source = "core/CORE.md §Closure rule" }
 
 [[established]]
@@ -84,6 +84,12 @@ label = "CERTIFIED"
 scope = """about the artefact at that commit; an AI replay, not a human review, and not an audit of the mathematics; weaker than a seven-pass judgement (lean4lean not run; nanoda once); Comparator ran with --inadvisably-no-sandbox (its own sandbox is Linux-only), inside a default-deny sandbox-exec profile as a dedicated unprivileged account in a capped disk image instead, and the judge read exports produced by code run as that same account; no control makes a kernel reject; con-leche and con-ron each took about a minute or less, against about 20 minutes for Lean's checker, and what they verify is taken from the toolchain, not examined; the toolchain is md5-bound to the installed copy, not checked against a publisher's release hash; Mathlib built from source offline, no cache; four earlier attempts (2026-11-28/29) gave no judgement: a memory watchdog stop, a false memory-cap stop, a leftover-process stop on macOS per-user agents (a case the rule did not foresee), and the lean4lean cap stop; the same five statements were already checked by Lean's checker (leanchecker --fresh Main, rc 0, 2026-11-25; the build ended 2026-11-24 with 183903 jobs) in an earlier, larger original tree, recorded here only from that run's logs; the statements in Statements.lean were read by the lead session and found to be the standard forms, and Mathlib's definitions themselves were not audited"""
 source = "external/grh_lean/AUDIT.md §Verdict"
 
+[[established]]
+text = """FORM-1 (2026-11-30): in one Lean environment, one run on one machine (Lean 4.35.0, Mathlib 56a00585), Comparator accepted grh-lean's `riemannHypothesis` (@72fead10) and `FORM1.weil_positivity : ∀ g, WeilExplicit.IsWeilTest g → 0 ≤ (WeilExplicit.weilForm (WeilExplicit.autocorr g)).re`, with the eight WeilExplicit definitions matched against a Mathlib-only challenge and both theorems on the standard three axioms."""
+label = "CONDITIONAL"
+scope = """one run on one machine; a REDUCED kernel set (Lean paranoid, con-leche, con-ron, nanoda, Lean default; lean4lean not run; not the tool's --paranoid mode; no control yet makes a kernel reject); the tool's own sandbox disabled ("this run is not trustworthy"), our own outer profile in its place, the judge reading exports produced under the same account; a classical consequence of RH (the forward half of Weil's criterion for IsWeilTest), not an equivalent of RH proved anew; rests on a port of zeta-23-lean (6 files edited, 1 removed; Mathlib underneath a different commit; the eight definitions compared only at named-constant level); holds only as far as grh-lean's proof does, which we have not audited (an automated AI-run replay); not new mathematics, not progress on RH, no quasicrystal content"""
+source = "external/grh_lean/MEMO_FORM1.md §Record line"
+
 [[open_items]]
 text = """The remaining unbuilt Telperion emitters E2, E8–E11, E14, N4/N5 and the Comparator tamper harness (E12 committed at the stop, unreviewed), tabled by the user."""
 source = "telperion_rest/STATUS.md title"
@@ -126,6 +132,11 @@ md5_original = "5ce5cfe3fa4188784044a7df0cb34260"
 path = "external/grh_lean/AUDIT.md"
 md5_published = "a568872ae25edb7ead273e42eb4828d4"
 md5_original = "a568872ae25edb7ead273e42eb4828d4"
+
+[[evidence]]
+path = "external/grh_lean/MEMO_FORM1.md"
+md5_published = "bff3a69aeb8d9b75e034b0fbecbeb937"
+md5_original = "bff3a69aeb8d9b75e034b0fbecbeb937"
 
 [[reviews]]
 path = "papers/2610.00200/REVIEW.md"
