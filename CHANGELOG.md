@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.3.0 (2026-11-30)
+
+This release revises the three papers in `papers/` and changes nothing else apart from the README's paper table and
+the release metadata: no Lean file, no survey record, no tooling and no result changes.
+
+- Each paper gains a dated **status note (November 2026)** on the grh-lean artefact, with the limits recorded in the
+  survey's CALIBRATION entry: an automated Comparator replay under a reduced set of five kernels (lean4lean not run),
+  the tool's own sandbox disabled, its mathematics not audited by us, and, by its repository's own statement, no
+  mathematician having read the proof through. Nothing in any paper depends on it. Where a paper calls the Riemann
+  Hypothesis open, it now says that this is its status in the published literature.
+- Papers 1 and 2 add one classical, conditional sentence: if that artefact's proof is correct, then Λ = 0 (the
+  Riemann Hypothesis is Λ ≤ 0, and Λ ≥ 0 is Rodgers and Tao's); it is not composed in Lean.
+- Paper 3 adds one sentence on FORM-1: the forward half of its pole-free criterion was composed in one Lean
+  environment with the artefact's `riemannHypothesis`, on a port of our files to its toolchain (record FORM-1,
+  labelled conditional); its windows were not
+  part of that composition, and the construction the paper asks for is unaffected.
+- Papers 1 and 2 are also released in their own repositories as v1.2.0, with new version DOIs
+  (10.5281/zenodo.24697843 and 10.5281/zenodo.24697846). Paper 3 is released here.
+
+**This release does not claim that the Riemann Hypothesis is proved.**
+
 ## v1.2.1 (2026-11-30)
 
 This release adds two records to the RH record and approaches survey, each with its memo. Apart from them, the survey

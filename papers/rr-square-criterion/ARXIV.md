@@ -6,7 +6,7 @@ and none is claimed anywhere.
 Everything the arXiv form asks for, ready to paste. The source package is `arxiv.tar.gz` in this directory. It holds
 one file, `paper.tex`, with `\pdfoutput=1` on line 1 and an inline bibliography; there are no figures and no `.bbl`.
 Rebuild with `make_arxiv.sh`; the page count below is from that build. The package was unpacked into an empty
-directory and compiled with pdflatex twice: 13 pages, no errors, no undefined references, no overfull boxes.
+directory and compiled with pdflatex twice: 14 pages, no errors, no undefined references, no overfull boxes.
 
 ## Upload
 
@@ -22,7 +22,7 @@ directory and compiled with pdflatex twice: 13 pages, no errors, no undefined re
 - **Cross-list:** cs.LO (Logic in Computer Science)
 - **MSC classes:** 11M26 (primary); 03B35 (secondary)
 - **ACM classes:** F.4.1
-- **Comments:** 13 pages. A conditional, kernel-checked reduction, not a proof of the Riemann Hypothesis and not
+- **Comments:** 14 pages. A conditional, kernel-checked reduction, not a proof of the Riemann Hypothesis and not
   progress towards one: under RH the windows exist trivially, and RH is equivalent to their existence (also
   kernel-checked). Lean 4 sources in the Arda repository, https://github.com/DrMurphyIsIn/Arda, commit
   50b1000254c6bb74bf12d21fa66483bd9fc14aeb (telperion/examples/weil_form_enclosure/lean and
