@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.2.1 (2026-11-30)
+
+This release adds two records to the RH record and approaches survey, each with its memo. Apart from them, the survey
+outputs (`record/survey.json`, `record/SURVEY.md`), the release metadata and the v1.2.0 DOI notes in the README and
+`CITATION.cff`, nothing changes: the tooling, the papers, `telperion/`, `rk2-weil-floors/` and every Lean file are as
+in v1.2.0.
+
+- **WALL-6, CM58-1** (label CALIBRATION; `record/docs/wall6/CM58/MEMO_CM58.md`): the two-character explicit-formula
+  identity behind Gonçalves's Remark 6 pair (χ5, χ8), in our normalization, agrees with computed zeros to 1e-31 at
+  three Gaussian widths (floating point; zero counts to height 120 in the Arb class). It checks the formula's constants
+  only; the crystalline-pair reading stays conditional on GRH. Not a GRH test and not progress on RH.
+- **CALIBRATION, FORM-1** (label CONDITIONAL; `record/docs/external/grh_lean/MEMO_FORM1.md`): in one Lean
+  environment, one run on one machine, Comparator accepted grh-lean's `riemannHypothesis` and our
+  `FORM1.weil_positivity`, under the reduced five-kernel set, with the tool's own sandbox off (lean4lean not run).
+  FORM1.weil_positivity is a classical consequence of RH, the forward half of Weil's criterion, and holds only as far
+  as grh-lean's proof does, which we have not audited. It rests on a port of zeta-23-lean (6 files edited, 1 removed).
+  The memo's record line carries every limit.
+
+**This release does not claim that the Riemann Hypothesis is proved.** Neither record is new mathematics or progress
+on RH, and neither has quasicrystal content.
+
 ## v1.2.0 (2026-11-29)
 
 This release adds the RH record and approaches survey: [`record/`](record/), its tooling in
