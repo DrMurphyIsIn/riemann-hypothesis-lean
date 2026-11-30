@@ -51,7 +51,7 @@
 
 \title{A kernel-checked Riemann--Roch-square criterion\\ for the Riemann Hypothesis}
 \author{Peter W. Murphy}
-\date{October 13, 2026\\[2pt] \small Lean sources: Arda commit \texttt{50b1000254c6} \;$\cdot$\; \url{https://github.com/DrMurphyIsIn/Arda}}
+\date{October 13, 2026; v1.1, November 30, 2026\\[2pt] \small Lean sources: Arda commit \texttt{50b1000254c6} \;$\cdot$\; \url{https://github.com/DrMurphyIsIn/Arda}}
 
 \begin{document}
 \maketitle
@@ -325,9 +325,11 @@ theorem rh_iff_poleFree2_outside_window5493 :
         ¬ (tsupport g ⊆ Icc (-(5493 / 10000 : ℝ)) (5493 / 10000)) →
         0 ≤ (WeilExplicit.weilForm (WeilExplicit.autocorr g)).re
 \end{lstlisting}
-The right-hand side is exactly what is open. We include it to locate the RR-square criterion. An RR-square window construction would have to deliver positivity on precisely the tests this statement leaves over, those that reach past the first prime, and window certificates of the HODGE-1 kind are not known to extend to them. (The four HODGE-1 nodes are granted, judged by the Lean kernel or nanoda, and read back by a separate AI session \cite{RHLean}.) The positivity margin on a window of half-width $L$ is itself a sum over the zeros, so such certificates are verification of RH up to a height that grows only like $e^{2L}$ \cite{RHLean}.
+The right-hand side is exactly what is open in the published literature. We include it to locate the RR-square criterion. An RR-square window construction would have to deliver positivity on precisely the tests this statement leaves over, those that reach past the first prime, and window certificates of the HODGE-1 kind are not known to extend to them. (The four HODGE-1 nodes are granted, judged by the Lean kernel or nanoda, and read back by a separate AI session \cite{RHLean}.) The positivity margin on a window of half-width $L$ is itself a sum over the zeros, so such certificates are verification of RH up to a height that grows only like $e^{2L}$ \cite{RHLean}.
 
 \section{What this is not}\label{sec:not}
+
+\paragraph{Status note (November 2026).} In November 2026 a Lean~4 development, \texttt{lsernau/grh-lean} (described by its repository as a rewrite of the Alp\"oge--Claude development), was released that states the Riemann Hypothesis and four forms of the Generalized Riemann Hypothesis for Dirichlet $L$-functions, in its own definitions, as theorems. In our replay of it at commit \texttt{72fead10}, an automated replay on one machine, the tool Comparator accepted its five statements with the standard three axioms under a reduced set of five kernels (lean4lean not run), with the tool's own sandbox disabled \cite{RHSurvey}. By the repository's own statement no mathematician has read the proof through. We have not audited its mathematics, and nothing in this paper depends on it. Where this paper calls the Riemann Hypothesis open, that is its status in the published literature. Since the first version, the forward half of \cref{thm:pf}, \lean{RvMBridge5.rh\_implies\_weil\_positivity}, has been composed in one Lean environment with that artefact's \lean{riemannHypothesis} and accepted by Comparator under the same limits, on a port of our files to that artefact's toolchain (record FORM-1, labelled conditional \cite{RHSurvey}). The result is Weil positivity conditionally on the artefact, with no construction; the windows of \cref{sec:windows} were not part of that composition, and under RH they exist only for the trivial reason given in the introduction. What this paper asks for, a construction made without reference to the zeros of $\zeta$, is unaffected.
 
 \paragraph{Not Weil's proof.} Over $\F_q$ the surface exists, Riemann--Roch on it is a theorem, and \cref{thm:hodge} is Grothendieck's argument \cite{Groth} in abstract form. Our axioms record what that argument consumes. They do not supply a surface over $\Q$.
 
@@ -466,6 +468,8 @@ The function-field proof is Weil's and the Hodge index from Riemann--Roch is Gro
 \bibitem{MurphyNewman} P.~W. Murphy, Newman's conjecture, kernel-checked: $\Lambda \ge 0$ for the de Bruijn--Newman constant in Lean~4 along Dobner's proof, 2026, \url{https://github.com/DrMurphyIsIn/newman-lambda-nonneg}, doi:10.5281/zenodo.23292885.
 
 \bibitem{Arda} P.~W. Murphy, Arda: the Telperion engine and the missions registry, \url{https://github.com/DrMurphyIsIn/Arda}, commit \texttt{50b1000254c6bb74bf12d21fa66483bd9fc14aeb}. The Lean sources are in \texttt{telperion/examples/weil\_form\_enclosure/lean} and \texttt{telperion/examples/rvm\_bridge/lean}; the research notes are \texttt{telperion/research/rr\_square/RR\_SQUARE\_STATEMENT\_2026-10-12.md} and \texttt{TROPICAL\_SQUARE\_2026-10-12.md}.
+
+\bibitem{RHSurvey} P.~W. Murphy, \texttt{riemann-hypothesis-lean}: the RH record and approaches survey, entry CALIBRATION (the grh-lean replay, and FORM-1), v1.2.1, 2026, \url{https://doi.org/10.5281/zenodo.24697600}.
 
 \bibitem{RHLean} P.~W. Murphy, \texttt{riemann-hypothesis-lean}: kernel-checked results on the Riemann Hypothesis, programme record \texttt{docs/PROGRESS.md} (2026), synchronised to Arda commit \texttt{50b100025}.
 
