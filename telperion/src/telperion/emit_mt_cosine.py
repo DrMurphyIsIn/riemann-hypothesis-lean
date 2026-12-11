@@ -1,4 +1,4 @@
-"""Mossinghoff–Trudgian-style OPTIMAL nonnegative-cosine polynomials, with an exact,
+"""Mossinghoff–Trudgian-style nonnegative-cosine polynomials found by a local search (not proved optimal), with an exact,
 search-free Fejér–Riesz sum-of-squares certificate.
 
 `emit_zero_free_cosine` realizes only the de la Vallée-Poussin slice `(1+cosθ)^n` of the
@@ -6,7 +6,7 @@ nonnegative-cosine cone.  The zero-free-region functional
 `F(P) = (√a₁ − √a₀)² / Σ_{k≥1} a_k` is NOT maximized on that slice — Mossinghoff and
 Trudgian optimize it over the whole admissible cone `{a_k ≥ 0, P(θ) ≥ 0, a₁ ≥ a₀}` to get
 a wider region.  This module supplies (i) the exact SOS certificate for any such optimized
-polynomial, and (ii) the verified degree-4 optimum that beats the VP slice.
+polynomial, and (ii) a degree-4 polynomial from that search, which beats the VP slice in a float comparison.
 
 THE CERTIFICATE (exact, no Positivstellensatz search).  A nonnegative trig polynomial
 factors Fejér–Riesz as `P(θ) = |Q(e^{iθ})|²`, `Q(z) = Σ_{j=0}^d b_j z^j`.  Writing
@@ -107,7 +107,7 @@ def mt_cosine_cert_lean(name: str, b, *, doc: str | None = None, x_name: str = "
     )
 
 
-# ── Verified degree-4 optimum ────────────────────────────────────────────────
+# ── Degree-4 search result (not shown optimal) ─────────────────────────────────
 # Found by maximizing F over the Fejér cone (scipy SLSQP over b with a_k ≥ 0, a₁ ≥ a₀),
 # then rationalizing b at denominator 8.  Cosine spectrum a = (65/64, 7/4, 9/8, 1/2, 1/8),
 # F = 2(√7/2 − √65/8)²/7 ≈ 0.028367 vs the VP-degree-4 slice's ≈ 0.026411 (a 7.4% wider

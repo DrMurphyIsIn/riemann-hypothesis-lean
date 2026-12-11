@@ -220,7 +220,9 @@ class BraggFloorData:
 
     ``bragg_lo`` — a rigorous lower bound on the truncated log-prime amplitude at ``s0`` over
     ``p^k ≤ cutoff``; ``tail_hi`` — a rigorous upper bound on the omitted tail; ``floor_hi`` — a
-    rigorous upper bound on the archimedean floor ``-(1 + Re taylorCoeff Γℝ n)``.  The certifiable
+    rigorous upper bound on the archimedean floor ``-(1 + Re taylorCoeff Γℝ n)``, relative to the
+    identity ``taylorCoeff Γℝ n = (n+1)·a_{n+1}``, taken as given here (its trend check runs only at
+    n = 16 and 24).  The certifiable
     claim is the pure rational inequality ``bragg_lo − tail_hi ≥ floor_hi ≥ floor(n)``.
     """
 
@@ -243,7 +245,7 @@ def enclose_bragg_floor(
 ) -> BraggFloorData:
     """Assemble the order-``n`` Bragg-floor data: truncated amplitude lower bound, tail upper bound,
     and archimedean floor upper bound.  ``_floors`` optionally reuses a precomputed floor prefix
-    (the batch path computes it once).  Every value is a rigorous Arb-enclosed rational; the self-
+    (the batch path computes it once).  Every value is an Arb-enclosed rational (the floor's relative to that identity); the self-
     checks inside the two ``enclose_*`` calls are the refuse-to-emit anchors.
     """
     if _floors is not None:

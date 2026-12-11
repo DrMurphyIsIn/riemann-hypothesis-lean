@@ -36,7 +36,7 @@ theorem windowFloor_of_le {L lam mu : ℝ} (h : WindowFloor L lam) (hmu : mu ≤
   exact mul_le_mul_of_nonneg_right hmu hnn
 
 -- zhu_window_floor_L08_T150: Zhu arXiv:2608.24827 Thm 1.1 instantiated at L = 4/5 (autocorrelation support 8/5), T# = 150, N = 200 even Legendre modes.
--- FINITE constants, RE-DERIVED by the emitter and never trusted: comb mass A_L = 2.9419735 = sum_(log n < 2L) 2*Lambda(n)/sqrt(n) (a finite von Mangoldt sum); and
+-- FINITE constants, recomputed by the emitter and compared with the declared values within a tolerance the caller sets (default 10^-6); the hypothesis carries the DECLARED values: comb mass A_L = 2.9419735 = sum_(log n < 2L) 2*Lambda(n)/sqrt(n) (a finite von Mangoldt sum); and
 -- beta* = log(T#/2pi) - 1/T# - A_L = 0.224118 > 0, which is exactly the condition T# > T_1 = 2*pi*e^(A_L) = 119.087, the Thm 1.4 barrier threshold
 -- (unimprovable within pointwise-envelope certificates by Lemma 3.2, sup_t P_L(t) = A_L exactly via Weyl equidistribution on (log p)).
 -- TRUST SEAM, NON-KERNEL: lam0 = 1.2e-18 is an Arb / mpmath certified least-eigenvalue floor for the leading Legendre block; eps_d = 1e-100 (tail-block deviation) and
@@ -50,7 +50,7 @@ theorem zhu_window_floor_L08_T150
   windowFloor_of_le hred (by norm_num)
 
 -- zhu_window_floor_L08_T200: Zhu arXiv:2608.24827 Thm 1.1 instantiated at L = 4/5 (autocorrelation support 8/5), T# = 200, N = 200 even Legendre modes.
--- FINITE constants, RE-DERIVED by the emitter and never trusted: comb mass A_L = 2.9419735 = sum_(log n < 2L) 2*Lambda(n)/sqrt(n) (a finite von Mangoldt sum); and
+-- FINITE constants, recomputed by the emitter and compared with the declared values within a tolerance the caller sets (default 10^-6); the hypothesis carries the DECLARED values: comb mass A_L = 2.9419735 = sum_(log n < 2L) 2*Lambda(n)/sqrt(n) (a finite von Mangoldt sum); and
 -- beta* = log(T#/2pi) - 1/T# - A_L = 0.5134667 > 0, which is exactly the condition T# > T_1 = 2*pi*e^(A_L) = 119.087, the Thm 1.4 barrier threshold
 -- (unimprovable within pointwise-envelope certificates by Lemma 3.2, sup_t P_L(t) = A_L exactly via Weyl equidistribution on (log p)).
 -- TRUST SEAM, NON-KERNEL: lam0 = 9e-18 is an Arb / mpmath certified least-eigenvalue floor for the leading Legendre block; eps_d = 1e-100 (tail-block deviation) and

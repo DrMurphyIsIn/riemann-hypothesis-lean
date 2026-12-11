@@ -124,3 +124,28 @@ never quoted.
 
 Categories (vii)–(ix) have no scanner pattern. Each change is a declared edit, anchored by its content, and counted in the
 ledger. A contiguous omitted block carries one visible marker.
+
+## Corrections (v1.3.1)
+
+These files differ from the source commit by word corrections, not by any of the censoring categories above. Each
+corrects a claim the code it describes does not back; `CHANGELOG.md` v1.3.1 says which. Only comments, docstrings,
+the string constants of emitted comments and prose changed.
+
+| file | category | change |
+|---|---|---|
+| `telperion/docs/ZETA_ZERO_LOCALIZATION_STATUS.md` | correction | the height-100 and box claims, and the five-zero count's words |
+| `telperion/CHANGELOG.md` | correction | the height-100 heading and two clauses, marked as corrected |
+| `telperion/README.md` | correction | the box paragraph and four emitter rows (L-product, Robin, Lehmer, Bagchi) |
+| `telperion/src/telperion/emit_box_localization.py` | correction | one docstring sentence |
+| `telperion/src/telperion/emit_bagchi_recurrence.py` | correction | docstrings: where the Arb balls are built, and what is not refused |
+| `telperion/src/telperion/emit_robin_growth.py` | correction | emitted-comment exception: docstrings and the emitted comment's words on `Llo` |
+| `telperion/src/telperion/emit_li_positivity.py` | correction | emitted-comment exception: a docstring and the emitted comment's words on `lo` |
+| `telperion/docs/LI_POSITIVITY_LADDER.md` | correction | the words on `lo` |
+| `telperion/examples/weil_form_enclosure/lean/WindowFormFloorInstances.lean` | correction | two comments on the constants |
+| `telperion/src/telperion/emit_window_form_floor.py` | correction | emitted-comment exception: the emitted comment and one refusal message |
+| `telperion/docs/NEW_EMITTERS_SUMMARY.md` | correction | three rows |
+| `telperion/src/telperion/emit_mt_cosine.py` | correction | a docstring and one comment |
+| `telperion/src/telperion/mt_optimize.py` | correction | a docstring |
+| `telperion/docs/SECOND_PASS_EMITTER_CATALOG.md` | correction | one sentence |
+| `telperion/src/telperion/bragg_coeff.py` | correction | two docstring sentences |
+| `telperion/examples/rvm_bridge/lean/E6Bridge12.lean` | correction | one comment |

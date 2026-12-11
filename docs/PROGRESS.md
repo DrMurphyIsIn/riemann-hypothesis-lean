@@ -193,7 +193,7 @@ On the `li_positivity` island† there are more pieces:
 
 - Li rungs 0..4 with no hypothesis: `RH_li_rungs_lt_five`.
 - Twenty rung certificates, each **conditional** on a numerical enclosure: `RH_li_rung_certificates`.
-- Rungs up to 25,128, conditional on the height-4000 certificates: `RH_li_rungs_of_height_4000_sharp`.
+- Rungs up to 25,128, conditional on the statement that every zero with 0 < Im ρ ≤ 4000 is on the line: `RH_li_rungs_of_height_4000_sharp`. (Corrected in v1.3.1: the Li folder's height-4000 band files rest on a hypothesis that, as stated, cannot be met, and do not supply it.)
 
 ## 4. Weil positivity proved unconditionally on windows
 
@@ -233,7 +233,7 @@ node. The window floors `weil_window_floor_two_fifths` and `weil_window_floor_ha
 **Finite verification and kernel reflection** (`zeta_reflection`†, registry ANDURIL):
 
 - **Every non-trivial zero with 0 < Im ρ ≤ 8000 lies on the line, with no hypothesis and no numerical oracle**:
-  `Arb4_Compose_h8000.ladder_h8000_of_bands`. These are compact certificates in eight segments, 29 MB in all. The node is
+  `Arb4_h8000.all_nontrivial_zeros_up_to_height_8000` (corrected in v1.3.1: the name first given, `Arb4_Compose_h8000.ladder_h8000_of_bands`, is the implication from eight band hypotheses; the closed theorem is by a reading of the files, not yet checked in a trusted environment). These are compact certificates in eight segments, 29 MB in all. The node is
   granted and judged (Lean kernel only), and an independent leanchecker replay covered all 164 modules.
 - The same to height 1000 with nanoda: `AllZerosKernel_h1000.all_nontrivial_zeros_up_to_height_1000`.
 - A zero in (14, 15) computed purely by the kernel: `ForgeFirstZeroKernel.first_zero_kernel`.
@@ -441,8 +441,8 @@ Generated from the registry at the pinned commit. Titles are the registry's own,
 | `RH_li_rung0_kernel` | - | `li_positivity/lean/LiLadderHeight.lean` † | not recorded | AI, not independent | Routes-roadmap B2 (the hypothesis-free rung anchor): 0 <= Re(taylorCoeff riemannXi 0) with NO Arb enclosure hypothesis -- the first Li rung evaluated entirely in-kernel o… |
 | `RH_li_rung_certificates` | - | `li_positivity/lean/LiPositivity.lean` † | not recorded | AI, not independent | Li ladder rungs 0..19 (20 emitted certificates, each conditional on its Arb enclosure hypothesis); statement = the topmost rung li_rung_19 |
 | `RH_li_rungs_lt_five` | - | `li_positivity/lean/LiBoxRungs.lean` † | not recorded | AI, not independent | LI RUNGS 0..4 WITH NO HYPOTHESIS (li_positivity island, 2026-09-21): 0 <= Re(taylorCoeff riemannXi n) for n < 5, i.e. Li's lambda_1..lambda_5 nonnegative in the kernel wi… |
-| `RH_li_rungs_of_height_4000` | - | `li_positivity/lean/LiLadderHeight.lean` † | not recorded | AI, not independent | LI RUNGS 0..18848 FROM THE HEIGHT-4000 CERTIFICATES (li_positivity island, 2026-09-21): under the exact conclusion shape of AllZeros_h4000 (all zeros with 0 < Im <= 4000 … |
-| `RH_li_rungs_of_height_4000_sharp` | - | `li_positivity/lean/LiLadderSharp.lean` † | not recorded | AI, not independent | LI RUNGS 0..25128 FROM THE HEIGHT-4000 CERTIFICATES, SHARP (li_positivity island, 2026-09-22): under the tiled capstone's conclusion shape (conditional on its Arb bands),… |
+| `RH_li_rungs_of_height_4000` | - | `li_positivity/lean/LiLadderHeight.lean` † | not recorded | AI, not independent | LI RUNGS 0..18848 FROM THE HEIGHT-4000 CERTIFICATES (li_positivity island, 2026-09-21): under the exact conclusion shape of AllZeros_h4000 (all zeros with 0 < Im <= 4000 … **Corrected in v1.3.1:** the "height-4000 certificates" of this folder rest on a hypothesis that, as stated, cannot be met; the theorem takes the plain statement to height 4000. |
+| `RH_li_rungs_of_height_4000_sharp` | - | `li_positivity/lean/LiLadderSharp.lean` † | not recorded | AI, not independent | LI RUNGS 0..25128 FROM THE HEIGHT-4000 CERTIFICATES, SHARP (li_positivity island, 2026-09-22): under the tiled capstone's conclusion shape (conditional on its Arb bands),… **Corrected in v1.3.1:** the "height-4000 certificates" of this folder rest on a hypothesis that, as stated, cannot be met; the theorem takes the plain statement to height 4000. |
 | `RH_li_zero_sums_converge` | `RvMBridge15.liZeroSum_tendsto` | `rvm_bridge/lean/E6Bridge15.lean` | nanoda (36707277853) | AI, not independent | B7 CONVERGENCE HALF (2026-09-21, open lemma 2): for every n the SYMMETRIC window sums of Li's kernel over the nontrivial zeros converge as T -> infinity, to the absolutel… |
 | `RH_limit_explicit_formula` | `RvMBridge4.limit_explicit_formula` | `rvm_bridge/lean/E6Bridge4.lean` | nanoda (36707277853) | AI, not independent | The LIMIT EXPLICIT FORMULA (routes-roadmap E8 = B6 = D6, the T -> infinity Guinand-Weil identity in diffraction form): for every smooth compactly supported g : R -> C, Su… |
 | `RH_livalue` | `RvMBridge27.liValue` | `rvm_bridge/lean/E6Bridge27.lean` | nanoda (36707277853) | AI, not independent | THE BOMBIERI-LAGARIAS VALUE IDENTITY, UNCONDITIONAL (2026-09-21): liLimit n = archSide n + finiteSide n for every n >= 1. conjecture1_proved = False. |
@@ -562,7 +562,7 @@ Not proved (draft, open or deprecated):
 | `AND_g2_reflected_band_kernel` | `ReflectedBand_t14_Kernel.pilot_kernel` | `zeta_reflection/lean/ReflectedBand_t14_Kernel.lean` † | nanoda (36707277853) | AI, not independent | G2 hypothesis-free companion: two zeros of completedRiemannZeta on the critical line with heights in [14, 22], proved entirely in the kernel (wide kernel-proved boxes dK … |
 | `AND_height_floor_kernel` | `HeightFloor.height_floor` | `zeta_reflection/lean/HeightFloor.lean` † | nanoda (36707277853) | AI, not independent | Height floor, hypothesis-free: no zero of riemannZeta has 0 < Im rho < 55/16 (for every height bound H). Kernel-proved (order-3 Euler-Maclaurin at N = 2 plus 32 exact int… |
 | `AND_ladder_h1000_kernel` | `AllZerosKernel_h1000.all_nontrivial_zeros_up_to_height_1000` | `zeta_reflection/lean/AllZerosKernel_h1000.lean` † | nanoda (36707277853) | AI, not independent | G0-kernel: every nontrivial zeta zero with 0 < Im rho <= 1000 lies on Re = 1/2 -- the FIRST fully hypothesis-free ladder segment, kernel-checked with no Arb or oracle inp… |
-| `AND_ladder_h8000_kernel` | `Arb4_Compose_h8000.ladder_h8000_of_bands` | `zeta_reflection/lean/Arb4_h8000.lean` † | lean-kernel-only (36306561345) | AI, not independent | Every nontrivial zeta zero with 0 < Im rho <= 8000 lies on Re = 1/2 -- hypothesis-free, kernel-checked, NO Arb or oracle input (Arb4 compact certificates, 8 segments chai… |
+| `AND_ladder_h8000_kernel` | `Arb4_Compose_h8000.ladder_h8000_of_bands` | `zeta_reflection/lean/Arb4_h8000.lean` † | lean-kernel-only (36306561345) | AI, not independent | Every nontrivial zeta zero with 0 < Im rho <= 8000 lies on Re = 1/2 -- hypothesis-free, kernel-checked, NO Arb or oracle input (Arb4 compact certificates, 8 segments chai… **Corrected in v1.3.1:** column 2 names the implication from eight band hypotheses; the theorem with no hypotheses is  |
 | `AND_stirling_binet_k1` | `ZetaReflection.logDeriv_gammaR_stirling` | `zeta_reflection/lean/StirlingBinet.lean` † | nanoda (36707277853) | AI, not independent | A2 Stirling/Binet K=1: logDeriv_gammaR_stirling -- the Gamma_R logarithmic derivative with explicit Binet remainder on Re z > 0 (serves both the Gamma_R edges and, at K=4… |
 | `AND_theta_branch` | `RSDesignTheta.gaussBranch_theta_sub_thetaMain_le` | `zeta_reflection/lean/RSTheta.lean` † | nanoda (36707277853) | AI, not independent | Riemann-Siegel brick B0 (theta): for every t > 0 the Gauss-product branch limit of Im log Gamma(1/4 + it/2) exists and lies within 1/t of the RS main term after the (t/2)… |
 
@@ -574,5 +574,5 @@ Not proved (draft, open or deprecated):
 | `AND_ladder_1e6` | open | G1: every nontrivial zeta zero with \|Im rho\| <= 10^6 lies on Re = 1/2 (~1.8M zeros; roadmap: nothing structural remains on current T5 machinery, wall-clock only) |
 | `AND_ladder_1e9` | open | G4: every nontrivial zeta zero with \|Im rho\| <= 10^9 lies on Re = 1/2, kernel-only (3-axiom decide; charter gates this on the A3 Riemann-Siegel era -- theta branch + RS… |
 | `AND_ladder_h11000_kernel` | draft | Every nontrivial zeta zero with 0 < Im rho <= 11000 lies on Re = 1/2 -- hypothesis-free, kernel-checked, no Arb or oracle input: the h8000 Arb4 ladder chained (height_cha… |
-| `AND_ladder_h280000` | open | Current certified height: every nontrivial zeta zero with \|Im rho\| <= 280000 lies on Re = 1/2 (432,474 zeros, leg 17). REGISTRY-SHAPE MISMATCH, corrected 2026-09-22: th… |
+| `AND_ladder_h280000` | open | Conditional height (on undischarged band hypotheses; corrected in v1.3.1): every nontrivial zeta zero with \|Im rho\| <= 280000 lies on Re = 1/2 (432,474 zeros, leg 17). REGISTRY-SHAPE MISMATCH, corrected 2026-09-22: th… |
 

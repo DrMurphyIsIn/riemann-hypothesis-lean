@@ -65,10 +65,10 @@ zero to empty.
 (The obstruction paper does NOT use arb_dh winding. Its DH zero 0.8085+85.70i is a findroot value, and its
 l.102 "arb-bracketed" refers to FF Toeplitz floors.)
 
-## Other released artifacts needing correction
+## Other released artifacts that needed correction (corrected 2026-10-14)
 - **Newman v1.0.0 and v1.1.0, and QRH-Liu v1.1.0.**
-  - They state "4 off-line DH zeros to height 300"; the true count is 5. The missing zero is
-    ρ = 0.8695305796 + 240.4046723514i.
+  - They stated "4 off-line DH zeros to height 300"; the true count is 5 (the missing zero is ρ = 0.8695305796 +
+    240.4046723514i). Corrected (by the author, 2026-10-14). As checked on 2026-12-11, the published deposits and their git tags carry no off-line DH zero count.
   - They call the DH inventory "rigorous", but it rests on arb_dh.winding_number, which is UNSOUND
     (bb's review_telperion_winding). The committed counts survive a rigorous recheck.
   - [internal operating detail omitted from this copy]

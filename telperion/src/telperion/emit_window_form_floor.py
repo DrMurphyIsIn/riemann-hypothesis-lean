@@ -288,7 +288,7 @@ def window_form_floor_certificate(data: WindowFormFloorData) -> WindowFormFloorC
         raise ValueError(
             f"window_form_floor REFUSED: declared beta* = {float(declared_beta):.8g} disagrees "
             f"with log(T#/2pi) - 1/T# - A_L = {float(exact_beta):.8g} at T# = {float(t_sharp):.6g} "
-            f"(tolerance {float(tol):.3g}); the threshold constant is re-derived, never trusted")
+            f"(tolerance {float(tol):.3g}); the threshold constant is recomputed and compared within that tolerance")
 
     if declared_beta <= 0:
         raise ValueError(
@@ -430,7 +430,7 @@ class WindowFormFloorEmitter(Emitter):
                 f"-- {nm}: Zhu arXiv:2608.24827 Thm 1.1 instantiated at L = {cert.L} "
                 f"(autocorrelation support {2 * cert.L}), T# = {cert.t_sharp}, N = {cert.n_modes} "
                 f"even Legendre modes.\n"
-                f"-- FINITE constants, RE-DERIVED by the emitter and never trusted: comb mass "
+                f"-- FINITE constants, recomputed by the emitter and compared with the declared values within a tolerance the caller sets (default 10^-6); the hypothesis carries the DECLARED values: comb mass "
                 f"A_L = {float(cert.comb_mass):.10g} = sum_(log n < 2L) 2*Lambda(n)/sqrt(n) (a "
                 f"finite von Mangoldt sum); and\n"
                 f"-- beta* = log(T#/2pi) - 1/T# - A_L = {float(cert.beta_star):.10g} > 0, which is "

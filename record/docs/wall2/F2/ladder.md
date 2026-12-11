@@ -503,7 +503,7 @@ Answer: **no. Nothing known forces it, and the question as phrased is itself RH-
 3. **So the rung does not collapse on present knowledge.** F_fin ⇒ RH would need a "sub-linear amplifier" (one
    zero ⇒ infinitely many, o(T) of them), and no such mechanism is known. Telperion's recurrence tools are
    instruments, not amplifiers:
-   - examples/bagchi_recurrence: ARB, finite-grid deviation bounds with ε = O(1) at accessible heights; its
+   - examples/bagchi_recurrence: ARB at the double-precision points nearest the grid points (v1.3.1 note), finite-grid deviation bounds with ε = O(1) at accessible heights; its
      README says "not a strong-recurrence claim";
    - [MM_recurrence_deficit_eq_excess] and [MM_offline_disjoint_discs]: KERNEL, algebra and isolation lemmas.
 

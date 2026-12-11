@@ -15,7 +15,7 @@
       WindowOnLine c D  :=  every nontrivial zero with |Im rho - c| <= D has Re rho = 1/2.
 
   The Turing ladder (rh campaign, zeta_zero_localization island, a DIFFERENT toolchain; it cannot
-  be imported here) certifies this for every c <= T - D, currently T = 640000
+  be imported here) states this, conditionally on undischarged band hypotheses, for every c <= T - D, currently T = 640000
   (AllZeros_h640000.lean).  The instantiation is a registry-level composition, not a Lean import;
   see docs/WALL_SEAM_C_LADDER_REGION_2026-09-21.md.
 

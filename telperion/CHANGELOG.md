@@ -1,13 +1,13 @@
 # Changelog
 
-## Unreleased -- ALL NONTRIVIAL ZEROS UP TO HEIGHT 100 ON THE LINE (Turing verification, NOT a proof of RH)
+## Unreleased -- the height-100 implication (first written as "ALL NONTRIVIAL ZEROS UP TO HEIGHT 100 ON THE LINE"; corrected in v1.3.1; NOT a proof of RH)
 
 - **CONCRETE T=100 certificate (dVP + box combination).**
   `AllZeros_h100.all_nontrivial_zeros_up_to_height_100`
   (`examples/zeta_zero_localization/lean/AllZeros_h100.lean`, committed `lean_lib`)
-  is kernel-verified: **ALL nontrivial zeros of the Riemann zeta function up to
-  height 100 lie on `Re s = 1/2`** -- a complete finite Turing verification,
-  kernel-checked.  Builds sorry-free with axioms
+  is an implication from `hLine`, `hArb` and `hγ`: a Lean check of the full-width [0, 100] box in Telperion's
+  trusted environment shows its `hArb` cannot be satisfied as stated, so it says nothing about the zeros of ζ
+  (corrected in v1.3.1).  Builds sorry-free with axioms
   `{propext, Classical.choice, Quot.sound}`.  It composes, at the concrete instance
   `a = 1/10^6`, `T = 100`: (1) `ZetaZeroConfinement.zero_in_band` (every nontrivial
   zero up to 100 lies in the band `[1/10^6, 1-1/10^6]`, from the SELF-CONTAINED
@@ -55,7 +55,7 @@
   The winding integer (= 5), edge non-vanishing, and value enclosures are
   Arb-certified NON-KERNEL input; the kernel proves every implication.  Axioms:
   `{propext, Classical.choice, Quot.sound}` -- no `sorryAx`.
-  `conjecture1_proved = False`: this VERIFIES RH inside the box; it is NOT a proof
+  `conjecture1_proved = False`: the box theorem is an implication whose `hArb` cannot be satisfied as stated (a reading; corrected in v1.3.1), so it verifies nothing about ζ in the box; it is NOT a proof
   of RH.  `BlaschkeBox.zeta_blaschke_split_box` gained kernel conjuncts `d rho >=
   1` and "every zeta zero in the ball is in the support".
 - **`emit_box_localization.py` (kind `box_localization`, STRUCTURALLY_NONVACUOUS)**

@@ -13,7 +13,7 @@ Certificate: `box` (a rational rectangle), `n_line`, `n_total`.  The localizatio
 EQUALITY `n_line == n_total` (with `n_line ≥ 1`).  NEGATIVE CONTROL: `n_line > n_total` is impossible
 (more on-line zeros than the total count) and is REFUSED; `n_line != n_total` is likewise REFUSED —
 without equality the on-line zeros cannot be shown to exhaust the divisor, so no localization claim
-may be emitted.  conjecture1_proved = False (this VERIFIES RH inside the box; it is NOT a proof of RH).
+may be emitted.  conjecture1_proved = False (the emitted theorem is an implication from hypotheses that are not discharged; it verifies nothing unless they are; it is NOT a proof of RH).
 """
 from __future__ import annotations
 

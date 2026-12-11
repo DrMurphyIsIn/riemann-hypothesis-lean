@@ -8,8 +8,8 @@ Li's criterion (Xian-Jin Li 1997), formalized upstream in
 
 i.e. RH ⟺ every Li–Keiper coefficient of the Riemann ξ has nonnegative real
 part.  This emitter certifies a FINITE PREFIX of that ladder: for a chosen `n`,
-`0 ≤ (taylorCoeff riemannXi n).re` — the n-th rung — from a rigorous positive
-rational lower bound on the coefficient.
+`0 ≤ (taylorCoeff riemannXi n).re` — the n-th rung — from a positive
+rational lower bound on the coefficient supplied by the caller (not checked here beyond lo > 0).
 
 HONESTY SEAM (identical discipline to RH-in-a-box / the effective dVP region): the
 lower bound `lo ≤ (taylorCoeff riemannXi n).re` is an EXTERNAL numeric input (Arb /
@@ -124,7 +124,7 @@ class LiPositivityLadderEmitter(Emitter):
             nm = inst.lean_name
             lines.append(
                 f"-- {nm}: Li-criterion rung n={cert.n} — 0 ≤ (taylorCoeff riemannXi {cert.n}).re, "
-                f"witnessed by the certified lower bound lo={cert.lo}.\n"
+                f"witnessed by the caller-supplied lower bound lo={cert.lo} (the hlo trust seam; not checked by the emitter).\n"
                 f"-- Trust seam: hlo (the Arb enclosure of ξ's Taylor coefficient) is a HYPOTHESIS.\n"
                 f"-- Feeds LiCriterion.li_criterion_rh_iff (RH ⟺ ∀ n, 0 ≤ this); a finite rung, NOT RH.\n"
                 f"theorem {nm} (hlo : ({lo} : ℝ) ≤ {coeff}) : 0 ≤ {coeff} :=\n"

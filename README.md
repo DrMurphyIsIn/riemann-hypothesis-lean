@@ -21,7 +21,7 @@ exact Lean names, files, pull requests, judge runs and review status for everyth
 | Newman for the Selberg class | Dobner's theorem for every element of the extended Selberg class | unconditional; judged; human read-back |
 | Λ ≤ 1/2, Hadamard, effective Theorem 4 | de Bruijn 1950 and the heat-flow foundations | unconditional; kernel-checked |
 | Weil positivity on windows | outright positivity for tests supported in [−L, L], up to L = 0.5493 | unconditional, finite-window; not progress on RH |
-| zeros up to height 8000 | every zero with 0 < Im ρ ≤ 8000 is on the line, with no numerical oracle | unconditional finite verification |
+| zeros up to height 8000 | every zero with 0 < Im ρ ≤ 8000 is on the line, by a theorem with no hypotheses in the development repository (`Arb4_h8000.all_nontrivial_zeros_up_to_height_8000`), by a reading of its files, not yet checked in a trusted environment | finite verification, by a reading (corrected in v1.3.1) |
 | RH ⇔ pole-free Weil positivity | Weil's criterion, including the converse on pole-free tests | **equivalence** |
 | the HODGE-1 frontier | RH ⇔ positivity for tests reaching outside [−0.5493, 0.5493] | **equivalence**: exactly what is open |
 | the RR-square criterion | windows covering all pole-free tests ⇒ RH, and RH ⇔ such windows exist | **conditional / equivalence**: the content is a construction, and none is known |

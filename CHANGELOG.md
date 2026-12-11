@@ -1,5 +1,52 @@
 # Changelog
 
+## v1.3.1 ([USER: the push day's date])
+
+This release corrects the wording of claims about the zeros of ζ up to finite heights, and of claims about
+some of the vendored Telperion tool's numerical inputs. They were found by an audit in December 2026, made in
+a session separate from the one that wrote the code.
+
+1. The vendored Telperion documents called the height-100 and box results "kernel-verified" and "VERIFIED IN
+   THIS BOX". The theorems they name are implications from an Arb boundary hypothesis. So, by Telperion's
+   Lean check of the full-width [0, 100] box (real part from 10⁻⁶ to 1 − 10⁻⁶) and the [100, 150] band in its
+   trusted environment (a kernel proof that each theorem's hypothesis hArb cannot be satisfied), and by a
+   reading for the [2/5, 3/5] × [0, 100] box, for [10, 35] and for the released builds themselves, they say
+   nothing about ζ. The released library does not build in that environment (Lean v4.35.0, Mathlib
+   56a00585): the first failure in each of two of its modules is at one of four proof steps that use two
+   Mathlib lemmas whose statements have changed, and whether all four steps fail was not measured. With those
+   four proof-step tokens changed, and every statement and definition unchanged, it builds, and the five
+   theorems the check printed (among them both box theorems) use only the three standard axioms.
+   The development repository recorded this on
+   2026-09-12 and suspended the claims; the release did not carry that record. By a reading of those files
+   (not yet checked in a trusted environment), every zero up to height 1000 is on the line by two other
+   theorems of the development repository with no hypotheses, which the documents now name. One document
+   also called a count of five on-line zeros "the first kernel-verified on-line nontrivial-zero count"; the
+   theorem behind that count takes ten enclosure hypotheses, and the document now says it is conditional.
+2. The record called the ladders to heights 280,000, 600,000 and 640,000 "certified", "kernel-certified" and
+   "with Arb enclosures as discharged hypotheses". Each is an implication from one band hypothesis per segment
+   of height 1000, and above height 8000 no Lean theorem discharges them. They now say "conditional on
+   undischarged band hypotheses". The survey's entry for a capstone to 280,000, which the entry itself says
+   was not published, is marked not established.
+   The two base-layer documents of 2026-09-16 are verbatim copies and stay unchanged; a note beside them,
+   `record/survey/base/NOTE_v1.3.1.md`, says which of their words do not hold.
+3. "Zeros up to height 8000" named the implication `ladder_h8000_of_bands`. It now names the theorem with no
+   hypotheses, `Arb4_h8000.all_nontrivial_zeros_up_to_height_8000`. That reading of those files has not yet
+   been checked in a trusted environment.
+4. Twelve places in the vendored Telperion documents and docstrings described a number the caller supplies,
+   or a float search, as "certified", "rigorous" or "optimal", and one record line labelled float-point
+   evaluations "ARB". No theorem and no proof number rests on them. They now say what the code does:
+   - a caller's bound is a hypothesis the emitter does not check;
+   - the recurrence check's Arb balls are built at double-precision points, and its words now say so;
+   - the cosine-polynomial figures are float measurements of a local search, not bounds.
+   Two of these were already noted in the release's own record on 2026-10-14
+   (record/docs/wall2/T/report.md), and the words were not changed then.
+
+**No theorem or proof changed; where a Lean file changes, only a comment changes. Nothing in the mathematics is
+in doubt: that the zeros up to these heights lie on the line is classical and has been verified by others far
+higher. What changed is which of our words the Lean kernel backs.** One record line said that two other published
+deposits still needed their count of off-line DH zeros corrected; it now records that the author corrected them on
+2026-10-14. The papers are unchanged in this release.
+
 ## v1.3.0 (2026-11-30)
 
 This release revises the three papers in `papers/` and changes nothing else apart from the README's paper table and

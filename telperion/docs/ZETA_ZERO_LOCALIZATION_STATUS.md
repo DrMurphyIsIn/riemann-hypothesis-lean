@@ -4,11 +4,11 @@ conjecture1_proved = False.
 
 **HEADLINE (dVP + box combination, concrete T=100 certificate):** the Lean theorem
 `AllZeros_h100.all_nontrivial_zeros_up_to_height_100`
-(`examples/zeta_zero_localization/lean/AllZeros_h100.lean`) is kernel-verified:
-**ALL nontrivial zeros of the Riemann zeta function up to height 100 lie on
-`Re s = 1/2`** -- a complete finite Turing verification, kernel-checked. Axioms:
-{propext, Classical.choice, Quot.sound}.  No sorryAx.  It is **NOT** a proof of the
-Riemann Hypothesis.
+(`examples/zeta_zero_localization/lean/AllZeros_h100.lean`) is an IMPLICATION from the on-line zeros
+`hLine`, an Arb boundary bundle `hArb` and the height floor `hγ`. A Lean check of the full-width [0, 100] box
+in Telperion's trusted environment shows that this `hArb`, as stated, cannot be satisfied, so the theorem says
+nothing about the zeros of ζ (corrected in v1.3.1; for the released build itself this is a reading). Axioms:
+{propext, Classical.choice, Quot.sound}.  No sorryAx.  It is **NOT** a proof of the Riemann Hypothesis.
 
 This CLOSES the earlier "verified inside a box" framing into "verified up to a
 HEIGHT": it composes two kernel atoms at the concrete instance `a = 1/10^6`, `T = 100`:
@@ -44,10 +44,10 @@ below height 55/16".  conjecture1_proved = False.
 
 **Headline (Stage 3, Task 6):** the Lean theorem
 `BoxLocalization.all_nontrivial_zeros_in_box_on_critical_line`
-(`examples/zeta_zero_localization/lean/BoxLocalization.lean`) is kernel-verified:
-EVERY nontrivial zero of the Riemann zeta function in the box
-`B = [2/5, 3/5] x [10, 35]` lies on the critical line `Re s = 1/2` (and is
-simple).  This is a Turing-style **VERIFICATION of RH INSIDE THIS BOX**.  It is
+(`examples/zeta_zero_localization/lean/BoxLocalization.lean`) is an IMPLICATION from `hLine` and `hArb`
+about the box `B = [2/5, 3/5] x [10, 35]`. By a reading of its text, its `hArb` has the same shape as the
+hypothesis a Lean check showed cannot be satisfied for the full-width [0, 100] box, and as stated it cannot be
+satisfied; so it verifies nothing about ζ inside the box (corrected in v1.3.1).  It is
 **NOT** a proof of the Riemann Hypothesis.  The winding integer (= 5), edge
 non-vanishing, and value enclosures are Arb-certified NON-KERNEL input (the same
 trust boundary as Stage 1's enclosures); the kernel proves every implication
@@ -75,8 +75,8 @@ theorem LOCATES 5 nontrivial zeros of zeta on the critical line Re s = 1/2 in
 the interval [10, 35].  The 5 located zeros match the 5 known nontrivial zeros:
     t ~ 14.1347, 21.0220, 25.0109, 30.4249, 32.9351.
 
-This is the first kernel-verified on-line nontrivial-zero count for the
-Riemann zeta function.
+This count is CONDITIONAL on ten enclosure hypotheses computed outside the kernel; it is not a
+kernel-verified count (corrected in v1.3.1).
 
 ## Kernel-proven sub-lemmas (in LambdaLineReal.lean)
 
@@ -232,8 +232,8 @@ with an off-line zero (making `n_total = 6 > n_line = 5`) cannot emit a
 localization claim.  This negative control also runs in
 `examples/zeta_zero_localization/generate.py --check`.
 
-conjecture1_proved = False.  This VERIFIES RH inside the box; it is NOT a proof
-of RH.
+conjecture1_proved = False.  The box theorem is an implication from `hLine` and `hArb`, whose `hArb` cannot be
+satisfied as stated (a reading); it verifies nothing about ζ inside the box (corrected in v1.3.1).
 
 ## Parameterized generic theorem + T=100 milestone (Tasks 3-5)
 
@@ -262,9 +262,9 @@ with winding `N == N_line == N(100) = 29` (the 29 on-line nontrivial zeros of
 zeta up to height 100) and emits the COMMITTED file
 `lean/RHInBox_2d5_3d5_0_100.lean` (theorem `rh_in_box_2d5_3d5_0_100`), registered
 as a permanent `lean_lib`.  It builds sorry-free with axioms
-{propext, Classical.choice, Quot.sound}.  This is a kernel-certified
-**VERIFICATION of RH INSIDE `[2/5, 3/5] x [0, 100]`** -- it extends the verified
-RANGE beyond the earlier `[10, 35]` box, and is NOT a proof of the Riemann
+{propext, Classical.choice, Quot.sound}.  It is an implication from `hLine` and `hArb` for
+`[2/5, 3/5] x [0, 100]`; by a reading of its text its `hArb` cannot be satisfied as stated, so it verifies
+nothing about ζ in that box (corrected in v1.3.1), and it is NOT a proof of the Riemann
 Hypothesis.  conjecture1_proved = False.
 
 Scale note: the emitted instantiation proof is `O(N^2)` in a pairwise-distinctness

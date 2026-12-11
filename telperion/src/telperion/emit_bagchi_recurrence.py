@@ -8,7 +8,7 @@ a kernel-checkable shadow of this face.
 
 Per-instance certificate: a shift τ and a compact rational box K = [σ_lo,σ_hi] ×
 [t_lo,t_hi] with a finite rational GRID; at each grid point s the deviation
-|ζ(s+iτ) − ζ(s)| is rigorously upper-bounded via flint/Arb ``acb.zeta`` (the ball
+|ζ(s+iτ) − ζ(s)| is upper-bounded via flint/Arb ``acb.zeta`` at the double-precision point (the ball
 ``abs_upper`` endpoint), and the grid-maximum ``M`` is certified to satisfy
 ``M ≤ ε``.
 
@@ -25,7 +25,7 @@ IS RH.  conjecture1_proved = False.
 
 NEGATIVE CONTROL: a claimed tolerance ``ε`` BELOW the certified grid-max ``M``
 (so ``M ≤ ε`` is false) is REFUSED at certification with a ``ValueError``.  An
-empty grid / degenerate box is also refused.
+empty grid is also refused; τ = 0, σ outside (1/2, 1) and a one-point grid are not.
 """
 from __future__ import annotations
 
@@ -55,9 +55,9 @@ except ImportError:  # run directly
 
 def _zeta_self_dev_upper(sigma: Fraction, t: Fraction, tau: Fraction,
                          prec_bits: int = 160) -> Fraction:
-    """A RIGOROUS rational upper bound on |ζ(σ + i(t+τ)) − ζ(σ + it)| via flint/Arb
+    """A rational upper bound on |ζ(σ + i(t+τ)) − ζ(σ + it)| via flint/Arb
     ``acb.zeta``: the ball difference's ``abs_upper`` endpoint (an exact dyadic upper
-    bound of the true modulus), converted to an outward rational."""
+    bound of the true modulus), converted to an outward rational; the balls are built at the double-precision points nearest σ, t and t + τ."""
     from flint import acb, ctx
 
     try:
@@ -82,7 +82,7 @@ def bagchi_grid_max(tau, sigmas: Sequence, ts: Sequence, prec_bits: int = 160
                     ) -> tuple[Fraction, tuple]:
     """The certified rational grid-max ``M = max_{s in grid} |ζ(s+iτ) − ζ(s)|`` over
     the product grid ``sigmas × ts``, plus the per-point bounds.  Each point's bound
-    is a rigorous Arb ``acb.zeta`` upper bound."""
+    is an Arb ``acb.zeta`` upper bound at the double-precision point."""
     tau = Fraction(sp.nsimplify(tau)) if not isinstance(tau, Fraction) else tau
     pts = []
     M = Fraction(0)

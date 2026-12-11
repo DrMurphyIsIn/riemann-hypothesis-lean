@@ -7,9 +7,9 @@ of temperedness — the FQ-grade dual-comb growth clause named in the QC rigidit
 memo.  The uniform "∀ n > 5040" IS RH; a single rung is NOT.
 
 Per-n certificate: the EXACT divisor sum σ(n) (an integer, computed and carried
-exactly), together with a rigorous rational LOWER bound ``Llo`` on the
-transcendental Robin right-hand side ``R(n) = e^γ · n · log log n`` obtained from
-flint/Arb ball arithmetic (``robin_rhs_lower_bound``).  The certificate is
+exactly), together with a rational ``Llo`` the caller supplies as a LOWER bound on the
+transcendental Robin right-hand side ``R(n) = e^γ · n · log log n`` (the emitter does not compute
+or check it; ``robin_rhs_lower_bound`` is a flint/Arb helper the certify path does not call).  The certificate is
 accepted only when
 
     σ(n) < Llo          (an exact ℤ-vs-ℚ inequality) AND  n > 5040.
@@ -29,7 +29,7 @@ per-n inequality is false or vacuous), or an ``n ≤ 5040`` (outside Robin's
 range, where the inequality genuinely fails at colossally-abundant n), is
 REFUSED at certification with a ``ValueError``.  The tightest test case is a
 colossally-abundant n (e.g. n = 10080) where the true margin is thin: a lower
-bound placed above the true R(n) must be refused.
+bound placed above the true R(n) cannot be detected here: it makes ``hR`` false and the theorem empty.
 """
 from __future__ import annotations
 
@@ -95,7 +95,7 @@ def robin_rhs_lower_bound(n: int, prec_bits: int = 256) -> Fraction:
 
 @dataclass(frozen=True)
 class RobinGrowthCert:
-    """The n-th Robin rung: exact σ(n) and a rigorous rational lower bound ``Llo``
+    """The n-th Robin rung: exact σ(n) and a caller-supplied rational lower bound ``Llo``
     on ``e^γ · n · log log n`` with ``σ(n) < Llo`` and ``n > 5040``."""
 
     n: int
@@ -166,7 +166,7 @@ class RobinGrowthEmitter(Emitter):
                 f"-- {nm}: Robin rung n={cert.n} (> {ROBIN_THRESHOLD}) — σ({cert.n}) = {sig} < "
                 f"e^γ·{cert.n}·log log {cert.n} = R.\n"
                 f"-- R is the transcendental Robin RHS, carried as hypothesis hR : Llo ≤ R,\n"
-                f"-- Llo = {cert.Llo} the certified Arb lower bound (the trust seam).\n"
+                f"-- Llo = {cert.Llo} the caller-supplied lower bound (the trust seam; not checked by the emitter).\n"
                 f"-- Kernel proves (σ:ℝ) < Llo (norm_num on exact literals) ≤ R.  A finite rung of\n"
                 f"-- Robin's RH-equivalence (RH ⟺ ∀ n > {ROBIN_THRESHOLD}, σ(n) < R(n)); NOT RH.\n"
                 f"theorem {nm} (R : ℝ) (hR : ({Llo} : ℝ) ≤ R) : (({sig} : ℝ)) < R :=\n"

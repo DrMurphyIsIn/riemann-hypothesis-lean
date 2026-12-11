@@ -33,10 +33,10 @@ docs/tagteam/SYNTHESIS_2026-10-15.md	iv	reworded	-	db0fde2245a87e904879fe2f03076
 docs/wall1/A/density.md	ii	reworded	-	8d59375bd6bf9618be1c4de5a6fd98c3	50e00b9ab03289a9023166e98389c5fb
 docs/wall1/B/amplification.md	ii	reworded	-	0ebbfb774354b055edffb461f692802e	edcd154f105e9873a3d06ed4665bf27c
 docs/wall1/C/counts.md	ii	reworded	-	5de7ffc3a93bfa3d00591dac805f068d	9eb60df198be57bd605254b13054e0f4
-docs/wall1/gates/gate0.md	ii	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	5ee2517b6f67149290ec821f84167701
+docs/wall1/gates/gate0.md	ii	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	ed5ce13f3fbfb779bc6d9fa961b25399
 docs/wall1/PLAN.md	ii	reworded	-	b4fa02626ec0571454fce1cf4f4d4565	e658a3f2ef99a73facde87bf9195ecb0
 docs/wall2/F1/effective.md	ii	reworded	-	91473d24b10ac3d6e195e716e4d14931	18bc3c6e9a00fe9fd3ccae4ae3a2ed03
-docs/wall2/F2/ladder.md	ii	reworded	-	70eb9be15ee46f217ee2bb367f2acb07	59b4a2249f2729afd135cf3f6d04085f
+docs/wall2/F2/ladder.md	ii	reworded	-	70eb9be15ee46f217ee2bb367f2acb07	7fa4f2dadec4d4aac3ebdcdae74b8cec
 docs/wall2/gates/gate0.md	ii	reworded	-	7d931427727dccd426a3c09f0a7eca82	0ef42f9a5ce9cd56bd35767318bec503
 docs/wall2/PLAN.md	ii	reworded	-	9bb02e0931dbbe908ea871fd19c0676b	b9635af51d560139f1381b04b3f1db47
 docs/wall2/T/report.md	ii	reworded	-	f1d905e11a384aed53771929b454e9e7	773c9af27ff78d958c68649be78f718f
@@ -665,7 +665,7 @@ docs/qc1/gates/gate0.md	ix	reworded	-	1ec8ba30760dc125c57be97cb1a04030	bab4926b1
 docs/synthesis/ATLAS.md	ix	reworded	-	ef00b6525ed343bbf9ce48da563fd424	13e2b7d3b3232a2a10a451da6b04882e
 docs/synthesis/SYN1_RECORD.md	ix	reworded	-	d12d71ff1477106db20b2ef6b0f6d06d	f42d54eeb1449d3356cffdba605c94c4
 docs/synthesis/SYNTHESIS.md	ix	reworded	-	77d6840902dcc3704e5d958741334c4c	5c65700e4d369a16d5ec7e4c177f7493
-docs/wall1/gates/gate0.md	ix	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	5ee2517b6f67149290ec821f84167701
+docs/wall1/gates/gate0.md	ix	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	ed5ce13f3fbfb779bc6d9fa961b25399
 docs/review_1104/AUDIT.md	ix	reworded	-	ebc2d5c092565560339090207e1b432f	329dfe5e7a670e8f1df26deb95d3bb44
 docs/chung331/BRIEF.md	ix	reworded	-	6f29236ea838b1e82557fe67258b7ccc	a3febf57ed4fd6125b386f085960c097
 docs/telperion_rest/STATUS.md	ix	reworded	-	21bf057556da688e73ef060f530b8f5a	9eb746bb286f4a334e01f763a0b76069
@@ -811,7 +811,7 @@ docs/qc1/PLAN.md	viii	reworded	-	ca4d871a393efd6c0bf3741379592c01	972b054c8371b7
 docs/qc1/gates/gate0.md	viii	reworded	-	1ec8ba30760dc125c57be97cb1a04030	bab4926b1647ce6e91ce6bd3ca5d5751
 docs/synthesis/ATLAS.md	viii	reworded	-	ef00b6525ed343bbf9ce48da563fd424	13e2b7d3b3232a2a10a451da6b04882e
 docs/synthesis/SYNTHESIS.md	viii	reworded	-	77d6840902dcc3704e5d958741334c4c	5c65700e4d369a16d5ec7e4c177f7493
-docs/wall1/gates/gate0.md	viii	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	5ee2517b6f67149290ec821f84167701
+docs/wall1/gates/gate0.md	viii	reworded	-	61fbbf3883e4e9a7b9b44af59d91eab0	ed5ce13f3fbfb779bc6d9fa961b25399
 docs/review_1104/AUDIT.md	viii	reworded	-	ebc2d5c092565560339090207e1b432f	329dfe5e7a670e8f1df26deb95d3bb44
 docs/chung331/BRIEF.md	viii	reworded	-	6f29236ea838b1e82557fe67258b7ccc	a3febf57ed4fd6125b386f085960c097
 docs/telperion_rest/STATUS.md	viii	reworded	-	21bf057556da688e73ef060f530b8f5a	9eb746bb286f4a334e01f763a0b76069
@@ -1290,7 +1290,7 @@ docs/rk4/REVIEW_GATE_RK4.md	viii	reworded	-	3323537d6b3e6f8e2ab0cb8238c54351	df4
 docs/rsc0/C0_CONSTANT_SCOPING_2026-10-15.md	viii	reworded	-	4fbc095990eb671ba5ae18161e2979b0	9173a42ef891048132e7502bffcc97ae
 docs/rsc0/TIER0_SKELETON_2026-10-15.md	viii	reworded	-	bde4937744dcf2d873fe53949ff159c2	ead0be04b966926ce95874b4542b59eb
 docs/wall2/F1/effective.md	viii	reworded	-	91473d24b10ac3d6e195e716e4d14931	18bc3c6e9a00fe9fd3ccae4ae3a2ed03
-docs/wall2/F2/ladder.md	viii	reworded	-	70eb9be15ee46f217ee2bb367f2acb07	59b4a2249f2729afd135cf3f6d04085f
+docs/wall2/F2/ladder.md	viii	reworded	-	70eb9be15ee46f217ee2bb367f2acb07	7fa4f2dadec4d4aac3ebdcdae74b8cec
 docs/wall2/T/report.md	viii	reworded	-	f1d905e11a384aed53771929b454e9e7	773c9af27ff78d958c68649be78f718f
 docs/wall2/X2/polydisc.md	viii	reworded	-	c4b9b67f25c0526b32bf533119d44257	06742ace2c60cc9ab370db3ae22b787d
 docs/wall2/X3/ominimal.md	viii	reworded	-	e67938f0e1ed7bd83f3e20d040559239	fdb8cb05e57ca5cd551153b0b28586af

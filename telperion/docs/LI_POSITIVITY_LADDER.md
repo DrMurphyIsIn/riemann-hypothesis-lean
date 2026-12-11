@@ -17,8 +17,8 @@ reduction, surfaced by the Palomar miner:
         0 ≤ (taylorCoeff riemannXi n).re :=
       le_trans (by norm_num : (0:ℝ) ≤ lo) hlo
 
-- `lo` is a **certified positive rational lower bound** on the n-th ξ Taylor coefficient's
-  real part. `certify` refuses `lo ≤ 0` (a non-positive bound cannot witness positivity) and `n < 0`.
+- `lo` is a positive rational lower bound on the n-th ξ Taylor coefficient's real part, supplied by the caller.
+  `certify` refuses `lo ≤ 0` (a non-positive bound cannot witness positivity) and `n < 0`; it does not check that `lo` bounds the coefficient.
 - The claim is **load-bearing**: it is about the ACTUAL `(taylorCoeff riemannXi n).re`, not an
   abstract real — so it is non-vacuous.
 
