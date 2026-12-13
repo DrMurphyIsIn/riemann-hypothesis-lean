@@ -134,8 +134,8 @@ the string constants of emitted comments and prose changed.
 | file | category | change |
 |---|---|---|
 | `telperion/docs/ZETA_ZERO_LOCALIZATION_STATUS.md` | correction | the height-100 and box claims, and the five-zero count's words |
-| `telperion/CHANGELOG.md` | correction | the height-100 heading and two clauses, marked as corrected |
-| `telperion/README.md` | correction | the box paragraph and four emitter rows (L-product, Robin, Lehmer, Bagchi) |
+| `telperion/CHANGELOG.md` | correction | the height-100 heading and two clauses, marked as corrected; a dated note under the five-zero count's heading |
+| `telperion/README.md` | correction | the box paragraph and five emitter rows (L-product, Robin, Lehmer, Bagchi, Báez-Duarte) |
 | `telperion/src/telperion/emit_box_localization.py` | correction | one docstring sentence |
 | `telperion/src/telperion/emit_bagchi_recurrence.py` | correction | docstrings: where the Arb balls are built, and what is not refused |
 | `telperion/src/telperion/emit_robin_growth.py` | correction | emitted-comment exception: docstrings and the emitted comment's words on `Llo` |
