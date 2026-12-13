@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.3.1 ([USER: the push day's date])
+## v1.3.1 (2026-12-13)
 
 This release corrects the wording of claims about the zeros of ζ up to finite heights, and of claims about
 some of the vendored Telperion tool's numerical inputs. They were found by an audit in December 2026, made in

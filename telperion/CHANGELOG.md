@@ -69,6 +69,10 @@
 
 ## Unreleased -- MILESTONE: first kernel-verified on-line nontrivial-zero count for zeta
 
+Correction (2026-12-13): the theorem behind this count, `XiLineZeros.lambda_five_zeros_10_35`, takes ten
+enclosure hypotheses computed outside the kernel, so the count is conditional on them, not kernel-verified
+(corrected in v1.3.1). The heading above is kept as first written.
+
 - **`XiLineZeros.lambda_five_zeros_10_35`** (`examples/zeta_zero_localization/`) --
   Lean theorem asserting 5 strictly increasing zeros of `completedRiemannZeta` on
   `Re s = 1/2` in `[10, 35]`, matching the 5 known nontrivial zeros
