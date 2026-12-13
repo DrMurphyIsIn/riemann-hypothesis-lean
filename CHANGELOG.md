@@ -19,9 +19,10 @@ a session separate from the one that wrote the code.
    The development repository recorded this on
    2026-09-12 and suspended the claims; the release did not carry that record. By a reading of those files
    (not yet checked in a trusted environment), every zero up to height 1000 is on the line by two other
-   theorems of the development repository with no hypotheses, which the documents now name. One document
+   theorems of the development repository with no hypotheses, which the documents now name. Two documents
    also called a count of five on-line zeros "the first kernel-verified on-line nontrivial-zero count"; the
-   theorem behind that count takes ten enclosure hypotheses, and the document now says it is conditional.
+   theorem behind that count takes ten enclosure hypotheses: one document now says it is conditional, and
+   the other, a history file, keeps its heading as first written, with a dated note under it.
 2. The record called the ladders to heights 280,000, 600,000 and 640,000 "certified", "kernel-certified" and
    "with Arb enclosures as discharged hypotheses". Each is an implication from one band hypothesis per segment
    of height 1000, and above height 8000 no Lean theorem discharges them. They now say "conditional on
@@ -40,6 +41,8 @@ a session separate from the one that wrote the code.
    - the cosine-polynomial figures are float measurements of a local search, not bounds.
    Two of these were already noted in the release's own record on 2026-10-14
    (record/docs/wall2/T/report.md), and the words were not changed then.
+   Four emitter rows said the emitter "ships" a refutation theorem; they now say it defines that theorem as
+   Lean text, which no code in the vendored copy writes into a file.
 
 **No theorem or proof changed; where a Lean file changes, only a comment changes. Nothing in the mathematics is
 in doubt: that the zeros up to these heights lie on the line is classical and has been verified by others far
